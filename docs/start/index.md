@@ -7,7 +7,7 @@ description: How the HarborPoint labs work, your participant ID, and what to che
 
 You already know your way around Azure DevOps. This course isn't about where the buttons are. It's about what a manager can **see**, **conclude** and **decide** with the data already sitting in Boards.
 
-For three days you work inside **HarborPoint Financial**, a member-owned financial cooperative in the middle of a big transformation program. Its delivery data lives in a real Azure DevOps project: six teams, twenty-four Features, five sprints of history, and every messy problem you've ever had to explain to a VP. Twelve hands-on labs take you from reading the portfolio to briefing leadership on the next PI. The [course slides](../slides/) hold the instructor's deck and every lab's takeaways.
+Over three 3-hour sessions you work inside **HarborPoint Financial**, a member-owned financial cooperative in the middle of a big transformation program. Its delivery data lives in a real Azure DevOps project: six teams, twenty-four Features, five sprints of history, and every messy problem you've ever had to explain to a VP. Twelve hands-on labs take you from reading the portfolio to briefing leadership on the next PI. The [course slides](../slides/) hold the instructor's deck and every lab's takeaways.
 
 <div class="msg" data-initials="RE" data-tone="teal" markdown>
 <p class="msg-head"><strong>Ruth Ellison</strong><span>Program Manager, METP · 7:55 AM</span></p>
@@ -15,9 +15,16 @@ For three days you work inside **HarborPoint Financial**, a member-owned financi
 Welcome to Project Lighthouse. A word of advice from someone who's run more programs than she cares to count: **the dashboard is never the territory.** Learn to ask *how do we know?* and you'll be fine. Grab a coffee, set your crew number, and I'll see you in the briefing.
 </div>
 
-## How the three days flow
+## How the course runs
 
-| Day | Theme | You'll leave able to… |
+**Three sessions of three hours, nine hours in all.** Each session is one "day" of the voyage, and each lab marks what to do in class:
+
+- <span class="hp-tag">In class</span> Parts you do during the session. The lab's header says which ones and how long.
+- <span class="hp-tag" style="--c:#8a6a4f">Extra knot</span> Parts to skip in class. Finish them later if you want the full lab; nothing in class depends on them.
+
+## How the three sessions flow
+
+| Session | Theme | You'll leave able to… |
 |---|---|---|
 | **1 · Charting the Waters** | Finding answers in Azure DevOps | Trace any Feature to the portfolio priority it serves, read a team's real workload at Feature level, build reusable management queries and charts |
 | **2 · The Lighthouse** | Dashboards, metrics and cross-team visibility | Build dashboards that answer management questions, read delivery metrics without being fooled, untangle cross-team dependencies |
@@ -119,7 +126,8 @@ Queries go in `Shared Queries/Training/P##/`, wiki pages under `/Training/P##/`,
 ## Before you set sail
 
 !!! checkpoint "Pre-flight checklist"
-    - [ ] I can sign in to the training organization at the URL my instructor shared, and open the **HarborPoint** project
+    - [ ] I signed in **before the first session** with the account my instructor sent, and set up two-step sign-in (Microsoft Authenticator) if asked
+    - [ ] I can open the **HarborPoint** project at the URL my instructor shared, in a private browser window if my work account gets in the way
     - [ ] I have **Basic** access. **Boards › Queries** shows a **Charts** tab on a saved query (Stakeholder access can't do that)
     - [ ] I know my participant ID and saved it on this page
     - [ ] I can see my sandbox area `HarborPoint\Training\P##` and the **P## Sandbox** team

@@ -1,6 +1,6 @@
 # Azure DevOps for Managers: HarborPoint Labs
 
-Hands-on lab site for a three-day course that teaches managers to turn Azure DevOps data into management decisions, at the Feature and portfolio level. The labs are set in **HarborPoint Financial**, a fictional member-owned financial cooperative.
+Hands-on lab site for a course (three 3-hour sessions) that teaches managers to turn Azure DevOps data into management decisions, at the Feature and portfolio level. The labs are set in **HarborPoint Financial**, a fictional member-owned financial cooperative.
 
 **Live site:** https://varoonsahgal.github.io/ado-for-managers/ · **Slides:** https://varoonsahgal.github.io/ado-for-managers/slides/
 
@@ -31,6 +31,7 @@ Each lab's takeaways slide and the "course in twelve sentences" slide are genera
 | `slides-src/` | Hand-written slide partials, assembled by `tools/build_slides.py` |
 | `overrides/` | Theme templates (home page hero, lab mission headers, logbook) |
 | `docs/stylesheets/`, `docs/javascripts/` | HarborPoint theme and interactive components (participant ID, checkpoints, quizzes, timers) |
+| `docs/instructor/` | Instructor guide: adding students, rebuilding the project, testing the labs, the run of show |
 | `environment/` | Tooling and content used to seed the HarborPoint Azure DevOps training project |
 
 HarborPoint Financial and everyone in it are fictional. Azure DevOps is a Microsoft product.

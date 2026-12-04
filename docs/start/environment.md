@@ -30,7 +30,7 @@ HarborPoint
 ├── Branch Experience
 ├── Member Support
 └── Training
-    └── P01 … P30        (participant sandboxes, one is yours)
+    └── P01 … P42        (participant sandboxes, one is yours)
 ```
 
 <figure class="hp-shot" data-shot="start-env-area-tree" markdown>

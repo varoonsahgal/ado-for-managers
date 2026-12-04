@@ -3,8 +3,8 @@
 
   <section class="hp-section" aria-labelledby="voyage">
     <p class="hp-kicker">Your voyage</p>
-    <h2 id="voyage">Three days, twelve ports of call</h2>
-    <p class="hp-section__lede">Each day builds on the last. Every lab is a mission set inside <strong>HarborPoint Financial</strong>: real questions, a live Azure DevOps project, and decisions a manager actually has to make. Basics are optional speed runs. Your time goes into reading the signals and making the call.</p>
+    <h2 id="voyage">Three sessions, twelve ports of call</h2>
+    <p class="hp-section__lede">Three 3-hour sessions, nine hours in all. Each session builds on the last, and every lab marks the Parts you do <strong>in class</strong>; the rest are Extra knots to finish later. Every lab is a mission set inside <strong>HarborPoint Financial</strong>: real questions, a live Azure DevOps project, and decisions a manager actually has to make. Basics are optional speed runs. Your time goes into reading the signals and making the call.</p>
     <div class="hp-voyage-progress">
       <strong>Your progress</strong>
       <div class="hp-progress"><span class="hp-progress__bar" data-hp-total-bar></span></div>
@@ -15,7 +15,7 @@
       <article class="hp-day" data-hp-day="{{ d.n }}" data-hp-labs="{{ hp.labs_for_day(d.n) }}">
         <div class="hp-day__head">
           <span class="hp-day__num" aria-hidden="true">{{ d.n }}</span>
-          <span class="hp-day__label">Day {{ d.n }} · {{ d.outline_title }}</span>
+          <span class="hp-day__label">Session {{ d.n }} · {{ d.outline_title }}</span>
           <a class="hp-day__name" href="{{ d.url | url }}">{{ d.name }}</a>
           <p class="hp-day__theme">{{ d.theme }}</p>
         </div>
@@ -26,7 +26,7 @@
             <a class="hp-stop" href="{{ p.url | url }}" data-hp-lab="{{ p.meta.lab }}">
               <span class="hp-stop__dot">{{ p.meta.lab }}</span>
               <span class="hp-stop__title">{{ p.meta.title }}</span>
-              <span class="hp-stop__meta"><span>{{ p.meta.duration }} min</span>{{ hp.sea(p.meta.sea_state) }}</span>
+              <span class="hp-stop__meta"><span>{{ hp.mins(p.meta) }} min</span>{{ hp.sea(p.meta.sea_state) }}</span>
             </a>
           </li>
             {%- endif -%}

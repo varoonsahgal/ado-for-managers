@@ -11,3 +11,15 @@
   {%- endfor -%}
   {{- out | map(attribute="meta.lab") | join(",") -}}
 {%- endmacro %}
+
+{#- "Parts 2, 3 and 4" from class_parts; "every Part" when a lab runs whole in class -#}
+{% macro class_route(m) -%}
+  {%- set unit = m.class_unit or "Part" -%}
+  {%- set ps = m.class_parts or [] -%}
+  {%- if ps | length == 0 -%}every {{ unit }}
+  {%- elif ps | length == 1 -%}{{ unit }} {{ ps[0] }}
+  {%- else -%}{{ unit }}s {{ ps[:-1] | join(", ") }} and {{ ps[-1] }}
+  {%- endif -%}
+{%- endmacro %}
+
+{% macro mins(m) -%}{{ m.class_minutes or m.duration }}{%- endmacro %}

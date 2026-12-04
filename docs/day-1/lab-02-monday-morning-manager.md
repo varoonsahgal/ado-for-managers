@@ -4,6 +4,8 @@ lab: 2
 day: 1
 module: "Module 2 · Understanding What Teams Are Working On"
 duration: 50
+class_minutes: 35
+class_parts: [1, 2, 3, 4]
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
 summary: "You're back from leave and mobile banking is behind. Build a Feature-level readout of what each team is doing, what shipped, and what needs you, before 10 a.m."
@@ -40,7 +42,7 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
 - **You'll create:** scratch queries in **My Queries** (your private folder; the shared `P##` folder comes in Lab 3), and one wiki page, `/Training/P##/Monday Readout`.
 - **Shared queries are shared.** You'll add columns to queries in `Shared Queries/HarborPoint Reports`. Don't **Save** them; use **Save as** into **My Queries** to keep your version.
 - **Team context matters today.** Sprint views, Velocity and `@CurrentIteration` belong to one team. When a step names a team, check the team selector before you read a number.
-- **Time-box:** 50 minutes. Protect the last 10 for the readout: five honest bullets at 10:00 beat twelve thorough ones at 10:20.
+- **Time-box:** 35 minutes in class: Parts 1 to 4. In Part 4, build three of the six signals, including E. The 10:00 readout (Part 5) is an Extra knot; give your bottom line out loud in the session debrief instead.
 
 ## Part 1 — Who's on what, right now
 

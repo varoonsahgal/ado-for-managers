@@ -4,6 +4,8 @@ lab: 4
 day: 1
 module: "Module 4 · Turning Query Results into Useful Information"
 duration: 50
+class_minutes: 30
+class_parts: [2, 5]
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
 summary: "Turn queries into charts leadership can read, catch the ones that mislead, and write a one-page Digital Banking status report."
@@ -46,7 +48,7 @@ Dana wants a Digital Banking update for her staff meeting: what we delivered las
 - **Charts work only on saved flat queries**, not tree or direct-link ones. Save every chart query in `Shared Queries/Training/P##` (from [Lab 3](lab-03-query-toolkit.md); create it now if you skipped it). Charts on **My Queries** are visible only to you and can't go on a dashboard.
 - **Names for today:** `10 Digital Features (chart)`, `11 Digital stories this sprint (chart)`, `12 Open Digital bugs (chart)`.
 - **Team views you'll read:** `Mobile Banking` and `Digital Accounts` (Velocity), and `Digital Portfolio` (Features backlog). Report settings and column options are per user, so adjust freely.
-- **Time-box:** 50 minutes. Save 15 for the report in Part 5: it's the deliverable, and the charts serve it.
+- **Time-box:** 30 minutes in class: Part 2 (12 minutes) and Part 5 (18). The report is the deliverable; the charts serve it. Parts 1, 3 and 4 are Extra knots for after class.
 
 ## Part 1 — What does Digital Banking's portfolio look like?
 

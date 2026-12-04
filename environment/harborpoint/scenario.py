@@ -63,7 +63,7 @@ TEAM_AREA = {
 }
 TOP_AREAS = ["Digital", "Digital\\Mobile Banking", "Digital\\Digital Accounts", "Security", "Core Platform",
              "Branch Experience", "Member Support", "Training"]
-MAX_PARTICIPANTS = 30
+MAX_PARTICIPANTS = 50
 
 TEAM_DESCRIPTIONS = {
     "HarborPoint Team": "Program-level view of everything in METP (Ruth Ellison, Program Manager). Excludes training sandboxes.",

@@ -2,7 +2,8 @@
 {%- set n = page.meta.day_overview -%}
 {%- set d = config.extra.days[n - 1] -%}
 <header class="hp-dayhead" data-day="{{ n }}">
-  <span class="hp-chip hp-chip--glass">Day {{ n }} of 3 · {{ d.outline_title }}</span>
+  <span class="hp-chip hp-chip--glass">Session {{ n }} of 3 · 3 hours</span>
+  <span class="hp-chip hp-chip--glass">{{ d.outline_title }}</span>
   <h1>{{ d.name }}</h1>
   <p class="hp-dayhead__theme">Theme: {{ d.theme }}</p>
   <p class="hp-dayhead__goal">{{ d.goal }}</p>
@@ -15,7 +16,7 @@
     <span class="hp-labcard__num">Lab {{ p.meta.lab }}</span>
     <span class="hp-labcard__title">{{ p.meta.title }}</span>
     {% if p.meta.summary %}<span class="hp-labcard__sum">{{ p.meta.summary }}</span>{% endif %}
-    <span class="hp-labcard__meta"><span>{{ p.meta.duration }} min</span>{{ hp.sea(p.meta.sea_state) }}</span>
+    <span class="hp-labcard__meta"><span>{{ hp.mins(p.meta) }} min in class</span>{{ hp.sea(p.meta.sea_state) }}</span>
   </a>
   {%- endif -%}
 {%- endfor -%}

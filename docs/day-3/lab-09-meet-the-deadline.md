@@ -4,6 +4,8 @@ lab: 9
 day: 3
 module: "Module 9 · Forecasting Delivery and Managing Capacity"
 duration: 55
+class_minutes: 30
+class_parts: [2, 3, 6]
 sea_state: rough
 role: "Acting Program Manager, METP"
 summary: "The EVP wants all of Instant Card Controls before holiday travel. Use velocity, capacity and the forecast tool to give her an honest answer and a better option."
@@ -51,7 +53,7 @@ Welcome to the hot seat. First question for you as program manager: members need
     - The same area holds the Lab 11 practice set, `P## - Omnichannel Service Requests (sandbox)`. Leave it alone, below the planning copy.
 - **Read only:** `Digital Accounts` (backlog, Velocity, Capacity) and `Mobile Banking`. View options and report settings are per user, so changing those is fine.
 - **You'll create:** the wiki page `/Training/P##/Card Controls Outlook`.
-- **Time-box:** 55 minutes. Part 1 is 6, Part 2 is 10, Part 3 is 12, Part 4 is 8, Part 5 is 7 and Part 6 is 12. Protect Part 6.
+- **Time-box:** 30 minutes in class: Part 2 (8 minutes), Part 3 (12) and Part 6 (10). Part 6's table gives you the numbers from the Parts you skip. Parts 1, 4 and 5 are Extra knots for after class.
 
 !!! warning "Two backlogs, two rules"
     In your **sandbox** backlog, drag, tag and estimate as you like. On **Digital Accounts'** backlog you only look: dragging a story there re-ranks it for everyone in the room.

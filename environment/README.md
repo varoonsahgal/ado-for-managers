@@ -101,7 +101,7 @@ $PY -m unittest discover -s tests -v
 
 **Option formats:**
 
-- **`--participants N`** (generator): creates `P01 … PNN` sandboxes. Use the class size, up to 30.
+- **`--participants N`** (generator): creates `P01 … PNN` sandboxes. Use the class size plus a test and a spare sandbox, up to 50 (for two cohorts of 20: `--participants 42`).
 - **`--assign-map people.csv`**: maps fictional display names to identities. Without it, plain names are stored.
 
   ```csv
@@ -147,7 +147,7 @@ Backdating through `bypassRules` is documented only partly, so validate it on a 
 
 - **Timing is the facilitator's decision.** "Now" must fall in **Sprint 14, week 2**, which is day 6–7 of 10 in the World Bible.
   - The generator derives Sprint 14 from the time you generate: Sprint 14 starts on the Monday of the week *before* generation day. So generate **on a weekday of the week the class runs**, no earlier than 2 days before Day 1. Monday or Tuesday is ideal.
-  - Labs quote sprint names only. Saturday and Sunday aren't safe days to generate, because "now" would fall after Sprint 14 ends.
+  - Labs quote sprint names only. On a Saturday or Sunday the generator makes the coming week Sprint 14 week 2, but the date-relative numbers (stale work, `@Today - 7`) drift a day for every day between generating and teaching, so the Monday before a Wednesday start is the latest safe choice and the best one.
   - The provisioner refuses a dataset whose `now` is in the future. It warns when `now` is more than 2 days old, so generate and provision in one sitting.
 - **How long it takes:**
   - With 3 participants, the seed is about **6,100 requests**, or about **35–40 minutes**. Each participant adds about 100 requests.

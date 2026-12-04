@@ -167,7 +167,7 @@
   /* ---------- checkpoints and progress ---------- */
   function checkpointBoxes() {
     return Array.from(document.querySelectorAll(
-      ".md-content .admonition.checkpoint input[type=checkbox], .md-content details.checkpoint input[type=checkbox]"
+      ".md-content .admonition.checkpoint input[type=checkbox], .md-content details.checkpoint input[type=checkbox], .md-content .hp-checklist input[type=checkbox]"
     ));
   }
 
@@ -427,6 +427,31 @@
     })(start);
   }
 
+
+  /* ---------- in-class route: label each Part (or Phase) heading ---------- */
+  function initClassRoute() {
+    const head = document.querySelector(".hp-mission[data-class-parts]");
+    if (!head) return;
+    const unit = head.getAttribute("data-class-unit") || "Part";
+    const keep = new Set(head.getAttribute("data-class-parts").split(",").map((s) => s.trim()));
+    const re = new RegExp("^\\s*" + unit + "\\s+(\\d+)\\b");
+    document.querySelectorAll(".md-content h2[id]").forEach((h) => {
+      const m = re.exec(h.textContent);
+      if (!m || h.querySelector(".hp-part-pill")) return;
+      const inClass = keep.has(m[1]);
+      h.classList.add(inClass ? "hp-part--class" : "hp-part--extra");
+      const pill = document.createElement("span");
+      pill.className = "hp-part-pill" + (inClass ? "" : " hp-part-pill--extra");
+      pill.textContent = inClass ? "In class" : "Extra knot";
+      pill.title = inClass ? "Do this Part during the session" : "Skip this in class. Finish it later if you like";
+      const link = h.querySelector(".headerlink");
+      h.insertBefore(pill, link);
+      if (!inClass) {
+        document.querySelectorAll('.md-nav--secondary a[href$="#' + h.id + '"]').forEach((a) => a.classList.add("hp-toc--extra"));
+      }
+    });
+  }
+
   /* ---------- boot ---------- */
   function init() {
     clearTimers();
@@ -441,6 +466,7 @@
     initTimers();
     initReset();
     initHome();
+    initClassRoute();
   }
 
   if (typeof window.document$ !== "undefined" && window.document$.subscribe) {

@@ -4,6 +4,8 @@ lab: 1
 day: 1
 module: "Module 1 · Azure DevOps from a Manager's Perspective"
 duration: 45
+class_minutes: 30
+class_parts: [2, 3, 4]
 sea_state: calm
 role: "Delivery Manager, Digital Banking"
 summary: "Trace the portfolio from strategic priority to Epic to Feature, see one Feature through four lenses, and find out who really owns what."
@@ -49,7 +51,7 @@ Welcome aboard. Before you meet the teams, learn the portfolio. By lunch, tell m
 - **Teams you'll switch between:** `HarborPoint Team` (the whole program), `Digital Portfolio` (Priya's view of both Digital teams) and `Mobile Banking`. The [environment map](../start/environment.md) lists them all.
 - **Safe to change:** **Column Options**, **View options** and filters. They're saved **per user**, so nobody else sees them.
 - **Never change:** the real teams' backlog order, states, estimates or board settings. If you catch yourself dragging a card, let go.
-- **Time-box:** 45 minutes, 10 for the speed run. Ace it and you can skim Parts 2 and 3, but still do Part 3's column setup: Lab 2 uses it.
+- **Time-box:** 30 minutes in class: Parts 2, 3 and 4. Don't skip Part 3's column setup: Lab 2 uses it. Parts 1 and 5 are Extra knots for after class.
 
 ## Part 1 — Prove you know your way around
 

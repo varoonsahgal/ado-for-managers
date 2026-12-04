@@ -4,6 +4,8 @@ lab: 7
 day: 2
 module: "Module 7 · Connecting Teams, Backlogs, and Delivery Plans"
 duration: 55
+class_minutes: 40
+class_parts: [1, 2, 4, 6]
 sea_state: rough
 role: "Delivery Manager, Digital Banking"
 summary: "Real-Time Fraud Alerts, priority number one, is slipping. Trace its dependencies across three teams, find the one the plan can't show, and give the CRO options she can actually decide on."
@@ -46,7 +48,7 @@ Fraud Alerts is the Executive Committee's number one priority and a committed PI
 - **Your ID** is set (the **Crew** chip), and `Shared Queries/Training/P##/` exists from [Lab 3](../day-1/lab-03-query-toolkit.md); if not, create it now.
 - **Read, never change:** `Mobile Banking`, `Security` and `Core Platform` (plan rows and sprint data) and `HarborPoint Team` (the Epics backlog). Column options, view options and report settings are per user, so adjust them freely. The [environment map](../start/environment.md) lists the teams.
 - **You'll create:** the plan `P## - Fraud Alerts Plan`, the query `Fraud Alerts dependencies` and the wiki page `/Training/P##/Fraud Alerts Options`.
-- **Time-box:** 55 minutes. If you fall behind, speed through Parts 1 to 4 and protect 15 minutes for Part 6: the options are the point.
+- **Time-box:** 40 minutes in class: Parts 1, 2, 4 and 6. Protect 12 minutes for Part 6: the options are the point. Parts 3 and 5 are Extra knots for after class.
 
 !!! warning "Look, but don't drag"
     A Delivery Plan is a live editing surface. Dragging a card moves the real work item to another sprint; dragging its edge rewrites its Start or Target Date for every team and dashboard. The **+** in a sprint cell creates real work items. On this plan you **select** (badges, card edges, titles). You never **drag**.

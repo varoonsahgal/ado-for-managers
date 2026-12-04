@@ -4,9 +4,12 @@ lab: 12
 day: 3
 module: "Module 12 · Capstone"
 duration: 150
+class_minutes: 50
+class_parts: [1, 4, 5, 6]
+class_unit: Phase
 sea_state: storm
 role: "Acting Program Manager, METP"
-summary: "Six concerns, one executive committee, two and a half hours. Investigate, analyze, visualize, plan, prioritize and recommend a realistic outlook for PI 5."
+summary: "Six concerns, one executive committee, one hour. Investigate, plan, prioritize and recommend a realistic outlook for PI 5."
 one_thing: "The data won't decide for you. Know who typed each number, speak in ranges, and get the right people to make the trade-offs on purpose."
 next_title: "Your Field Card"
 next_url: "resources/field-card/"
@@ -16,11 +19,11 @@ next_hook: "Take every lab's one thing, its key takeaways and its Monday moves h
 ---
 
 !!! briefing "Mission briefing"
-    This morning you forecast one Feature, prioritized one journey and repaired one dashboard. This afternoon the whole program lands on your desk. You and your crew are acting **Program Managers for the Member Experience Transformation Program** (METP), and the Executive Committee meets in 150 minutes. They've named six concerns, and they want one thing: **a realistic outlook for PI 5 (Sprints 17 to 20), and the decisions they must make to get it.**
+    This morning you forecast one Feature, prioritized one journey and repaired one dashboard. This afternoon the whole program lands on your desk. You and your crew are acting **Program Managers for the Member Experience Transformation Program** (METP), and the Executive Committee meets in an hour. They've named six concerns, and they want one thing: **a realistic outlook for PI 5 (Sprints 17 to 20), and the decisions they must make to get it.**
 
     Every view, query and metric you need is one you used in Labs 1 to 11. What's new: nobody tells you which ones, the concerns tangle into each other, and halfway through, the instructor changes the facts. Welcome to PI planning week.
 
-    **Done looks like:** an **evidence board** (Phase 1), a saved `PI 5 candidates` query (Phase 2), the crew dashboard `P## - PI 5 Outlook` (Phase 3), a **PI 5 worksheet** of capacity versus demand (Phase 4), a **decision table** (Phase 5) and a one-page BLUF briefing at `/Training/P##/PI 5 Outlook` (Phase 6). Then a five-minute presentation that survives three minutes of executive questions.
+    **Done looks like (in class):** an **evidence board** (Phase 1), a **PI 5 worksheet** of capacity versus demand (Phase 4), a **decision table** (Phase 5) and a one-page BLUF briefing at `/Training/P##/PI 5 Outlook` (Phase 6). Then a three-minute briefing that survives one executive question. Phases 2 and 3 (a `PI 5 candidates` query and a crew dashboard) are Extra knots.
 
 <div class="msg" data-initials="RE" data-tone="teal" markdown>
 <p class="msg-head"><strong>Ruth Ellison</strong><span>Program Manager, METP · 12:58 PM</span></p>
@@ -31,7 +34,7 @@ My handover note, the short version. **Six things keep me up at night:** Fraud A
 <div class="msg" data-initials="DW" data-tone="navy" markdown>
 <p class="msg-head"><strong>Dana Whitfield</strong><span>EVP, Member Experience · 1:04 PM</span></p>
 
-Executive Committee in 150 minutes. Give me a **realistic outlook for PI 5** and the **decisions you need from us**. Not a status report, I've had plenty. Tell me what we'll deliver, how sure you are, what it costs, and what we're choosing *not* to do. If there's bad news, I want it first.
+Executive Committee in an hour. Give me a **realistic outlook for PI 5** and the **decisions you need from us**. Not a status report, I've had plenty. Tell me what we'll deliver, how sure you are, what it costs, and what we're choosing *not* to do. If there's bad news, I want it first.
 </div>
 
 ## What you'll walk away with
@@ -45,12 +48,12 @@ Executive Committee in 150 minutes. Give me a **realistic outlook for PI 5** and
 
 ## Before you set sail
 
-**Form a crew of 3 or 4.** Pick one person as **host**. The crew's dashboard, wiki page and queries live under the host's participant ID.
+**Form a crew of 4.** Pick one person as **host**. The crew's dashboard, wiki page and queries live under the host's participant ID.
 
 !!! warning "`P##` shows *your* ID, not your host's"
     On a crewmate's screen, `P##` shows *their* ID. Write your host's ID here: **Host ID: ______**. Wherever this page says `P##`, crewmates use the host's ID.
 
-**Host setup (5 minutes, before the clock starts):**
+**Host setup (5 minutes, before the clock starts; in class, during the break).** In class, do **step 4 only**: the wiki page is where your crew writes. Steps 1 to 3 support the Extra phases.
 
 1. Create the project dashboard `P## - PI 5 Outlook` (**Overview › Dashboards** › **New Dashboard**, type **Project Dashboard**). Or copy your Lab 8 dashboard `P## - METP Executive Status` with **⋮** › **Copy Dashboard**, and point its queries at a new folder.
 2. Give your crew edit rights: in the dashboard directory, open the dashboard row's **⋮** › **Security**, search for each crewmate, select them, and set **Edit dashboard** to **Allow**. It saves the moment you choose; close and reopen the dialog to check.
@@ -94,17 +97,18 @@ Widgets copy between dashboards: hover a widget, select **⋯** › **Copy to Da
 
 ## The voyage plan
 
-Minute marks count from the start of Phase 1; your instructor may stretch or squeeze them.
+In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers on this page. Phases 2 and 3 are Extra knots. Minute marks count from the start of Phase 1; your instructor may stretch or squeeze them.
 
-| Phase | Minutes | Clock | You produce |
-|---|:-:|:-:|---|
-| 1 · Investigate | 25 | 0–25 | Evidence board: the six concerns, each tied to Features, teams and numbers |
-| 2 · Analyze | 20 | 25–45 | The `PI 5 candidates` query, a throughput figure you trust for each team, and the one number you won't forecast from |
-| 3 · Visualize | 25 | 45–70 | `P## - PI 5 Outlook` dashboard, 8 widgets or fewer |
-| 4 · Plan | 25 | 70–95 | PI 5 worksheet: capacity versus demand, as ranges. **The curveball lands here.** |
-| 5 · Prioritize | 20 | 95–115 | Ranked PI 5 candidates and a decision table |
-| 6 · Recommend | 20 | 115–135 | BLUF briefing page and the presentation running order |
-| Present | 5 + 3 per crew | after | Five minutes to brief, three minutes of exec question cards |
+| Phase | In class | Clock | You produce | Full version |
+|---|:-:|:-:|---|:-:|
+| Host setup | 5 | in the break | The crew wiki page `/Training/P##/PI 5 Outlook` | 5 |
+| 1 · Investigate | **15** | 0–15 | Evidence board: the six concerns, each tied to Features, teams and numbers. Split them: each crewmate takes one or two | 25 |
+| 2 · Analyze | Extra | | The `PI 5 candidates` query and a throughput figure you trust for each team | 20 |
+| 3 · Visualize | Extra | | `P## - PI 5 Outlook` dashboard, 8 widgets or fewer | 25 |
+| 4 · Plan | **10** | 15–25 | PI 5 worksheet: capacity versus demand, as ranges. **The curveball can land here.** | 25 |
+| 5 · Prioritize | **10** | 25–35 | Ranked PI 5 candidates and a decision table of three decisions | 20 |
+| 6 · Recommend | **15** | 35–50 | BLUF briefing page and who presents | 20 |
+| Present | **3 + 1** per crew | after | Three minutes to brief, one exec question card | 5 + 3 |
 
 !!! tip "Pace yourselves"
     Crews that lose this lab lose it in Phase 1 by investigating everything. Find the evidence for each concern, write it down, move on.
@@ -129,7 +133,7 @@ Minute marks count from the start of Phase 1; your instructor may stretch or squ
 
     Add two short lists underneath: **what HarborPoint delivered recently** (last sprint and last PI), and **one risk leadership didn't name** (there's more than one). Then decide: **which finding would you put in front of Dana first?**
 
-<div class="timer" data-minutes="25" data-label="Investigate"></div>
+<div class="timer" data-minutes="15" data-label="Investigate"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Your Lab 2 readout, Lab 6 case file and Lab 7 options page already answer four of the six concerns: check nothing has changed. For "shifting priorities", the wiki's **Research** section holds something you haven't read yet. For "recently delivered", ask which Features closed in Sprint 13 and in PI 3, and which one *should* have.
@@ -267,7 +271,7 @@ Minute marks count from the start of Phase 1; your instructor may stretch or squ
 **You learned this in [Lab 9](lab-09-meet-the-deadline.md):** velocity is a rate, not a promise. Subtract what's already spoken for, and answer with a range.
 
 !!! warning "Curveball incoming"
-    At about minute 70, your instructor hands each crew **one curveball** (see [Curveballs](#curveballs)); don't open the cards until you're told. When yours arrives, add an **"After the curveball"** row to your worksheet and show what changes. Don't start over.
+    At the start of Phase 4 (about minute 15 in class), your instructor may hand each crew **one curveball** (see [Curveballs](#curveballs)); don't open the cards until you're told. When yours arrives, add an **"After the curveball"** row to your worksheet and show what changes. Don't start over.
 
 !!! challenge "Challenge: The PI 5 outlook worksheet"
     Complete both tables in your wiki page.
@@ -297,7 +301,7 @@ Minute marks count from the start of Phase 1; your instructor may stretch or squ
 
     End with one sentence per team: **fits, tight, or over**.
 
-<div class="timer" data-minutes="25" data-label="Plan"></div>
+<div class="timer" data-minutes="10" data-label="Plan"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Start from roughly **4 × recent throughput** for each team, then subtract what's already spoken for. Three adjustments matter most: Security's mandatory exam work, Mobile Banking's points, and Member Support's real throughput.
@@ -366,7 +370,7 @@ Minute marks count from the start of Phase 1; your instructor may stretch or squ
     | Decision needed | Options | We recommend | Evidence | Who decides | Needed by |
     |---|---|---|---|---|---|
 
-<div class="timer" data-minutes="20" data-label="Prioritize"></div>
+<div class="timer" data-minutes="10" data-label="Prioritize"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     The survey cuts both ways: one finding favors the branch, one fraud protection, and one says digital-only onboarding is letting members down. Which candidates serve the members who worry most? For Hector's request, is Branch Experience actually short of capacity, and what would Digital Accounts stop doing?
@@ -436,7 +440,7 @@ Minute marks count from the start of Phase 1; your instructor may stretch or squ
 
     Link the dashboard, your `PI 5 candidates` query and the evidence board. Then agree your **presentation running order**: who speaks, for how long, and who takes which kind of question.
 
-<div class="timer" data-minutes="20" data-label="Recommend"></div>
+<div class="timer" data-minutes="15" data-label="Recommend"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Reread Dana's message: what we'll deliver, how sure we are, what it costs, and what we won't do. Cut any sentence that answers none of them. Your Lab 8 briefing is a good skeleton.
@@ -448,7 +452,7 @@ Minute marks count from the start of Phase 1; your instructor may stretch or squ
     - Dashboard `P## - PI 5 Outlook` (host's ID), 8 widgets or fewer
     - Wiki page `/Training/P##/PI 5 Outlook`: BLUF, outlook bands, risks, decision table, "will not do", curveball note
     - Query `Shared Queries/Training/P##/PI 5 Outlook/PI 5 candidates`
-    - A five-minute presentation, ready to run
+    - A three-minute presentation, ready to run
 
 !!! checkpoint "Minimum evidence"
     - [ ] Our bottom line comes first, and it contains no single delivery date for anything uncertain
@@ -461,11 +465,11 @@ Minute marks count from the start of Phase 1; your instructor may stretch or squ
 
 ## The Executive Committee
 
-Each crew gets **five minutes** to brief and **three minutes** of questions. The instructor and other crews play the Executive Committee and draw from the question cards below. Present from your dashboard and briefing page, not slides.
+Each crew gets **three minutes** to brief and answers **one** question card (five minutes and three in the full version). The instructor and other crews play the Executive Committee and draw from the question cards below. Present from your briefing page (and your dashboard, if you built one), not slides.
 
-<div class="timer" data-minutes="5" data-label="Briefing"></div>
+<div class="timer" data-minutes="3" data-label="Briefing"></div>
 
-<div class="timer" data-minutes="3" data-label="Exec questions"></div>
+<div class="timer" data-minutes="1" data-label="Exec question"></div>
 
 ### Exec question cards
 
@@ -500,12 +504,12 @@ Score each criterion from 1 to 4 (maximum 20). Crews score themselves first, the
 | **Insight** | Restates the six concerns | Finds the obvious risks (Fraud Alerts, Mobile Banking) | Connects the risks to a root cause (portfolio ranking, quality debt, data hygiene) | Finds what leadership didn't ask about (unranked mandatory work, an undecomposed Feature, false data) and makes it actionable |
 | **Realism of forecast** | Single dates, 100% capacity | Ranges for some teams; ignores mandatory work or bad data | Ranges for every team, adjusted for holiday, mandatory work, bugs and spill | Ranges with stated assumptions and confidence bands, and the curveball absorbed without starting over |
 | **Prioritization by value and personas** | Order of the loudest stakeholder | A value model, applied mechanically | A transparent value model adjusted for the survey and at least two personas | The trade-offs are explicit, with what each choice costs, which members it serves, and what won't happen |
-| **Communication** | Status report; decisions buried | BLUF attempted; decisions vague | BLUF, decision table with deciders, fits in five minutes | Executives could make the decisions in the room; answers to the question cards are crisp and honest |
+| **Communication** | Status report; decisions buried | BLUF attempted; decisions vague | BLUF, decision table with deciders, fits in three minutes | Executives could make the decisions in the room; answers to the question cards are crisp and honest |
 
 ## Curveballs
 
 !!! warning "Instructor cards"
-    **One curveball per crew**, injected at about minute 70, the start of Phase 4. Different crews can get different cards, which makes the presentations more interesting. Open yours only when it's called.
+    **One curveball per crew**, handed out at the start of Phase 4 (about minute 15 in class, minute 70 in the full version). In a tight session, skip it. Different crews can get different cards, which makes the presentations more interesting. Open yours only when it's called.
 
 ??? note "Curveball A: The examiners move up the date"
     **Simone Laurent, 2:41 PM:** "The regulator has moved exam fieldwork to start in **Sprint 17**, not Sprint 18. Non-negotiable. I need to know today what that does to the program."

@@ -4,13 +4,15 @@ lab: 11
 day: 3
 module: "Module 11 · Management Best Practices and Reporting Governance"
 duration: 60
+class_minutes: 30
+class_parts: [1, 2, 6]
 sea_state: rough
 role: "Acting Program Manager, METP"
 summary: "Member Support's dashboard says the team has collapsed. It hasn't. Find every data and query defect, fix them in your sandbox, and stop it happening again."
 one_thing: "When a team's numbers fall off a cliff, suspect the record before the team. A chart can be computed perfectly from data that is wrong."
 next_title: "Lab 12 · Capstone: The HarborPoint Management Challenge"
 next_url: "day-3/lab-12-capstone/"
-next_hook: "Ruth's handover note names six things that keep her up at night, and the Executive Committee meets in 150 minutes. Nobody will tell you which tools to use, and halfway through, the facts will change."
+next_hook: "Ruth's handover note names six things that keep her up at night, and the Executive Committee meets in an hour. Nobody will tell you which tools to use, and halfway through, the facts will change."
 ---
 
 !!! briefing "Mission briefing"
@@ -55,7 +57,7 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
 - **One shared corner:** two of your sandbox bugs were deliberately filed in the parent area `HarborPoint\Training`, alongside everyone else's. Touch only the ones with **your** prefix.
 - **Your sandbox isn't only Lab 11.** Queries on `HarborPoint\Training\P##` also pick up Lab 9's `P## - Instant Card Controls (planning copy)` (20 stories, four unestimated) and Lab 10's `P## - Member Onboarding Redesign` stories. Expected counts here are for the **Lab 11 set only**: add the **Parent** column and ignore rows under those two Features, or add `Parent` `Not In` *their two IDs*. Leave Lab 9's unestimated stories alone.
 - **You'll create:** fixed queries prefixed `Fixed - ` in `Shared Queries/Training/P##/`, a `Watchlist` sub-folder, the project dashboard `P## - Sandbox Health`, and the wiki page `/Training/P##/Dashboard Remediation`.
-- **Time-box:** 60 minutes. Part 1: 18. Part 2: 5. Part 3: 12. Part 4: 10. Part 5: 7. Part 6: 8. If you fall behind, build three watchlist queries instead of six. Protect Part 6.
+- **Time-box:** 30 minutes in class: Part 1 (17 minutes), Part 2 (5) and Part 6 (8). Parts 3 to 5 (repair the record, fix the queries, build a watchlist) are Extra knots for after class.
 
 ## Part 1 — Read the dashboard like a detective
 
@@ -403,7 +405,7 @@ Each lever below reaches more people, and is harder to undo, than the one above 
 | **Shared queries and permissions** | #12: dashboard tiles only from shared folders the audience can read | Folder owners (**Security** on the folder) | Viewers without **Read** on a query see an error, not a number |
 | **Inherited process rules**, for example on User Story: `A work item state changes to` `Active` › `Make required` `Story Points` | #2 | Project Collection Administrators | Applies **automatically to every project** on that process, so try it on a test process first. Rules **can't** target Area or Iteration Path, so #4 and #5 still need the watchlist |
 
-<!-- VERIFY (needs an inherited process; the vsahgal org has none, and creating one is an org-wide change): the exact dropdown labels in User Story › Rules › New rule. Microsoft's rule reference confirms the actions "Make required" / "Make read-only", that Area Path can't be selected, and that customizations reflect automatically in every project on the process. -->
+<!-- VERIFY (needs an inherited process; the training org has none, and creating one is an org-wide change): the exact dropdown labels in User Story › Rules › New rule. Microsoft's rule reference confirms the actions "Make required" / "Make read-only", that Area Path can't be selected, and that customizations reflect automatically in every project on the process. -->
 
 !!! reef "Reef ahead: hygiene police"
     Once a watchlist exists, someone will want it per person, ranked, in the weekly pack: "Nora has a stale item." Then people game the record: they close early, split stories to look busy, and leave out work that's hard to estimate. You met Goodhart's law in [Lab 6](../day-2/lab-06-which-team-needs-help.md); it works on data quality too. Keep the watchlist **team-level**, look at it **with** the team, and measure how fast items leave it, not who put them there.

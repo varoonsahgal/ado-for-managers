@@ -4,6 +4,8 @@ lab: 8
 day: 2
 module: "Module 8 · Using Dashboards to Drive Decisions"
 duration: 45
+class_minutes: 30
+class_parts: [1, 2, 3]
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
 summary: "Leadership is worried. Sharpen your dashboard to the indicators that matter, name the two biggest risks, and brief bottom line up front."
@@ -46,7 +48,7 @@ The Executive Committee is nervous about Lighthouse. "Delays" is all I keep hear
 - **From earlier labs** (each has a fallback below): your `P## - Digital Banking Exec View` from [Lab 5](lab-05-command-center.md), `04 Features at risk` from [Lab 3](../day-1/lab-03-query-toolkit.md), `/Training/P##/Mobile Banking Help Plan` from [Lab 6](lab-06-which-team-needs-help.md), and `/Training/P##/Fraud Alerts Options` and the `Fraud Alerts dependencies` query from [Lab 7](lab-07-cross-team-bottleneck.md).
 - **Team data you'll read but never change:** every delivery team. You write only to `Shared Queries/Training/P##/`, your own dashboard, and wiki pages under `/Training/P##/`.
 - **You'll create:** the dashboard `P## - METP Executive Status`, a few small queries, and the wiki page `/Training/P##/Executive Briefing`.
-- **Time-box:** 45 minutes. Part 1 is 8, Part 2 is 12, Part 3 is 12, Part 4 is 7 and Part 5 is 6. Short on time? Keep the dashboard to five widgets and protect Parts 3 and 4.
+- **Time-box:** 30 minutes in class: Part 1 (8 minutes), Part 2 (10) and Part 3 (12). Part 4 happens in the briefing round at the end of the session. Part 5 is an Extra knot for after class.
 
 ## Part 1 — Choose your two risks
 

@@ -1,7 +1,7 @@
 site_name: Azure DevOps for Managers
 site_description: >-
   Hands-on labs for managers: turn Azure DevOps data into management intelligence.
-  A three-day voyage through HarborPoint Financial, from portfolio priorities and
+  Three 3-hour sessions through HarborPoint Financial, from portfolio priorities and
   Features to dashboards, delivery metrics, forecasting and strategic decisions.
 site_author: Varoon Sahgal
 site_url: https://varoonsahgal.github.io/ado-for-managers/
@@ -183,3 +183,9 @@ nav:
       - Glossary: resources/glossary.md
       - Your Field Card: resources/field-card.md
       - Course Slides: slides/index.html
+  - Instructor:
+      - instructor/index.md
+      - Add Students: instructor/students.md
+      - Rebuild the Project: instructor/rebuild.md
+      - Test the Labs: instructor/test.md
+      - Run of Show: instructor/run-of-show.md

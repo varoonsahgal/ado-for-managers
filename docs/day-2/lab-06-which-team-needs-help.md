@@ -4,6 +4,9 @@ lab: 6
 day: 2
 module: "Module 6 · Understanding Delivery Metrics and Team Performance"
 duration: 50
+class_minutes: 35
+class_parts: [1, 2, 3, 4, 5, 6]
+class_note: "Every Part, in pairs"
 sea_state: rough
 role: "Delivery Manager, Digital Banking"
 summary: "Two teams, two very different stories. Read velocity, throughput, cycle time and flow, then decide who actually needs help and what kind."
@@ -45,7 +48,7 @@ Steering went sideways. Someone saw 44 against 26 and asked if Grace's team need
 - **Your Command Center** from [Lab 5](lab-05-command-center.md) already holds Mobile's Velocity, CFD and Cycle Time widgets: your fastest route. Every signal also has an in-context route.
 - **You'll create:** at most two extra widgets on your own Command Center, and the wiki page `/Training/P##/Mobile Banking Help Plan`.
 - **Work in pairs if you can:** one takes each team, then you merge the case file. Half the clicking, twice the arguing.
-- **Time-box:** 50 minutes. Gut call 3, evidence 30 (about 10 per family), verdict and help plan 15, debrief 2.
+- **Time-box:** 35 minutes in class, in pairs: each of you takes one team. Gut call 2, evidence 25 (Parts 3 to 5), verdict 8. Write the help plan as three bullets, not half a page.
 
 ## Part 1 — Make the gut call
 

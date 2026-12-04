@@ -4,6 +4,8 @@ lab: 5
 day: 2
 module: "Module 5 · Building Management Dashboards"
 duration: 60
+class_minutes: 45
+class_parts: [1, 2, 3, 4]
 sea_state: calm
 role: "Delivery Manager, Digital Banking"
 summary: "Build a Digital Banking dashboard that answers five management questions at a glance, then cut it down to an executive view a VP can read in thirty seconds."
@@ -48,7 +50,7 @@ Your queries yesterday were exactly right. Now I'd like to stop asking for them.
 - **Your ID** is set (the **Crew** chip), and `Shared Queries/Training/P##/` holds `04 Features at risk` and `06 Orphan work` from [Lab 3](../day-1/lab-03-query-toolkit.md). Skipped Lab 3? Fallbacks are in Part 3.
 - **Team context:** you pick `Mobile Banking` and `Digital Accounts` *inside each widget's configuration* and never change their team settings, backlogs or boards.
 - **You'll create:** two project dashboards and six small queries in `Shared Queries/Training/P##/`, all prefixed `CC - ` so they sort together.
-- **Time-box:** 60 minutes. Parts 3 and 4 are the build. Protect 15 minutes for Parts 5 and 6, where the judgment lives.
+- **Time-box:** 45 minutes in class: Parts 1 to 4, the dashboard and its main tiles. Parts 5 and 6 are Extra knots for after class. Skipping Part 5 is fine: Lab 8 has a fallback.
 
 !!! warning "Dashboards are public in this project"
     Every project member can **view** every dashboard; there are no private ones. Build as if Priya, Leo and Dana will open yours, because they can.

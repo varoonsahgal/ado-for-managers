@@ -4,6 +4,8 @@ lab: 3
 day: 1
 module: "Module 3 · Building Powerful Management Queries"
 duration: 60
+class_minutes: 40
+class_parts: [1, 2, 3, 4]
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
 summary: "Five questions every manager gets asked, answered with reusable shared queries at Feature altitude, plus the queries nobody thinks to write."
@@ -46,9 +48,9 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 - **Access:** Basic. You have Contribute on `Shared Queries/Training`, and nowhere else in **Shared Queries**.
 - **Find (or create) your folder (2 minutes):** **Boards › Queries**, **All** tab, expand `Shared Queries/Training`. Your instructor may have pre-created `P##` (holding a `Lab 11 - Inherited queries` sub-folder for Day 3). If not, select **New folder** in the toolbar, enter the **Name** `P##`, and pick `Shared Queries/Training` as its location. Every query in this lab goes there: your Day 2 dashboards and the Day 3 capstone reuse them.
 - **Read-only:** queries are views, so nothing you build changes anyone's work. Never bulk-edit from results in this lab.
-- **The sandbox fence:** thirty participant sandboxes under `HarborPoint\Training` hold copies of real Features. Every project-wide Feature query needs `Area Path` `Not Under` `HarborPoint\Training`, or your classmates' homework fills your portfolio.
+- **The sandbox fence:** dozens of participant sandboxes under `HarborPoint\Training` hold copies of real Features. Every project-wide Feature query needs `Area Path` `Not Under` `HarborPoint\Training`, or your classmates' homework fills your portfolio.
 - **Names are questions, minus the question mark.** Query names can't contain `?`, `/`, `\`, `:` or `*`. The number prefix keeps the folder in reading order.
-- **Time-box:** 60 minutes. Protect Part 3: that's where the judgment lives.
+- **Time-box:** 40 minutes in class: Parts 1 to 4, which build queries `01` to `05`, the five questions Ruth gets every Monday. Labs 5 and 8 use `04`, so save it. Parts 5 and 6 are Extra knots for after class; Lab 5 has a fallback for `06`.
 
 **Pick the query type by the shape of the question.** Every toolkit query uses one of three types, set in the editor's **Query type** box:
 

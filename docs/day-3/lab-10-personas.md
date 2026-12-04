@@ -4,6 +4,8 @@ lab: 10
 day: 3
 module: "Module 10 · Using Customer Personas to Improve Backlog Prioritization"
 duration: 55
+class_minutes: 30
+class_parts: [2, 3, 4]
 sea_state: choppy
 role: "Acting Program Manager, METP"
 summary: "Redesign member onboarding for three very different members. Build personas, write persona-driven stories, and prioritize by member impact."
@@ -47,13 +49,13 @@ Saw Hector's note. **58%** of new members start online, and **41%** of those app
 
 ## Before you set sail
 
-- **Access:** Basic access level, Contributor permissions, and team administrator of your own **P## Sandbox** team.
+- **Access:** Basic access level and Contributor permissions. The persona-template Extra knot also needs you to be team administrator of your **P## Sandbox** team.
 - **You'll read but never change:** the `Digital Accounts` and `Branch Experience` Features and stories, and the wiki pages `/Research/Onboarding Research Findings`, `/Personas/Dee Harmon`, `/Personas/Jordan Reyes`, `/Personas/Amara Okafor` and `/Templates/Persona Canvas`.
 - **You'll create:**
     - wiki pages `/Training/P##/Personas/Dee Harmon`, `/Training/P##/Personas/Jordan Reyes`, `/Training/P##/Personas/Amara Okafor` and `/Training/P##/Onboarding Priorities`
     - the Feature `P## - Member Onboarding Redesign` and 6 to 9 User Stories in `HarborPoint\Training\P##`
     - the tags `persona-dee`, `persona-jordan` and `persona-amara`, spelled exactly like that
-- **Time-box:** 55 minutes. Part 1: 6. Part 2: 15. Part 3: 17. Part 4: 17. If you're behind, write six stories instead of nine. Never skip Part 4.
+- **Time-box:** 30 minutes in class: Part 2 (8 minutes: develop **one** persona fully and skim the other two), Part 3 (10: **three** stories, one per persona, instead of nine) and Part 4 (12). Never skip Part 4. Part 1 is an Extra knot for after class.
 
 ## Part 1 — See the journey the portfolio splits
 

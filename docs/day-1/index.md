@@ -5,23 +5,17 @@ day_overview: 1
 
 ## Today's route
 
-| Time | Block | Minutes |
-|---|---|:-:|
-| 09:00 | Welcome aboard: introductions, environment check, meet HarborPoint | 30 |
-| 09:30 | Module 1 demo: Azure DevOps from a manager's perspective | 20 |
-| 09:50 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) | 45 |
-| 10:35 | Break | 15 |
-| 10:50 | Module 2 demo: what teams are working on | 20 |
-| 11:10 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) | 50 |
-| 12:00 | Lunch | 45 |
-| 12:45 | Module 3 demo: management queries | 25 |
-| 13:10 | **Lab 3** · [Build Your Manager's Query Toolkit](lab-03-query-toolkit.md) | 60 |
-| 14:10 | Break | 15 |
-| 14:25 | Module 4 demo: from query results to information | 20 |
-| 14:45 | **Lab 4** · [The Sprint Delivery Report](lab-04-sprint-delivery-report.md) | 50 |
-| 15:35 | Report swap: pairs read each other's status reports | 20 |
-| 15:55 | Day 1 debrief and Captain's log | 20 |
-| 16:15 | Open harbor: catch-up, Extra knots, questions | 15 |
+Times count from the start of your session. Each lab lists the Parts to do **in class**; the rest are *Extra knots* to finish later.
+
+| Clock | Block | Minutes |
+|:-:|---|:-:|
+| 0:00 | Welcome aboard: sign-in check, set your participant ID, meet HarborPoint | 15 |
+| 0:15 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) · Parts 2–4 | 30 |
+| 0:45 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) · Parts 1–4 | 35 |
+| 1:20 | Break | 10 |
+| 1:30 | **Lab 3** · [Build Your Manager's Query Toolkit](lab-03-query-toolkit.md) · Parts 1–4 | 40 |
+| 2:10 | **Lab 4** · [The Sprint Delivery Report](lab-04-sprint-delivery-report.md) · Parts 2, 5 | 30 |
+| 2:40 | Debrief: two Monday readouts and two reports, out loud. Then your field card | 20 |
 
 ## How today's labs connect
 

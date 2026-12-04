@@ -5,23 +5,17 @@ day_overview: 2
 
 ## Today's route
 
-| Time | Block | Minutes |
-|---|---|:-:|
-| 09:00 | Day 1 recap: what Priya heard, what you'd do differently | 15 |
-| 09:15 | Module 5 demo: management dashboards | 20 |
-| 09:35 | **Lab 5** · [Build HarborPoint's Management Command Center](lab-05-command-center.md) | 60 |
-| 10:35 | Break | 15 |
-| 10:50 | Module 6 demo: delivery metrics and team performance | 20 |
-| 11:10 | **Lab 6** · [Which Team Needs Help?](lab-06-which-team-needs-help.md) | 50 |
-| 12:00 | Lunch | 45 |
-| 12:45 | Module 7 demo: portfolio backlogs and Delivery Plans | 20 |
-| 13:05 | **Lab 7** · [The Cross-Team Bottleneck](lab-07-cross-team-bottleneck.md) | 55 |
-| 14:00 | Break | 15 |
-| 14:15 | Module 8 demo: dashboards that drive decisions | 20 |
-| 14:35 | **Lab 8** · [The Executive Status Review](lab-08-executive-status-review.md) | 45 |
-| 15:20 | Briefing round: volunteers brief the room, Dana's question cards | 25 |
-| 15:45 | Day 2 debrief and Captain's log | 20 |
-| 16:05 | Open harbor: catch-up, Extra knots, questions | 25 |
+Times count from the start of your session. Each lab lists the Parts to do **in class**; the rest are *Extra knots* to finish later.
+
+| Clock | Block | Minutes |
+|:-:|---|:-:|
+| 0:00 | Recap: what Priya heard yesterday | 5 |
+| 0:05 | **Lab 5** · [Build HarborPoint's Management Command Center](lab-05-command-center.md) · Parts 1–4 | 45 |
+| 0:50 | **Lab 6** · [Which Team Needs Help?](lab-06-which-team-needs-help.md) · all Parts, in pairs | 35 |
+| 1:25 | Break | 10 |
+| 1:35 | **Lab 7** · [The Cross-Team Bottleneck](lab-07-cross-team-bottleneck.md) · Parts 1, 2, 4, 6 | 40 |
+| 2:15 | **Lab 8** · [The Executive Status Review](lab-08-executive-status-review.md) · Parts 1–3 | 30 |
+| 2:45 | Briefing round (Lab 8 Part 4): two volunteers brief the room and face Dana's question cards | 15 |
 
 ## How today's labs connect
 
