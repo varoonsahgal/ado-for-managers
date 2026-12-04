@@ -68,6 +68,9 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
 
 <div class="timer" data-minutes="4" data-label="Speed run"></div>
 
+!!! why "Why write the claims down first"
+    Once you've looked behind the tiles, you can't read them cold again. Your list is what a busy executive believes after one glance, and that's what your findings must correct. In Part 2 you'll check whether you believed it too.
+
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     One claim per tile: velocity trend, current sprint, completed work, open work, open P1 bugs, omnichannel progress, burndown. Read each title as its author meant it.
 
@@ -87,7 +90,7 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
 Leo's dashboard has **twelve** planted defects, spread across the **data** (the items), the **queries**, the **widgets** and **permissions**.
 
 !!! predict "Make a call"
-    Write down two guesses: **how many of the twelve live in the data** rather than in Leo's queries, widgets and permissions, and how many points Member Support **truly finished in Sprint 13**, which the chart shows as 8. Hint 3 settles the first; Part 2 the second.
+    Write down two guesses. First: **how many of the twelve live in the data**, rather than in Leo's queries, widgets and permissions? Second: how many points did Member Support **truly finish in Sprint 13**? The chart shows 8. Hint 3 settles the first guess, and Part 2 the second.
 
 !!! challenge "Challenge: The defect hunt"
     Find **at least 8 of the 12** defects without changing anything that belongs to Member Support. Running a query never changes data, so build any read-only queries you like in **My Queries** or your `P##` folder.
@@ -99,6 +102,9 @@ Leo's dashboard has **twelve** planted defects, spread across the **data** (the 
     | 1 | | | | | |
 
     **Scoring:** 1 point for each defect with evidence, plus 1 for the right type: 24 points available. 20 or more is harbor-master work. Under 12, open Hint 1.
+
+!!! why "Why give every defect a type"
+    The type tells you who has to fix it. Data defects live in the items, so Carmen's team fixes them. Query, widget and permission defects belong to whoever owns the dashboard: here, Leo. That's why your note in Part 6 goes to both of them.
 
 ??? pilot "Harbor Pilot · Hint 1: Eleven places a defect can hide"
     For Member Support (`Area Path` `Under` `HarborPoint\Member Support`), ask: is "done" work really Closed? Do stories have Story Points? Is everyone in **Assigned To** still here (`/Program/Team Directory`, Carmen's message)? Is active work in a sprint that has ended, or filed outside the area? Is one tag spelled two ways? Do Feature states match their children? Is any story there twice? Then check what each PMO query's **Editor** clauses really ask, which sprint each widget shows, and whether every tile loads for you.
@@ -148,6 +154,32 @@ Leo's dashboard has **twelve** planted defects, spread across the **data** (the 
 <figcaption markdown>Hard-coded, in plain sight: the "current sprint" is typed in as **Sprint 13**. It was right for two weeks and has been quietly wrong ever since. The results hold two more defects: a Closed story with no points, and two spellings of one tag.</figcaption>
 </figure>
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Twelve defects, four hiding places</b></p>
+<div class="hp-flow hp-flow--cards" markdown>
+<div class="hp-node hp-node--key" style="--c:#d64545" markdown="span">:material-database-alert-outline: **Data** <em class="hp-big">8</em> <small>states, points, owners, sprints, areas, tags</small></div>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-filter-outline: **Queries** <em class="hp-big">2</em> <small>a typed-in sprint, a wrong "open"</small></div>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-widgets-outline: **Widget** <em class="hp-big">1</em> <small>a burndown stuck on Sprint 13</small></div>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-account-lock-outline: **Permission** <em class="hp-big">1</em> <small>a private query on a shared tile</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Eight of the twelve live in the items themselves. Fix only Leo's queries, widget and permission, and the dashboard is still wrong.</p>
+</div>
+
+<div class="quiz quick" markdown>
+
+**Leo fixes the four defects in his queries, widget and permissions tonight. What will Member Support's velocity chart show tomorrow?**
+
+- [ ] 18 and 19, now that no sprint is typed in by hand
+- [x] Still 13 and 8, because the lost points sit in the items
+- [ ] 18 and 19, now that the burndown shows the right sprint
+- [ ] An error, until his private query moves to a shared folder
+
+<div class="quiz-why" markdown>
+Velocity reads the items, not Leo's queries. Its missing points sit in stories left in Resolved and a Closed story with no estimate, and Leo's fixes touch none of them. That's why the data defects need Carmen's team.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] I wrote down the dashboard's five claims before I investigated
     - [ ] My defect ledger has at least 8 defects, each with evidence and a type
@@ -185,11 +217,40 @@ Leo's dashboard has **twelve** planted defects, spread across the **data** (the 
 <figcaption markdown>Read the blue. The **Incomplete** segments in Sprints 12 and 13 are finished stories left in Resolved, plus zombie stories never moved out of sprints that have ended. The green collapse to 13 and 8 is a recording problem, with the evidence stacked right on top of it.</figcaption>
 </figure>
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>The chart is right, the record is wrong</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2e8b57" markdown="span">:material-checkbox-marked-circle-outline: **Truly done** <em class="hp-big">19</em> <small>points finished in Sprint 13</small></div>
+<div class="hp-op">−</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-tray-full: **Left in Resolved** <em class="hp-big">8</em> <small>3 stories nobody closed</small></div>
+<div class="hp-op">−</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-file-question-outline: **No estimate** <em class="hp-big">3</em> <small>Closed, but Story Points blank</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#d64545" markdown="span">:material-chart-bar: **Velocity shows** <em class="hp-big">8</em> <small>the bar on Leo's dashboard</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Sprint 12 works the same way: 18 points, minus 5 left in Resolved, shows as 13. The team didn't finish less. Its record of "done" fell.</p>
+</div>
+
 !!! insight "Lighthouse insight: the chart is right, the data is wrong"
     Velocity does exactly what it promises: it sums Story Points on Closed items. Leo's numbers are computed correctly from records that are wrong. A dashboard is a **contract**: the team keeps states, estimates, owners, sprints and areas true, and the report reads them faithfully. When either side breaks the deal, the chart stays crisp, confident and wrong.
 
 !!! reef "Reef ahead: blaming the team for a reporting defect"
     Did your speed-run list say "Member Support is in trouble"? Two people fell into that trap this week by calling Carmen about "intervention". The team kept finishing 18 to 19 points a sprint, one engineer down; what fell apart was **closing** work and **keeping records**. Hygiene is a real conversation, but open with "your delivery collapsed" and you lose Carmen's trust and learn nothing about the cause.
+
+<div class="quiz quick" markdown>
+
+**Dana wants one piece of proof that Member Support's drop is a recording problem, not a delivery problem. What do you show her?**
+
+- [ ] Carmen's message: her team has never worked harder
+- [ ] Kyle Morgan's exit, which left the team an engineer short
+- [x] The missing points, traced to named stories she can open
+- [ ] A new velocity chart for the team, rebuilt from scratch
+
+<div class="quiz-why" markdown>
+Named stories plus simple arithmetic are proof Dana can check herself: in Sprint 13, 19 points were truly done, 8 sat in Resolved and 3 had no estimate, which leaves 8. A new chart reads the same wrong records, and Carmen's word is only a claim. Kyle's exit would explain a real drop, but the team truly finished 18 and 19 points anyway.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] I can show, point by point, how 18 became 13 and 19 became 8
@@ -393,7 +454,7 @@ Tick ledger rows 9 to 11.
 
 **Which practices would have stopped all twelve defects, and which are worth what they cost?** Carmen doesn't need a better chart. She needs a team that keeps its record true and a PMO that reads it carefully.
 
-Each lever below reaches more people, and is harder to undo, than the one above it; the last changes every project at once. Start as high in the table as works.
+Each lever in the table reaches more people than the one above it, and is harder to undo. The last one changes every project at once. Start at the top, and move down only when a cheaper lever won't do the job.
 
 | Lever | What it prevents here | Who can set it up | Watch out for |
 |---|---|---|---|
@@ -435,6 +496,21 @@ Each lever below reaches more people, and is harder to undo, than the one above 
     **The 15-minute Monday routine (model):** the team lead and PO open `P## - Sandbox Health` (or its real equivalent). Minutes 0 to 5: the six watchlist tiles; anything above zero gets fixed on the spot or gets a named owner. Minutes 5 to 10: Feature states against their rollup; close or activate as needed. Minutes 10 to 15: one dashboard check, rotating weekly between queries, widgets and permissions. Findings go into the team's own backlog, not a status report.
 
     **So what?** Four of the five are habits a team or dashboard owner can start on Monday. Only the optional rule in practice 2 needs an administrator, and it lands on every project at once.
+
+<div class="quiz quick" markdown>
+
+**A second team starts leaving finished stories in Resolved, just like Member Support. Which lever do you reach for first?**
+
+- [ ] An inherited process rule, so every project is covered
+- [ ] A weekly ranking of who has the most items in Resolved
+- [ ] A dashboard query that counts Resolved as done
+- [x] "Done means Closed" in the team's working agreement
+
+<div class="quiz-why" markdown>
+Start at the top of the table: a working agreement is cheap, local and owned by the team. A process rule lands on every project at once, a per-person ranking gets gamed, and a query that counts Resolved as done hides the problem instead of fixing it.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `/Training/P##/Dashboard Remediation` has all six sections
@@ -514,9 +590,9 @@ Rules can make a field required on a state change, but they can't target Area Pa
 
 ## Key takeaways
 
-- **Open what's behind the tile.** A dashboard breaks in its data, queries, widgets or permissions. The chart itself is usually the one part that's right.
-- **Suspect the record before the team.** Delivery rarely collapses in one sprint; hygiene often does. Falling velocity with flat Planned is the tell.
+- **Open what's behind the tile.** A dashboard breaks in its data, queries, widgets or permissions, while the chart itself is usually the one part that's right.
+- **Suspect the record before the team.** Delivery rarely collapses in one sprint, but record-keeping often does: falling velocity with flat Planned is the tell.
 - **Fix data at the source.** Change the item, say why in its Discussion, and leave another team's record for that team to fix.
-- **Make queries honest, not clever.** Macros for time, explicit state lists for "open", one tag vocabulary, and no compensating for bad data.
+- **Make queries honest, not clever.** Use macros for time, explicit state lists for "open" and one tag vocabulary, and never compensate for bad data.
 - **Watch for zero.** A few team-level queries whose healthy answer is zero, reviewed weekly, catch bad data before it reaches an executive.
-- **Governance has a cost and a reach.** Team agreements are cheap and local. Process rules land on every project at once. Per-person hygiene scores get gamed.
+- **Pick the cheapest lever that works.** Team agreements are cheap and local, process rules land on every project at once, and per-person hygiene scores get gamed.

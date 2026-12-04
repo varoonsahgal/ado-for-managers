@@ -24,7 +24,7 @@ Every state belongs to a **state category**. Charts, rollups and forecasts work 
 | Closed | Completed | **Completed** (or **Completed Late**) | **Done** | Burned down | Last column | Clocks stop |
 | Removed | Removed | Excluded | Excluded | Excluded | Hidden | n/a |
 
-!!! reef "Reef ahead: \"finished\" vs Closed"
+!!! reef "Reef ahead: “finished” vs Closed"
     If a team's definition of done stops at **Resolved**, every chart under-reports it: velocity sags, rollups stall, lead times stretch. Before you read a team's metrics, find out where its work actually stops.
 
 Analytics isn't real time. Rollups, Velocity, CFD and burndowns can lag edits by a short while (rollup columns show a "Data last refreshed" time on hover), and trend charts are built from **daily snapshots**.
@@ -32,6 +32,16 @@ Analytics isn't real time. Rollups, Velocity, CFD and burndowns can lag edits by
 ## Read in three families
 
 One chart is an anecdote. Before you judge a team, find a signal in each family. Act when all three agree; when they disagree, ask the team, because the disagreement *is* the finding ([Lab 6](../day-2/lab-06-which-team-needs-help.md)).
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>One signal from each family, then judge</b></p>
+<div class="hp-flow hp-flow--cards" markdown>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-package-variant-closed-check: **Output** <small>How much finished?</small></div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-timer-sand: **Flow** <small>Where does work wait?</small></div>
+<div class="hp-node" style="--c:#7a4e9e" markdown="span">:material-trophy-outline: **Outcomes** <small>What was it worth?</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">**All three agree?** Act. **They disagree?** Ask the team: the disagreement is the finding.</p>
+</div>
 
 | Family | Asks | Metrics in this guide |
 |:--|:--|:--|

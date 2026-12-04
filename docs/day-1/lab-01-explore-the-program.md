@@ -128,6 +128,9 @@ Does the portfolio's order match its stated priorities? A portfolio is an **orde
 
 Your columns show calendar dates; the table translates them to sprints. The first four rows match the charter's ranking exactly. Row 6 doesn't.
 
+!!! why "Why hold the list up to the charter"
+    The charter is what leaders *said* matters. The backlog order is what teams will *do* first. New work arrives and nobody re-ranks, so the two drift apart. Putting them side by side is the fastest way to find a decision nobody made.
+
 !!! challenge "Challenge: Read the last row"
     Answer in one line each. Don't fix anything: this is reconnaissance.
 
@@ -147,6 +150,21 @@ Your columns show calendar dates; the table translates them to sprints. The firs
 
 !!! insight "Lighthouse insight: the order is the decision"
     Priority fields are opinions: three Epics here claim Priority 1. Backlog **order** is the one place where "everything is top priority" is impossible, because only one item can be first.
+
+<div class="quiz quick" markdown>
+
+**A director tells you three Epics are all "Priority 1". Where do you look to see which one the teams will actually work on first?**
+
+- [ ] The **Priority** field
+- [x] The **backlog order**
+- [ ] The **Target Date**
+- [ ] The **Tags**
+
+<div class="quiz-why" markdown>
+Any number of items can say Priority 1. Only one can sit at the top of the backlog, and plans, forecasts and people all read the order as the rank.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] I can name the portfolio's six Epics in rank order
@@ -200,6 +218,18 @@ Your row order may differ from this table. Read it for six things:
 - **The number that hides something.** `Instant Card Controls` reads 105 points, but four of its twenty stories have no estimate. **Sum of Story Points** can't count what nobody estimated.
 - **The Feature that isn't in the Epic.** `Real-Time Fraud Alerts` lives in Mobile Banking's area, so `Digital Portfolio` sees it, but its parent is *Fraud Detection & Security*, so it never shows up in Digital Banking Modernization's rollup. Part 5 comes back to it.
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Rollup climbs the tree, and only Closed work counts</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2e8b57" markdown="span">:material-checkbox-marked-circle-outline: **Stories** <em class="hp-big">17 of 26</em> <small>closed under one Feature</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-flag-outline: **Feature** <em class="hp-big">61%</em> <small>Mobile Check Deposit 2.0, by points</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-layers-triple-outline: **Epic** <em class="hp-big">58%</em> <small>of 455 points, closed Features included</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Each level adds up the level below it. The backlog hides closed Features, but the Epic's number still counts them.</p>
+</div>
+
 !!! challenge "Challenge: Is 88% good news?"
     The most complete active Digital Feature is `Spending Insights`, at 88%. Before you tell Priya, write two sentences: what's true about it, and what question it should raise.
 
@@ -213,6 +243,21 @@ Your row order may differ from this table. Read it for six things:
     **What's true:** `Spending Insights` is the *lowest-value* active Digital Feature: Business Value 5, Time Criticality 3. The highest-value work lags: `Real-Time Fraud Alerts` (20 and 20) is at 4%, and `Instant Card Controls` (20 and 20, requested by the EVP) hasn't started. (That answers your first guess.)
 
     **So what?** It raises *are we working on the right things, in the right order?* Aim it precisely. Finishing `Spending Insights` is sensible: 5 points are left. Ask Digital Accounts, which owns both, why a value-5 Feature got attention ahead of a value-20 leadership ask. There may be a good reason, such as a dependency. And don't conclude Digital Accounts could have sped up Mobile's Features: capacity doesn't pour between teams.
+
+<div class="quiz quick" markdown>
+
+**A Feature reads 75% by Story Points but only 45% by all work items. What should you check first?**
+
+- [ ] Nothing. The points bar is the one that counts
+- [x] Open bugs, or other items with no points, piling up under it
+- [ ] Large stories that are still open
+- [ ] Whether the rollup is still loading
+
+<div class="quiz-why" markdown>
+The items bar counts every child the same, bugs included. The points bar only weighs stories that have estimates. When the items bar is much lower, a lot of small or unestimated work is still open. That's `Mobile Check Deposit 2.0`: 61% by points, 50% by items, because nine of its bugs are open. (Large open stories would pull the *points* bar down instead.)
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My `Digital Portfolio` Features backlog shows rollup progress and points
@@ -281,6 +326,17 @@ Which view should you open for which question? Azure DevOps shows a Feature in a
 
     **So what?** A status statement that holds up combines at least two lenses: *"61% done, deadline in days"* takes the backlog **and** the calendar. In status meetings, notice which lens people quote.
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Four lenses, four questions</b></p>
+<div class="hp-flow hp-flow--cards" markdown>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-format-list-bulleted: **Backlog row** <small>How far along? How big?</small></div>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-card-text-outline: **Work item form** <small>Why? Who changed what, and when?</small></div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-view-column-outline: **Board** <small>Where is the work stuck?</small></div>
+<div class="hp-node" style="--c:#7a4e9e" markdown="span">:material-calendar-range: **Delivery Plan** <small>When will it land, next to other teams?</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">**How far, why, where, when.** A status claim that holds up uses at least two lenses.</p>
+</div>
+
 !!! reef "Reef ahead: the progress bar only counts Closed"
     `Biometric Login` reads 53%, so Mobile's developers look about halfway. Check one level down: **Boards › Boards**, team `Mobile Banking`, level **Stories**, **Resolved** column. Bugs sit there too (this team manages bugs with requirements), so look for cards with Story Points: three stories, 11 points, code-complete and waiting for QA. Two are `Biometric Login`'s, one `Mobile Check Deposit 2.0`'s. Mobile Banking has one tester.
 
@@ -295,6 +351,21 @@ Which view should you open for which question? Azure DevOps shows a Feature in a
 
 <figcaption markdown>Three stories, **11 points** of finished code, wait in Resolved for the team's only tester, with Resolved bugs queuing behind them. The red **16/5** and **6/5** headers mean both columns are far over their work-in-progress limit.</figcaption>
 </figure>
+
+<div class="quiz quick" markdown>
+
+**Priya asks: "Who moved the target date on Mobile Check Deposit 2.0, and when?" Which lens do you open?**
+
+- [ ] The Delivery Plan
+- [x] The work item form, and its **History**
+- [ ] The Features board
+- [ ] The backlog with rollup columns
+
+<div class="quiz-why" markdown>
+Only the form keeps **History**: every change, who made it and when. The plan shows where the date is now, not who moved it.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] I looked at `Mobile Check Deposit 2.0` through all four lenses

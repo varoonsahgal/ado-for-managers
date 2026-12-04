@@ -125,12 +125,39 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 
 **Now count.** Mobile Banking's Sprint 14 holds **19** stories; three Features hold 14. The other **five hang loose** at the bottom, flush left: *Match linked work items first* climbs from every matching story to its parent, and these five have none.
 
-They're the 12 orphan points you spotted in Lab 2's Part 1. Here they show, at the bottom where nobody looks; in a Feature rollup they don't exist. Part 5 hunts them down.
+They're the 12 orphan points you spotted in Lab 2's Part 1. Here they at least show up, at the bottom where nobody looks. In a Feature rollup they don't exist at all. Part 5 hunts them down.
 
 !!! reef "Reef ahead: `@CurrentIteration` picks a sprint, not a team"
     HarborPoint's teams share one set of sprints (`HarborPoint\PI 4\Sprint 14` and so on). The team parameter only tells Azure DevOps *whose calendar* to read to work out which sprint is current; it doesn't filter to that team's work. Drop the `Area Path` clause and the query returns all six teams' Sprint 14.
 
-    The opposite mistake is quieter. Point the parameter at a team whose calendar doesn't include today's sprint (one set up only for future planning, say), and Azure DevOps treats its **next** sprint as current: your "this sprint" query plausibly returns next sprint's work. Always check the team parameter, especially after **Save as**: copies keep the original team.
+    The opposite mistake is quieter. Point the parameter at a team whose calendar doesn't include today's sprint (one set up only for future planning, say), and Azure DevOps treats its **next** sprint as current: your "this sprint" query returns next sprint's work, and it looks believable. Always check the team parameter, especially after **Save as**: copies keep the original team.
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>The macro picks the sprint, the area picks the team</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-calendar-today: **`@CurrentIteration`** <em class="hp-big">Which sprint</em> <small>read from one team's calendar</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-sitemap-outline: **Area Path** <em class="hp-big">Whose work</em> <small>Under the team's area</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-target: **Result** <em class="hp-big">Mobile's Sprint 14</em> <small>rolls to Sprint 15 by itself</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">HarborPoint's teams share one set of sprints, so the team parameter only says whose calendar to read. Leave out the area clause and you get every team's sprint.</p>
+</div>
+
+<div class="quiz quick" markdown>
+
+**A colleague deletes the Area Path clause from `01` to tidy it up, and leaves `@CurrentIteration` set to Mobile Banking. What does the query return now?**
+
+- [ ] The same three Features: the team parameter still filters to Mobile
+- [x] Features for all six teams' Sprint 14 stories
+- [ ] Nothing: a tree query needs an Area Path clause
+- [ ] Mobile Banking's stories from next sprint
+
+<div class="quiz-why" markdown>
+The team parameter only says whose calendar to read to find the current sprint. HarborPoint's teams share one set of sprints, so without an area clause, every team's Sprint 14 stories come back, with their Features.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `Shared Queries/Training/P##` exists
@@ -204,13 +231,28 @@ Add columns `Node Name` (the last segment of the Area Path: here, the owning tea
 !!! note "What the query editor can't tell you: carry-over"
     As in Lab 2, **Was Ever** doesn't support **Iteration Path** (or **Area Path**), so carry-over lives in the **Velocity** report and each item's **History**, not in a query.
 
+<div class="quiz quick" markdown>
+
+**Priya wants two things from last sprint: a count of closed stories she can chart, and the Features that work moved. Which query types do you use?**
+
+- [ ] A tree for both, since it shows counts and Features
+- [ ] A tree for the count, a flat list for the Features
+- [x] A flat list for the count, a tree for the Features
+- [ ] Direct links for both, since they show every link
+
+<div class="quiz-why" markdown>
+Only a flat list can be charted, and a tree nests each story under the Feature it serves. In `03`, the flat count (22) shows how busy Digital was. The tree (15 under Features) shows what that work bought.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] `02 High-priority Features still open` returns 5 Features
     - [ ] `03 Completed last sprint (by Feature)` shows 5 Features and 15 stories; the flat list holds 22
     - [ ] I can say in one sentence what the 7-story gap means
 
 !!! takeaway "Takeaway"
-    A flat count shows how busy a team was; a tree by Feature shows what the work bought. When the first is much bigger, ask what the team did instead.
+    A flat count shows activity and a tree by Feature shows what the work bought: when the count is much bigger, ask what the team did instead.
 
 ## Part 3 — Which Features are at risk?
 
@@ -284,6 +326,9 @@ Add columns `Node Name` (the last segment of the Area Path: here, the owning tea
 
 Now check your sentence against the evidence: **Boards › Backlogs**, team `HarborPoint Team`, **Features** level, with a **Progress by Story Points** rollup column (a per-user setting, so it's safe).
 
+!!! why "Why check the list against the backlog"
+    The query tells you which Features match your definition, not how far along they are. The rollup column adds that missing fact. A Feature at 88% and one at 4% can sit on the same list, and they are not the same news.
+
 !!! reef "Reef ahead: “Eight Features at risk, escalate them all”"
     If your sentence was "we have eight Features at risk", you just forwarded a query. Look at what the eight are:
 
@@ -297,7 +342,34 @@ Now check your sentence against the evidence: **Boards › Backlogs**, team `Har
     And only `Mobile Check Deposit 2.0` carries the `at-risk` tag. `Real-Time Fraud Alerts`, 4% done and the portfolio's top priority, made the list only because someone set its Risk field. **Tags depend on humans.** A query filters what people remembered to record; it isn't a sensor.
 
 !!! insight "Lighthouse insight: a query is a reusable question, so name it like one"
-    `04 Features at risk` will outlive this sprint and probably your role. Whoever opens it next inherits your definition of risk without seeing it, so the name must carry the question, and the name or description must show the window, so readers know what "soon" means.
+    `04 Features at risk` will outlive this sprint and probably your role. Whoever opens it next inherits your definition of risk without seeing it. So the name must carry the question, and the name or description must show the window, so readers know what "soon" means.
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Eight matches are not eight risks</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-filter-outline: **Matches** <em class="hp-big">8</em> <small>Features fit your definition</small></div>
+<div class="hp-op">−</div>
+<div class="hp-node hp-node--dim" style="--c:#c8962e" markdown="span">:material-format-list-checks: **Set aside** <em class="hp-big">5</em> <small>3 nearly done, 1 never closed, 1 unknown</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#d64545" markdown="span">:material-alert-outline: **Real risks** <em class="hp-big">3</em> <small>your message to Priya</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">A query finds what matches your definition, and only what people remembered to record. Read every result before you forward it.</p>
+</div>
+
+<div class="quiz quick" markdown>
+
+**A week from now, `04 Features at risk` returns more Features, though nobody has edited any Feature or the query. Why?**
+
+- [ ] Azure DevOps flagged more Features as at risk
+- [ ] Teams added stories under some of the Features
+- [ ] Some Features' progress fell during the week
+- [x] `@Today` moved, so the 21-day window reaches further
+
+<div class="quiz-why" markdown>
+"At risk" isn't an Azure DevOps field: it's your definition, and none of its clauses read progress or stories. `@Today` moves every day, so the window slides forward and catches Target Dates it missed before. Pick the window on purpose.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `04 Features at risk` returns 8 Features, sorted by Target Date
@@ -330,12 +402,27 @@ Columns: `Work Item Type`, `Title`, `State`, `Node Name`, `Iteration Path`. Sort
 !!! reef "Reef ahead: “open” means more than `<> Closed`"
     The quick "still open" is `State <> Closed`. It also counts **Removed** items, descoped and never to be done, and **Resolved** ones, which may be finished and waiting to be closed. Use `State Not In Closed,Removed` for "not finished", and look at Resolved separately. One of Leo's dashboard queries makes this exact mistake; you'll audit it in Lab 11.
 
+<div class="quiz quick" markdown>
+
+**A month after PI 4 ends, your scorecard shows a Feature still Active, though every story under it is Closed. What do you do before the report goes out?**
+
+- [x] Confirm it's done with its owner, and get it closed
+- [ ] Count it as missed, because the record says Active
+- [ ] Leave it out of the report so nobody is confused
+- [ ] Count it as delivered, and leave the record as is
+
+<div class="quiz-why" markdown>
+It's the `Agent Knowledge Base` pattern: delivered, never closed. That's a record problem, not a delivery one. Decide which number is true, then fix the record, or every report that reads it repeats the error.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] `05 Last PI scorecard` shows 3 PI 3 Features: 2 Closed and 1 still Active
     - [ ] I can name the team whose PI 3 stories aren't Closed, and why that's a data problem, not a delivery one
 
 !!! takeaway "Takeaway"
-    Open work in a closed PI is usually a record problem, not a delivery one, so decide which number is true and fix the record before it goes in a report.
+    Open work in a closed PI is usually a record problem, not a delivery one: decide which number is true, and fix the record before you report it.
 
 ## Part 5 — The queries nobody thinks to write
 
@@ -538,9 +625,9 @@ A Parent/Child tree shows only children that have a parent. The flat list counts
 
 ## Key takeaways
 
-- **A macro picks a sprint, not a team.** `@CurrentIteration` keeps a query true next sprint. Pair it with an area clause, and check whose calendar it reads.
-- **Busy is not bought.** A flat count shows activity; a tree by Feature shows what the work bought. **Flat** for lists and charts, **tree** for "what does this serve?", **direct links** for "what's missing?".
-- **A result is a shortlist, not a verdict.** Triage every at-risk result before you forward it. A filter finds only what people remembered to record, so distrust your tags.
-- **Fix the record before the report.** Open work in a closed PI is usually forgotten or finished-but-never-closed. Decide which number is true, then fix the state.
-- **Query for what's missing.** Orphan work and empty Features are every progress report's blind spots. Test every zero by flipping its operator.
-- **Name it like the question.** A saved query is a definition everyone inherits. Save it shared, make its window explicit, and send the link, not a screenshot.
+- **`@CurrentIteration` picks sprints, not teams.** It keeps a query true next sprint, but pair it with an area clause and check whose calendar it reads.
+- **Busy isn't the same as bought.** A flat count shows activity and a tree by Feature shows what it bought: **flat** for lists and charts, **tree** for "what does this serve?", **direct links** for "what's missing?".
+- **Results are shortlists, not verdicts.** Triage every at-risk result before you forward it: a filter finds only what people remembered to record, so distrust your tags.
+- **Fix the record before the report.** Open work in a closed PI is usually forgotten, or finished but never closed, so decide which number is true, then fix the state.
+- **Query for what's missing.** Orphan work and empty Features are every progress report's blind spots, so test every zero by flipping its operator.
+- **Name it like the question.** A saved query is a definition everyone inherits, so save it shared, make its window explicit, and send the link, not a screenshot.

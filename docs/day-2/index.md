@@ -19,6 +19,20 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 
 ## How today's labs connect
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Today in one picture<b>See it, judge it, trace it, brief it</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-view-dashboard-outline: **Lab 5** <em class="hp-big">See</em> <small>a dashboard that stays in view</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-scale-balance: **Lab 6** <em class="hp-big">Judge</em> <small>which team needs help</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-source-branch: **Lab 7** <em class="hp-big">Trace</em> <small>the dependency behind the delay</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-account-tie-outline: **Lab 8** <em class="hp-big">Brief</em> <small>two risks for Dana</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Yesterday you found answers one at a time. **Today you keep them in view, then act on them.**</p>
+</div>
+
 Yesterday you found answers one query at a time. Today you keep them in view, then act on them.
 
 1. **Lab 5** turns your Day 1 queries into a Digital Command Center and an executive cut of it. Its blocked tile and velocity widgets set up the rest of the day.

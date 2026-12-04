@@ -948,7 +948,7 @@ Three habits that save time:
 - **Group your Or clauses.** An ungrouped `Or` applies to everything above it, and the query returns far more than you meant.
 - **Prefer macros to typed values.** A hard-coded sprint name or date is right today and quietly wrong next sprint. Typed dates also depend on your locale.
 
-!!! reef "Reef ahead: \"open\" isn't one clause"
+!!! reef "Reef ahead: “open” isn't one clause"
     `State <> Closed` also returns **Removed** items, and **Resolved** items count as open too. Decide what "open" means for the question, then say it explicitly: `State Not In Closed,Removed`, or `State In New,Active`.
 
 ## What charts can and can't do

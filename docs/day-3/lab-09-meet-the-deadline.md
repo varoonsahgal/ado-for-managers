@@ -124,6 +124,9 @@ Welcome to the hot seat. First question for you as program manager: members need
 
 **The conversion rate.** Digital Accounts has **five delivery engineers**: Olivia Grant, Noah Kim, Fatima Hassan, Lucas Meyer and Chloe Martin. An **engineer-day** is one engineer working one day. Five engineers for ten working days is **50 engineer-days**, and a normal sprint completes about **25 points**, so each engineer-day is worth about **0.5 points**. Crude, but good enough.
 
+!!! why "Why count in engineer-days"
+    Absences come in days: a holiday, a vacation, a few days out. Velocity comes in points. Once you know a day is worth about half a point, you can price every absence and show your working line by line. Anyone who doubts the total can check one line instead of arguing with the answer.
+
 !!! challenge "Challenge: The capacity worksheet"
     **Step 1. Gross capacity.** Complete the worksheet: subtract each sprint's lost days, then multiply by 0.5.
 
@@ -174,15 +177,44 @@ Welcome to the hot seat. First question for you as program manager: members need
 
     **Step 3. So what? Full scope isn't late. It's impossible.** It's 105 estimated points plus four unestimated stories, and even if Digital Accounts dropped everything else, 65 is not 105. The question is no longer "can we?" but "what can members have by Sprint 17?"
 
-!!! reef "Reef ahead: \"just use the average\""
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Capacity is what's left after the subtractions</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-account-group-outline: **Gross capacity** <em class="hp-big">65.5</em> <small>Sprints 15 to 17, minus who's out</small></div>
+<div class="hp-op">−</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-briefcase-check-outline: **Committed Features** <em class="hp-big">9 + 5</em> <small>Online Account Opening, Spending Insights</small></div>
+<div class="hp-op">−</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-bug-outline: **Bugs and support** <em class="hp-big">6.5</em> <small>about 10% of capacity</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-credit-card-lock-outline: **Card Controls** <em class="hp-big">≈ 45</em> <small>15 a sprint, not Dana's 35</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">The team's 25 a sprint shrinks to 65.5 over three sprints once you take out who's away. Take out what's already promised, and about 45 is left. **Forecast with what's left.**</p>
+</div>
+
+!!! reef "Reef ahead: “just use the average”"
     "The team does 25 a sprint, so three sprints is 75" is the most common forecast in any organization. Here it's wrong by 30 points, because it assumes everyone is present, all the capacity goes to one Feature, and nothing else is committed.
+
+<div class="quiz quick" markdown>
+
+**Digital Accounts' plan for Sprint 16 assumes the usual 25 points, "because the team is so steady." What's wrong with that?**
+
+- [ ] Nothing: five steady sprints make 25 safe to plan with
+- [ ] It should use 26, the team's best recent sprint
+- [x] It ignores the holiday and Olivia Grant's five days out
+- [ ] Nothing: the Capacity tab shows no personal time off
+
+<div class="quiz-why" markdown>
+Velocity is the rate for a normal sprint with all five engineers present. Sprint 16 loses 10 engineer-days to the holiday and 5 to Olivia Grant, which leaves about 17.5 points for all of the team's work. The Capacity tab only shows what someone typed in, and nobody entered personal time off: that's why you read the wiki page.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My worksheet gives 23.5, 17.5 and 24.5 points for Sprints 15, 16 and 17, about 65 in total
     - [ ] After the committed work and a bug allowance, about 45 points are left for Card Controls: 15 a sprint
 
 !!! takeaway "Takeaway"
-    Velocity is the rate for a normal sprint; capacity is what's left after absences, committed work and support, and it's the only number worth forecasting with.
+    Velocity is the rate for a normal sprint; capacity is what's left after absences, committed work and support, so forecast with capacity.
 
 ## Part 3 — Forecast in the sandbox
 
@@ -197,7 +229,7 @@ Welcome to the hot seat. First question for you as program manager: members need
 5. Check the top of the list. The first item should be `P## - Card lock and unlock service and API`, with the 20 planning-copy stories following in order. If other sandbox items sit above it, right-click them › **Move to position...** and send them below the planning copy, or their Story Points will eat into your forecast.
 6. In the banner **Forecasting based on velocity of**, select the number and type `25`.
 
-A **Forecast** column appears on the left, with a blue line, labelled with the sprint's name, under the last story that fits in each sprint. The first line is **Sprint 15**: the tool always starts at the sprint *after* the team's current one.
+A **Forecast** column appears on the left. Under the last story that fits in each sprint, it draws a blue line labelled with that sprint's name. The first line is **Sprint 15**: the tool always starts at the sprint *after* the team's current one.
 
 !!! challenge "Challenge: Three velocities, three answers"
     Run the forecast at **25**, **20** and **15**. For each, record the last story above the **Sprint 17** line, the points that land by Sprint 17, and whether the whole MVP lands. The eight MVP stories are #1, #2, #3, #4, #6, #7, #8 and #9 in the original order (44 points). #5 is a "should".
@@ -240,6 +272,16 @@ A **Forecast** column appears on the left, with a blue line, labelled with the s
 
     The Sprint 16 line is still optimistic. The tool uses one velocity for every sprint, but Sprint 16 has only 17.5 points for *all* of Digital Accounts' work, and Online Account Opening is due that sprint. The per-sprint lines are wrong even when the Sprint 17 total is right.
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>The tool believes whatever velocity you type</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node hp-node--dim" style="--c:#d64545" markdown="span">:material-speedometer: **Team average** <em class="hp-big">25</em> <small>73 points, whole MVP lands</small></div>
+<div class="hp-op">vs</div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-calculator-variant-outline: **Worked-out capacity** <em class="hp-big">15</em> <small>42 points, MVP story #9 misses</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Same backlog, same order, same estimates. Only the number you typed changed. **Type the capacity you worked out, not the team's average.**</p>
+</div>
+
 <figure class="hp-shot" data-shot="lab09-forecast-15" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Stories · Forecasting at velocity 15</span></div>
 
@@ -248,12 +290,27 @@ A **Forecast** column appears on the left, with a blue line, labelled with the s
 <figcaption markdown>Each blue line closes a sprint, labelled at its last story. At an honest 15, the **Sprint 17** line falls under *Accessibility review*, and MVP story *Fraud team view of member-locked cards* lands a sprint late.</figcaption>
 </figure>
 
+<div class="quiz quick" markdown>
+
+**A colleague wants to show Dana the forecast at 20: "It's halfway between the average and the worst case, a fair compromise." What's the problem?**
+
+- [x] Nothing supports 20; your capacity worksheet supports 15
+- [ ] It's too cautious for a team whose velocity is this steady
+- [ ] At 20 the MVP misses, so it's bad news either way
+- [ ] The tool only accepts the velocity the team recorded
+
+<div class="quiz-why" markdown>
+The tool spends whatever velocity you type. Fifteen comes from your worksheet: about 45 points over three sprints. Twenty splits the difference between a hope and a fact, and it shows Dana 55 points she won't get. (At 20 the MVP does land, which is exactly why it's tempting.)
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] My table shows 73, 55 and 42 points by Sprint 17 at velocities 25, 20 and 15
     - [ ] I can say why 15 is the honest velocity for Card Controls, and why the Sprint 16 line is still optimistic
 
 !!! takeaway "Takeaway"
-    The forecast tool is only as honest as the velocity you type in, so type in the capacity you worked out, not the team's average.
+    The forecast tool is only as honest as the velocity you type, so type the capacity you worked out, not the team's average.
 
 ## Part 4 — Reshape the scope
 
@@ -357,7 +414,7 @@ A **Forecast** column appears on the left, with a blue line, labelled with the s
 | 4. Reshape | Reordered, the **44**-point MVP fits, with about **1** point of buffer. **Four** stories are unsized |
 | 5. Check | The naive forecast promises **55**, ten too many |
 
-Before you could send anything, a second message arrived.
+Before you can send anything, a second message arrives.
 
 <div class="msg" data-initials="DW" data-tone="navy" markdown>
 <p class="msg-head"><strong>Dana Whitfield</strong><span>EVP, Member Experience · 11:52 AM</span></p>
@@ -376,13 +433,16 @@ Thinking about this over lunch. If Digital Accounts can't do all of it, **give i
 
     **So what?** Answer a resourcing idea with evidence and a better option, not just a no.
 
-!!! reef "Reef ahead: \"give it to the team with the highest velocity\""
+!!! reef "Reef ahead: “give it to the team with the highest velocity”"
     It sounds like a resourcing decision. It's a measurement error: points are team currency, and Mobile's are inflating ([Lab 6](../day-2/lab-06-which-team-needs-help.md)). The "fast" team is also the overloaded one. And even a healthy team new to a codebase starts slowly and slows the original team while it learns: adding people to late work tends to make it later (Brooks's law). That's why Wes Turner counts for about 2 points in Sprint 17, not the 4.5 a settled engineer would add (9 days at 0.5).
 
 Now give Dana the real answer.
 
 !!! challenge "Challenge: Options, then a recommendation"
     Build a short options table: at least one option each for **scope**, **resources** and **timeline**, plus "say yes and hope" as a baseline. For each: what members get by Sprint 17, the risk, and who decides. Then write your bottom-line-up-front (BLUF) note in the shape you used for Dana in [Lab 8](../day-2/lab-08-executive-status-review.md): bottom line, decisions with named owners, then evidence.
+
+!!! why "Why every option names who decides"
+    You don't pick the option: Dana does, sometimes with others. Naming who decides turns your table into choices she can make today. "Say yes and hope" is the option nobody decides, so the calendar decides it for her in Sprint 17.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     You have three dials: what you deliver (scope), who delivers it (resources) and when (timeline). The table at the top of this Part constrains all three, and so do the two committed Features Digital Accounts can't drop.
@@ -422,6 +482,21 @@ Now give Dana the real answer.
 
 !!! deliverable "Deliverable"
     A wiki page `/Training/P##/Card Controls Outlook` (a sub-page of your `P##` page under **Overview › Wiki**) with your bottom line, the decisions you need from Dana, your forecast as a range with its conditions, your options table, and your capacity worksheet as an appendix.
+
+<div class="quiz quick" markdown>
+
+**Midway through Sprint 15, Spending Insights turns out to need more than the 5 points you set aside. Your note told Dana the MVP fits if the committed work finishes as planned. What do you do?**
+
+- [ ] Wait and report it at the end of Sprint 17
+- [ ] Ask the team to make it up with overtime
+- [ ] Quietly move one MVP story to PI 5
+- [x] Re-run the forecast and tell Dana, with a fallback ready
+
+<div class="quiz-why" markdown>
+Conditions are what make a range useful: they tell Dana what would change the answer, and one just did. With about one point of buffer, extra committed work comes straight out of the MVP. Re-run the forecast and bring her a fallback, such as MVP minus one: dropping scope is her decision, not yours.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My reply to "give it to Mobile" is three sentences and offers a better option
@@ -503,8 +578,8 @@ Each team sizes its own points, and Mobile's have inflated while its story count
 ## Key takeaways
 
 - **Start from steady history.** A team's finished work is your rate. A steady 25 beats a hopeful 35.
-- **Capacity, not velocity.** Subtract absences, committed work and support load from the normal-sprint rate, and forecast with what's left.
-- **Feed the calculator honestly.** The forecast tool knows one velocity, backlog order and Story Points. Type in your worked-out capacity, not the team's average.
+- **Capacity, not velocity.** Velocity assumes a normal sprint. Subtract absences, committed work and support, and forecast with what's left.
+- **The tool believes what you type.** It knows only one velocity, backlog order and Story Points, so type in your worked-out capacity, not the team's average.
 - **Order is scope.** Moving one "should" below the MVP turned a miss into a fit without changing an estimate. An unestimated story is never as free as it looks.
 - **Know the blind spots.** The tool skips the current sprint and ignores in-progress work, sprint assignments, absences and unsized items. Run naively, it shows a sponsor what she hoped for.
-- **Answer with a range and an option.** A range with conditions is information a sponsor can act on. Don't move work to the "fastest" team: velocity isn't comparable, and that team is usually the busiest.
+- **Answer with a range and options.** A range with conditions is information a sponsor can act on. Don't move work to the "fastest" team: velocity isn't comparable, and that team is usually the busiest.

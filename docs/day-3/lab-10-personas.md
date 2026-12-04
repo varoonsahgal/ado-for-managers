@@ -181,8 +181,37 @@ The research numbers you'll keep reaching for, from `/Research/Onboarding Resear
 <figcaption markdown>Your own copies, under your own page. Amara's journey has one break that matters, **Fund and first use**, and it carries evidence: 83% of online-then-branch members re-enter their data. Everything unproven says *(assumption)*.</figcaption>
 </figure>
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>One journey, three members, three different breaks</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-web: **Apply** <em class="hp-big">58%</em> <small>of new members start online</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-card-account-details-outline: **Verify identity** <em class="hp-big">41%</em> <small>Jordan: online applications die here</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-swap-horizontal: **Fund, first use** <em class="hp-big">83%</em> <small>Amara: re-enters data in branch</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#7a4e9e" markdown="span">:material-cellphone-off: **Go digital** <em class="hp-big">62%</em> <small>Dee: over-60s who never go digital</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Each member breaks at a different stage, and each break has a number behind it. **A break with evidence is a backlog candidate; a break without one is a research question.**</p>
+</div>
+
 !!! reef "Reef ahead: designing for the average member"
     Average the three personas and you get a 43-year-old with medium digital confidence who applies in the early evening and is happy in either channel. Nobody like that walks into Port Haven, and nobody's break shows in that average. "58% start online" also means 42% don't, including the members Hector says hold the most products. Design for the extremes, and the middle usually comes along.
+
+<div class="quiz quick" markdown>
+
+**A teammate adds a line to Amara's page: "She'd pay a fee for faster account opening." Nothing in the research or her starter page says so. What should happen to that line?**
+
+- [ ] Delete it: a persona may only hold research numbers
+- [ ] Keep it as written: it makes Amara feel real
+- [ ] Cite the 58% who start online as its evidence
+- [x] Keep it, marked *(assumption)*, as a question to research
+
+<div class="quiz-why" markdown>
+Unmarked, a guess reads like a finding, and someone will build on it. The 58% says where members start, not what they'd pay, so it isn't evidence for this line. Marked *(assumption)*, the line becomes a research question, not a backlog candidate.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My three persona pages exist under `/Training/P##/Personas/` with every **To be developed** section completed
@@ -223,6 +252,9 @@ Add the stories as children of your Feature: on the Features backlog, hover its 
 - **Story Points**: a rough estimate. Use the real stories you found in Part 1 as anchors (for example, `ID document capture with auto-crop` is a 5)
 - **Iteration Path** `HarborPoint`. Stories added with the row **+** inherit it; stories created any other way pick up your sandbox's current sprint, so check before you save.
 - **A link to the persona's wiki page**: save the story first, then open its **Links** tab (the chain icon next to **History**) › **Add link** › **Existing item**. Set **Link type** to **Wiki page**, select **Find page**, and filter by the persona's name. Pick *your* copy under `Training › P## › Personas`, select **Add link**, then **Save**. (The **Related Work** panel on the Details tab offers only work-item link types.)
+
+!!! why "Why link each story to its persona page"
+    The tag says which persona. The link shows who that is. Anyone picking up the story can open the persona page from it and see the journey, the break and the number behind it. Without the link, the evidence stays in the wiki, away from the people building the story.
 
 !!! warning "Tags are forever (almost)"
     Tags can't be renamed or deleted in the web UI, and spelling is matched exactly: `persona-amara` on one story and `persona_amara` on the next makes two personas. Copy the tag from this lab. In [Lab 11](lab-11-dashboard-wrong.md) you'll see what three spellings of one idea do to a dashboard.
@@ -272,8 +304,33 @@ Add the stories as children of your Feature: on the Features backlog, hover its 
 
     **More stories that fit the journeys:** Jordan sees his application status and what's missing at any hour. Amara resumes on a different device. Dee gets digital banking set up in branch by the person who opened her account, with fraud alerts explained. Branch onboarding is shortened from 47 minutes for members who started online.
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>One capability, three definitions of done</b></p>
+<div class="hp-flow hp-flow--cards" markdown>
+<div class="hp-node" style="--c:#7a4e9e" markdown="span">:material-storefront-outline: **Dee** <em class="hp-big">In branch</em> <small>a named staff member and a receipt</small></div>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-cellphone: **Jordan** <em class="hp-big">11 pm</em> <small>phone camera, a decision in minutes</small></div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-swap-horizontal: **Amara** <em class="hp-big">Zero</em> <small>fields re-entered at the branch</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">The same ID check, written three ways. Only the acceptance criteria differ, and **the criteria are what the team builds and tests**.</p>
+</div>
+
 !!! insight "Lighthouse insight: tags today, a field when it's settled"
     A tag is free and instant, and you can filter boards and queries by it. It can't be made required, though, and it drifts the moment two people spell it differently. A custom **Persona** picklist on an inherited process is consistent, can be required, and charts cleanly, but only a Project Collection Administrator can add it, and it changes **every project** on that process, immediately. Use tags while you're still learning which personas matter; move to a field once the list is stable and someone owns it. Either way, write the vocabulary down where people will see it.
+
+<div class="quiz quick" markdown>
+
+**A team puts "for Dee" in a story's title and adds `persona-dee`, but leaves the acceptance criteria generic. What changes in what they build?**
+
+- [ ] It's built for Dee, because the title names her
+- [x] Nothing: the team builds and tests against the criteria
+- [ ] It's built for Dee once the tag shows on a dashboard
+- [ ] Nothing until Persona becomes a required field
+
+<div class="quiz-why" markdown>
+The title says who it's for and the tag lets you count it, but the team builds and tests against the criteria. If a named staff member and a receipt aren't in them, Dee doesn't get them. A required Persona field would only make the label harder to skip.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `P## - Member Onboarding Redesign` exists in `HarborPoint\Training\P##` with Business Value, Time Criticality, Effort and a Description
@@ -281,7 +338,7 @@ Add the stories as children of your Feature: on the Features backlog, hover its 
     - [ ] Three of them are ID verification, and my Feature comment explains why one generic story would fail
 
 !!! takeaway "Takeaway"
-    A title and a tag only label a story. The acceptance criteria are what the team builds and tests, so that's where a persona changes the product.
+    A title and a tag only label a story; a persona changes the product only when it reaches the acceptance criteria the team builds and tests against.
 
 ## Part 4 — Prioritize by member impact
 
@@ -308,6 +365,9 @@ Add the stories as children of your Feature: on the Features backlog, hover its 
 
     2. Order your stories in the sandbox: **Boards › Backlogs**, team `P## Sandbox`, **Stories** level, **Parents** on. Clear any filter (a filtered backlog can't be reordered), collapse your other sandbox Features, and drag your stories into score order under `P## - Member Onboarding Redesign`.
     3. Under the table, justify your **top 3** in one sentence each, with a number in every sentence.
+
+!!! why "Why score Confidence at all"
+    Without it, a research number and a hopeful guess count the same. Confidence lowers the score of a story built on assumptions, so between two equal stories, the one with evidence wins. It also shows where better research could change the order.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Each persona has one headline number. Ask which one describes the most members, and which one describes the deepest loss. Those two aren't always the same story.
@@ -349,6 +409,21 @@ Add the stories as children of your Feature: on the Features backlog, hover its 
     - your top 3, one sentence each
     - a **three-sentence recommendation** to Priya and Hector: what goes first and why, which real Feature should own each of your top 3 (Online Account Opening or In-Branch Digital Onboarding), and the one decision you need from them, such as a single owner for the onboarding journey or a link between the two Features
     - links to your three persona pages and your sandbox Feature
+
+<div class="quiz quick" markdown>
+
+**Hector reads your scoring table and says, "This order is stacked against branches." What's your most useful reply?**
+
+- [ ] Move Dee's story to the top to keep the peace
+- [ ] Tell him the formula is objective, so the order stands
+- [x] Ask which input he thinks is wrong, and what he'd use
+- [ ] Average his ranking with Priya's and use that
+
+<div class="quiz-why" markdown>
+A visible model lets him argue with an input instead of with you, and one Reach score takes ten minutes to settle. If he says the model leaves out that branch members hold 2.1 products to digital's 1.4, he's right: add the Value column, and let leadership choose the objective.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `/Training/P##/Onboarding Priorities` has a scored row for every story, with evidence for each input
@@ -432,4 +507,4 @@ A field brings consistency and can be required, but it's a governance change mad
 - **Personas run on evidence.** A persona is behaviors, goals and breaks backed by evidence. Mark everything else as an assumption.
 - **Acceptance criteria are where personas bite.** A persona changes what gets built only when it reaches the acceptance criteria. One generic story usually serves one persona and fails the rest.
 - **Make priority arguable.** A visible scoring model turns "branch vs digital" into "which input is wrong?"
-- **Check the objective, not just the arithmetic.** Counting heads through the door and counting relationship value give different orders, and choosing between them is a leadership decision.
+- **Check what the model counts.** Counting heads through the door and counting relationship value give different orders, and choosing between them is a leadership decision.

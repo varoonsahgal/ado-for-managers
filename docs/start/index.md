@@ -37,10 +37,13 @@ Each lab is a **mission** with the same shape:
 1. **Mission briefing**: the situation, your role, and what "done" looks like.
 2. **Speed run** (most labs): think you know this already? Prove it against the clock and skip ahead.
 3. **Parts**: the hands-on work. Each Part opens with its question and closes with a **checkpoint** and a one-sentence **takeaway**, the lesson to keep.
-4. **Make a call**: before the biggest reveal, you write down a guess. Being wrong on paper is how the lesson sticks.
-5. **Harbor Pilot hints**: tiered help on every challenge, from a nudge to the full solution.
-6. **Knowledge check and Captain's log**: test your judgment, then connect it to your own job.
-7. **Back in your own harbor**: three moves to make in *your* Azure DevOps, then the lab's one thing to remember. Every lab's one thing, takeaways and moves are collected on [your field card](../resources/field-card.md), one printable page to take home.
+4. **Quick checks**: one question inside a Part, right after you've seen the idea. You get the reasoning as soon as you answer.
+5. **Why notes and Lighthouse insights**: a *Why* note gives the reason behind a step; an insight gives the lesson that lasts beyond this course.
+6. **Picture to remember**: each lab's big idea as one simple diagram you could redraw on a whiteboard.
+7. **Make a call**: before the biggest reveal, you write down a guess. Being wrong on paper is how the lesson sticks.
+8. **Harbor Pilot hints**: tiered help on every challenge, from a nudge to the full solution.
+9. **Knowledge check and Captain's log**: test your judgment, then connect it to your own job.
+10. **Back in your own harbor**: three moves to make in *your* Azure DevOps, then the lab's one thing to remember. Every lab's one thing, takeaways and moves are collected on [your field card](../resources/field-card.md), one printable page to take home.
 
 ### Try the components
 
@@ -68,6 +71,9 @@ These are live. Click them.
 !!! predict "Make a call"
     Before you open the knowledge check below: a team's velocity doubles in three sprints. Write down, in five words, what you think happened. Then check.
 
+!!! why "Why make a guess first"
+    When you guess before you look, your brain has something to compare the answer with. A surprise, even a small one, is what makes a fact stick.
+
 !!! insight "Lighthouse insight"
     Most status meetings argue about **opinions** of progress. Azure DevOps already holds the **evidence**: dates, states, links, history. Your edge is knowing which evidence answers which question, and where it lies to you.
 
@@ -87,6 +93,18 @@ These are live. Click them.
 Velocity is a sum of **estimates**, not a measure of output. When the *count* of items finished stays flat while points climb, the yardstick changed, not the speed. You'll test this on real data in [Lab 6](../day-2/lab-06-which-team-needs-help.md).
 </div>
 
+</div>
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Velocity is a count times a size</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-speedometer: **Velocity** <small>points finished per sprint</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-counter: **Stories finished** <small>how many items</small></div>
+<div class="hp-op">×</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-ruler: **Average size** <small>points per story</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">If velocity doubles while the count stays flat, **the size grew, not the speed.**</p>
 </div>
 
 !!! harbor "Back in your own harbor"

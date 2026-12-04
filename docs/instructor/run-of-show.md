@@ -92,6 +92,9 @@ description: Minute-by-minute plans for three 3-hour sessions, for both cohorts.
 4. **Stuck for 3 minutes?** Open a Harbor Pilot hint. Still stuck? Raise your hand.
 5. **Finished early?** Do the lab's Extra knots.
 
+!!! insight "Use the Quick checks out loud"
+    Every in-class Part has a one-question **Quick check**. Once per lab, stop the room before anyone clicks an answer and take a show of hands. Then ask someone who picked a wrong option to explain their choice. Those are your best teaching moments.
+
 ## When things go wrong in class
 
 | Problem | Quick fix |

@@ -453,6 +453,15 @@
   }
 
   /* ---------- boot ---------- */
+  /* ---------- key takeaways as cards ---------- */
+  function initKeyTakeaways() {
+    const h = document.querySelector(".md-content h2#key-takeaways");
+    if (!h) return;
+    let n = h.nextElementSibling;
+    while (n && n.tagName !== "UL" && n.tagName !== "H2") n = n.nextElementSibling;
+    if (n && n.tagName === "UL") n.classList.add("hp-keys");
+  }
+
   function init() {
     clearTimers();
     const content = document.querySelector(".md-content");
@@ -467,6 +476,7 @@
     initReset();
     initHome();
     initClassRoute();
+    initKeyTakeaways();
   }
 
   if (typeof window.document$ !== "undefined" && window.document$.subscribe) {

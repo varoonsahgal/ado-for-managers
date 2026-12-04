@@ -152,6 +152,18 @@ Fill in Sprint 13:
     - **Resolved isn't Completed.** Mobile's 11 points in Resolved, waiting for its one tester, count as not done ([Lab 1's reef](lab-01-explore-the-program.md)).
     - **Bugs with no sprint are invisible.** Velocity counts only work planned into a sprint, and Mobile's bugs sit on the backlog with none, so fixes never show up here.
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Judge each team against its own plan</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2e8b57" markdown="span">:material-check-all: **Completed** <em class="hp-big">44</em> <small>Mobile Banking, Sprint 13</small></div>
+<div class="hp-op">÷</div>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-clipboard-list-outline: **Planned** <em class="hp-big">62</em> <small>its own plan, on day one</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-target: **Completion rate** <em class="hp-big">71%</em> <small>Digital Accounts: 26 ÷ 26 = 100%</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Points are each team's private currency, so 44 against 26 compares nothing. Read Completed ÷ Planned, and its trend, instead.</p>
+</div>
+
 ### Chart this sprint, by team and state
 
 1. Build `11 Digital stories this sprint (chart)` as a flat query:
@@ -182,6 +194,9 @@ Fill in Sprint 13:
 <figcaption markdown>Two charts on one query. Mobile Banking has **Closed 12** of its 65 points with **11 more sitting in Resolved**; Digital Accounts has closed 10 of 26 with nothing queued for test.</figcaption>
 </figure>
 
+!!! why "Why chart the same stories twice"
+    The bar chart counts stories, so a small story weighs the same as a large one. The pivot adds up Story Points, so it shows how much of the planned work is done. Use the bar to see where stories wait, and the pivot to see how much is left.
+
 **So what?** Six or seven days into a ten-day sprint, Digital Accounts has closed 38% of its points; Mobile Banking **18%**. Even if all three Resolved stories pass QA today, Mobile reaches 35%, with 29 points still Active and 13 not started. This sprint is going the way the last one went.
 
 !!! info "What query charts can't do"
@@ -195,6 +210,21 @@ Fill in Sprint 13:
     | Show more than 8 categories | The rest roll up into *(other)* |
     | Trend a big query | Keep trend queries to 1,000 items or fewer |
     | Show progress % per Feature | Not a chart. Use the backlog's rollup columns |
+
+<div class="quiz quick" markdown>
+
+**A team completed 80% of its planned points last sprint. What do you need before you call that good or bad?**
+
+- [ ] Another team's percentage for the same sprint
+- [x] The same team's percentage over recent sprints
+- [ ] The number of points it completed
+- [ ] The number of stories it completed
+
+<div class="quiz-why" markdown>
+One sprint is a point, not a direction. Mobile's 80% looked fine on its own, but it was one step in a steady fall: 87%, 84%, 82%, 80%, then 71%. Another team's number can't help, because each team sizes its own work.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] I recorded Sprint 13 Planned vs Completed for both teams (62/44 and 26/26), and the trend
@@ -291,7 +321,7 @@ True data tells false stories easily. You'll spot a misleading chart faster once
     - [ ] For each one, I wrote what makes it misleading and what I'd show instead
 
 !!! takeaway "Takeaway"
-    A true chart lies through what it counts, when it looks and what it compares, so check all three before you trust one, and report what's left against the time left.
+    A true chart can lie through what it counts, when it looks and what it compares: check all three, and report what's left against the time left.
 
 ## Part 5 — Write the one-page report
 
@@ -307,6 +337,9 @@ Now answer what Dana asked: what's true, what it means, and what you need from h
     5. **Asks and decisions**: what you need, from whom, by when
 
     State your scope (the Epic's 8 Features, plus `Real-Time Fraud Alerts` because Mobile Banking owns it) and the as-of point (Sprint 14, week 2).
+
+!!! why "Why state your scope and as-of point"
+    Your numbers depend on both. Count Digital's Features by the teams that build them and you get 9. Count them by the Epic they serve and you get 8, because `Real-Time Fraud Alerts` is built by Mobile Banking but serves the fraud Epic. And every number moves as the sprint goes on. Say both up front, and Marcus checks your numbers instead of arguing about them.
 
 !!! deliverable "Deliverable"
     A wiki page `/Training/P##/Sprint Delivery Report`.
@@ -380,6 +413,33 @@ Now answer what Dana asked: what's true, what it means, and what you need from h
 
 !!! insight "Lighthouse insight: a status report is a request for decisions"
     Lab 2's readout was the short version. Dana needs what's true, what it means, and what you need from her. End every risk in an ask, and give every ask a name: a report that asks for nothing hands all the risk back to you.
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>A status report is a request for decisions</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-traffic-light-outline: **What's true** <em class="hp-big">Color</em> <small>plus one sentence of evidence</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#d64545" markdown="span">:material-alert-outline: **What it means** <em class="hp-big">Risks</em> <small>three at most, each with evidence</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-account-arrow-right-outline: **What you need** <em class="hp-big">Asks</em> <small>who decides what, by when</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">From the first line and the asks alone, Dana should know what's wrong and what she has to decide.</p>
+</div>
+
+<div class="quiz quick" markdown>
+
+**A risk in your report reads: "Fraud Alerts will slip; its dependency is red." What turns it into something Dana can act on?**
+
+- [ ] A chart showing the red dependency
+- [ ] A status color beside the risk
+- [ ] A note that the team is on it
+- [x] An ask: who must decide what, by when
+
+<div class="quiz-why" markdown>
+A report that asks for nothing hands all the risk back to you. The model report ends this risk with an ask of a named person: Simone Laurent, for a decision on the Fraud Alerts dependency.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `/Training/P##/Sprint Delivery Report` exists, with an overall RAG and a one-sentence justification
@@ -458,8 +518,8 @@ The time window is a choice that decides the story, so match it to the question:
 
 ## Key takeaways
 
-- **Scope before charts.** "Who builds it" (area) and "what it serves" (Epic) give different counts, both right. Pick one, say it on the page, and name each chart for its one question.
-- **Each team against its own plan.** Story Points are a team's private currency. Report Completed ÷ Planned and its trend, never one team's points against another's.
+- **Scope before charts.** "Who builds it" (area) and "what it serves" (Epic) give different counts, both right: pick one, say it on the page, and name each chart for its one question.
+- **Each team against its own plan.** Story Points are a team's private currency, so report Completed ÷ Planned and its trend, never one team's points against another's.
 - **Bugs are unfinished work.** A team that files bugs faster than it fixes them is moving work off the sprint, not finishing it.
-- **True data, false story.** Charts lie through what they count, when they look and what they compare. Report what's left against the time left, over a window that fits the question.
+- **True data, false story.** Charts lie through what they count, when they look and what they compare, so report what's left against the time left, over a window that fits the question.
 - **A color needs a sentence.** A RAG status is only as good as its evidence, and a status report is a request for decisions, each with a name on it.

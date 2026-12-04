@@ -84,6 +84,21 @@ Three teams, one Feature, one deadline. Get them onto one calendar before anyone
 
     **Expected result:** `Real-Time Fraud Alerts`, in the Mobile Banking row, ends right at your PI 4 System Demo marker. In the Security row, `Fraud Scoring Engine v2` runs a full sprint past it.
 
+<div class="quiz quick" markdown>
+
+**You wonder how the plan would look if `Fraud Scoring Engine v2` ended a sprint sooner, so you drag its card's edge back one sprint. What did you just change?**
+
+- [ ] Only your own plan, because you built it
+- [ ] Nothing: a plan can't change work items
+- [x] The Feature's real Target Date, for everyone
+- [ ] A what-if copy you can throw away later
+
+<div class="quiz-why" markdown>
+A Delivery Plan is a live editing surface, not a copy. Dragging a card's edge rewrites the work item's Start or Target Date for every team and dashboard. "Your plan" only means you own its settings, so select, never drag.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] `P## - Fraud Alerts Plan` shows three team rows at the Features level
     - [ ] Both markers sit where they belong: end of Sprint 16 and start of Sprint 18
@@ -113,7 +128,7 @@ A Security Feature runs past the System Demo. Does that matter to Fraud Alerts? 
 | `Fraud Scoring Engine v2` | Security | Sprint 17 | **Red.** Ends a sprint *after* Fraud Alerts is due |
 | `Unified Notification Service` | Core Platform | Sprint 15 | Fine |
 
-The conflict rule compares **Target Dates**. The dialog's **Iteration End Date** is the end of the PI the Feature is planned against (PI 4 or PI 5), not its target.
+Red or green depends on **Target Dates** only. Don't be thrown by the dialog's **Iteration End Date**: it's the end of the PI the Feature is planned in (PI 4 or PI 5), not its Target Date.
 
 **Now draw the lines.** **Close** the dialog. Select the card's top or bottom edge, or the plan's link button (**Show and hide dependencies**) to draw every line at once. Black lines are fine; a red line with a ⊗ is a conflict, and both ends wear a red badge.
 
@@ -125,12 +140,27 @@ The conflict rule compares **Target Dates**. The dialog's **Iteration End Date**
 <figcaption markdown>The toolbar's link button draws every dependency at once. One line is **red with a ⊗**: Fraud Alerts ends at the System Demo, and its predecessor runs a full sprint past it. The arrowhead points at the item being waited *on*. Black lines are fine.</figcaption>
 </figure>
 
-The arrowhead points at the **predecessor**, the opposite of how most people draw "A feeds B". If in doubt, the dialog names each side.
+The arrowhead points at the **predecessor**, the item being waited on. That's the opposite of how most people draw "A feeds B". If in doubt, the dialog names each side.
 
 Two more readings:
 
-- **Look at your exam marker.** Which Security Features end *after* fieldwork begins? Both Compliance Features, `Audit Evidence Automation` and `Access Review Automation`, target the end of Sprint 18: the mandatory work runs straight into the exam, unpadded. Remember that when someone says Security could "just pause compliance for a sprint".
+- **Look at your exam marker.** Which Security Features end *after* fieldwork begins? Both Compliance Features, `Audit Evidence Automation` and `Access Review Automation`, target the end of Sprint 18: the mandatory work runs straight into the exam, with no room to spare. Remember that when someone says Security could "just pause compliance for a sprint".
 - **Make a prediction.** Based only on this line, how late is Fraud Alerts? Write one line; Part 5 checks it.
+
+<div class="quiz quick" markdown>
+
+**A director sees the red line and says, "So Fraud Alerts will be exactly one sprint late." What does the red line actually prove?**
+
+- [ ] Fraud Alerts will land exactly one sprint late
+- [x] The item being waited on ends after the one waiting
+- [ ] Security's team is falling behind on its work
+- [ ] Mobile can't start any Fraud Alerts work yet
+
+<div class="quiz-why" markdown>
+A conflict compares two Target Dates and nothing else. It can't tell you how much of `Fraud Scoring Engine v2` Fraud Alerts really needs, why the date moved, or how late the work will land. Those answers come from the story links, the History and the sprint data.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My plan shows a red line between `Fraud Scoring Engine v2` and `Real-Time Fraud Alerts`, and I opened the **Dependencies** dialog
@@ -138,7 +168,7 @@ Two more readings:
     - [ ] I wrote down my gut answer to "how late is it, really?"
 
 !!! takeaway "Takeaway"
-    A red line tells you two end dates disagree. It doesn't tell you why, by how much, or what to do. That part is your job.
+    A red line only says two end dates disagree, so it's your job to find out why, by how much and what to do.
 
 ## Part 3 — Drop below the waterline
 
@@ -236,6 +266,9 @@ What doesn't the plan draw? A line appears only when both items are on the plan,
 
     For direction without guesswork, run it again with only **Predecessor** ticked: just the four stories that wait on someone, and their five predecessors.
 
+!!! why "Why add Node Name and Iteration Path"
+    A link tells you *that* two items depend on each other, not who or when. **Node Name** shows which team owns each linked item. **Iteration Path** shows which sprint it's in. A team you didn't expect, or a path with no sprint at all, is exactly the dependency a plan can't draw.
+
 <figure class="hp-shot" data-shot="lab07-direct-links-query" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Queries › Shared Queries › Training › P## › Fraud Alerts dependencies (Work items and direct links)</span></div>
 
@@ -244,10 +277,39 @@ What doesn't the plan draw? A line appears only when both items are on the plan,
 <figcaption markdown>Every Fraud Alerts story with a Predecessor or Successor link, its partner indented below. One partner belongs to a **fourth team**: `Card lock and unlock service and API`, Digital Accounts, Iteration Path `HarborPoint`. No sprint at all, so it can never turn red on a plan.</figcaption>
 </figure>
 
-**So what? Fraud Alerts depends on four teams, not three, and nobody mentioned the fourth.** The missing link fails two of the plan's tests: no sprint, and a team not on the plan. Auto-lock waits on the first story of **Instant Card Controls**, Digital Accounts' `leadership-ask` Feature, unscheduled behind their committed PI 4 work. It can never turn red, because it can never be late: it isn't planned at all. (You'll meet it again in [Lab 9](../day-3/lab-09-meet-the-deadline.md).)
+**So what? Fraud Alerts depends on four teams, not three, and nobody mentioned the fourth.** This hidden dependency fails two of the plan's tests: no sprint, and a team not on the plan. Auto-lock waits on the first story of **Instant Card Controls**, Digital Accounts' `leadership-ask` Feature. That story has no sprint: it waits behind the team's committed PI 4 work. It can never turn red, because it can never be late: it isn't planned at all. (You'll meet it again in [Lab 9](../day-3/lab-09-meet-the-deadline.md).)
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>A plan draws a line only when all three are true</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-link-variant: **A link** <small>Predecessor or Successor</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-account-group-outline: **On the plan** <small>both teams have a row</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-calendar-check-outline: **Dated** <small>both items have dates</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-vector-line: **A line** <small>black if fine, red if in conflict</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">**No line is not no risk.** Miss any one and the plan stays quiet. The card-lock API missed two: it has no sprint, and Digital Accounts has no row on your plan.</p>
+</div>
 
 !!! reef "Reef ahead: the plan only knows what people told it"
     **Related** links, unscheduled items and teams you didn't add never appear on a plan. `Biometric Login` is tagged `cross-team`, and Security has a story under it in Sprint 15 (`Device binding risk signal`), yet there's no line anywhere. No dependency, or nobody linked it? The plan can't tell, and neither can you without asking Hannah and Aisha.
+
+<div class="quiz quick" markdown>
+
+**Back at work, your most important Feature shows no red lines on its Delivery Plan. Which check can find a dependency the plan can't draw?**
+
+- [x] A **Work items and direct links** query on its stories
+- [ ] **Show and hide dependencies**, to draw every line at once
+- [ ] A styling rule that turns its riskiest cards red
+- [ ] A flat-list query of the Feature's stories
+
+<div class="quiz-why" markdown>
+A plan can only draw what's already on it, so showing lines or coloring cards finds nothing new. A flat list shows the stories but not their links. A direct-links query lists every Predecessor and Successor link, whatever team owns the other end, sprint or no sprint. That's how you found the card-lock API.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `Shared Queries/Training/P##/Fraud Alerts dependencies` is saved and returns 7 top-level stories
@@ -370,6 +432,9 @@ flowchart LR
 
     Then write your **recommendation in exactly five sentences**: the bottom line, what you recommend, what it costs, the specific decision you need from Simone (and anyone else), and how you'll stop this happening again.
 
+!!! why "Why every option names who pays"
+    Every option takes time or scope from someone. Leave that out and each option looks free, so the cost lands on whoever is busiest, the way it landed on Fraud Alerts. Naming who pays shows Simone the real trade, and shows you who has to agree.
+
 !!! deliverable "Deliverable"
     A wiki page `/Training/P##/Fraud Alerts Options` (a sub-page of your `P##` page under **Overview › Wiki**) with your matrix, your five sentences, and links to `P## - Fraud Alerts Plan` and your `Fraud Alerts dependencies` query. [Lab 8](lab-08-executive-status-review.md) turns it into risk 1 of your executive briefing.
 
@@ -407,6 +472,21 @@ flowchart LR
 
 !!! reef "Reef ahead: “Just ask Security to work harder”"
     The most common option in real escalations is the one the evidence rules out. Security has completed about 21 points a sprint for five sprints while its plans grew by half and its carry-over grew from 2 points to 12. Pressure creates carry-over, not capacity, and the exam date doesn't move. If "Security stretches" is in your matrix, replace it with a trade: what Security stops doing, and who agreed.
+
+<div class="quiz quick" markdown>
+
+**In your own program, one option speeds up a top priority by delaying a Feature that a different executive owns. Who should your matrix name as the decider?**
+
+- [ ] The lead of the team that would do the work
+- [ ] The executive whose priority gets faster
+- [ ] You, because you built the options matrix
+- [x] The executive whose Feature would be delayed
+
+<div class="quiz-why" markdown>
+Whoever's priority gives way decides. Simone can trade Adaptive MFA for Fraud Alerts because both sit under her Epic; she can't give away someone else's Feature. And the team lead shouldn't choose alone: that's how Security's re-plan landed on priority number one with nobody deciding.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My matrix has at least five options plus a do-nothing baseline, each with a date effect, a risk, who pays and a named decider
@@ -487,8 +567,8 @@ The exam date is fixed and Security's output has been flat while its plans grew 
 ## Key takeaways
 
 - **One calendar first.** Put every contributing team on one plan, with the dates that matter marked, before anyone argues about who is late.
-- **A red line is a question.** It says two end dates disagree, not why, by how much, or what to do. That part is your job.
-- **Read at two altitudes.** The Feature line finds the problem; the story links size it. The real handoff is often narrower, and narrower means more options.
+- **A red line is a question.** It only says two end dates disagree; finding out why, by how much and what to do is your job.
+- **Read at two altitudes.** The Feature line finds the problem and the story links size it; the narrower the real handoff, the more options you have.
 - **No line is not no risk.** Plans draw only Predecessor/Successor links between dated items on the plan, so pair every plan with a direct-links query.
 - **Bottlenecks are unmade decisions.** When the portfolio doesn't rank mandatory work, the busiest team ranks it for you, and priority number one pays.
 - **Bring options, not alarms.** Give each one its effect on the date, its risk, who pays and a named decider.

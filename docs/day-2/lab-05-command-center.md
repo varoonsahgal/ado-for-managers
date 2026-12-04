@@ -85,8 +85,26 @@ What is this page *for*? The most common dashboard is a wall of every widget the
 
     **So what? This list is your spec:** Part 3 turns it into a widget plan, and Part 6 tests the page against it.
 
+!!! why "Why one Feature question and one forward question"
+    Stories are the teams' level of detail. Priya tracks Features: the commitments with target dates. And a page of only past numbers shows damage already done. A forward question, like which Features are due in the next three weeks, gives her time to act.
+
 !!! insight "Lighthouse insight: a dashboard is a set of answers"
     A widget that answers no one's question is decoration; two that answer the same one are noise. When the dashboard grows, and it will, the five questions are your **removal test**.
+
+<div class="quiz quick" markdown>
+
+**Grace finds a chart she likes and asks you to add it to your Command Center. What decides whether it goes on?**
+
+- [ ] Whether there's still an empty slot on the page
+- [ ] Whether it looks good beside the other charts
+- [x] Whether it answers one of your five questions
+- [ ] Whether it uses Analytics data, not a query
+
+<div class="quiz-why" markdown>
+Your five questions are the removal test. A chart that answers none of them is decoration, however good it looks, and an empty slot is no reason to fill it.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] I have five written questions, each with who acts and how often
@@ -139,6 +157,21 @@ Before it holds a number, the page must say whose it is, what it answers and how
 <figcaption markdown>A **project** dashboard belongs to you, not to a team's admins. Tick auto-refresh so the page is never stale, and keep the name **under 32 characters** or the dialog won't let you create it.</figcaption>
 </figure>
 
+<div class="quiz quick" markdown>
+
+**Leo opens your Command Center while you're away and sees a red tile. What tells him what red means, and whether anyone still looks after the page?**
+
+- [ ] The tile's title
+- [x] The Markdown header
+- [ ] The auto-refresh setting
+- [ ] The query behind the tile
+
+<div class="quiz-why" markdown>
+Only the header carries the legend (red = act today), the owner and the last review. Auto-refresh keeps the numbers current, but it can't tell Leo whether anyone still checks the thresholds behind them.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] `P## - Digital Command Center` exists as a project dashboard with auto-refresh on
     - [ ] Its Markdown header names the owner, the review sprint, the legend and three working links
@@ -152,7 +185,7 @@ Which numbers should turn red, and which items sit behind them? Query widgets gi
 
 ### The blueprint
 
-The page you build in Parts 3 and 4, mapped to Part 1's model questions. Each section heading below names the question it serves.
+This is the page you build in Parts 3 and 4, mapped to Part 1's model questions. Each section heading below names the question it serves.
 
 | Question | Widget(s) that answer it | Built in |
 |:--|:--|:-:|
@@ -216,6 +249,18 @@ Fix it without breaking Lab 3:
       AND [System.AreaPath] UNDER 'HarborPoint\Digital'
     ORDER BY [Microsoft.VSTS.Scheduling.TargetDate]
     ```
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Every widget must pass two tests</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-help-circle-outline: **Answers a question** <em class="hp-big">Q1–Q5</em> <small>no question: it's decoration</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-target: **Matches the page** <em class="hp-big">3, not 8</em> <small>wrong scope: a false number</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-check-decagram-outline: **Keep it** <small>everything else comes off</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Nothing on a tile shows its scope. Name the question each widget answers, then check its query or team against the page title.</p>
+</div>
 
 ### 3b. Q4, Q5 · The at-risk list
 
@@ -306,13 +351,28 @@ Read the rows: `Spending Insights` is close to its Target Date but 88% done, `Mo
 !!! insight "Lighthouse insight: a threshold is a policy"
     A tile that turns red at 10 bugs makes a rule: *ten urgent bugs is an emergency*. Did anyone agree? Put thresholds in the legend, agree them with the people they judge, and change them deliberately, or every color is your opinion wearing a uniform.
 
+<div class="quiz quick" markdown>
+
+**Diego sees the urgent-bugs tile turn red and asks, "Who decided ten bugs is an emergency?" What's your best move?**
+
+- [ ] Tell him 18 urgent bugs is obviously too many
+- [ ] Raise the red rule to 20, so the tile shows amber
+- [ ] Remove the color rules, so nobody argues about them
+- [x] Agree the threshold with him and Grace; add it to the legend
+
+<div class="quiz-why" markdown>
+A threshold is a policy: red at 10 says ten urgent bugs is an emergency. It carries weight only if the people it judges agreed to it and every reader can see it. Arguing over 18, or quietly moving the line, leaves the color as your opinion.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] My risk tile and list read `CC - Digital Features at risk` and show **3** Features
     - [ ] I have tiles for urgent bugs (at least 18), blocked work (1) and orphan stories this sprint (6), each with color rules
     - [ ] I can say which of my five questions each tile answers
 
 !!! takeaway "Takeaway"
-    A reused query brings its own scope, so check it against the page title, and put the list beside the count so every number comes with names.
+    Check every reused query's scope against the page title, and put a list beside each count so every number comes with names.
 
 ## Part 4 — Add the charts and team metrics
 
@@ -347,6 +407,9 @@ Unlike the Queries page, this widget can also **Group by** `Tags` (Extra knot 1)
 | **Sprint Burndown** | `Sprint 14 burndown · Mobile Banking` | **Team** `Mobile Banking` · **Backlogs and work items** `Stories` · **Burndown On** **Sum** of `Story Points` · **Select Iteration** `@CurrentIteration` · tick **Show total scope** |
 | **Cumulative Flow Diagram (CFD)** | `Flow · Mobile Banking` | **Team** `Mobile Banking` · **Backlog** `Stories` · **Time period** **Rolling period (days)** `80`, which reaches back to the start of Sprint 9 |
 | **Cycle Time** | `Cycle time · Mobile Banking` | **Team** `Mobile Banking` · **Work items** **Work item type** `User Story` · **Rolling period (days)** `80` |
+
+!!! why "Why show planned work and total scope"
+    Completed points on their own can look like steady growth. **Planned** beside **Completed** shows whether a team delivers what it promised. **Total scope** shows work added after the sprint began. Together they answer Q1 and Q2: is the sprint on track, and is delivery steady?
 
 <figure class="hp-shot" data-shot="lab05-velocity-config" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - Digital Command Center › Edit › Velocity › Configuration</span></div>
@@ -391,6 +454,21 @@ Top row: *is anything on fire?* Second row: *where are the Features?* Below the 
 
 <figcaption markdown>Every team-scoped widget names its team in the title, and the tiles read **3 / 18 / 1 / 6**.</figcaption>
 </figure>
+
+<div class="quiz quick" markdown>
+
+**A colleague uses Copy to Dashboard on your `Velocity · Mobile Banking` widget, then renames her copy `Velocity · Digital Accounts`. Which team's data does the copy show?**
+
+- [x] Mobile Banking, the team it was copied from
+- [ ] Digital Accounts, because the title says so
+- [ ] HarborPoint Team, the default team
+- [ ] Whichever team she viewed last
+
+<div class="quiz-why" markdown>
+A copy keeps its original **Team** setting, and a title is only text someone typed. So the chart still shows Mobile Banking, now labeled Digital Accounts. That's why the habit is Team first, title second.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] Features by State shows 9 Features (Active 5, New 2, Closed 2)
@@ -578,9 +656,9 @@ A sprint burndown is a team's daily steering tool and leads to no executive deci
 
 ## Key takeaways
 
-- **Design from questions.** Write the questions before you open the widget catalog. A widget that answers none comes off.
+- **Questions first, widgets second.** Write the questions before you open the widget catalog, and take off any widget that answers none of them.
 - **Say whose page it is.** Put the owner, the last review and the color meanings on the page, or readers will guess.
 - **Check the scope, show the list.** A reused query brings its own scope: check it against the page title, and put the list beside every count.
-- **Name the team in the title.** An Analytics widget reads one team and looks plausible whichever it is, so set Team first.
+- **Team first, title second.** An Analytics widget reads one team and looks plausible whichever it is, so set Team, then name that team in the title.
 - **Executives need decisions.** Keep only what leads to an executive decision, and say in words what the numbers mean.
-- **Upkeep is part of the build.** A stale dashboard is worse than none. Name an owner, show the last review, and delete what you stop maintaining.
+- **Upkeep is part of the build.** A stale dashboard is worse than none, so name an owner, show the last review, and delete what you stop maintaining.

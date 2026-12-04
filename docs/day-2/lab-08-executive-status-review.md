@@ -69,6 +69,9 @@ The Executive Committee is nervous about Lighthouse. "Delays" is all I keep hear
 
     Use any view: your Command Center, the Features backlogs, Velocity reports, your Lab 7 plan. Spend at most 8 minutes. A good risk has a **portfolio priority** at stake, **evidence** you can show, and a **decision** someone senior can make.
 
+!!! why "Why write a line for each one you drop"
+    Dana has heard "delays" from three directions, so she may ask about any of the seven. A one-line reason for each one you drop lets you answer "what about that one?" in seconds. It also shows you weighed it, not missed it.
+
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Some candidates are symptoms of one cause, so group them first. Then ask of each: which Epic does it serve, where does that Epic rank, and would anyone above Priya have to decide something?
 
@@ -94,16 +97,31 @@ The Executive Committee is nervous about Lighthouse. "Delays" is all I keep hear
 !!! reef "Reef ahead: the loudest chart in the room"
     A velocity line that drops from 19 to 8 in two sprints looks like an emergency. It isn't: the team delivered about as much as ever and stopped closing its stories. Escalate it and you trigger a rescue nobody needs, aimed at a team that, in Carmen Diaz's words, "has never worked harder." Before you escalate a trend, ask how the number is made.
 
+<div class="quiz quick" markdown>
+
+**A team lead flags a late Feature. The evidence is solid, but the Feature serves a low-ranked Epic, and the lead can fix it by re-planning their own backlog. Should it be one of your two risks?**
+
+- [ ] Yes. The evidence is solid, and a late Feature is late
+- [ ] Yes. Make it a third risk, so Dana sees the whole picture
+- [ ] No. The evidence isn't strong enough to show an executive
+- [x] No. No top priority is at stake, and the lead can fix it
+
+<div class="quiz-why" markdown>
+A risk earns Dana's time only when a portfolio priority is at stake, the evidence holds up and someone senior has to decide. This one passes only the evidence test. Give it one line as a watch item at most: she asked for two risks, not ten.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] I picked two risks, each tied to a portfolio priority, with evidence and a decision owner
     - [ ] I wrote one line for each candidate I rejected, including why Member Support's chart isn't one of them
 
 !!! takeaway "Takeaway"
-    A risk earns executive time only when a priority is at stake, the evidence holds up and someone senior can decide. A chart you can't explain is a question, not a risk.
+    A risk earns executive time only when a priority is at stake, the evidence holds up and someone senior can decide; a chart you can't explain is a question.
 
 ## Part 2 — Build the executive view
 
-**What does Dana need to see to believe your two risks?** Your [Lab 5](lab-05-command-center.md) Exec View covered Digital Banking. This page covers the whole program, so the program-wide `04 Features at risk` now matches its scope, and every widget is evidence for one of *your* risks or for overall health.
+**What does Dana need to see to believe your two risks?** Your [Lab 5](lab-05-command-center.md) Exec View covered Digital Banking. This dashboard covers the whole program, so the program-wide `04 Features at risk` query now fits. Every widget is evidence for one of *your* risks, or for overall health.
 
 The target: seven widgets, each answering one question.
 
@@ -197,6 +215,9 @@ Lay it out in reading order: the BLUF panel across the top, the three tiles bene
 
     **So what?** Every colored tile points at one of your two risks. The one tile that could start a false alarm, PI 4 Features closed, stays grey on purpose.
 
+!!! why "Why write your thresholds down"
+    A color with no written rule is just an opinion. With the rule in the panel's legend, Dana can see why a tile is red, and red means the same thing next week as it does this week.
+
 <figure class="hp-shot" data-shot="lab08-tile-rules" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - METP Executive Status › Query Tile › Configuration</span></div>
 
@@ -205,13 +226,28 @@ Lay it out in reading order: the BLUF panel across the top, the three tiles bene
 <figcaption markdown>Flip the usual pattern: make the **default** color the bad news (red) and write one rule for the good case (**green at 0**). The tile is red until the problem is actually gone. Operators on offer: `<`, `>`, `<=`, `>=`, `<>` and `=`.</figcaption>
 </figure>
 
-Look at the stacked bar: one Member Support Feature is still **New** although its team is building it, another reason not to take Member Support's numbers at face value until Lab 11.
+Look at the stacked bar: one Member Support Feature is still **New**, even though its team is building it. That's another reason not to take Member Support's numbers at face value until Lab 11.
 
 !!! reef "Reef ahead: a number with no baseline"
     "Zero of 13 committed Features closed" sounds like a fire. It isn't: PI 4 is four sprints long, you're in week 2 of the second, and Features usually close near their Target Dates. Check Deposit was due this sprint and won't close; the other 12 aren't due yet. That's why tile 4 has no red rule. Give every executive number a comparison: against plan, last month, or a threshold you wrote down.
 
 !!! insight "Lighthouse insight: a dashboard is an argument for a decision"
     You met cockpit versus windscreen in Lab 5. Here is the test for every widget on the windscreen: "If this number changed tomorrow, would Dana do anything differently?" If not, it belongs on your Command Center.
+
+<div class="quiz quick" markdown>
+
+**A colleague wants one more tile: a count of every work item created this PI. "It shows how hard everyone is working." What do you do?**
+
+- [ ] Add it: more numbers give Dana more confidence
+- [ ] Add it at the bottom, where it can't distract
+- [x] Leave it off: no decision of Dana's would change
+- [ ] Add it, with a red rule so it stands out
+
+<div class="quiz-why" markdown>
+Ask of every widget: "If this number changed tomorrow, would Dana do anything differently?" A count of new work items points at neither of your risks and at no decision. If it belongs anywhere, it's on your Command Center.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `P## - METP Executive Status` has at most seven widgets, each tied to a question in the table
@@ -254,6 +290,18 @@ First, translate. The Executive Committee doesn't think in Story Points, so conn
     | Check Deposit misses the sprint | A visible miss on priority number two. On its own it's small. As a pattern it's the story of the team | Re-plan its Target Date with Hannah |
 
     **So what?** The middle column is your briefing. An Executive Committee acts on "members find out about fraud from their statement", not on "4% done".
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Turn every number into what members feel</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-chart-box-outline: **Indicator** <em class="hp-big">4%</em> <small>Fraud Alerts done, API in Sprint 16</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-account-heart-outline: **Member meaning** <small>members find fraud on statements, not phones</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-gavel: **Decision** <small>Simone's trade, or a formal date move</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">**The middle step is your briefing.** Executives act on what members will feel, not on percentages. Every number you show gets a member meaning and a decision.</p>
+</div>
 
 Now write. Open **Overview › Wiki** › `Templates` › `Executive Briefing (BLUF)` and copy its contents. On your `/Training/P##` page, open **⋯** › **Add sub-page**, name it `Executive Briefing`, paste, and fill it in, on one page. The template follows BLUF order: **Bottom line**, **Decisions needed**, **Top risks**, **Evidence**, **Options considered**, **What happens next**. Decisions sit second because they're what Dana reads for.
 
@@ -325,6 +373,21 @@ Now write. Open **Overview › Wiki** › `Templates` › `Executive Briefing (B
 
 !!! reef "Reef ahead: RAG without evidence"
     "Overall status: Amber" gives an executive nothing to act on, and a color picked by feel invites the watermelon you met in [Lab 4](../day-1/lab-04-sprint-delivery-report.md). If your briefing has a RAG, attach the rule that set it: "Red, because a committed PI 4 objective cannot land by its date without a decision." Better still, lead with the decision.
+
+<div class="quiz quick" markdown>
+
+**Dana reads your first two sentences, then decides whether to read on. Which opening does the job?**
+
+- [x] "Fraud Alerts misses PI 4 unless Simone makes one trade this week. I need your backing to stabilize Mobile."
+- [ ] "Overall status: Amber. Mobile Banking and Security are both under real pressure this PI."
+- [ ] "Mobile's open bugs rose from 9 to 42 since Sprint 9, and 3 of them are Critical."
+- [ ] "Lighthouse has seven reported delays. Below, I rank each one and explain my method."
+
+<div class="quiz-why" markdown>
+Two sentences should answer "are we going to make it?" and "what do you need?". Only the first opening does both. The bug count is true, but it leaves Dana guessing what to do, and "Amber" with no rule gives her nothing to act on.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My briefing's first two sentences answer "are we going to make it?" and "what do you need?"
@@ -472,8 +535,9 @@ Features close near their Target Dates, and most PI 4 Features aren't due yet. A
 
 ## Key takeaways
 
-- **Choose the argument first.** A risk earns executive time only with a priority at stake, evidence that holds up and a decision someone senior can make. Check how the loudest chart is made before you escalate it.
+- **Choose the argument first.** Escalate a risk only when a priority is at stake, the evidence holds up and someone senior must decide, and check how the loudest chart is made first.
 - **Every widget points at a decision.** Keep the executive view small, tie each widget to a question, and give every number a threshold or a baseline.
-- **Answer first, in members' words.** Lead with the bottom line and the ask. "Members are finding defects in production" moves an Executive Committee; "42 open bugs" doesn't. Every decision gets one named person.
+- **Answer first, in members' words.** Lead with the bottom line and the ask: "members are finding defects in production" moves an Executive Committee, and "42 open bugs" doesn't.
+- **One decision, one name.** Every ask names one person who can say yes or no to it.
 - **Answer questions the same way.** Under pressure, give the answer first, then the evidence one click away, then the decision.
 - **Someone owns the picture.** A dashboard decays unless an owner refreshes it in a recurring review that moves dependent dates when one date moves.

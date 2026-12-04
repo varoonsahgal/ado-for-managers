@@ -49,10 +49,10 @@ field_card: true
 <p class="hp-fc__label">Key takeaways</p>
 
 - **Start wide, at Feature level.** See every team's work by Feature, orphans included, before you explain any one team.
-- **Compare a team with its own plan.** Never compare velocity across teams; the gap between Planned and Completed is where carry-over hides.
-- **A progress bar is not a forecast.** Whether a Feature makes its date depends on where its remaining work is scheduled, what state it's in and who has it.
-- **Feature progress is the truth serum for velocity.** Six quick signals find what won't fix itself; when velocity looks fine and the Features aren't moving, believe the Features.
-- **Lead with the bottom line, end with an ask.** Five bullets, every number a click from its evidence, and a named person asked for something specific.
+- **Read the gap, not the green.** Judge each team against its own plan, never another team's velocity: carry-over hides in the gap between the Planned bar and the green Completed bar.
+- **A progress bar isn't a forecast.** Whether a Feature makes its date depends on where its remaining work is scheduled, what state it's in and who has it.
+- **Ask which Features the points moved.** Six quick signals find what won't fix itself, and when velocity looks fine but the Features aren't moving, believe the Features.
+- **Bottom line first, named ask last.** Write five bullets, keep every number a click from its evidence, and ask a named person for something specific.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
@@ -72,12 +72,12 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **A macro picks a sprint, not a team.** `@CurrentIteration` keeps a query true next sprint. Pair it with an area clause, and check whose calendar it reads.
-- **Busy is not bought.** A flat count shows activity; a tree by Feature shows what the work bought. **Flat** for lists and charts, **tree** for "what does this serve?", **direct links** for "what's missing?".
-- **A result is a shortlist, not a verdict.** Triage every at-risk result before you forward it. A filter finds only what people remembered to record, so distrust your tags.
-- **Fix the record before the report.** Open work in a closed PI is usually forgotten or finished-but-never-closed. Decide which number is true, then fix the state.
-- **Query for what's missing.** Orphan work and empty Features are every progress report's blind spots. Test every zero by flipping its operator.
-- **Name it like the question.** A saved query is a definition everyone inherits. Save it shared, make its window explicit, and send the link, not a screenshot.
+- **`@CurrentIteration` picks sprints, not teams.** It keeps a query true next sprint, but pair it with an area clause and check whose calendar it reads.
+- **Busy isn't the same as bought.** A flat count shows activity and a tree by Feature shows what it bought: **flat** for lists and charts, **tree** for "what does this serve?", **direct links** for "what's missing?".
+- **Results are shortlists, not verdicts.** Triage every at-risk result before you forward it: a filter finds only what people remembered to record, so distrust your tags.
+- **Fix the record before the report.** Open work in a closed PI is usually forgotten, or finished but never closed, so decide which number is true, then fix the state.
+- **Query for what's missing.** Orphan work and empty Features are every progress report's blind spots, so test every zero by flipping its operator.
+- **Name it like the question.** A saved query is a definition everyone inherits, so save it shared, make its window explicit, and send the link, not a screenshot.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
@@ -97,10 +97,10 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Scope before charts.** "Who builds it" (area) and "what it serves" (Epic) give different counts, both right. Pick one, say it on the page, and name each chart for its one question.
-- **Each team against its own plan.** Story Points are a team's private currency. Report Completed ÷ Planned and its trend, never one team's points against another's.
+- **Scope before charts.** "Who builds it" (area) and "what it serves" (Epic) give different counts, both right: pick one, say it on the page, and name each chart for its one question.
+- **Each team against its own plan.** Story Points are a team's private currency, so report Completed ÷ Planned and its trend, never one team's points against another's.
 - **Bugs are unfinished work.** A team that files bugs faster than it fixes them is moving work off the sprint, not finishing it.
-- **True data, false story.** Charts lie through what they count, when they look and what they compare. Report what's left against the time left, over a window that fits the question.
+- **True data, false story.** Charts lie through what they count, when they look and what they compare, so report what's left against the time left, over a window that fits the question.
 - **A color needs a sentence.** A RAG status is only as good as its evidence, and a status report is a request for decisions, each with a name on it.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
@@ -125,12 +125,12 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Design from questions.** Write the questions before you open the widget catalog. A widget that answers none comes off.
+- **Questions first, widgets second.** Write the questions before you open the widget catalog, and take off any widget that answers none of them.
 - **Say whose page it is.** Put the owner, the last review and the color meanings on the page, or readers will guess.
 - **Check the scope, show the list.** A reused query brings its own scope: check it against the page title, and put the list beside every count.
-- **Name the team in the title.** An Analytics widget reads one team and looks plausible whichever it is, so set Team first.
+- **Team first, title second.** An Analytics widget reads one team and looks plausible whichever it is, so set Team, then name that team in the title.
 - **Executives need decisions.** Keep only what leads to an executive decision, and say in words what the numbers mean.
-- **Upkeep is part of the build.** A stale dashboard is worse than none. Name an owner, show the last review, and delete what you stop maintaining.
+- **Upkeep is part of the build.** A stale dashboard is worse than none, so name an owner, show the last review, and delete what you stop maintaining.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
@@ -151,11 +151,11 @@ field_card: true
 <p class="hp-fc__label">Key takeaways</p>
 
 - **Commit before you look.** A gut call written down first shows which number fooled you: distrust it next time.
-- **Three families, one verdict.** Never judge a team on one chart. Act when output, flow and outcomes agree; when they disagree, ask the team.
-- **Velocity measures estimates.** Rising points over a flat story count is inflation, not speed. A team that finishes less but delivers what it plans has a capacity fact, not a problem.
+- **Three families, one verdict.** Never judge a team on one chart: act when output, flow and outcomes agree, and ask the team when they don't.
+- **Velocity measures estimates.** Rising points over a flat story count is inflation, not speed, and a team that finishes less but delivers its plan has a capacity fact, not a problem.
 - **Find where work waits.** The CFD shows where the queue forms, cycle time shows what it costs, and more work in progress makes everything slower.
 - **Output is worth what it serves.** Points that leave bugs behind or serve no Feature don't move the portfolio, however good the velocity looks.
-- **Change the system, not the number.** Help means owned actions on causes (testing, WIP, intake, quality), each with a metric to watch. It never means a velocity target.
+- **Change the system, not the number.** Help means owned actions on causes (testing, WIP, intake, quality), each with a metric to watch, and never a velocity target.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
@@ -176,8 +176,8 @@ field_card: true
 <p class="hp-fc__label">Key takeaways</p>
 
 - **One calendar first.** Put every contributing team on one plan, with the dates that matter marked, before anyone argues about who is late.
-- **A red line is a question.** It says two end dates disagree, not why, by how much, or what to do. That part is your job.
-- **Read at two altitudes.** The Feature line finds the problem; the story links size it. The real handoff is often narrower, and narrower means more options.
+- **A red line is a question.** It only says two end dates disagree; finding out why, by how much and what to do is your job.
+- **Read at two altitudes.** The Feature line finds the problem and the story links size it; the narrower the real handoff, the more options you have.
 - **No line is not no risk.** Plans draw only Predecessor/Successor links between dated items on the plan, so pair every plan with a direct-links query.
 - **Bottlenecks are unmade decisions.** When the portfolio doesn't rank mandatory work, the busiest team ranks it for you, and priority number one pays.
 - **Bring options, not alarms.** Give each one its effect on the date, its risk, who pays and a named decider.
@@ -200,9 +200,10 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Choose the argument first.** A risk earns executive time only with a priority at stake, evidence that holds up and a decision someone senior can make. Check how the loudest chart is made before you escalate it.
+- **Choose the argument first.** Escalate a risk only when a priority is at stake, the evidence holds up and someone senior must decide, and check how the loudest chart is made first.
 - **Every widget points at a decision.** Keep the executive view small, tie each widget to a question, and give every number a threshold or a baseline.
-- **Answer first, in members' words.** Lead with the bottom line and the ask. "Members are finding defects in production" moves an Executive Committee; "42 open bugs" doesn't. Every decision gets one named person.
+- **Answer first, in members' words.** Lead with the bottom line and the ask: "members are finding defects in production" moves an Executive Committee, and "42 open bugs" doesn't.
+- **One decision, one name.** Every ask names one person who can say yes or no to it.
 - **Answer questions the same way.** Under pressure, give the answer first, then the evidence one click away, then the decision.
 - **Someone owns the picture.** A dashboard decays unless an owner refreshes it in a recurring review that moves dependent dates when one date moves.
 
@@ -229,11 +230,11 @@ field_card: true
 <p class="hp-fc__label">Key takeaways</p>
 
 - **Start from steady history.** A team's finished work is your rate. A steady 25 beats a hopeful 35.
-- **Capacity, not velocity.** Subtract absences, committed work and support load from the normal-sprint rate, and forecast with what's left.
-- **Feed the calculator honestly.** The forecast tool knows one velocity, backlog order and Story Points. Type in your worked-out capacity, not the team's average.
+- **Capacity, not velocity.** Velocity assumes a normal sprint. Subtract absences, committed work and support, and forecast with what's left.
+- **The tool believes what you type.** It knows only one velocity, backlog order and Story Points, so type in your worked-out capacity, not the team's average.
 - **Order is scope.** Moving one "should" below the MVP turned a miss into a fit without changing an estimate. An unestimated story is never as free as it looks.
 - **Know the blind spots.** The tool skips the current sprint and ignores in-progress work, sprint assignments, absences and unsized items. Run naively, it shows a sponsor what she hoped for.
-- **Answer with a range and an option.** A range with conditions is information a sponsor can act on. Don't move work to the "fastest" team: velocity isn't comparable, and that team is usually the busiest.
+- **Answer with a range and options.** A range with conditions is information a sponsor can act on. Don't move work to the "fastest" team: velocity isn't comparable, and that team is usually the busiest.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
@@ -257,7 +258,7 @@ field_card: true
 - **Personas run on evidence.** A persona is behaviors, goals and breaks backed by evidence. Mark everything else as an assumption.
 - **Acceptance criteria are where personas bite.** A persona changes what gets built only when it reaches the acceptance criteria. One generic story usually serves one persona and fails the rest.
 - **Make priority arguable.** A visible scoring model turns "branch vs digital" into "which input is wrong?"
-- **Check the objective, not just the arithmetic.** Counting heads through the door and counting relationship value give different orders, and choosing between them is a leadership decision.
+- **Check what the model counts.** Counting heads through the door and counting relationship value give different orders, and choosing between them is a leadership decision.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
@@ -277,12 +278,12 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Open what's behind the tile.** A dashboard breaks in its data, queries, widgets or permissions. The chart itself is usually the one part that's right.
-- **Suspect the record before the team.** Delivery rarely collapses in one sprint; hygiene often does. Falling velocity with flat Planned is the tell.
+- **Open what's behind the tile.** A dashboard breaks in its data, queries, widgets or permissions, while the chart itself is usually the one part that's right.
+- **Suspect the record before the team.** Delivery rarely collapses in one sprint, but record-keeping often does: falling velocity with flat Planned is the tell.
 - **Fix data at the source.** Change the item, say why in its Discussion, and leave another team's record for that team to fix.
-- **Make queries honest, not clever.** Macros for time, explicit state lists for "open", one tag vocabulary, and no compensating for bad data.
+- **Make queries honest, not clever.** Use macros for time, explicit state lists for "open" and one tag vocabulary, and never compensate for bad data.
 - **Watch for zero.** A few team-level queries whose healthy answer is zero, reviewed weekly, catch bad data before it reaches an executive.
-- **Governance has a cost and a reach.** Team agreements are cheap and local. Process rules land on every project at once. Per-person hygiene scores get gamed.
+- **Pick the cheapest lever that works.** Team agreements are cheap and local, process rules land on every project at once, and per-person hygiene scores get gamed.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
@@ -302,11 +303,11 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Evidence before opinion.** A concern becomes a finding only when it names a Feature, a number and that number's source. The risk that hurts most is often the one nobody named.
-- **Choose your instruments first.** Inflated points, data defects and unsized Features flow straight into executive commitments.
+- **Evidence before opinion.** A concern becomes a finding only when it names a Feature, a number and that number's source, and the risk that hurts most is often the one nobody named.
+- **Choose your instruments first.** Decide which numbers you'll forecast from, because inflated points, data defects and unsized Features flow straight into executive commitments.
 - **One dashboard, one argument.** Write the executive's questions at the top, and take off any widget that doesn't answer one of them.
-- **Capacity is what's left.** Gross throughput minus holidays, mandatory work, bugs and spill, as a range. A plan built that way absorbs a curveball.
-- **Decisions, not rankings.** Value, member research and personas make a trade-off arguable. The deliverable is a decision with a cost and a named owner.
+- **Capacity is what's left.** Take holidays, mandatory work, bugs and spill out of gross throughput and give a range: a plan built that way absorbs a curveball.
+- **Decisions, not rankings.** Value, member research and personas make a trade-off arguable, but the deliverable is a decision with a cost and a named owner.
 - **An outlook is bets with odds.** Commit what's sized and staffed, tie the rest to named decisions, and say plainly what can't be committed yet.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>

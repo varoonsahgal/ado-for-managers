@@ -69,11 +69,26 @@ Steering went sideways. Someone saw 44 against 26 and asked if Grace's team need
 
 Your instructor will take a show of hands. Don't edit your gut call afterwards: comparing it with your verdict is half the lesson.
 
+<div class="quiz quick" markdown>
+
+**Halfway through the evidence, your partner wants to rewrite the gut call at the top of your page "so the page tells one story". What do you say?**
+
+- [ ] Rewrite it, and lower the confidence score to match
+- [x] Leave it alone: comparing it with the verdict is the point
+- [ ] Delete it, since only the evidence matters now
+- [ ] Rewrite it after the verdict, so the two agree
+
+<div class="quiz-why" markdown>
+A gut call only teaches you something if it stays as you first wrote it. Next to the verdict, it shows which number fooled you, so you can distrust that kind of number next time. Rewrite it and the lesson is gone.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] My gut call, confidence and deciding number are written at the top of my help plan page
 
 !!! takeaway "Takeaway"
-    Write your judgment down before you see the evidence. It's the only honest way to learn which numbers fool you.
+    Write your judgment down before you see the evidence: it's the only honest way to learn which numbers fool you.
 
 ## Part 2 — Open the case file
 
@@ -90,6 +105,9 @@ Your instructor will take a show of hands. Don't edit your gut call afterwards: 
 | 7 | Outcomes | Share of completed points with no parent Feature | Velocity report drill-down | | | |
 | 8 | Outcomes | Feature progress | Features backlog rollup | | | |
 
+!!! why "Why fill every row, for both teams"
+    Whichever team you suspect, the other one is your baseline. It shows what normal looks like on the same charts, over the same sprints. And filling every row, not only the ones that fit your gut call, keeps you from collecting just the evidence that agrees with you.
+
 !!! insight "Lighthouse insight: the three signals rule"
     Velocity can rise because a team got faster, or because its estimates grew. A burndown can flatten because the team is stuck, or because nobody moved the cards. Before you act, find **three independent signals**, one from each family:
 
@@ -98,6 +116,21 @@ Your instructor will take a show of hands. Don't edit your gut call afterwards: 
     - **Outcomes:** what the output was worth (quality, alignment, Feature progress)
 
     When all three point the same way, act. When they disagree, go and ask the team, because the disagreement *is* the finding.
+
+<div class="quiz quick" markdown>
+
+**A team's velocity is up and its cycle time is steady, but its open bugs have doubled. What's your next move?**
+
+- [ ] Call it healthy: two of the three signals look good
+- [ ] Get it help now: the bug trend outweighs the rest
+- [x] Ask the team what's going on: the signals disagree
+- [ ] Wait a sprint and see which signal wins
+
+<div class="quiz-why" markdown>
+The rule needs all three families to agree before you act. Here output and flow look fine but outcomes don't, so you have no verdict either way. The disagreement is the finding: take it to the team and ask what's behind the bugs.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] The eight-row evidence table sits below my gut call
@@ -148,6 +181,21 @@ Your instructor will take a show of hands. Don't edit your gut call afterwards: 
 
 !!! insight "Lighthouse insight: velocity measures estimates, throughput measures finishing"
     **Velocity** sums a team's own estimates for what it finished: a planning input *for that team* only. **Throughput** counts items finished, and nobody can re-estimate a "1". When velocity climbs and throughput stays flat, the yardstick changed, not the speed. Watch both, and as [Lab 4](../day-1/lab-04-sprint-delivery-report.md) showed, never compare either across teams.
+
+<div class="quiz quick" markdown>
+
+**Another team's velocity climbs from 20 to 30 points over five sprints, but it finishes 8 stories every sprint. What do you ask the team?**
+
+- [x] What changed in how it estimates
+- [ ] How it got 50% faster
+- [ ] Why it still finishes so few stories
+- [ ] Whether it can keep growing this fast
+
+<div class="quiz-why" markdown>
+Same number of stories, more points: each story got bigger on paper. Mobile shows the same pattern: about 12 stories a sprint while its points rose from 33 to 44. Nothing finished faster, so ask about estimates, not speed.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] Rows 1 to 3 are filled for both teams
@@ -204,6 +252,21 @@ Output says Mobile promises more and delivers less. It doesn't say why.
 !!! insight "Lighthouse insight: more in progress means slower, not faster"
     Little's Law: **average time in progress ≈ work in progress ÷ finishing rate**. Mobile has about 10 stories in progress (7 Active, 3 Resolved) and finishes about 12 a sprint, so a story spends most of a sprint in flight. Digital Accounts has 3 in progress, finishes about 10, and moves stories through in days. Ethan Brooks alone has six active items.
 
+<div class="quiz quick" markdown>
+
+**Diego says, "We finish more than our velocity shows." Where do you look to check his claim?**
+
+- [ ] The Velocity report, switched to count
+- [ ] The scope line on Sprint 14's burndown
+- [ ] The orphan tile on your Command Center
+- [x] The stories sitting in **Resolved** right now
+
+<div class="quiz-why" markdown>
+Velocity credits only Closed work. On Mobile's board, **Resolved** means code complete, waiting for QA, and 3 stories worth 11 points sit there now. Diego is partly right: the code is written. It just isn't delivered until it's tested.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] Rows 4 and 5 are filled for both teams
     - [ ] I can name Mobile's bottleneck, its cause, and what's waiting there now
@@ -242,6 +305,21 @@ Output says Mobile promises more and delivers less. It doesn't say why.
 
 <figcaption markdown>The quality signal behind the rising velocity: open bugs more than quadrupled in five sprints, and the climb steepened in Sprint 13.</figcaption>
 </figure>
+
+<div class="quiz quick" markdown>
+
+**A team's velocity has held at 40 for three sprints. Meanwhile its open bugs tripled, and half its points went to stories with no parent Feature. What's the fairest summary?**
+
+- [ ] Healthy: steady velocity is what you want
+- [x] Busy, but worth less than its velocity says
+- [ ] Too slow: it should aim for more points
+- [ ] Unclear until you compare it with another team
+
+<div class="quiz-why" markdown>
+Velocity counts what finished, not what it was worth. Tripled bugs are debt the team pays back later, and points with no parent Feature move no Feature forward. Another team's numbers wouldn't help: points are each team's own scale.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] Rows 6 to 8 are filled for both teams
@@ -289,6 +367,20 @@ Output says Mobile promises more and delivers less. It doesn't say why.
 
     **So what?** *Mobile gets help with its system, and Digital Accounts gets protection.*
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>When all three families agree, act</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-chart-bar: **Output** <em class="hp-big">87% → 71%</em> <small>share of plan delivered</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-timer-sand: **Flow** <em class="hp-big">3.5 → 9 days</em> <small>average cycle time, roughly</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#7a4e9e" markdown="span">:material-bug-outline: **Outcomes** <em class="hp-big">9 → 42</em> <small>open bugs since Sprint 9</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-gavel: **Verdict** <em class="hp-big">Help Mobile</em> <small>fix its system, not its effort</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">One chart is an anecdote. All three families point at Mobile, so you act on the causes behind them. When the families disagree, ask the team instead.</p>
+</div>
+
 !!! deliverable "Deliverable"
     `/Training/P##/Mobile Banking Help Plan`, in this order: gut call, completed evidence table, verdict, three owned actions with metrics, "will not do" list, and the sentence about the other team. [Lab 8](lab-08-executive-status-review.md) builds its second risk on it.
 
@@ -297,6 +389,21 @@ Output says Mobile promises more and delivers less. It doesn't say why.
 
 !!! insight "Lighthouse insight: Goodhart's law, and metrics as conversation starters"
     *When a measure becomes a target, it ceases to be a good measure.* Make velocity a target and estimates inflate until it's met, with nothing changed. Use metrics to **open** a conversation ("your cycle time doubled; what's happening in Resolved?"), never to close one ("velocity is up, well done"). Diego already knows Ava is swamped; the metric makes it visible enough for someone with authority to act.
+
+<div class="quiz quick" markdown>
+
+**Your partner drafts four actions for Mobile. Which one should you send back for a rewrite?**
+
+- [ ] Cap how many items each person has active
+- [ ] Engineers test each other's stories before starting new ones
+- [x] Close stories when coding ends, so they count sooner
+- [ ] Send mid-sprint requests through Hannah first
+
+<div class="quiz-why" markdown>
+Closing a story before Ava tests it moves a number, not the work. Velocity rises and cycle time drops on paper, but nothing gets tested sooner. The other three change what people do, so their metrics would move for real.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My verdict cites at least one signal from each of the three families
@@ -393,8 +500,8 @@ Time in progress grows with work in progress. With one tester, starting more onl
 ## Key takeaways
 
 - **Commit before you look.** A gut call written down first shows which number fooled you: distrust it next time.
-- **Three families, one verdict.** Never judge a team on one chart. Act when output, flow and outcomes agree; when they disagree, ask the team.
-- **Velocity measures estimates.** Rising points over a flat story count is inflation, not speed. A team that finishes less but delivers what it plans has a capacity fact, not a problem.
+- **Three families, one verdict.** Never judge a team on one chart: act when output, flow and outcomes agree, and ask the team when they don't.
+- **Velocity measures estimates.** Rising points over a flat story count is inflation, not speed, and a team that finishes less but delivers its plan has a capacity fact, not a problem.
 - **Find where work waits.** The CFD shows where the queue forms, cycle time shows what it costs, and more work in progress makes everything slower.
 - **Output is worth what it serves.** Points that leave bugs behind or serve no Feature don't move the portfolio, however good the velocity looks.
-- **Change the system, not the number.** Help means owned actions on causes (testing, WIP, intake, quality), each with a metric to watch. It never means a velocity target.
+- **Change the system, not the number.** Help means owned actions on causes (testing, WIP, intake, quality), each with a metric to watch, and never a velocity target.

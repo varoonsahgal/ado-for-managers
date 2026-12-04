@@ -19,6 +19,20 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 
 ## How today's labs connect
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Today in one picture<b>Map it, answer it, save it, report it</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-map-outline: **Lab 1** <em class="hp-big">Map</em> <small>the portfolio and a status view</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-message-reply-text-outline: **Lab 2** <em class="hp-big">Answer</em> <small>why Mobile fell behind</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-magnify: **Lab 3** <em class="hp-big">Save</em> <small>the questions as shared queries</small></div>
+<div class="hp-arrow"></div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-file-document-outline: **Lab 4** <em class="hp-big">Report</em> <small>one page Dana can act on</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Each lab hands the next one its evidence. **Day 2 builds dashboards from your Lab 3 queries.**</p>
+</div>
+
 You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman, and each lab hands the next one its evidence.
 
 1. **Lab 1** maps the portfolio top down: a ranked list of Epics, the Features that serve them, the teams that build them. You leave with a Feature status view built on rollup columns.

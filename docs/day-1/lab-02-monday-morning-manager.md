@@ -87,6 +87,21 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
 <figcaption markdown>Mobile Banking's Sprint 14, with **Parent** added. Five stories (12 points) have no Feature at all: two `unplanned` asks, two `tech-debt` upgrades and a polish task.</figcaption>
 </figure>
 
+<div class="quiz quick" markdown>
+
+**Dana asked why mobile banking has fallen behind. Before you explain Mobile's slip, what do you look at first?**
+
+- [ ] Mobile's sprint board, story by story
+- [ ] Mobile's velocity over the last six sprints
+- [x] Every team's current sprint, grouped by Feature
+- [ ] The Features with the nearest Target Dates
+
+<div class="quiz-why" markdown>
+You can't call a problem Mobile's alone until you've seen the other five teams. One shared query with **Parent** added shows all six by Feature, and Mobile had the most work serving no Feature: 12 points.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] I have one line per team: its Sprint 14 Features and its unaligned work
     - [ ] I noted at least one question outside Mobile Banking
@@ -130,6 +145,21 @@ For one carried story's journey, open `Auto-capture check edges with on-device M
 
 **Resist one comparison.** Mobile completed 44 points and Digital Accounts 26, but that doesn't make Mobile the stronger team: on its own plan, Digital Accounts delivered everything. Judge each team only against its own Planned bar; [Lab 4](lab-04-sprint-delivery-report.md) takes the cross-team velocity trap apart.
 
+<div class="quiz quick" markdown>
+
+**A team lead says Sprint 13 went fine: the Velocity chart shows almost no Incomplete work. What do you check before you agree?**
+
+- [x] The gap between the Planned and Completed bars
+- [ ] The height of the green Completed bar
+- [ ] How its Completed bar compares with another team's
+- [ ] Nothing: no Incomplete work means nothing carried over
+
+<div class="quiz-why" markdown>
+Mobile's unfinished stories moved into Sprint 14 on its first day, so the chart no longer shows them as Incomplete. Carry-over shows only as the gap: Mobile planned 62 and completed 44. Another team's bar can't help, because each team is judged against its own plan.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] I can name the Feature that closed in Sprint 13, and Mobile's last delivered Feature
     - [ ] I have both teams' Sprint 13 planned and completed points
@@ -157,6 +187,9 @@ Mobile was busy last sprint: 44 points. Part 3 asks what that busyness bought.
 | `Member-to-Member Transfers` | end of Sprint 20 | *(no children)* | | `PI5-Candidate` |
 
 `Mobile Check Deposit 2.0` is due in a few working days, so start there.
+
+!!! why "Why stay at Feature level"
+    Dana asked about mobile banking, not about stories. Features are what the portfolio promised, and a Feature-level answer is one Priya can repeat. Stories are your evidence: open them when Marcus asks "how do you know?", but don't make them the message.
 
 !!! challenge "Challenge: Will Mobile Check Deposit 2.0 make it?"
     Give a yes or no, and three pieces of evidence that would convince Marcus. Stay at Feature level; drop to stories only for evidence.
@@ -204,13 +237,28 @@ Note it and move on: you'll take it apart on Day 2 in [Lab 7](../day-2/lab-07-cr
 
 **One level down: where the work is waiting.** Back on Mobile's Stories board (**Boards › Boards**, team `Mobile Banking`, level **Stories**), the three Resolved stories you met in [Lab 1's reef](lab-01-explore-the-program.md) (11 points) are all waiting for Ava Patel, the team's only QA engineer: `Deposit limit messaging by member tier` (6 days), `Face ID and fingerprint enrollment` (5 days) and `Biometric step-up for high-risk actions` (2 days). Finished code nobody can test is inventory, not progress.
 
+<div class="quiz quick" markdown>
+
+**Another Feature reads 80% done and is due next sprint. What tells you most about whether it will make its date?**
+
+- [ ] Its progress bar: 80% is well past halfway
+- [ ] Whether it's tagged `PI4-Committed`
+- [ ] The team's velocity last sprint
+- [x] Where its remaining stories are scheduled
+
+<div class="quiz-why" markdown>
+The bar shows how much is done; it says nothing about time. `Mobile Check Deposit 2.0` read 61%, yet 14 of its 36 remaining points were already planned for Sprint 15, after its due date. Where the remaining work sits, what state it's in and who has it: that's the forecast.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] I have a yes/no on `Mobile Check Deposit 2.0` with three pieces of evidence
     - [ ] I saw the red dependency badge on `Real-Time Fraud Alerts` and know which Feature it waits on
     - [ ] I know how many finished stories wait for testing, and for whom
 
 !!! takeaway "Takeaway"
-    A progress bar is not a forecast. Whether a Feature makes its date depends on where its remaining work is scheduled, what state it's in and who has it.
+    A progress bar isn't a forecast: whether a Feature makes its date depends on where its remaining work is scheduled, what state it's in and who has it.
 
 You've already tripped over an unowned P1, stale stories and a test queue. Part 4 hunts for them on purpose.
 
@@ -232,6 +280,9 @@ You've already tripped over an unowned P1, stale stories and a test queue. Part 
     | D | Work that arrived after planning | This sprint's items tagged `unplanned` |
     | E | Effort that serves no Feature | Last sprint's completed stories with no parent |
     | F | Quality debt | Open bugs in total, and how bad |
+
+!!! why "Why end every signal at a Feature"
+    A count tells you something is wrong, but not why it matters. Naming the Feature at risk tells Priya what the problem threatens. It also shows you when several signals point at the same place.
 
 ??? pilot "Harbor Pilot · Hint 1: Set the heading"
     Every query starts with **Area Path** **Under** `HarborPoint\Digital\Mobile Banking`. Each signal adds one or two clauses:
@@ -326,13 +377,40 @@ You've already tripped over an unowned P1, stale stories and a test queue. Part 
 !!! insight "Lighthouse insight: Feature progress is the truth serum for velocity"
     Velocity measures **estimates completed**, not value delivered. Feature progress rises only when work someone *decided* was valuable gets finished. A busy team behind on everything that matters looks exactly like a high-velocity team, until you ask which Features moved.
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Velocity counts points, not what they moved</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-speedometer: **Velocity** <em class="hp-big">44 pts</em> <small>Mobile Banking, Sprint 13</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#2e8b57" markdown="span">:material-flag-outline: **Moved a Feature** <em class="hp-big">21 pts</em> <small>only 11 on Check Deposit 2.0</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#d64545" markdown="span">:material-link-variant-off: **Served no Feature** <em class="hp-big">23 pts</em> <small>orphan work: 52% of the points</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">A busy team and a delivering team look the same on a Velocity chart. To tell them apart, ask which Features the points moved.</p>
+</div>
+
+<div class="quiz quick" markdown>
+
+**Signal E shows that half of a team's points last sprint served no Feature. What's your most useful next step?**
+
+- [ ] Ban any work that has no parent Feature
+- [x] Ask the team lead what that work was
+- [ ] Link each orphan story to the closest Feature
+- [ ] Nothing: its velocity was high, so all is well
+
+<div class="quiz-why" markdown>
+An orphan count is a question, not a verdict. Mobile's orphans this sprint include two `unplanned` asks and two `tech-debt` upgrades: some may be worth doing, but none moves a Feature. Find out what the work was before you ban it or link it to a Feature.
+</div>
+
+</div>
+
 !!! checkpoint "Checkpoint"
     - [ ] I have six scratch queries in **My Queries**, each with a count
     - [ ] For each signal I can name the item or person that matters, and the Feature at risk
     - [ ] I can explain why high velocity and a Feature that's behind aren't a contradiction
 
 !!! takeaway "Takeaway"
-    Six quick signals find what won't fix itself, and each should end at a Feature. When velocity looks fine and the Features aren't moving, believe the Features.
+    Six quick signals find what won't fix itself, each tied to a Feature, and when velocity looks fine but the Features aren't moving, believe the Features.
 
 Your six lines already tell one story. Part 5 writes it down.
 
@@ -459,7 +537,7 @@ Changed Date moves on **every** save, including a "still working on it" comment,
 ## Key takeaways
 
 - **Start wide, at Feature level.** See every team's work by Feature, orphans included, before you explain any one team.
-- **Compare a team with its own plan.** Never compare velocity across teams; the gap between Planned and Completed is where carry-over hides.
-- **A progress bar is not a forecast.** Whether a Feature makes its date depends on where its remaining work is scheduled, what state it's in and who has it.
-- **Feature progress is the truth serum for velocity.** Six quick signals find what won't fix itself; when velocity looks fine and the Features aren't moving, believe the Features.
-- **Lead with the bottom line, end with an ask.** Five bullets, every number a click from its evidence, and a named person asked for something specific.
+- **Read the gap, not the green.** Judge each team against its own plan, never another team's velocity: carry-over hides in the gap between the Planned bar and the green Completed bar.
+- **A progress bar isn't a forecast.** Whether a Feature makes its date depends on where its remaining work is scheduled, what state it's in and who has it.
+- **Ask which Features the points moved.** Six quick signals find what won't fix itself, and when velocity looks fine but the Features aren't moving, believe the Features.
+- **Bottom line first, named ask last.** Write five bullets, keep every number a click from its evidence, and ask a named person for something specific.

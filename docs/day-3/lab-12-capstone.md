@@ -154,6 +154,21 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
 <figcaption markdown>Three findings, and they pull in different directions: **+28%** branch demand from members 55+, **71%** naming fraud their top worry in *every* segment, and digital-only onboarding at **2.9 / 5**. Hector's request sits underneath. Read all three before you pick a side.</figcaption>
 </figure>
 
+<div class="quiz quick" markdown>
+
+**A crewmate fills in a row: "Mobile Banking: the team is overloaded." Can your crew move on to the next concern?**
+
+- [ ] Yes. It names a team, so it's specific enough
+- [ ] Yes, once the rest of the crew agrees with it
+- [ ] Not yet. It needs a recommendation for Dana first
+- [x] Not yet. It needs a number and that number's source
+
+<div class="quiz-why" markdown>
+A row is a finding only when it names a Feature or team, a number and where that number came from. Agreement isn't evidence, and recommendations come later, in Phases 5 and 6. Add the number and its source, then move on.
+</div>
+
+</div>
+
 !!! checkpoint "Minimum evidence"
     - [ ] Every concern on our board names at least one Feature or team **and** a number with its source
     - [ ] We listed what was delivered in Sprint 13 and in PI 3, and we noted one Feature whose state disagrees with reality
@@ -161,7 +176,7 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
     - [ ] We found at least one risk that isn't on leadership's list
 
 !!! takeaway "Takeaway"
-    A concern becomes a finding only when it names a Feature, a number and where that number came from, and the risk that hurts most is often the one nobody named.
+    A concern becomes a finding only when it names a Feature, a number and that number's source, and the risk that hurts most is often the one nobody named.
 
 ## Phase 2 — Analyze
 
@@ -270,8 +285,23 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
 
 **You learned this in [Lab 9](lab-09-meet-the-deadline.md):** velocity is a rate, not a promise. Subtract what's already spoken for, and answer with a range.
 
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Capacity is what's left, as a range</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-speedometer: **Gross** <em class="hp-big">4 sprints</em> <small>× a throughput you trust</small></div>
+<div class="hp-op">−</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-calendar-remove-outline: **Spoken for** <small>holiday, mandatory work, bugs, PI 4 spill</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#2e8b57" markdown="span">:material-arrow-expand-horizontal: **Usable** <em class="hp-big">a range</em> <small>low and high, for new Feature work</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Start from four sprints at a rate you trust, then take out what's already spoken for. The low end assumes PI 5 looks like the last two sprints; the high end assumes your fixes work.</p>
+</div>
+
 !!! warning "Curveball incoming"
     At the start of Phase 4 (about minute 15 in class), your instructor may hand each crew **one curveball** (see [Curveballs](#curveballs)); don't open the cards until you're told. When yours arrives, add an **"After the curveball"** row to your worksheet and show what changes. Don't start over.
+
+!!! why "Why add a row instead of starting over"
+    Your worksheet is built from parts: throughput, then each thing already spoken for. A curveball changes one or two of those parts, so you change them and the range moves. Starting over would cost the ten minutes you have, and hide what changed, which your briefing has to show.
 
 !!! challenge "Challenge: The PI 5 outlook worksheet"
     Complete both tables in your wiki page.
@@ -347,6 +377,21 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
 !!! reef "Reef ahead: the Feature with nothing inside"
     Member-to-Member Transfers has the joint-highest Business Value on the PI 5 list and **no child stories**. "Fits" is a guess; leaving it out drops the Feature leadership will ask about first. The honest entry is "can't forecast yet", plus a decision: who decomposes it, with Core Platform, before PI 5 Planning.
 
+<div class="quiz quick" markdown>
+
+**Mobile Banking's velocity rose from 33 to 45 points, while it kept finishing about 12 stories a sprint. What goes in its throughput column?**
+
+- [ ] 45 points a sprint, its latest velocity
+- [ ] 33 to 45 points a sprint, as a range
+- [x] About 12 stories a sprint, by count
+- [ ] The program's average velocity per team
+
+<div class="quiz-why" markdown>
+When points climb but the story count stays flat, the estimates grew, not the output. A range of inflated points is still inflated. Forecast Mobile Banking in stories, then subtract its bug reserve and PI 4 spill.
+</div>
+
+</div>
+
 !!! checkpoint "Minimum evidence"
     - [ ] Every team in table A has a range (low and high) with its adjustments written down
     - [ ] Every candidate in table B has a verdict: fits, tight, no, or can't tell
@@ -363,7 +408,7 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
 **You learned this in [Lab 10](lab-10-personas.md) and [Lab 7](../day-2/lab-07-cross-team-bottleneck.md):** personas and a value score make a trade-off arguable, and most bottlenecks are priority decisions nobody made.
 
 !!! challenge "Challenge: Rank the candidates and build the decision table"
-    1. **Rank the seven PI 5 candidates.** Use a transparent value model: Business Value plus Time Criticality divided by Effort (the Feature-level score from Lab 10's Extra knots), or your own model, as long as you can show the arithmetic. Then adjust the ranking, in writing, for the **Member Pulse Survey Q3** and for **at least two of your Lab 10 personas**.
+    1. **Rank the seven PI 5 candidates.** Use a transparent value model: add Business Value and Time Criticality, then divide by Effort (the Feature-level score from Lab 10's Extra knots). Or use your own model, as long as you can show the arithmetic. Then adjust the ranking, in writing, for the **Member Pulse Survey Q3** and for **at least two of your Lab 10 personas**.
     2. **Decide Hector's request.** He wants one Digital Accounts engineer moved to In-Branch Digital Onboarding. Say yes, no or "yes, but", and show the cost in your worksheet.
     3. **Build a decision table** with 3 to 5 decisions the Executive Committee must make:
 
@@ -414,6 +459,21 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
 !!! insight "Lighthouse insight: priorities you don't rank get ranked for you"
     Security ranked its own work for the exam, Mobile Banking's intake decided what its sprints held, and Hector's request would quietly re-rank Digital Accounts. Each trade-off was real, and nobody with the authority made it. The point of a PI outlook isn't the forecast. It's getting the right people to make the trade-offs on purpose, with the cost in front of them.
 
+<div class="quiz quick" markdown>
+
+**Your Captain is filling in the decision table. Which of these lines belongs there?**
+
+- [ ] "Mobile Banking carries 42 open bugs, 3 of them Critical."
+- [x] "Teller Workstation Refresh moves out if anything slips. Hector decides."
+- [ ] "Real-Time Fraud Alerts tops our value model, at 0.78."
+- [ ] "Security is the knot every dependency runs through."
+
+<div class="quiz-why" markdown>
+A decision row names a choice, what it costs and who makes it. The other three are findings or a ranking: they support a decision, but they don't ask anyone to make one.
+</div>
+
+</div>
+
 !!! checkpoint "Minimum evidence"
     - [ ] Our ranking shows its arithmetic and at least one adjustment for the survey or personas
     - [ ] Our answer to Hector shows what it costs Digital Accounts
@@ -447,6 +507,16 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
     Map worksheet verdicts to bands: "fits" usually means Committed, "tight" Likely, "can't tell" Not committed. A strong bottom line often reads *"We can deliver X and Y in PI 5 with high confidence; Z depends on decision D; W can't be committed until it's sized."* Every risk needs a metric you'll watch weekly, already on your dashboard.
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>An outlook is bets with odds</b></p>
+<div class="hp-flow hp-flow--cards" markdown>
+<div class="hp-node" style="--c:#2e8b57" markdown="span">:material-check-decagram-outline: **Committed** <em class="hp-big">fits</em> <small>sized and staffed: we'd bet on it</small></div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-scale-balance: **Likely** <em class="hp-big">tight</em> <small>if a named decision goes our way</small></div>
+<div class="hp-node" style="--c:#d64545" markdown="span">:material-help-circle-outline: **Not committed** <em class="hp-big">can't tell</em> <small>no date yet, and say why</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">The big word is the Phase 4 verdict that usually lands in each band. Beside every Likely item, name the decision it depends on.</p>
+</div>
 
 !!! deliverable "Deliverables"
     - Dashboard `P## - PI 5 Outlook` (host's ID), 8 widgets or fewer
@@ -594,9 +664,9 @@ Score each criterion from 1 to 4 (maximum 20). Crews score themselves first, the
 
 ## Key takeaways
 
-- **Evidence before opinion.** A concern becomes a finding only when it names a Feature, a number and that number's source. The risk that hurts most is often the one nobody named.
-- **Choose your instruments first.** Inflated points, data defects and unsized Features flow straight into executive commitments.
+- **Evidence before opinion.** A concern becomes a finding only when it names a Feature, a number and that number's source, and the risk that hurts most is often the one nobody named.
+- **Choose your instruments first.** Decide which numbers you'll forecast from, because inflated points, data defects and unsized Features flow straight into executive commitments.
 - **One dashboard, one argument.** Write the executive's questions at the top, and take off any widget that doesn't answer one of them.
-- **Capacity is what's left.** Gross throughput minus holidays, mandatory work, bugs and spill, as a range. A plan built that way absorbs a curveball.
-- **Decisions, not rankings.** Value, member research and personas make a trade-off arguable. The deliverable is a decision with a cost and a named owner.
+- **Capacity is what's left.** Take holidays, mandatory work, bugs and spill out of gross throughput and give a range: a plan built that way absorbs a curveball.
+- **Decisions, not rankings.** Value, member research and personas make a trade-off arguable, but the deliverable is a decision with a cost and a named owner.
 - **An outlook is bets with odds.** Commit what's sized and staffed, tie the rest to named decisions, and say plainly what can't be committed yet.
