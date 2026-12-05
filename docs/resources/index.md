@@ -4,31 +4,15 @@ title: "Resources"
 
 # Resources
 
-Reference for the course and for Monday morning back at work, at Feature and portfolio altitude.
+Look things up here during the labs and back at work. Start from your need:
 
 <div class="grid cards" markdown>
-
--   :material-card-text-outline:{ .lg .middle } **Your Field Card**
-
-    ---
-
-    The take-home: every lab's one thing to remember, its key takeaways, and three moves to make in your own Azure DevOps. One printable page.
-
-    [:octicons-arrow-right-24: Open your field card](field-card.md)
-
--   :material-presentation:{ .lg .middle } **Course Slides**
-
-    ---
-
-    The deck the instructor teaches from, with each lab's takeaways. Arrow keys to move, **G** for the slide index.
-
-    [:octicons-arrow-right-24: Open the slides](../slides/)
 
 -   :material-database-search:{ .lg .middle } **Query Cookbook**
 
     ---
 
-    Thirty-one ready-to-use manager queries, with clause tables, WIQL, the macro cheat sheet and chart limits.
+    **Need a query?** Thirty-one ready-to-use manager queries, plus the macro cheat sheet and chart limits.
 
     [:octicons-arrow-right-24: Open the cookbook](query-cookbook.md)
 
@@ -36,7 +20,7 @@ Reference for the course and for Monday morning back at work, at Feature and por
 
     ---
 
-    Velocity, throughput, lead and cycle time, CFD, rollups and forecasts, read in three families: how each is computed, how to read it, and how it lies.
+    **Reading a chart?** Velocity, throughput, lead and cycle time, CFD, rollups and forecasts: how to read each, and how it lies.
 
     [:octicons-arrow-right-24: Open the guide](metrics-field-guide.md)
 
@@ -44,7 +28,7 @@ Reference for the course and for Monday morning back at work, at Feature and por
 
     ---
 
-    Copy-ready Markdown for status reports, BLUF briefings, options matrices, PI outlooks, persona canvases and more.
+    **Writing it up?** Copy-ready status reports, BLUF briefings, options matrices, PI outlooks, persona canvases and more.
 
     [:octicons-arrow-right-24: Open the templates](templates.md)
 
@@ -52,25 +36,41 @@ Reference for the course and for Monday morning back at work, at Feature and por
 
     ---
 
-    Azure DevOps, management and course terms in plain language, each linked to the lab that teaches it.
+    **Met a new term?** Plain-language definitions, each linked to the lab that teaches it.
 
     [:octicons-arrow-right-24: Open the glossary](glossary.md)
-
--   :material-ferry:{ .lg .middle } **Welcome aboard**
-
-    ---
-
-    How the labs work, your participant ID, and the pre-flight checklist.
-
-    [:octicons-arrow-right-24: Start here](../start/index.md)
 
 -   :material-map-marker-path:{ .lg .middle } **Environment map**
 
     ---
 
-    Areas, sprints, teams, fields, pre-built artifacts and your `P##` conventions.
+    **Lost in the project?** Areas, sprints, teams, fields, pre-built artifacts and your `P##` conventions.
 
     [:octicons-arrow-right-24: Open the map](../start/environment.md)
+
+-   :material-card-text-outline:{ .lg .middle } **Your Field Card**
+
+    ---
+
+    **Taking it home?** Every lab's one thing to remember, its takeaways and three moves for your own Azure DevOps, on one printable page.
+
+    [:octicons-arrow-right-24: Open your field card](field-card.md)
+
+-   :material-presentation:{ .lg .middle } **Course Slides**
+
+    ---
+
+    **Reviewing a session?** The instructor's deck. Arrow keys to move, **G** for the slide index.
+
+    [:octicons-arrow-right-24: Open the slides](../slides/)
+
+-   :material-ferry:{ .lg .middle } **Welcome aboard**
+
+    ---
+
+    **Just starting?** How the labs work, your participant ID and the pre-flight checklist.
+
+    [:octicons-arrow-right-24: Start here](../start/index.md)
 
 </div>
 

@@ -6,4 +6,4 @@ hide:
   - toc
 ---
 
-# Azure DevOps for Managers
+# Lead Smarter with Azure DevOps

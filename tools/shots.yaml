@@ -31,7 +31,7 @@ lab01-f2-work-item-form:
 
 lab01-program-plan-f2:
   bar: "Boards › Delivery Plans › HarborPoint Program Plan"
-  caption: "Lens 4, the calendar: `Mobile Check Deposit 2.0` ends a few days after **today**. The three markers (System Demo, PI 5 Planning, exam fieldwork) put every card in context, and `Real-Time Fraud Alerts` carries a **red** dependency badge."
+  caption: "Lens 4, the calendar: `Mobile Check Deposit 2.0` ends a few days after **today**, and `Real-Time Fraud Alerts` carries a **red** dependency badge."
 
 lab02-program-plan-f9-badge:
   bar: "Boards › Delivery Plans › HarborPoint Program Plan › Dependencies (red badge on Real-Time Fraud Alerts)"
@@ -43,7 +43,7 @@ lab07-dependencies-dialog:
 
 lab01-mobile-stories-resolved:
   bar: "Boards › Boards › Mobile Banking › Stories"
-  caption: "Three stories, **11 points** of finished code, wait in Resolved for the team's only tester, with Resolved bugs queuing behind them. The red **16/5** and **6/5** headers mean both columns are far over their work-in-progress limit."
+  caption: "Three stories, **11 points** of finished code, wait in Resolved for the team's only tester. The red **16/5** and **6/5** headers: both columns are over their limit."
 
 lab01-f9-children-by-area:
   bar: "Boards › Backlogs › HarborPoint Team › Features › Real-Time Fraud Alerts expanded"
@@ -63,7 +63,7 @@ lab02-stale-query:
 
 lab03-q1-tree:
   bar: "Boards › Queries › Shared Queries › Training › P## › 01 What is my team working on (by Feature)"
-  caption: "Three Features with 14 stories nested beneath them, and then **five stories hanging loose at the bottom**, with no Feature above them. That's 12 points of this sprint serving no part of the portfolio."
+  caption: "Three Features hold 14 stories; **five more hang loose at the bottom** with no Feature above them: 12 points serving no part of the portfolio."
 
 lab03-q6-orphans:
   bar: "Boards › Queries › Shared Queries › Training › P## › 06 Orphan work (Work items and direct links)"
@@ -107,7 +107,7 @@ lab06-bug-trend:
 
 lab04-status-report:
   bar: "Overview › Wiki › Training › P## › Sprint Delivery Report"
-  caption: "A model one-pager: a colour **with a sentence**, scope and as-of stated up front, a Feature table, three evidenced risks and a live query table. Typing `#1365` turned into a live link to the Feature."
+  caption: "A model one-pager: a color **with a sentence**, scope and as-of up front, a Feature table, three evidenced risks and a live query table."
 
 lab05-query-tile-config:
   bar: "Overview › Dashboards › P## - Digital Command Center › Edit › Query Tile › Configuration"
@@ -128,19 +128,19 @@ lab05-exec-view:
 
 lab06-cycle-time-pair:
   bar: "Overview › Dashboards › P## - Digital Command Center › Cycle Time · two teams"
-  caption: "Same widget, two teams. Mobile's moving average climbs from about 3 days to about 9, and its shaded spread widens. Digital Accounts holds at 4 to 5 days. (Watch the axes: they differ.)"
+  caption: "Same widget, two teams. Mobile's moving average climbs from about 3.5 days to about 9, and its shaded spread widens. Digital Accounts holds at 4 to 5 days. (Watch the axes: they differ.)"
 
 lab07-plan-feature-red-line:
   bar: "Boards › Delivery Plans › P## - Fraud Alerts Plan (dependencies shown)"
-  caption: "The toolbar's link button draws every dependency at once. One line is **red with a ⊗**: Fraud Alerts ends at the System Demo, and its predecessor runs a full sprint past it. The arrowhead points at the item being waited *on*. Black lines are fine."
+  caption: "The link button draws every dependency. One line is **red with a ⊗**: Fraud Alerts ends at the System Demo, and its predecessor a sprint later. Arrowheads point at the item being waited *on*."
 
 lab07-plan-story-level:
   bar: "Boards › Delivery Plans › P## - Fraud Alerts Plan › Stories rows, filtered to Parent Work Item = Real-Time Fraud Alerts"
-  caption: "Below the waterline. Red badges: Mobile's **Member confirms** (Sprint 14) and **Show real-time alert** (Sprint 15) both wait on Security's **risk-score API** (Sprint 16). Green badge on **Auto-lock** (Sprint 16): same-sprint handoffs are never flagged, which is exactly why it's fragile."
+  caption: "Red badges: two Mobile stories (Sprints 14 and 15) wait on Security's **risk-score API** (Sprint 16). Auto-lock's green badge hides a same-sprint handoff: fragile, and never flagged."
 
 lab07-direct-links-query:
   bar: "Boards › Queries › Shared Queries › Training › P## › Fraud Alerts dependencies (Work items and direct links)"
-  caption: "Every Fraud Alerts story with a Predecessor or Successor link, its partner indented below. One partner belongs to a **fourth team**: `Card lock and unlock service and API`, Digital Accounts, Iteration Path `HarborPoint`. No sprint at all, so it can never turn red on a plan."
+  caption: "Each linked story, with its partner indented below. One partner belongs to a **fourth team** and has no sprint (`HarborPoint`), so it can never turn red on a plan."
 
 lab07-f10-history:
   bar: "Work item › Fraud Scoring Engine v2 › History, filtered by Fields: Target Date"
@@ -160,7 +160,7 @@ lab08-tile-rules:
 
 lab08-bluf-page:
   bar: "Overview › Wiki › Training › P## › Executive Briefing"
-  caption: "The highlighted blocks are what Dana reads for: two sentences that answer *are we going to make it?* and *what do you need?*, and decisions that each name one decider and can be answered yes or no. Each risk carries three lines of evidence and a member impact."
+  caption: "Dana reads the highlighted blocks: two sentences that answer *are we going to make it?* and *what do you need?*, and decisions that each name one decider."
 
 lab09-da-velocity:
   bar: "Boards › Backlogs › Digital Accounts › Analytics › Velocity (Sum of Story Points)"
@@ -202,7 +202,7 @@ lab10-story-form:
 
 lab10-sandbox-backlog:
   bar: "Boards › Backlogs › P## Sandbox › Stories (Parents on)"
-  caption: "Your starting point: one Feature, six stories, three personas, in the order you wrote them. The three ID-verification stories sit side by side: one capability, built three different ways. Scoring will pull them apart."
+  caption: "Your starting point: your Feature and its persona stories, in the order you wrote them. The three ID-verification stories sit side by side; scoring will pull them apart."
   alt: "Your starting point: one Feature, six stories, three personas, in the order you wrote them. The three ID-verification stories sit side by side: one capability, built three different ways."
 
 lab11-ms-dashboard:
@@ -215,7 +215,7 @@ lab11-leo-query-editor:
 
 lab11-velocity-ms:
   bar: "Boards › Backlogs › Member Support › Analytics › Velocity (Sum of Story Points)"
-  caption: "Read the blue. The **Incomplete** segments in Sprints 12 and 13 are finished stories left in Resolved, plus zombie stories never moved out of sprints that have ended. The green collapse to 13 and 8 is a recording problem, with the evidence stacked right on top of it."
+  caption: "Read the blue: the **Incomplete** segments in Sprints 12 and 13 are finished stories left in Resolved, plus zombies in ended sprints. The collapse to 13 and 8 is a recording problem."
 
 lab11-watchlist:
   bar: "Boards › Queries › Shared Queries › Training › P## › Watchlist › Active in a past sprint"
@@ -223,7 +223,7 @@ lab11-watchlist:
 
 lab11-sandbox-health:
   bar: "Overview › Dashboards › P## - Sandbox Health"
-  caption: "Before and after, on one page. **Open P1 bugs** turns red at 2 because the bugs now live where the query looks. **Completed last sprint** says 4 (13 points), where Leo's report said 2. The burndown is on **Sprint 14**. **Open work** reads 36 because the tile counts your Lab 9 and Lab 10 stories too; the Lab 11 rows are the 10 in the table."
+  caption: "Before and after: **Open P1 bugs** turns red at 2, **Completed last sprint** says 4 (13 points) where Leo's said 2, and the burndown is on **Sprint 14**. **Open work** reads 36 because it also counts your Lab 9 and Lab 10 stories."
 
 lab12-pi5-candidates:
   bar: "Boards › Queries › Shared Queries › Training › P## › PI 5 Outlook › PI 5 candidates"
@@ -235,7 +235,7 @@ lab12-crew-dashboard:
 
 lab12-pulse-survey:
   bar: "Overview › Wiki › Research › Member Pulse Survey Q3"
-  caption: "Three findings, and they pull in different directions: **+28%** branch demand from members 55+, **71%** naming fraud their top worry in *every* segment, and digital-only onboarding at **2.9 / 5**. Hector's request sits underneath. Read all three before you pick a side."
+  caption: "Three findings that pull in different directions: **+28%** branch demand from members 55+, **71%** naming fraud their top worry in *every* segment, and digital-only onboarding at **2.9 / 5**. Read all three before you pick a side."
 
 lab12-dashboard-security:
   bar: "Overview › Dashboards › ⋮ › Security (P## - PI 5 Outlook)"

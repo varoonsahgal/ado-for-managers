@@ -19,7 +19,7 @@ from __future__ import annotations
 PROJECT_NAME = "HarborPoint"
 PROJECT_DESCRIPTION = (
     "HarborPoint Financial - Member Experience Transformation Program (METP, \"Project Lighthouse\"). "
-    "Training environment for the course \"Azure DevOps for Managers\"."
+    "Training environment for the course \"Lead Smarter with Azure DevOps\"."
 )
 PROCESS = "Agile"
 

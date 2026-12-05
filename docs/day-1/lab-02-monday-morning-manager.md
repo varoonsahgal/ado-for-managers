@@ -46,7 +46,7 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
 
 ## Part 1 — Who's on what, right now
 
-**The question:** what is each team working on, at Feature level? Answer for all six before you explain one, so you know whether Mobile's problem is Mobile's alone.
+**The question:** what is each team working on, at Feature level?
 
 !!! speedrun "Speed run · 8 minutes"
     For each delivery team, list the **Features** its Sprint 14 stories serve, and how much of the sprint serves **no Feature at all**. Ignore bugs. One line per team.
@@ -57,9 +57,7 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
     You don't need six sprint boards. A shared query already lists every team's current sprint; it just lacks the one column you need.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    Open **Boards › Queries** › **All** › `Shared Queries/HarborPoint Reports/Program - Current sprint (all teams)`. **Column options**: add `Parent` and `Node Name` (`Story Points` is already there). It returns user stories only, sorted by **Area Path**, so each team's rows sit together. Don't **Save** over the shared query.
-
-    The slower route: **Boards › Sprints**, pick each team, `Sprint 14`, **Backlog** tab, **Column Options** › add `Parent`.
+    Open **Boards › Queries** › **All** › `Shared Queries/HarborPoint Reports/Program - Current sprint (all teams)`. **Column options**: add `Parent` and `Node Name`. It lists user stories sorted by **Area Path**, so each team's rows sit together. Don't **Save** over the shared query.
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
     | Team | Features this sprint (stories, points) | Serving no Feature |
@@ -71,13 +69,11 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
     | Branch Experience | In-Branch Digital Onboarding (3, 10) · Lobby Check-In & Queue Management (3, 7) | 1 story, 2 points |
     | Member Support | Omnichannel Service Requests (5, 13) · Secure Messaging & Chat (3, 10) | none |
 
-    Outside Mobile, three things deserve a question:
+    **So what?** Mobile's 12 unaligned points, the most of any team, are your first clue. Outside Mobile, three things deserve a question later:
 
     - **Security has four Features in flight** with six people, and 21 of its 36 points go to the two Compliance Features.
-    - **Real-Time Fraud Alerts appears twice**, in Mobile Banking and Core Platform, but has no Security story this sprint, though Security builds part of it.
-    - **Member Support has `Service request status tracker` twice**, one Active, one New and unassigned: a duplicate that double-counts scope. (Day 3 has a lab on Member Support's data.)
-
-    **So what?** Mobile's 12 unaligned points, the most of any team, are your first clue. Keep Fraud Alerts in mind for Part 3. The other two can wait until after 10:00.
+    - **Real-Time Fraud Alerts appears twice**, in Mobile Banking and Core Platform, but has no Security story this sprint, though Security builds part of it. Keep it in mind for Part 3.
+    - **Member Support has `Service request status tracker` twice**, one Active, one New and unassigned: a duplicate that double-counts scope.
 
 <figure class="hp-shot" data-shot="lab02-current-sprint-by-feature" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Queries › Shared Queries › HarborPoint Reports › Program - Current sprint (all teams)</span></div>
@@ -97,7 +93,7 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
 - [ ] The Features with the nearest Target Dates
 
 <div class="quiz-why" markdown>
-You can't call a problem Mobile's alone until you've seen the other five teams. One shared query with **Parent** added shows all six by Feature, and Mobile had the most work serving no Feature: 12 points.
+You can't call a problem Mobile's alone until you've seen the other five teams. Seen together, Mobile has the most work serving no Feature: 12 points.
 </div>
 
 </div>
@@ -111,14 +107,14 @@ You can't call a problem Mobile's alone until you've seen the other five teams. 
 
 ## Part 2 — What shipped in Sprint 13
 
-**The question:** what did each team deliver last sprint, against what it planned? "Fallen behind" is a claim about the past, so check Sprint 13 first.
+**The question:** what did each team deliver last sprint, against its plan? "Fallen behind" is a claim about the past, so start with Sprint 13.
 
-**Features delivered.** Open `Shared Queries/HarborPoint Reports/Portfolio - Features by target date` and add `Closed Date` and `Node Name` columns (don't save). One Feature closed in Sprint 13: **`Paperless Statements & Documents`**, Digital Accounts. Mobile Banking's last delivered Feature was `Mobile App Redesign`, at the end of Sprint 11.
+**Features delivered.** Open `Shared Queries/HarborPoint Reports/Portfolio - Features by target date` and add `Closed Date` and `Node Name` columns (don't save). Only **`Paperless Statements & Documents`** (Digital Accounts) closed in Sprint 13. Mobile Banking last delivered a Feature, `Mobile App Redesign`, at the end of Sprint 11.
 
-**Planned against completed.** Now compare each team with its own plan.
+**Planned against completed.**
 
 1. **Boards › Backlogs**, team `Mobile Banking`, level **Stories**, then the **Analytics** tab.
-2. On the **Velocity** card, select **View full report**. It opens on **Count of Work Items**: set **Velocity by** to **Sum of Story Points** and keep **Last 6 iterations** (saved for you only).
+2. On the **Velocity** card, select **View full report**. Set **Velocity by** to **Sum of Story Points** and keep **Last 6 iterations** (saved for you only).
 3. Hover over the Sprint 13 bars. Then switch the team selector to `Digital Accounts` and repeat.
 
 <figure class="hp-shot" data-shot="lab02-mobile-velocity" markdown>
@@ -136,14 +132,12 @@ You can't call a problem Mobile's alone until you've seen the other five teams. 
 | Mobile Banking | 62 | 44 | **71%** |
 | Digital Accounts | 26 | 26 | 100% |
 
-Mobile's 18-point gap is six stories that didn't finish and moved into Sprint 14 on its first day. They no longer belong to Sprint 13, so the chart doesn't show them as **Incomplete**: carry-over appears only as the gap between the light **Planned** bar and the green **Completed** bar. Read the gap, not the green.
+Mobile's 18-point gap is six stories that didn't finish. They moved into Sprint 14 on its first day, so the chart doesn't show them as **Incomplete**: carry-over shows only as the gap between the **Planned** and **Completed** bars. Read the gap, not the green.
 
-For one carried story's journey, open `Auto-capture check edges with on-device ML` › **History**. Its **Iteration Path** moved from Sprint 12 to 13, then 13 to 14: "nearly done" for three sprints.
+**One carried story.** Open `Auto-capture check edges with on-device ML` › **History**. Its **Iteration Path** moved from Sprint 12 to 13, then 13 to 14: "nearly done" for three sprints.
 
-!!! note "Why not just query for carry-over?"
+??? note "Why not just query for carry-over?"
     The query editor's **Was Ever** operator doesn't support **Iteration Path**. Use the **Velocity** report for the size of the gap and each item's **History** for the evidence.
-
-**Resist one comparison.** Mobile completed 44 points and Digital Accounts 26, but that doesn't make Mobile the stronger team: on its own plan, Digital Accounts delivered everything. Judge each team only against its own Planned bar; [Lab 4](lab-04-sprint-delivery-report.md) takes the cross-team velocity trap apart.
 
 <div class="quiz quick" markdown>
 
@@ -155,27 +149,25 @@ For one carried story's journey, open `Auto-capture check edges with on-device M
 - [ ] Nothing: no Incomplete work means nothing carried over
 
 <div class="quiz-why" markdown>
-Mobile's unfinished stories moved into Sprint 14 on its first day, so the chart no longer shows them as Incomplete. Carry-over shows only as the gap: Mobile planned 62 and completed 44. Another team's bar can't help, because each team is judged against its own plan.
+Carry-over shows only as the gap: Mobile planned 62 and completed 44. Another team's bar can't help, because each team is judged against its own plan ([Lab 4](lab-04-sprint-delivery-report.md) explains why).
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] I can name the Feature that closed in Sprint 13, and Mobile's last delivered Feature
+    - [ ] I can name the Feature that closed in Sprint 13
     - [ ] I have both teams' Sprint 13 planned and completed points
     - [ ] I found the story that carried over twice, and the History that proves it
 
 !!! takeaway "Takeaway"
     Judge a sprint against the team's own plan, and read the gap between Planned and Completed: that's where carry-over hides.
 
-Mobile was busy last sprint: 44 points. Part 3 asks what that busyness bought.
-
 ## Part 3 — What's unfinished, Feature by Feature
 
-**The question:** which Features are unfinished, and will they make their dates? This is what Dana actually asked. Read Mobile Banking through its Features, and drop to stories only for evidence.
+**The question:** which Features are unfinished, and will they make their dates? This is what Dana actually asked.
 
 1. **Boards › Backlogs**, team `Mobile Banking`, level **Features**. **View options**: **In Progress Items** On, **Completed Child Items** On.
-2. **Column Options**: make sure you have `Target Date`, `Tags`, **Progress by Story Points** and **Sum of Story Points**. Column choices are per backlog, so your Lab 1 `Digital Portfolio` columns may not be here.
+2. **Column Options**: add `Target Date`, `Tags`, **Progress by Story Points** and **Sum of Story Points** if they're missing. (Columns are saved per backlog, not carried over from Lab 1.)
 
 **You should see** three Features in flight and one not started:
 
@@ -188,11 +180,8 @@ Mobile was busy last sprint: 44 points. Part 3 asks what that busyness bought.
 
 `Mobile Check Deposit 2.0` is due in a few working days, so start there.
 
-!!! why "Why stay at Feature level"
-    Dana asked about mobile banking, not about stories. Features are what the portfolio promised, and a Feature-level answer is one Priya can repeat. Stories are your evidence: open them when Marcus asks "how do you know?", but don't make them the message.
-
 !!! challenge "Challenge: Will Mobile Check Deposit 2.0 make it?"
-    Give a yes or no, and three pieces of evidence that would convince Marcus. Stay at Feature level; drop to stories only for evidence.
+    Give a yes or no, and three pieces of evidence that would convince Marcus. Answer at Feature level; open stories only as evidence.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     61% says nothing about time. Where are the remaining 36 points: which sprint, what state, and who has them?
@@ -217,7 +206,7 @@ Mobile was busy last sprint: 44 points. Part 3 asks what that busyness bought.
 <figcaption markdown>The team's own plan already says *no*: **14 points sit in Sprint 15**, after the Feature's due date. In Sprint 14, one story has no owner, two haven't started, and the Priority 1 bug at the bottom has no one assigned.</figcaption>
 </figure>
 
-**`Biometric Login` is roughly on track.** 24 points are left with two and a half sprints to go, 8 of them built and waiting in **Resolved**. One story is Security's, in Sprint 15. The risk is the test queue, not the build.
+**`Biometric Login` is roughly on track.** 24 points are left with two and a half sprints to go, and 8 of them are built and waiting in **Resolved** for Ava Patel, Mobile's only QA engineer. The risk is the test queue, not the build: finished code nobody can test is inventory, not progress.
 
 **`Real-Time Fraud Alerts` should worry you most.** It serves priority number one, and it's 4% done. To see why:
 
@@ -225,7 +214,7 @@ Mobile was busy last sprint: 44 points. Part 3 asks what that busyness bought.
 2. Select the badge. Its predecessor, `Fraud Scoring Engine v2` (Security), now ends in Sprint 17, a sprint after Fraud Alerts is due.
 3. In Mobile's sprint, `Member confirms or denies a flagged transaction` is tagged `blocked`. Its Discussion says *"UI done; can't integrate until Security's risk-score API exists."*
 
-Note it and move on: you'll take it apart on Day 2 in [Lab 7](../day-2/lab-07-cross-team-bottleneck.md).
+Note it and move on: Day 2's [Lab 7](../day-2/lab-07-cross-team-bottleneck.md) takes it apart.
 
 <figure class="hp-shot" data-shot="lab02-program-plan-f9-badge" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Delivery Plans › HarborPoint Program Plan › Dependencies (red badge on Real-Time Fraud Alerts)</span></div>
@@ -234,8 +223,6 @@ Note it and move on: you'll take it apart on Day 2 in [Lab 7](../day-2/lab-07-cr
 
 <figcaption markdown>The predecessor, `Fraud Scoring Engine v2`, now targets **1/1/2027**, the end of Sprint 17. That's two weeks after Fraud Alerts is due, so the row is flagged red.</figcaption>
 </figure>
-
-**One level down: where the work is waiting.** Back on Mobile's Stories board (**Boards › Boards**, team `Mobile Banking`, level **Stories**), the three Resolved stories you met in [Lab 1's reef](lab-01-explore-the-program.md) (11 points) are all waiting for Ava Patel, the team's only QA engineer: `Deposit limit messaging by member tier` (6 days), `Face ID and fingerprint enrollment` (5 days) and `Biometric step-up for high-risk actions` (2 days). Finished code nobody can test is inventory, not progress.
 
 <div class="quiz quick" markdown>
 
@@ -247,7 +234,7 @@ Note it and move on: you'll take it apart on Day 2 in [Lab 7](../day-2/lab-07-cr
 - [x] Where its remaining stories are scheduled
 
 <div class="quiz-why" markdown>
-The bar shows how much is done; it says nothing about time. `Mobile Check Deposit 2.0` read 61%, yet 14 of its 36 remaining points were already planned for Sprint 15, after its due date. Where the remaining work sits, what state it's in and who has it: that's the forecast.
+The bar shows how much is done; it says nothing about time. `Mobile Check Deposit 2.0` read 61%, yet 14 of its 36 remaining points were already planned for Sprint 15, after its due date.
 </div>
 
 </div>
@@ -255,22 +242,19 @@ The bar shows how much is done; it says nothing about time. `Mobile Check Deposi
 !!! checkpoint "Checkpoint"
     - [ ] I have a yes/no on `Mobile Check Deposit 2.0` with three pieces of evidence
     - [ ] I saw the red dependency badge on `Real-Time Fraud Alerts` and know which Feature it waits on
-    - [ ] I know how many finished stories wait for testing, and for whom
 
 !!! takeaway "Takeaway"
     A progress bar isn't a forecast: whether a Feature makes its date depends on where its remaining work is scheduled, what state it's in and who has it.
 
-You've already tripped over an unowned P1, stale stories and a test queue. Part 4 hunts for them on purpose.
-
 ## Part 4 — What needs you
 
-**The question:** what won't fix itself unless a manager steps in? Six signals usually find that handful of items.
+**The question:** what won't fix itself unless a manager steps in? You've already tripped over an unowned P1, stale stories and a test queue; six signals find them on purpose.
 
 !!! predict "Make a call"
-    Before you build a query, write down one number. Mobile closed 44 points in Sprint 13, close to its best ever. **What share of those 44 points moved a Feature?** Signal E checks your guess.
+    Mobile closed 44 points in Sprint 13, close to its best ever. **What share of those 44 points moved a Feature?** Write down a number. Signal E checks it.
 
 !!! challenge "Challenge: The signals hunt"
-    For **Mobile Banking**, build each signal as a quick query saved in **My Queries** as `Scratch - <signal>`, so you can open it in front of Priya. Write one line per signal: the count, the item or person that matters, and the Feature at risk. Most lines go straight into your readout.
+    For **Mobile Banking**, build each signal as a quick query in **My Queries**, named `Scratch - <signal>`. In class, build three, including **E**; do the rest after. Write one line per signal: the count, the item or person that matters, and the Feature at risk. Naming the Feature says why the count matters, and shows when several signals point at the same place.
 
     | # | Signal | What you're looking for |
     |:-:|:--|:--|
@@ -278,11 +262,8 @@ You've already tripped over an unowned P1, stale stories and a test queue. Part 
     | B | One person holding too much | Who has the most Active items |
     | C | Work nobody has touched | Active items unchanged for over a week |
     | D | Work that arrived after planning | This sprint's items tagged `unplanned` |
-    | E | Effort that serves no Feature | Last sprint's completed stories with no parent |
+    | E | Effort that serves no Feature | Last sprint's completed stories with no parent Feature (**orphans**) |
     | F | Quality debt | Open bugs in total, and how bad |
-
-!!! why "Why end every signal at a Feature"
-    A count tells you something is wrong, but not why it matters. Naming the Feature at risk tells Priya what the problem threatens. It also shows you when several signals point at the same place.
 
 ??? pilot "Harbor Pilot · Hint 1: Set the heading"
     Every query starts with **Area Path** **Under** `HarborPoint\Digital\Mobile Banking`. Each signal adds one or two clauses:
@@ -331,7 +312,7 @@ You've already tripped over an unowned P1, stale stories and a test queue. Part 
 
     **2** stories, both on `Mobile Check Deposit 2.0`, both Ethan's: `Auto-capture check edges with on-device ML` (last changed 9 days ago) and `Retry flow for failed check uploads` (10 days).
 
-    Without the last clause you also get **two Features**, `Mobile Check Deposit 2.0` and `Biometric Login`, untouched for one and three weeks. That's not neglect: nobody edits a Feature while its stories move. A Feature's health lives in its children and its rollup, not its own **Changed Date**.
+    Without the last clause you also get **two Features**, `Mobile Check Deposit 2.0` and `Biometric Login`. That's not neglect: nobody edits a Feature while its stories move, so judge a Feature by its children and rollup, not its own **Changed Date**.
 
     **D · Work that arrived after planning**
 
@@ -350,7 +331,7 @@ You've already tripped over an unowned P1, stale stories and a test queue. Part 
     | And | State | = | `Closed` |
     | And | Iteration Path | = | `@CurrentIteration - 1` (team `Mobile Banking`) |
 
-    Columns: `Parent`, `Story Points`. **12** stories, **44** points, matching Sprint 13's velocity. **6** of them, **23 points**, have an empty Parent: **52%** of last sprint's completed effort served no Feature. Stories with no parent Feature are **orphans**; the rest of the course uses that word.
+    Columns: `Parent`, `Story Points`. **12** stories, **44** points, matching Sprint 13's velocity. **6** of them, **23 points**, have an empty Parent: **52%** of last sprint's completed effort served no Feature.
 
     **F · Quality debt**
 
@@ -359,7 +340,7 @@ You've already tripped over an unowned P1, stale stories and a test queue. Part 
     | And | Work Item Type | = | `Bug` |
     | And | State | <> | `Closed` |
 
-    Columns: `Severity`, `Priority`, `State`. **42** open bugs: 3 Critical, 11 High, **30** still New. At the end of Sprint 9, five sprints ago, there were 9. You'll read that climb in [Lab 4](lab-04-sprint-delivery-report.md).
+    Columns: `Severity`, `Priority`, `State`. **42** open bugs: 3 Critical, 11 High, **30** still New. At the start of Sprint 9, five sprints ago, there were 9. You'll read that climb in [Lab 4](lab-04-sprint-delivery-report.md).
 
     **So what?** Five of the six signals land on `Mobile Check Deposit 2.0` or on orphan work. That isn't six problems but one, and it's your bottom line: Mobile's effort is leaking away from the Feature due this week.
 
@@ -372,10 +353,7 @@ You've already tripped over an unowned P1, stale stories and a test queue. Part 
 </figure>
 
 !!! reef "Reef ahead: “Their velocity is near its highest ever, so they're fine”"
-    Sprint 13's 44 points were second only to Sprint 12, and up from 33 in Sprint 9. Yet signal E says **23 of them served no Feature**, and only 11 moved `Mobile Check Deposit 2.0`, the Feature due this sprint. Check your call: 21 of 44, under half, moved any Feature.
-
-!!! insight "Lighthouse insight: Feature progress is the truth serum for velocity"
-    Velocity measures **estimates completed**, not value delivered. Feature progress rises only when work someone *decided* was valuable gets finished. A busy team behind on everything that matters looks exactly like a high-velocity team, until you ask which Features moved.
+    Sprint 13's 44 points were second only to Sprint 12. Yet signal E says only **21 of them moved any Feature**, and just 11 moved `Mobile Check Deposit 2.0`, the Feature due this sprint. How close was your call?
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Velocity counts points, not what they moved</b></p>
@@ -386,7 +364,7 @@ You've already tripped over an unowned P1, stale stories and a test queue. Part 
 <div class="hp-op">+</div>
 <div class="hp-node" style="--c:#d64545" markdown="span">:material-link-variant-off: **Served no Feature** <em class="hp-big">23 pts</em> <small>orphan work: 52% of the points</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">A busy team and a delivering team look the same on a Velocity chart. To tell them apart, ask which Features the points moved.</p>
+<p class="hp-diagram__cap" markdown="span">**Feature progress is the truth serum for velocity.** A busy team and a delivering team look the same on a Velocity chart until you ask which Features the points moved.</p>
 </div>
 
 <div class="quiz quick" markdown>
@@ -399,20 +377,19 @@ You've already tripped over an unowned P1, stale stories and a test queue. Part 
 - [ ] Nothing: its velocity was high, so all is well
 
 <div class="quiz-why" markdown>
-An orphan count is a question, not a verdict. Mobile's orphans this sprint include two `unplanned` asks and two `tech-debt` upgrades: some may be worth doing, but none moves a Feature. Find out what the work was before you ban it or link it to a Feature.
+An orphan count is a question, not a verdict. Some orphan work, like Mobile's two `tech-debt` upgrades this sprint, is worth doing. Find out what the work was before you ban it or link it to a Feature.
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] I have six scratch queries in **My Queries**, each with a count
-    - [ ] For each signal I can name the item or person that matters, and the Feature at risk
+    - [ ] I have at least three scratch queries in **My Queries**, including E, each with a count and the Feature at risk
     - [ ] I can explain why high velocity and a Feature that's behind aren't a contradiction
 
 !!! takeaway "Takeaway"
     Six quick signals find what won't fix itself, each tied to a Feature, and when velocity looks fine but the Features aren't moving, believe the Features.
 
-Your six lines already tell one story. Part 5 writes it down.
+Your signal lines already tell one story. Part 5 writes it down.
 
 ## Part 5 — The 10:00 readout
 

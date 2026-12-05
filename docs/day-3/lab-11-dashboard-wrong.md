@@ -55,7 +55,7 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
 - **Read-only today:** everything that belongs to Member Support: the **Member Support - Delivery Health** dashboard, Leo's queries in `Shared Queries/PMO Reporting/`, and Member Support's backlog, board, items and **Velocity** report.
 - **Yours to fix:** the miniature copy in your sandbox. Its Feature is `P## - Omnichannel Service Requests (sandbox)` in `HarborPoint\Training\P##`, and every item title starts `P## - `. Your copies of Leo's queries are in `Shared Queries/Training/P##/Lab 11 - Inherited queries/`.
 - **One shared corner:** two of your sandbox bugs were deliberately filed in the parent area `HarborPoint\Training`, alongside everyone else's. Touch only the ones with **your** prefix.
-- **Your sandbox isn't only Lab 11.** Queries on `HarborPoint\Training\P##` also pick up Lab 9's `P## - Instant Card Controls (planning copy)` (20 stories, four unestimated) and Lab 10's `P## - Member Onboarding Redesign` stories. Expected counts here are for the **Lab 11 set only**: add the **Parent** column and ignore rows under those two Features, or add `Parent` `Not In` *their two IDs*. Leave Lab 9's unestimated stories alone.
+- **Your sandbox isn't only Lab 11** (this matters in Parts 3 to 5). Queries on `HarborPoint\Training\P##` also pick up Lab 9's `P## - Instant Card Controls (planning copy)` (20 stories, four unestimated) and Lab 10's `P## - Member Onboarding Redesign` stories. Expected counts here are for the **Lab 11 set only**: add the **Parent** column and ignore rows under those two Features, or add `Parent` `Not In` *their two IDs*. Leave Lab 9's unestimated stories alone.
 - **You'll create:** fixed queries prefixed `Fixed - ` in `Shared Queries/Training/P##/`, a `Watchlist` sub-folder, the project dashboard `P## - Sandbox Health`, and the wiki page `/Training/P##/Dashboard Remediation`.
 - **Time-box:** 30 minutes in class: Part 1 (17 minutes), Part 2 (5) and Part 6 (8). Parts 3 to 5 (repair the record, fix the queries, build a watchlist) are Extra knots for after class.
 
@@ -64,12 +64,9 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
 **What is this dashboard claiming, and where does each claim break?** Read it cold, as Dana would, then go behind every tile.
 
 !!! speedrun "Speed run · 4 minutes"
-    Open **Overview › Dashboards** and find **Member Support - Delivery Health**. Don't open anything behind it yet. Write down, in plain words, the **five claims** the dashboard makes about Member Support, the way an executive skimming it would read them.
+    Open **Overview › Dashboards** and find **Member Support - Delivery Health**. Don't open anything behind it yet: once you have, you can't read it cold again. Write down, in plain words, the **five claims** the dashboard makes about Member Support, the way an executive skimming it would read them.
 
 <div class="timer" data-minutes="4" data-label="Speed run"></div>
-
-!!! why "Why write the claims down first"
-    Once you've looked behind the tiles, you can't read them cold again. Your list is what a busy executive believes after one glance, and that's what your findings must correct. In Part 2 you'll check whether you believed it too.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     One claim per tile: velocity trend, current sprint, completed work, open work, open P1 bugs, omnichannel progress, burndown. Read each title as its author meant it.
@@ -87,24 +84,22 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
 <figcaption markdown>Leo's page, as Carmen sees it. Velocity collapsing to **13** and **8**, a green **0** P1 bugs, and a "current sprint" burndown whose dates say **10/26 to 11/6**: last sprint. Every number here is real. Most of them are wrong.</figcaption>
 </figure>
 
-Leo's dashboard has **twelve** planted defects, spread across the **data** (the items), the **queries**, the **widgets** and **permissions**.
-
 !!! predict "Make a call"
-    Write down two guesses. First: **how many of the twelve live in the data**, rather than in Leo's queries, widgets and permissions? Second: how many points did Member Support **truly finish in Sprint 13**? The chart shows 8. Hint 3 settles the first guess, and Part 2 the second.
+    Leo's dashboard has **twelve** planted defects. Write down two guesses: **how many live in the data** (the items), rather than in Leo's queries, widgets and permissions? And how many points did Member Support **truly finish in Sprint 13**? The chart shows 8.
 
 !!! challenge "Challenge: The defect hunt"
     Find **at least 8 of the 12** defects without changing anything that belongs to Member Support. Running a query never changes data, so build any read-only queries you like in **My Queries** or your `P##` folder.
 
-    Copy this **defect ledger** into a notes file, with rows numbered 1 to 12, and fill it as you go. You'll tick the last column in Parts 3 and 4, and paste it into your wiki page in Part 6.
+    Copy this **defect ledger** into a notes file, with rows numbered 1 to 12, and fill it as you go. It goes into your wiki page in Part 6.
 
     | # | Defect | Type (data / query / widget / permission) | Evidence (item, query clause or widget setting) | Effect on the dashboard | Fixed in sandbox |
     |:-:|---|---|---|---|:-:|
     | 1 | | | | | |
 
-    **Scoring:** 1 point for each defect with evidence, plus 1 for the right type: 24 points available. 20 or more is harbor-master work. Under 12, open Hint 1.
+    **Scoring:** 1 point for each defect with evidence, plus 1 for the right type: 24 points available. Under 12, open Hint 1.
 
 !!! why "Why give every defect a type"
-    The type tells you who has to fix it. Data defects live in the items, so Carmen's team fixes them. Query, widget and permission defects belong to whoever owns the dashboard: here, Leo. That's why your note in Part 6 goes to both of them.
+    The type tells you who has to fix it. Data defects live in the items, so Carmen's team fixes them. Query, widget and permission defects belong to the dashboard's owner, Leo.
 
 ??? pilot "Harbor Pilot · Hint 1: Eleven places a defect can hide"
     For Member Support (`Area Path` `Under` `HarborPoint\Member Support`), ask: is "done" work really Closed? Do stories have Story Points? Is everyone in **Assigned To** still here (`/Program/Team Directory`, Carmen's message)? Is active work in a sprint that has ended, or filed outside the area? Is one tag spelled two ways? Do Feature states match their children? Is any story there twice? Then check what each PMO query's **Editor** clauses really ask, which sprint each widget shows, and whether every tile loads for you.
@@ -142,7 +137,7 @@ Leo's dashboard has **twelve** planted defects, spread across the **data** (the 
 
     `MS - Open P1 bugs` is correct as a query. Its zero comes from data filed in the wrong place, which is why #5 is a data defect.
 
-    **So what?** Eight of the twelve live in the data, so fixing Leo's queries alone would leave the dashboard wrong. Renumber your ledger to match this table; the rest of the lab uses these numbers.
+    **So what?** Eight of the twelve live in the data. Renumber your ledger to match this table; the rest of the lab uses these numbers.
 
     <!-- VERIFY (needs a second account): the exact error a participant sees on the "Waiting for sign-off" tile, which is bound to the instructor's My Queries. It renders normally for the account that ran the provisioner. -->
 
@@ -162,7 +157,7 @@ Leo's dashboard has **twelve** planted defects, spread across the **data** (the 
 <div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-widgets-outline: **Widget** <em class="hp-big">1</em> <small>a burndown stuck on Sprint 13</small></div>
 <div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-account-lock-outline: **Permission** <em class="hp-big">1</em> <small>a private query on a shared tile</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">Eight of the twelve live in the items themselves. Fix only Leo's queries, widget and permission, and the dashboard is still wrong.</p>
+<p class="hp-diagram__cap" markdown="span">Eight of the twelve live in the items themselves, not in Leo's queries.</p>
 </div>
 
 <div class="quiz quick" markdown>
@@ -175,7 +170,7 @@ Leo's dashboard has **twelve** planted defects, spread across the **data** (the 
 - [ ] An error, until his private query moves to a shared folder
 
 <div class="quiz-why" markdown>
-Velocity reads the items, not Leo's queries. Its missing points sit in stories left in Resolved and a Closed story with no estimate, and Leo's fixes touch none of them. That's why the data defects need Carmen's team.
+Velocity reads the items, not Leo's queries. The missing points sit in stories left in Resolved and a Closed story with no estimate, and only Carmen's team can fix those.
 </div>
 
 </div>
@@ -194,7 +189,9 @@ Velocity reads the items, not Leo's queries. Its missing points sit in stories l
 **Did Member Support's delivery collapse, or did its record?** Carmen asked a yes-or-no question. Answer it with arithmetic.
 
 !!! challenge "Challenge: Reconcile 13 and 8"
-    Open **Boards › Backlogs**, team `Member Support`, **Stories** level, **Analytics** › **Velocity** › **View full report**, with **Velocity by** set to **Sum of Story Points**. Explain, point by point, how a team that truly finished **18** points in Sprint 12 and **19** in Sprint 13 shows **13** and **8**. Then say what happened to **Planned** over the same sprints.
+    1. Open **Boards › Backlogs**, team `Member Support`, **Stories** level, **Analytics** › **Velocity** › **View full report**, with **Velocity by** set to **Sum of Story Points**.
+    2. Explain, point by point, how a team that truly finished **18** points in Sprint 12 and **19** in Sprint 13 shows **13** and **8**.
+    3. Say what happened to **Planned** over the same sprints.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Velocity credits one thing: points on stories that reached **Closed** within the sprint. List every way a finished story can fail that test.
@@ -212,9 +209,9 @@ Velocity reads the items, not Leo's queries. Its missing points sit in stories l
 <figure class="hp-shot" data-shot="lab11-velocity-ms" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Member Support › Analytics › Velocity (Sum of Story Points)</span></div>
 
-![Read the blue. The Incomplete segments in Sprints 12 and 13 are finished stories left in Resolved, plus zombie stories never moved out of sprints that have ended. The green collapse to 13 and 8 is a recording problem, with the evidence stacked right on top of it.](../assets/shots/lab11-velocity-ms.png){ loading=lazy }
+![Read the blue: the Incomplete segments in Sprints 12 and 13 are finished stories left in Resolved, plus zombies in ended sprints. The collapse to 13 and 8 is a recording problem.](../assets/shots/lab11-velocity-ms.png){ loading=lazy }
 
-<figcaption markdown>Read the blue. The **Incomplete** segments in Sprints 12 and 13 are finished stories left in Resolved, plus zombie stories never moved out of sprints that have ended. The green collapse to 13 and 8 is a recording problem, with the evidence stacked right on top of it.</figcaption>
+<figcaption markdown>Read the blue: the **Incomplete** segments in Sprints 12 and 13 are finished stories left in Resolved, plus zombies in ended sprints. The collapse to 13 and 8 is a recording problem.</figcaption>
 </figure>
 
 <div class="hp-diagram" markdown>
@@ -228,32 +225,14 @@ Velocity reads the items, not Leo's queries. Its missing points sit in stories l
 <div class="hp-op">=</div>
 <div class="hp-node hp-node--key" style="--c:#d64545" markdown="span">:material-chart-bar: **Velocity shows** <em class="hp-big">8</em> <small>the bar on Leo's dashboard</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">Sprint 12 works the same way: 18 points, minus 5 left in Resolved, shows as 13. The team didn't finish less. Its record of "done" fell.</p>
+<p class="hp-diagram__cap" markdown="span">Sprint 12 works the same way: 18 points, minus 5 left in Resolved, shows as 13.</p>
 </div>
-
-!!! insight "Lighthouse insight: the chart is right, the data is wrong"
-    Velocity does exactly what it promises: it sums Story Points on Closed items. Leo's numbers are computed correctly from records that are wrong. A dashboard is a **contract**: the team keeps states, estimates, owners, sprints and areas true, and the report reads them faithfully. When either side breaks the deal, the chart stays crisp, confident and wrong.
 
 !!! reef "Reef ahead: blaming the team for a reporting defect"
-    Did your speed-run list say "Member Support is in trouble"? Two people fell into that trap this week by calling Carmen about "intervention". The team kept finishing 18 to 19 points a sprint, one engineer down; what fell apart was **closing** work and **keeping records**. Hygiene is a real conversation, but open with "your delivery collapsed" and you lose Carmen's trust and learn nothing about the cause.
-
-<div class="quiz quick" markdown>
-
-**Dana wants one piece of proof that Member Support's drop is a recording problem, not a delivery problem. What do you show her?**
-
-- [ ] Carmen's message: her team has never worked harder
-- [ ] Kyle Morgan's exit, which left the team an engineer short
-- [x] The missing points, traced to named stories she can open
-- [ ] A new velocity chart for the team, rebuilt from scratch
-
-<div class="quiz-why" markdown>
-Named stories plus simple arithmetic are proof Dana can check herself: in Sprint 13, 19 points were truly done, 8 sat in Resolved and 3 had no estimate, which leaves 8. A new chart reads the same wrong records, and Carmen's word is only a claim. Kyle's exit would explain a real drop, but the team truly finished 18 and 19 points anyway.
-</div>
-
-</div>
+    Did your speed-run list say "Member Support is in trouble"? Two people this week called Carmen about "intervention". The team kept finishing 18 to 19 points a sprint, one engineer down; what fell apart was **closing** work and **keeping records**. Open with "your delivery collapsed" and you lose Carmen's trust.
 
 !!! checkpoint "Checkpoint"
-    - [ ] I can show, point by point, how 18 became 13 and 19 became 8
+    - [ ] I can show, point by point and with named stories, how 18 became 13 and 19 became 8
     - [ ] I can tell Carmen in one sentence that her delivery didn't collapse, and what did break
 
 !!! takeaway "Takeaway"
@@ -389,9 +368,9 @@ Tick ledger rows 9 to 11.
 <figure class="hp-shot" data-shot="lab11-sandbox-health" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - Sandbox Health</span></div>
 
-![Before and after, on one page. Open P1 bugs turns red at 2 because the bugs now live where the query looks. Completed last sprint says 4 (13 points), where Leo's report said 2. The burndown is on Sprint 14. Open work reads 36 because the tile counts your Lab 9 and Lab 10 stories too; the Lab 11 rows are the 10 in the table.](../assets/shots/lab11-sandbox-health.png){ loading=lazy }
+![Before and after: Open P1 bugs turns red at 2, Completed last sprint says 4 (13 points) where Leo's said 2, and the burndown is on Sprint 14. Open work reads 36 because it also counts your Lab 9 and Lab 10 stories.](../assets/shots/lab11-sandbox-health.png){ loading=lazy }
 
-<figcaption markdown>Before and after, on one page. **Open P1 bugs** turns red at 2 because the bugs now live where the query looks. **Completed last sprint** says 4 (13 points), where Leo's report said 2. The burndown is on **Sprint 14**. **Open work** reads 36 because the tile counts your Lab 9 and Lab 10 stories too; the Lab 11 rows are the 10 in the table.</figcaption>
+<figcaption markdown>Before and after: **Open P1 bugs** turns red at 2, **Completed last sprint** says 4 (13 points) where Leo's said 2, and the burndown is on **Sprint 14**. **Open work** reads 36 because it also counts your Lab 9 and Lab 10 stories.</figcaption>
 </figure>
 
 !!! checkpoint "Checkpoint"
@@ -452,34 +431,37 @@ Tick ledger rows 9 to 11.
 
 ## Part 6 — Make it stop happening
 
-**Which practices would have stopped all twelve defects, and which are worth what they cost?** Carmen doesn't need a better chart. She needs a team that keeps its record true and a PMO that reads it carefully.
+**Which practices would have stopped all twelve defects, and which are worth what they cost?**
 
-Each lever in the table reaches more people than the one above it, and is harder to undo. The last one changes every project at once. Start at the top, and move down only when a cheaper lever won't do the job.
+!!! insight "Lighthouse insight: a dashboard is a contract"
+    The team keeps states, estimates, owners, sprints and areas true, and the report reads them faithfully. When either side breaks the deal, the chart stays crisp, confident and wrong.
+
+In the table, each lever reaches more people than the one above it, and is harder to undo. Start at the top, and move down only when a cheaper lever won't do the job.
 
 | Lever | What it prevents here | Who can set it up | Watch out for |
 |---|---|---|---|
-| **Working agreement and Definition of Done** (`/Practices/Working Agreements and Definition of Done`) | #1, #2, #7: "Done means Closed. Estimate before Active. The PO closes the Feature." | The team | It already exists; Member Support hasn't adopted it. An agreement nobody reads is decoration |
-| **Team work item templates** | #2, #6: pre-filled area, tags and criteria skeleton | Team members, for their own team | Team-scoped; other teams don't see them |
-| **Notifications and Follow** | #7, #8: Follow the Features you report on, and subscribe to state changes in your area | Anyone (personal); team admins (team subscriptions) | Notification filters don't support `@CurrentIteration`. Too many emails and people stop reading |
+| **Working agreement and Definition of Done** (`/Practices/Working Agreements and Definition of Done`) | #1, #2, #7: "Done means Closed. Estimate before Active. The PO closes the Feature." | The team | It already exists; Member Support hasn't adopted it |
+| **Team work item templates** | #2, #6: pre-filled area, tags and criteria skeleton | Team members, for their own team | Other teams don't see them |
+| **Notifications and Follow** | #7, #8: Follow the Features you report on, and subscribe to state changes in your area | Anyone (personal); team admins (team subscriptions) | Filters don't support `@CurrentIteration`, and too many emails get ignored |
 | **Off-boarding checklist** | #3: reassign open work before someone's last day | The line manager | Nobody owns it until someone writes it down |
-| **Dashboard ownership and review** | #9, #11: a named owner, a "last reviewed" line, a monthly widget check | The dashboard owner | A dashboard with no owner decays one sprint at a time |
-| **Shared queries and permissions** | #12: dashboard tiles only from shared folders the audience can read | Folder owners (**Security** on the folder) | Viewers without **Read** on a query see an error, not a number |
-| **Inherited process rules**, for example on User Story: `A work item state changes to` `Active` › `Make required` `Story Points` | #2 | Project Collection Administrators | Applies **automatically to every project** on that process, so try it on a test process first. Rules **can't** target Area or Iteration Path, so #4 and #5 still need the watchlist |
+| **Dashboard ownership and review** | #9, #11: a named owner, a "last reviewed" line, a monthly widget check | The dashboard owner | An unowned dashboard decays one sprint at a time |
+| **Shared queries and permissions** | #12: tiles only from shared folders the audience can read | Folder owners (**Security** on the folder) | Viewers without **Read** on a query see an error, not a number |
+| **Inherited process rules**, for example on User Story: `A work item state changes to` `Active` › `Make required` `Story Points` | #2 | Project Collection Administrators | Applies **automatically to every project** on that process, so test it first. Rules **can't** target Area or Iteration Path, so #4 and #5 still need the watchlist |
 
 <!-- VERIFY (needs an inherited process; the training org has none, and creating one is an org-wide change): the exact dropdown labels in User Story › Rules › New rule. Microsoft's rule reference confirms the actions "Make required" / "Make read-only", that Area Path can't be selected, and that customizations reflect automatically in every project on the process. -->
 
 !!! reef "Reef ahead: hygiene police"
-    Once a watchlist exists, someone will want it per person, ranked, in the weekly pack: "Nora has a stale item." Then people game the record: they close early, split stories to look busy, and leave out work that's hard to estimate. You met Goodhart's law in [Lab 6](../day-2/lab-06-which-team-needs-help.md); it works on data quality too. Keep the watchlist **team-level**, look at it **with** the team, and measure how fast items leave it, not who put them there.
+    Once there's a watchlist (queries whose healthy answer is zero, Part 5), someone will want it per person, ranked, in the weekly pack. Then people game the record: they close early, split stories to look busy, and leave out work that's hard to estimate (Goodhart's law, from [Lab 6](../day-2/lab-06-which-team-needs-help.md)). Keep the watchlist **team-level**, look at it **with** the team, and measure how fast items leave it, not who put them there.
 
 !!! deliverable "Deliverable"
     The wiki page `/Training/P##/Dashboard Remediation` with:
 
     1. **Your defect ledger** from Part 1, with your score
     2. **The reconciliation**: 18 → 13 and 19 → 8, explained in two lines
-    3. **Before and after** from your sandbox, with a link to `P## - Sandbox Health`
-    4. **Five practices that would have prevented this.** Each one names the defects it prevents, who owns it, and what it costs.
+    3. **Before and after** from your sandbox, with a link to `P## - Sandbox Health` (after class, once you've done Parts 3 and 4)
+    4. **Five practices that would have prevented this**, each with the defects it prevents, its owner and its cost
     5. **A 15-minute weekly hygiene routine**: what is looked at, by whom, in which order, and what happens to each finding
-    6. **A five-sentence note to Carmen and Leo**: the bottom line first, what broke, what you recommend, what you need from each of them, and what you'll check next week
+    6. **A five-sentence note to Carmen and Leo**: the bottom line, what broke, what you recommend, what you need from each of them, and what you'll check next week
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Group the twelve defects by **who could have stopped them**: the team, a manager, the dashboard owner or the platform. One practice per group is a good start.
@@ -507,13 +489,13 @@ Each lever in the table reaches more people than the one above it, and is harder
 - [x] "Done means Closed" in the team's working agreement
 
 <div class="quiz-why" markdown>
-Start at the top of the table: a working agreement is cheap, local and owned by the team. A process rule lands on every project at once, a per-person ranking gets gamed, and a query that counts Resolved as done hides the problem instead of fixing it.
+Start at the top of the table: a working agreement is cheap, local and owned by the team. A process rule lands on every project at once, a per-person ranking gets gamed, and counting Resolved as done hides the problem.
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] `/Training/P##/Dashboard Remediation` has all six sections
+    - [ ] `/Training/P##/Dashboard Remediation` has all six sections, or five until I've done Parts 3 and 4
     - [ ] Each of my five practices names the defects it prevents, an owner and a cost
 
 !!! takeaway "Takeaway"

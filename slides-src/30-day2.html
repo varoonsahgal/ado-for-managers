@@ -21,12 +21,12 @@
     <div>
       <div class="eyebrow">Lab 5 · Module 5 · Management dashboards</div>
       <h2>Build HarborPoint's Management Command Center</h2>
-      <div class="msg tone-teal"><div class="av">PR</div><div><div class="who"><b>Priya Raman</b>Director, Digital Banking · 8:05 AM</div><p class="say">Your queries yesterday were exactly right. Now I'd like to stop asking for them. One page I can open before any meeting. If Dana could read a version of it without a translator, even better.</p></div></div>
+      <div class="msg tone-teal"><div class="av">PR</div><div><div class="who"><b>Priya Raman</b>Director, Digital Banking · 8:05 AM</div><p class="say">Now I'd like to stop asking for queries. One page I can open before any meeting. If Dana could read a version of it without a translator, even better.</p></div></div>
       <div class="lab-meta"><span class="chip">45 min in class</span><span class="chip"><span class="sea" data-s="1"><i></i><i></i><i></i><i></i></span>Calm</span><span class="chip">P## - Digital Command Center</span></div>
     </div>
     <div class="lab-art"><figure class="win"><div class="bar"><i></i><i></i><i></i><span>P## - Digital Command Center</span></div><img src="../assets/shots/lab05-command-center-full.png" alt=""></figure><div class="lab-num">05</div></div>
   </div>
-  <aside class="notes"><p>The most common dashboard is a wall: every widget the builder found, arranged by when they found it. Nobody can read a wall.</p></aside>
+  <aside class="notes"><p>Priya, 8:05 AM: "Your queries yesterday were exactly right. Now I'd like to stop asking for them."</p><p>The most common dashboard is a wall: every widget the builder found, arranged by when they found it. Nobody can read a wall. In class: Parts 1 to 4. Parts 5 and 6 are Extra knots.</p></aside>
 </section>
 
 <section class="slide chart-paper d2" data-title="Start with questions, not widgets" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 5 · Command Center">
@@ -35,15 +35,15 @@
     <h2>Five questions earn five places.</h2>
     <table class="t mt" style="font-size:24px">
       <tr><th>#</th><th>Priya's question</th><th>Widget that answers it</th></tr>
-      <tr><td><b>Q1</b></td><td>What are both teams working on, and is the sprint on track?</td><td>Chart by Feature and State · Burndown</td></tr>
-      <tr><td><b>Q2</b></td><td>What have we delivered, and is delivery steady?</td><td>Velocity, one per team</td></tr>
-      <tr><td><b>Q3</b></td><td>Are there urgent bugs, and are they growing?</td><td>Query tile + trend</td></tr>
-      <tr><td><b>Q4</b></td><td>How are Features progressing toward their dates?</td><td>Features by State · at-risk list</td></tr>
-      <tr><td><b>Q5</b></td><td>What's at risk or blocked, and is effort going where it should?</td><td>Risk, blocked and orphan tiles</td></tr>
+      <tr><td><b>Q1</b></td><td>Current work: on track?</td><td>Current sprint stories · Sprint 14 burndown</td></tr>
+      <tr><td><b>Q2</b></td><td>Delivered: steady?</td><td>Features by State · Velocity, one per team</td></tr>
+      <tr><td><b>Q3</b></td><td>Urgent bugs?</td><td>Urgent bugs tile</td></tr>
+      <tr><td><b>Q4</b></td><td>Feature progress?</td><td>At-risk list · Features by State</td></tr>
+      <tr><td><b>Q5</b></td><td>Risk and alignment?</td><td>Risk, blocked and orphan tiles</td></tr>
     </table>
-    <div class="callout insight mt-s"><b class="t">The removal test</b>If you can't say which question a widget answers, it's decoration. When the dashboard grows, anything that serves none of the five comes off.</div>
+    <div class="callout insight mt-s"><b class="t">The removal test</b>A widget that answers none of the five is decoration. It comes off.</div>
   </div>
-  <aside class="notes"><p>Constraint for participants: at least one question about Features, and at least one that looks forward to next sprint. CFD and Cycle Time are diagnostics that support Q1 and Q2.</p></aside>
+  <aside class="notes"><p>The model questions in full. Q1: what are both teams working on this sprint, and is it on track? Q2: what have we delivered, and is delivery steady? Q3: are there urgent bugs, and are they growing? Q4: how are the Digital Features progressing toward their target dates? Q5: what's at risk or blocked, and is our effort going where the portfolio needs it?</p><p>Constraint for participants: at least one question about Features, and at least one that looks forward to next sprint. CFD and Cycle Time are diagnostics for when Q1 or Q2 looks wrong.</p></aside>
 </section>
 
 <section class="slide chart-paper d2" data-title="The Command Center" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 5 · Command Center">
@@ -54,15 +54,15 @@
       <div>
         <ul class="legend-list" style="padding:0; margin:0">
           <li>A <b>Markdown header</b>: owner, last review, what each color means.</li>
-          <li><b>Count + list</b> side by side: the tile starts a conversation, the list says which one.</li>
-          <li>Analytics widgets read <b>exactly one team</b>. Set Team first; put its name in the title.</li>
-          <li>A <b>threshold is a policy</b>: decide what turns a tile red, and write it down.</li>
+          <li><b>Count + list</b> side by side: the tile says how many, the list says which.</li>
+          <li>Analytics widgets read <b>one team</b>. Set Team first; name it in the title.</li>
+          <li>A <b>threshold is a policy</b>: agree what turns a tile red, and write it down.</li>
         </ul>
       </div>
       <figure class="win tilt" style="max-height:640px"><div class="bar"><i></i><i></i><i></i><span>Overview › Dashboards › P## - Digital Command Center</span></div><img src="../assets/shots/lab05-command-center-full.png" alt="The finished Digital Command Center dashboard." style="height:550px; object-fit:cover; object-position:top"></figure>
     </div>
   </div>
-  <aside class="notes"><p>Reef: the right query on the wrong page. A reused query brings its own scope; check it against the page title.</p></aside>
+  <aside class="notes"><p>Reef: the right query on the wrong page. The Lab 3 risk query says 8 on a Digital page; the Digital Features at risk are 3. A reused query brings its own scope; check it against the page title.</p><p>The tiles should read 3 / 18 / 1 / 6: Features at risk, urgent bugs, blocked, orphan stories this sprint.</p></aside>
 </section>
 
 <section class="slide night d2" data-title="Diagnostics vs decisions" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 5 · Command Center">
@@ -72,13 +72,13 @@
     <div class="split wide-l mt">
       <figure class="win"><div class="bar"><i></i><i></i><i></i><span>Overview › Dashboards › P## - Digital Banking Exec View</span></div><img src="../assets/shots/lab05-exec-view.png" alt="A six-widget executive view with a bottom-line Markdown header." style="max-height:400px; object-fit:cover; object-position:top"></figure>
       <div>
-        <div class="stat sm"><b style="--c:#e6b450">13 → 6</b><span>widgets. Velocity, burndown, CFD and cycle time stay on the manager's page.</span></div>
-        <div class="callout mt" style="--c:#e6b450; background:rgba(255,255,255,.08); color:#fff"><b class="t">The most important widget</b>is words: a bottom line and the decision needed. It's the only place <b>you</b> say what the numbers mean.</div>
-        <div class="callout key mt frag" style="--c:var(--glass); background:rgba(255,255,255,.08); color:#fff"><b class="t">The 30-second test</b>Show the room the exec view for 30 seconds, then hide it. Can they say the bottom line and the decision being asked?</div>
+        <div class="stat sm"><b style="--c:#e6b450">13 → 6</b><span>widgets. The diagnostics stay on the manager's page.</span></div>
+        <div class="callout mt" style="--c:#e6b450; background:rgba(255,255,255,.08); color:#fff"><b class="t">The most important widget</b>is words: a bottom line and the decision needed.</div>
+        <div class="callout key mt frag" style="--c:var(--glass); background:rgba(255,255,255,.08); color:#fff"><b class="t">The 30-second test</b>Show the exec view for 30 seconds, then hide it. Can the room say the bottom line and the ask?</div>
       </div>
     </div>
   </div>
-  <aside class="notes"><p>Velocity side by side on an exec page invites the cross-team comparison you warned against yesterday.</p></aside>
+  <aside class="notes"><p>What stays on the manager's page: both Velocity widgets, the Sprint 14 burndown, the CFD and Cycle Time. Velocity side by side on an exec page invites the cross-team comparison you warned against yesterday.</p><p>The header is the only place <b>you</b> say what the numbers mean. This Part is an Extra knot; Lab 8 has a fallback if participants skip it.</p></aside>
 </section>
 
 <!--TK:5-->
@@ -94,9 +94,8 @@
       <div class="card" style="border-top:6px solid #8fd6cf"><span class="tag">Team B · Digital Accounts</span><div class="stat"><b>26</b><span>points last sprint. Has never broken 26.</span></div></div>
     </div>
     <div class="poll mt" style="grid-template-columns:1fr 1fr; display:grid; gap:20px"><div class="opt"><span class="l">A</span>Mobile Banking needs help</div><div class="opt"><span class="l">B</span>Digital Accounts needs help</div></div>
-    <p class="small mt"><b style="color:#fff">Priya, 9:12 AM:</b> "Someone saw 44 against 26 and asked if Grace's team needs support. Diego tells me Mobile is drowning. I'd rather not guess."</p>
   </div>
-  <aside class="notes"><p>Writing the judgment down first is the only honest way to learn which numbers fool you. Most rooms split; some pick B because of "lower throughput".</p></aside>
+  <aside class="notes"><p>Priya, 9:12 AM: "Someone saw 44 against 26 and asked if Grace's team needs support. Diego tells me Mobile is drowning. I'd rather not guess."</p><p>Writing the judgment down first is the only honest way to learn which numbers fool you. Most rooms split; some pick B because of "lower throughput". Pair people now: one takes each team.</p></aside>
 </section>
 
 <section class="slide chart-paper d2" data-title="The three-signals rule" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 6 · Which Team Needs Help?">
@@ -160,14 +159,13 @@
         <ul class="ticks" style="margin-top:8px">
           <li style="font-size:23px">Limit WIP; stop mid-sprint intake</li>
           <li style="font-size:23px">Add or swarm on test capacity</li>
-          <li style="font-size:23px">Reserve capacity for bugs; agree a quality bar</li>
-          <li style="font-size:23px">Each action: an owner and a metric</li>
+          <li style="font-size:23px">Reserve capacity for bugs</li>
         </ul>
       </div>
     </div>
-    <div class="callout mt" style="--c:#e6b450; background:rgba(255,255,255,.08); color:#fff"><b class="t">Goodhart's law</b>When a measure becomes a target, it stops being a good measure. Never set a goal a team can hit by changing what it types.</div>
+    <div class="callout mt" style="--c:#e6b450; background:rgba(255,255,255,.08); color:#fff"><b class="t">Goodhart's law</b>When a measure becomes a target, it stops being a good measure.</div>
   </div>
-  <aside class="notes"><p>Metrics are conversation starters. "Help" never means a velocity target.</p></aside>
+  <aside class="notes"><p>Every action gets an owner and a metric to watch, and the quality bar becomes a Definition of Done that ends at Closed. Never set a goal a team can hit by changing what it types.</p><p>Metrics are conversation starters. "Help" never means a velocity target.</p></aside>
 </section>
 
 <!--TK:6-->
@@ -215,29 +213,29 @@
         <div class="opt right"><span class="l">D</span>Four</div>
       </div>
       <div class="frag ans">
-        <div class="stat"><b style="--c:#e6b450">Four</b><span>Mobile Banking, Security and Core Platform are on the plan. Digital Accounts' card-lock API is on <b>no plan at all</b>: it has no sprint.</span></div>
-        <p class="big mt" style="color:#dbe8f3; font-size:26px">The plan shows three. The story links show four. That gap is the lesson of this lab.</p>
+        <div class="stat"><b style="--c:#e6b450">Four</b><span>Three teams are on the plan. Digital Accounts' card-lock API has <b>no sprint</b>, so it's on no plan at all.</span></div>
+        <p class="big mt" style="color:#dbe8f3; font-size:26px">The plan shows three. The story links show four.</p>
       </div>
     </div>
   </div>
-  <aside class="notes"><p>Most rooms answer B or C. The fourth team only appears when you query the story-level links directly.</p></aside>
+  <aside class="notes"><p>Most rooms answer B or C. Mobile Banking, Security and Core Platform are on the plan. The fourth team only appears when you query the story-level links directly (Part 4). That gap is the lesson of this lab.</p></aside>
 </section>
 
 <section class="slide chart-paper d2" data-title="Drop below the waterline" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Two altitudes · the story links size the problem</div>
+    <div class="eyebrow"><span class="pip"></span>Two altitudes</div>
     <h2>The real handoff is narrower. That means options.</h2>
     <table class="t mt" style="font-size:21px">
       <tr><th>Predecessor</th><th>→ Successor</th><th>Status</th></tr>
-      <tr class="hot"><td>Risk score API · <b>Security</b> · Sprint 16</td><td>Confirm or deny a flagged transaction · Mobile · <b>Sprint 14</b>, blocked</td><td><span class="pillr red">2 sprints early</span></td></tr>
-      <tr class="hot"><td>Risk score API · Security · Sprint 16</td><td>Show real-time alert in app · Mobile · Sprint 15</td><td><span class="pillr red">conflict</span></td></tr>
+      <tr class="hot"><td>Risk score API · <b>Security</b> · Sprint 16</td><td>Confirm or deny · Mobile · <b>Sprint 14</b>, blocked</td><td><span class="pillr red">2 sprints early</span></td></tr>
+      <tr class="hot"><td>Risk score API · Security · Sprint 16</td><td>In-app alert · Mobile · Sprint 15</td><td><span class="pillr red">conflict</span></td></tr>
       <tr><td>Decision feedback · Security · Sprint 16</td><td>Auto-lock card · Mobile · Sprint 16</td><td><span class="pillr amber">same sprint</span></td></tr>
       <tr class="ok"><td>Push channel · <b>Core Platform</b> · Sprint 14</td><td>Push notification · Mobile · Sprint 15</td><td><span class="pillr green">ok</span></td></tr>
       <tr><td>Card lock API · <b>Digital Accounts</b> · <i>no sprint</i></td><td>Auto-lock card · Mobile · Sprint 16</td><td><span class="pillr grey">invisible</span></td></tr>
     </table>
-    <div class="callout reef mt"><b class="t">No line is not no risk</b>Plans draw only Predecessor/Successor links between <b>dated items on the plan</b>. The fourth team never appears. Pair every plan with a direct-links query.</div>
+    <div class="callout reef mt"><b class="t">No line is not no risk</b>Pair every plan with a direct-links query.</div>
   </div>
-  <aside class="notes"><p>The confirm/deny UI is already built; it lacks only the API. That's why contract-first is a real option.</p></aside>
+  <aside class="notes"><p>The Feature line says Fraud Alerts waits for all of Fraud Scoring Engine v2, a 65-point Feature ending in Sprint 17. The story links say it waits for one 8-point story, the risk-score API, in Sprint 16.</p><p>Plans draw only Predecessor/Successor links between dated items on the plan, so the fourth team never appears. The confirm/deny UI is already built; it lacks only the API. That's why contract-first is a real option.</p></aside>
 </section>
 
 <section class="slide reefy d2" data-title="Bottlenecks are unmade decisions" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
@@ -245,33 +243,32 @@
     <div class="eyebrow"><span class="pip"></span>Follow the evidence to the root cause</div>
     <h2>Security isn't slow. Security is ranking the portfolio for you.</h2>
     <div class="grid3 mt-l">
-      <div class="stat"><b style="--c:#ff9c86">58%</b><span>of Security's Sprint 14 points are mandatory exam work</span></div>
-      <div class="stat"><b style="--c:#e6b450">~21</b><span>points a sprint, steady for five sprints, while plans grew by half</span></div>
-      <div class="stat"><b>Last</b><span>where the mandatory Compliance Epic sits on the backlog (Lab 1)</span></div>
+      <div class="stat"><b style="--c:#ff9c86">58%</b><span>of Security's Sprint 14 points go to mandatory exam work</span></div>
+      <div class="stat"><b style="--c:#e6b450">~21</b><span>points a sprint for five sprints, while plans grew by half</span></div>
+      <div class="stat"><b>Last</b><span>the mandatory Compliance Epic's rank (Lab 1)</span></div>
     </div>
     <div class="callout mt-l" style="--c:#ff9c86; background:rgba(255,255,255,.08); color:#f6e6e1; font-size:28px"><b class="t">The pattern</b>When the portfolio doesn't rank mandatory work, the busiest team ranks it, and priority number one pays.</div>
   </div>
-  <aside class="notes"><p>Evidence: Fraud Scoring Engine v2's Target Date moved on Sprint 14 day 2, with Aisha's comment in History. "Just ask Security to work harder" is the one option the evidence rules out.</p></aside>
+  <aside class="notes"><p>Evidence: Fraud Scoring Engine v2's Target Date moved on Sprint 14 day 2, with Aisha's comment in History. "Just ask Security to work harder" is the one option the evidence rules out.</p><p>Part 5 is an Extra knot, so most of the room hasn't seen this evidence. Give them this slide before Part 6; the lab also has a collapsed summary at the top of Part 6.</p></aside>
 </section>
 
 <section class="slide chart-paper d2" data-title="Give Simone real options" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
   <div class="content">
     <div class="eyebrow"><span class="pip"></span>The options matrix</div>
     <h2>Bring options, not alarms.</h2>
-    <table class="t tight mt-s" style="font-size:16.5px">
-      <tr><th>Option</th><th>Effect on the date</th><th>Risk</th><th>Who pays</th><th>Who decides</th></tr>
-      <tr class="hot"><td><b>0 · Do nothing</b></td><td>Misses PI 4, found at the System Demo</td><td>Maximum surprise</td><td>Members, trust in PI commitments</td><td>Nobody. That's the problem.</td></tr>
-      <tr><td><b>1 · Re-sequence Security</b></td><td>Sprint 16 possible, not certain</td><td>Sprint 15 already over capacity</td><td>Adaptive MFA slips</td><td>Simone, with Aisha</td></tr>
-      <tr><td><b>2 · Contract-first</b></td><td>Shortens everything after the API</td><td>Contract changes cause rework</td><td>A little rework in Mobile</td><td>Hannah and Aisha</td></tr>
-      <tr><td><b>3 · Descope the MVP</b></td><td>Sprint 16 realistic for alerts + confirm/deny</td><td>Members lock cards another way for a PI</td><td>Auto-lock waits a PI</td><td>Simone, Hannah, Priya</td></tr>
-      <tr><td><b>4 · Borrow Core Platform</b></td><td>Could pull the API forward</td><td>Ramp-up and fraud-system access</td><td>Core Platform's spare capacity</td><td>Nadia and Aisha, via Ruth</td></tr>
-      <tr><td><b>5 · Move the date</b></td><td>Sprint 17, honestly</td><td>Fraud exposure lasts a sprint</td><td>PI 4 credibility</td><td>Dana and Simone</td></tr>
-      <tr><td><b>6 · Fix the ranking</b></td><td>None this PI; prevents the next</td><td>An uncomfortable conversation</td><td>Nothing new: the cost becomes visible</td><td>Simone and the ExCo, with Ruth</td></tr>
-      <tr><td><b>7 · Question the link</b></td><td>Could decouple from the engine's Sprint 17</td><td>Rework when v2 lands</td><td>Security</td><td>Aisha and Hannah</td></tr>
+    <table class="t tight mt-s" style="font-size:18px">
+      <tr><th>Option</th><th>Effect on the date</th><th>Who pays</th><th>Who decides</th></tr>
+      <tr class="hot"><td><b>0 · Do nothing</b></td><td>Misses PI 4, found at the System Demo</td><td>Members, trust in PI commitments</td><td>Nobody. That's the problem.</td></tr>
+      <tr><td><b>1 · Re-sequence Security</b></td><td>Sprint 16 possible, not certain</td><td>Adaptive MFA slips</td><td>Simone, with Aisha</td></tr>
+      <tr><td><b>2 · Contract-first</b></td><td>Shortens everything after the API</td><td>A little rework in Mobile</td><td>Hannah and Aisha</td></tr>
+      <tr><td><b>3 · Descope the MVP</b></td><td>Sprint 16 realistic for alerts + confirm/deny</td><td>Auto-lock waits a PI</td><td>Simone, Hannah, Priya</td></tr>
+      <tr><td><b>4 · Borrow Core Platform</b></td><td>Could pull the API forward</td><td>Core Platform's spare capacity</td><td>Nadia and Aisha, via Ruth</td></tr>
+      <tr><td><b>5 · Move the date</b></td><td>Sprint 17, honestly</td><td>PI 4 credibility</td><td>Dana and Simone</td></tr>
+      <tr><td><b>6 · Fix the ranking</b></td><td>None this PI; prevents the next</td><td>Nothing new: the cost becomes visible</td><td>Simone and the ExCo, with Ruth</td></tr>
+      <tr><td><b>7 · Question the link</b></td><td>Could decouple from the engine's Sprint 17</td><td>Security</td><td>Aisha and Hannah</td></tr>
     </table>
-    
   </div>
-  <aside class="notes"><p>Simone is the decider on most options, because the trade is inside her own Epic. Every option has a cost and a named decider, including doing nothing.</p></aside>
+  <aside class="notes"><p>Read down the last column: Simone is named on four of the seven options, because both priorities in conflict are hers. Every option has a cost and a named decider, including doing nothing.</p><p>The risk of each, from the lab's model matrix. 0: maximum surprise. 1: Sprint 15 is already over capacity. 2: contract changes cause rework. 3: members lock cards another way for a PI. 4: ramp-up and fraud-system access. 5: fraud exposure lasts a sprint. 6: an uncomfortable conversation. 7: rework when v2 lands.</p></aside>
 </section>
 
 <!--TK:7-->
@@ -295,12 +292,12 @@
     <div class="eyebrow"><span class="pip"></span>Choose the argument first</div>
     <h2>Two risks earn Dana's ten minutes.</h2>
     <div class="grid2 mt-l">
-      <div class="card accent" style="--c:var(--red)"><span class="tag" style="color:var(--red)">Risk 1 · Priority #1</span><h3>Fraud Alerts will miss PI 4</h3><p>4% done. The API it needs lands in Sprint 16, squeezed by mandatory exam work.</p></div>
+      <div class="card accent" style="--c:var(--red)"><span class="tag" style="color:var(--red)">Risk 1 · Priority #1</span><h3>Fraud Alerts will miss PI 4</h3><p>4% done. Its API lands in Sprint 16, squeezed by mandatory exam work.</p></div>
       <div class="card accent" style="--c:var(--coral)"><span class="tag" style="color:var(--coral)">Risk 2 · Delivery health</span><h3>Mobile Banking is overloaded</h3><p>71% of plan, 42 open bugs with 3 Critical, Check Deposit misses this sprint.</p></div>
     </div>
-    <div class="callout reef mt-l"><b class="t">Reef: the loudest chart in the room</b>Member Support's velocity "collapse" looks scarier than either. Check how a number is made before you escalate it (Day 3 shows why).</div>
+    <div class="callout reef mt-l"><b class="t">Reef: the loudest chart in the room</b>Member Support's velocity "collapse" is a data problem. Check how a number is made before you escalate it.</div>
   </div>
-  <aside class="notes"><p>A good risk has a priority at stake, evidence that holds up, and a decision someone senior can make.</p></aside>
+  <aside class="notes"><p>A good risk has a priority at stake, evidence that holds up, and a decision someone senior can make. Member Support's chart looks scarier than either risk: finished stories were left in Resolved, and one Closed story has no Story Points. Lab 11 on Day 3 proves it.</p></aside>
 </section>
 
 <section class="slide chart-paper d2" data-title="From metric to member" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
@@ -327,12 +324,12 @@
         <div class="opt right"><span class="l">C</span>Neither, on its own. It needs a baseline.</div>
       </div>
       <div class="frag ans">
-        <p class="big" style="color:#dbe8f3">It's week 2 of PI 4's second sprint, and Features close near their Target Dates. Only <b>Check Deposit</b> is due now, and it won't close. <b>That's</b> the red.</p>
-        <div class="callout mt" style="--c:#e6b450; background:rgba(255,255,255,.08); color:#fff"><b class="t">Reef: a number with no baseline</b>Give every executive number a comparison: against plan, against last month, or against a threshold.</div>
+        <p class="big" style="color:#dbe8f3">Features close near their Target Dates. Only <b>Check Deposit</b> is due now, and it won't close. <b>That's</b> the red.</p>
+        <div class="callout mt" style="--c:#e6b450; background:rgba(255,255,255,.08); color:#fff"><b class="t">Reef: a number with no baseline</b>Compare every executive number with a plan, last month, or a threshold.</div>
       </div>
     </div>
   </div>
-  <aside class="notes"><p>Ask the room to vote before revealing. A tile like this with a red rule would cause a false alarm every PI.</p></aside>
+  <aside class="notes"><p>Ask the room to vote before revealing. It's week 2 of PI 4's second sprint; the other 12 committed Features aren't due yet. A tile like this with a red rule would cause a false alarm every PI.</p></aside>
 </section>
 
 <section class="slide chart-paper d2" data-title="Bottom line up front" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
@@ -350,23 +347,21 @@
       </ol>
       <figure class="win"><div class="bar"><i></i><i></i><i></i><span>P## - METP Executive Status</span></div><img src="../assets/shots/lab08-exec-dashboard.png" alt="The executive status dashboard with a BLUF panel and threshold-colored tiles." style="max-height:470px; object-fit:cover; object-position:top"></figure>
     </div>
-    <p class="small mt-s">An executive should be able to stop after two sentences and still know what to do. Every number on the dashboard sits next to a threshold or a baseline.</p>
   </div>
-  <aside class="notes"><p>Under pressure from Dana's question cards, answer the same way: answer, evidence, decision.</p></aside>
+  <aside class="notes"><p>An executive should be able to stop after two sentences and still know what to do. Decisions sit second because they're what Dana reads for. Every number on the dashboard sits next to a threshold or a baseline.</p><p>Under pressure from Dana's question cards, answer the same way: answer, evidence, decision.</p></aside>
 </section>
 
 <section class="slide chart-paper d2" data-title="A model bottom line" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>A model answer · the BLUF panel at the top of the exec dashboard</div>
+    <div class="eyebrow"><span class="pip"></span>A model BLUF panel</div>
     <h2>Two sentences. Two decisions. Two names.</h2>
     <div class="card mt-l" style="padding:40px 46px; border-left:8px solid var(--brass)">
       <p style="font-size:20px; color:var(--muted); letter-spacing:.1em; text-transform:uppercase; font-weight:800">METP Executive Status · Updated: Sprint 14, week 2</p>
       <p class="mt" style="color:var(--ink); font-size:32px; line-height:1.45"><b>Bottom line:</b> Fraud Alerts (priority 1) misses PI 4 unless Simone makes one trade this week. Mobile Banking needs two sprints of stabilization.</p>
       <p class="mt" style="color:var(--ink); font-size:32px; line-height:1.45"><b>Decisions needed:</b> (1) <b>Simone</b>: API into Sprint 15, or Fraud Alerts to Sprint 17. (2) <b>Dana</b>: no mid-sprint intake for Mobile, plus temporary test capacity.</p>
     </div>
-    <p class="small mt">Thresholds sit underneath: at-risk Features green at 3 or fewer · Mobile P1 bugs green at 0 · PI 4 closed read against Target Dates.</p>
   </div>
-  <aside class="notes"><p>Dana can stop reading after the first sentence and still know what to do. Everything else on the dashboard is evidence for these lines.</p></aside>
+  <aside class="notes"><p>This sits at the top of the executive dashboard. Dana can stop reading after the first sentence and still know what to do. Everything else on the dashboard is evidence for these lines.</p><p>Thresholds sit underneath: at-risk Features green at 3 or fewer · Mobile P1 bugs green at 0 · PI 4 closed read against Target Dates.</p></aside>
 </section>
 
 <section class="slide night d2" data-title="Set the review rhythm" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
@@ -374,12 +369,12 @@
     <div class="eyebrow"><span class="pip"></span>Two reviews, thirty minutes each</div>
     <h2>A briefing is a snapshot. A review keeps it true.</h2>
     <div class="grid2 mt">
-      <div class="card"><svg class="icon"><use href="#i-calendar"/></svg><span class="tag">Weekly delivery review</span><h3>"What changed, what's stuck?"</h3><p>You, Ruth, the Product Owners. Unblock and re-plan inside the PI. Every red item leaves with an owner.</p></div>
-      <div class="card"><svg class="icon" style="--c:#e6b450"><use href="#i-scale"/></svg><span class="tag" style="color:#e6b450">Monthly steering review</span><h3>"Still the right things?"</h3><p>Dana and the executives. Decide trade-offs between priorities, update the Epic rank, record decisions.</p></div>
+      <div class="card"><svg class="icon"><use href="#i-calendar"/></svg><span class="tag">Weekly delivery review</span><h3>"What changed, what's stuck?"</h3><p>You, Ruth, the Product Owners. Every red item leaves with an owner.</p></div>
+      <div class="card"><svg class="icon" style="--c:#e6b450"><use href="#i-scale"/></svg><span class="tag" style="color:#e6b450">Monthly steering review</span><h3>"Still the right things?"</h3><p>Dana and the executives. Trade-offs, Epic rank, recorded decisions.</p></div>
     </div>
     <div class="callout mt" style="--c:#e6b450; background:rgba(255,255,255,.08); color:#fff"><b class="t">The rule that would have saved Lab 7</b>If a date moved in Azure DevOps, the dependent dates move in the same meeting.</div>
   </div>
-  <aside class="notes"><p>A stale dashboard is worse than none, because people trust it. If the BLUF panel still says Sprint 14 in Sprint 16, it's telling the committee something false in your name.</p></aside>
+  <aside class="notes"><p>Weekly: unblock and re-plan inside the PI. Monthly: decide trade-offs between priorities, update the Epic rank, record decisions. This is Lab 8 Part 5, an Extra knot.</p><p>A stale dashboard is worse than none, because people trust it. If the BLUF panel still says Sprint 14 in Sprint 16, it's telling the committee something false in your name.</p></aside>
 </section>
 
 <!--TK:8-->

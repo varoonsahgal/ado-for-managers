@@ -1,6 +1,6 @@
 # HarborPoint training environment
 
-This tooling builds the seeded Azure DevOps Services project **HarborPoint** for *Azure DevOps for Managers*. The project uses the Agile process. Its realistic, backdated history makes velocity, burndown, CFD, cycle time, rollups and delivery plans show exactly what the labs describe.
+This tooling builds the seeded Azure DevOps Services project **HarborPoint** for *Lead Smarter with Azure DevOps*. The project uses the Agile process. Its realistic, backdated history makes velocity, burndown, CFD, cycle time, rollups and delivery plans show exactly what the labs describe.
 
 | Piece | Module | What it does |
 |---|---|---|

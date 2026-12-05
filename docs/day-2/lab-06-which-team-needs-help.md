@@ -19,7 +19,7 @@ next_hook: "Real-Time Fraud Alerts, priority number one, is 4% done, and the Chi
 !!! briefing "Mission briefing"
     Your Command Center's legend says never compare velocity across teams. A steering slide just did: **Mobile Banking** completed 44 points last sprint, up a third in five sprints; **Digital Accounts** completed 26, as always. Someone asked whether Digital Accounts "needs help getting its numbers up". Diego Ramirez, Mobile's engineering manager, says his team is flat out. Only one of those points at the team that needs help.
 
-    Treat it as a case: a gut call, then evidence in three families (**output**, **flow**, **outcomes**), then a verdict and a half-page help plan.
+    Treat it as a case: a gut call, then evidence in three families (**output**, **flow**, **outcomes**), then a verdict and a short help plan.
 
     **Done looks like:**
 
@@ -47,12 +47,11 @@ Steering went sideways. Someone saw 44 against 26 and asked if Grace's team need
 - **Teams you'll read (never change):** `Mobile Banking` and `Digital Accounts`. In-context Analytics report settings (**Velocity by**, rolling periods) are **per user**, so change them freely.
 - **Your Command Center** from [Lab 5](lab-05-command-center.md) already holds Mobile's Velocity, CFD and Cycle Time widgets: your fastest route. Every signal also has an in-context route.
 - **You'll create:** at most two extra widgets on your own Command Center, and the wiki page `/Training/P##/Mobile Banking Help Plan`.
-- **Work in pairs if you can:** one takes each team, then you merge the case file. Half the clicking, twice the arguing.
-- **Time-box:** 35 minutes in class, in pairs: each of you takes one team. Gut call 2, evidence 25 (Parts 3 to 5), verdict 8. Write the help plan as three bullets, not half a page.
+- **Time-box:** 35 minutes in class, in pairs: each of you takes one team, then you merge the case file. Gut call 2, evidence 25 (Parts 3 to 5), verdict 8. Keep the help plan to a line or two per item.
 
 ## Part 1 — Make the gut call
 
-**The question:** judged only on the steering slide, which team needs help? Answer before you see any evidence. Here is the whole slide, from each team's Velocity report:
+**The question:** judged only on the steering slide, which team needs help? Here is the whole slide, from each team's Velocity report:
 
 | Sprint 13 | Mobile Banking | Digital Accounts |
 |:--|--:|--:|
@@ -67,22 +66,7 @@ Steering went sideways. Someone saw 44 against 26 and asked if Grace's team need
     2. **Confidence:** 1 to 5.
     3. **The one number that drove it.**
 
-Your instructor will take a show of hands. Don't edit your gut call afterwards: comparing it with your verdict is half the lesson.
-
-<div class="quiz quick" markdown>
-
-**Halfway through the evidence, your partner wants to rewrite the gut call at the top of your page "so the page tells one story". What do you say?**
-
-- [ ] Rewrite it, and lower the confidence score to match
-- [x] Leave it alone: comparing it with the verdict is the point
-- [ ] Delete it, since only the evidence matters now
-- [ ] Rewrite it after the verdict, so the two agree
-
-<div class="quiz-why" markdown>
-A gut call only teaches you something if it stays as you first wrote it. Next to the verdict, it shows which number fooled you, so you can distrust that kind of number next time. Rewrite it and the lesson is gone.
-</div>
-
-</div>
+Your instructor will take a show of hands. Don't edit your gut call afterwards: next to your verdict, it shows which number fooled you.
 
 !!! checkpoint "Checkpoint"
     - [ ] My gut call, confidence and deciding number are written at the top of my help plan page
@@ -92,7 +76,7 @@ A gut call only teaches you something if it stays as you first wrote it. Next to
 
 ## Part 2 — Open the case file
 
-**The question:** what evidence would settle it? Copy this table below your gut call. Parts 3, 4 and 5 each fill one family.
+**The question:** what evidence would settle it? Copy this table below your gut call. Parts 3, 4 and 5 each fill one family, for **both** teams.
 
 | # | Family | Signal | Where it lives | Mobile Banking | Digital Accounts | What it means |
 |:-:|:--|:--|:--|:--|:--|:--|
@@ -106,31 +90,16 @@ A gut call only teaches you something if it stays as you first wrote it. Next to
 | 8 | Outcomes | Feature progress | Features backlog rollup | | | |
 
 !!! why "Why fill every row, for both teams"
-    Whichever team you suspect, the other one is your baseline. It shows what normal looks like on the same charts, over the same sprints. And filling every row, not only the ones that fit your gut call, keeps you from collecting just the evidence that agrees with you.
+    The team you don't suspect is your baseline, and filling every row stops you collecting only the evidence that agrees with your gut call.
 
 !!! insight "Lighthouse insight: the three signals rule"
-    Velocity can rise because a team got faster, or because its estimates grew. A burndown can flatten because the team is stuck, or because nobody moved the cards. Before you act, find **three independent signals**, one from each family:
+    Any one chart can fool you: velocity rises when estimates grow, and a burndown flattens when nobody moves the cards. Before you act, find **three independent signals**, one from each family:
 
     - **Output:** how much finished (velocity, throughput, reliability)
     - **Flow:** where work waits on the way (CFD, cycle time, work in progress)
     - **Outcomes:** what the output was worth (quality, alignment, Feature progress)
 
-    When all three point the same way, act. When they disagree, go and ask the team, because the disagreement *is* the finding.
-
-<div class="quiz quick" markdown>
-
-**A team's velocity is up and its cycle time is steady, but its open bugs have doubled. What's your next move?**
-
-- [ ] Call it healthy: two of the three signals look good
-- [ ] Get it help now: the bug trend outweighs the rest
-- [x] Ask the team what's going on: the signals disagree
-- [ ] Wait a sprint and see which signal wins
-
-<div class="quiz-why" markdown>
-The rule needs all three families to agree before you act. Here output and flow look fine but outcomes don't, so you have no verdict either way. The disagreement is the finding: take it to the team and ask what's behind the bugs.
-</div>
-
-</div>
+    When all three point the same way, act. When they disagree (say, velocity up and cycle time steady, but bugs doubling), ask the team: the disagreement *is* the finding.
 
 !!! checkpoint "Checkpoint"
     - [ ] The eight-row evidence table sits below my gut call
@@ -177,10 +146,7 @@ The rule needs all three families to agree before you act. Here output and flow 
 </figure>
 
 !!! reef "Reef ahead: “Digital Accounts has the lowest throughput, so it needs help”"
-    If your gut call was Digital Accounts, so was the steering group's. Digital Accounts does finish fewer stories (9 or 10 against Mobile's 12), but it finishes **what it plans**, at 89 to 100% every sprint. Lower throughput with steady delivery is a **capacity fact** ("this team finishes less") to plan around, not a **health problem** ("this team is getting worse"). "Help" aimed at a healthy team usually means pressure, and pressure buys inflated estimates and less predictability.
-
-!!! insight "Lighthouse insight: velocity measures estimates, throughput measures finishing"
-    **Velocity** sums a team's own estimates for what it finished: a planning input *for that team* only. **Throughput** counts items finished, and nobody can re-estimate a "1". When velocity climbs and throughput stays flat, the yardstick changed, not the speed. Watch both, and as [Lab 4](../day-1/lab-04-sprint-delivery-report.md) showed, never compare either across teams.
+    If your gut call was Digital Accounts, so was the steering group's. It does finish fewer stories (9 or 10 against Mobile's 12), but it finishes **what it plans**, at 89 to 100% every sprint. That's a **capacity fact** to plan around, not a **health problem**. "Help" aimed at a healthy team usually means pressure, and pressure buys inflated estimates.
 
 <div class="quiz quick" markdown>
 
@@ -192,7 +158,7 @@ The rule needs all three families to agree before you act. Here output and flow 
 - [ ] Whether it can keep growing this fast
 
 <div class="quiz-why" markdown>
-Same number of stories, more points: each story got bigger on paper. Mobile shows the same pattern: about 12 stories a sprint while its points rose from 33 to 44. Nothing finished faster, so ask about estimates, not speed.
+**Velocity** sums the team's own estimates; **throughput** counts items finished, and nobody can re-estimate a "1". Same count, more points: each story got bigger on paper, as Mobile's did. Ask about estimates, not speed.
 </div>
 
 </div>
@@ -208,10 +174,10 @@ Output says Mobile promises more and delivers less. It doesn't say why.
 
 ## Part 4 — Exhibit B: flow
 
-**The question:** where does Mobile's work get stuck, and what does the wait cost? Mobile Banking moves stories New → Active → Resolved → Closed, and **Resolved** means *code complete, waiting for QA*. Hold that thought.
+**The question:** where does Mobile's work get stuck, and what does the wait cost? Mobile moves stories New → Active → Resolved → Closed, and **Resolved** means *code complete, waiting for QA*.
 
 !!! predict "Make a call"
-    In Sprint 9, a Mobile Banking story took about **3.5 days** from Active to Closed. Before you open a chart, guess: **how long by Sprint 13?** And has Digital Accounts' cycle time moved the same way?
+    In Sprint 9, a Mobile Banking story took about **3.5 days** from Active to Closed. Guess: **how long by Sprint 13?** And has Digital Accounts' cycle time moved the same way?
 
 !!! challenge "Challenge: Find the bottleneck"
     Fill rows 4 and 5 for both teams. Then name **where** in Mobile Banking's process work waits, **why**, and **what's waiting there right now**.
@@ -244,13 +210,13 @@ Output says Mobile promises more and delivers less. It doesn't say why.
 <figure class="hp-shot" data-shot="lab06-cycle-time-pair" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - Digital Command Center › Cycle Time · two teams</span></div>
 
-![Same widget, two teams. Mobile's moving average climbs from about 3 days to about 9, and its shaded spread widens. Digital Accounts holds at 4 to 5 days. (Watch the axes: they differ.)](../assets/shots/lab06-cycle-time-pair.png){ loading=lazy }
+![Same widget, two teams. Mobile's moving average climbs from about 3.5 days to about 9, and its shaded spread widens. Digital Accounts holds at 4 to 5 days. (Watch the axes: they differ.)](../assets/shots/lab06-cycle-time-pair.png){ loading=lazy }
 
-<figcaption markdown>Same widget, two teams. Mobile's moving average climbs from about 3 days to about 9, and its shaded spread widens. Digital Accounts holds at 4 to 5 days. (Watch the axes: they differ.)</figcaption>
+<figcaption markdown>Same widget, two teams. Mobile's moving average climbs from about 3.5 days to about 9, and its shaded spread widens. Digital Accounts holds at 4 to 5 days. (Watch the axes: they differ.)</figcaption>
 </figure>
 
 !!! insight "Lighthouse insight: more in progress means slower, not faster"
-    Little's Law: **average time in progress ≈ work in progress ÷ finishing rate**. Mobile has about 10 stories in progress (7 Active, 3 Resolved) and finishes about 12 a sprint, so a story spends most of a sprint in flight. Digital Accounts has 3 in progress, finishes about 10, and moves stories through in days. Ethan Brooks alone has six active items.
+    Little's Law: **average time in progress ≈ work in progress ÷ finishing rate**. Mobile has about 10 stories in progress (7 Active, 3 Resolved; Ethan Brooks alone has six active items) and finishes about 12 a sprint, so a story spends most of a sprint in flight. Digital Accounts has 3 in progress, finishes about 10, and moves stories through in days.
 
 <div class="quiz quick" markdown>
 
@@ -262,7 +228,7 @@ Output says Mobile promises more and delivers less. It doesn't say why.
 - [x] The stories sitting in **Resolved** right now
 
 <div class="quiz-why" markdown>
-Velocity credits only Closed work. On Mobile's board, **Resolved** means code complete, waiting for QA, and 3 stories worth 11 points sit there now. Diego is partly right: the code is written. It just isn't delivered until it's tested.
+Velocity credits only Closed work, and 3 stories worth 11 points sit in Resolved now. Diego is partly right: the code is written. It just isn't delivered until it's tested.
 </div>
 
 </div>
@@ -276,7 +242,7 @@ Velocity credits only Closed work. On Mobile's board, **Resolved** means code co
 
 ## Part 5 — Exhibit C: outcomes
 
-**The question:** what is the output worth? A team can finish plenty, fast, and still fall behind if the work creates rework or isn't what the portfolio needs.
+**The question:** what is the output worth? A team can finish plenty and still fall behind if the work creates rework or serves no Feature.
 
 !!! challenge "Challenge: What is the output worth?"
     Fill rows 6 to 8 for both teams. For row 7, compute the orphan share for at least **Sprint 9 and Sprint 13**. For row 8, stay at Feature altitude: which Features moved, and which are due?
@@ -316,7 +282,7 @@ Velocity credits only Closed work. On Mobile's board, **Resolved** means code co
 - [ ] Unclear until you compare it with another team
 
 <div class="quiz-why" markdown>
-Velocity counts what finished, not what it was worth. Tripled bugs are debt the team pays back later, and points with no parent Feature move no Feature forward. Another team's numbers wouldn't help: points are each team's own scale.
+Velocity counts what finished, not what it was worth. Tripled bugs are debt the team pays back later, and points with no parent Feature move no Feature forward.
 </div>
 
 </div>
@@ -330,10 +296,10 @@ Velocity counts what finished, not what it was worth. Tripled bugs are debt the 
 
 ## Part 6 — Deliver the verdict and the help plan
 
-**The question:** which team needs help, and what help fixes the cause? Count how many of the three families point at each team, then look back at your gut call.
+**The question:** which team needs help, and what help fixes the cause? Count how many families point at each team, then look back at your gut call.
 
 !!! challenge "Challenge: The help plan"
-    Write the verdict and a half-page help plan on `/Training/P##/Mobile Banking Help Plan`:
+    Write the verdict and help plan on `/Training/P##/Mobile Banking Help Plan`, a line or two per item:
 
     1. **Verdict** in two sentences, citing at least one signal from each family: output, flow and outcomes.
     2. **Three actions.** For each: what changes, **who owns it** (a real HarborPoint name), and **the metric you'll watch**, with the direction you expect it to move.
@@ -365,8 +331,6 @@ Velocity counts what finished, not what it was worth. Tripled bugs are debt the 
 
     Also strong: re-anchor estimates with a few reference stories, and tell Priya now, not at sprint review, that Mobile Check Deposit 2.0 will miss.
 
-    **So what?** *Mobile gets help with its system, and Digital Accounts gets protection.*
-
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>When all three families agree, act</b></p>
 <div class="hp-flow" markdown>
@@ -378,17 +342,14 @@ Velocity counts what finished, not what it was worth. Tripled bugs are debt the 
 <div class="hp-op">=</div>
 <div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-gavel: **Verdict** <em class="hp-big">Help Mobile</em> <small>fix its system, not its effort</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">One chart is an anecdote. All three families point at Mobile, so you act on the causes behind them. When the families disagree, ask the team instead.</p>
+<p class="hp-diagram__cap" markdown="span">All three families point at Mobile, so you act on the causes behind them.</p>
 </div>
 
 !!! deliverable "Deliverable"
-    `/Training/P##/Mobile Banking Help Plan`, in this order: gut call, completed evidence table, verdict, three owned actions with metrics, "will not do" list, and the sentence about the other team. [Lab 8](lab-08-executive-status-review.md) builds its second risk on it.
-
-!!! reef "Reef ahead: fixing the number instead of the team"
-    The fastest "fix" for Mobile's dashboard is to plan less, estimate higher and close stories before Ava tests them. Each moves a number and makes the team worse. If changing what people *type*, not what they *do*, would satisfy an action, rewrite it.
+    `/Training/P##/Mobile Banking Help Plan`: your gut call and evidence table, then the plan. [Lab 8](lab-08-executive-status-review.md) builds its second risk on it.
 
 !!! insight "Lighthouse insight: Goodhart's law, and metrics as conversation starters"
-    *When a measure becomes a target, it ceases to be a good measure.* Make velocity a target and estimates inflate until it's met, with nothing changed. Use metrics to **open** a conversation ("your cycle time doubled; what's happening in Resolved?"), never to close one ("velocity is up, well done"). Diego already knows Ava is swamped; the metric makes it visible enough for someone with authority to act.
+    *When a measure becomes a target, it ceases to be a good measure.* Make velocity a target and estimates inflate until it's met, with nothing changed. Use metrics to **open** a conversation ("your cycle time doubled; what's happening in Resolved?"), never to close one ("velocity is up, well done").
 
 <div class="quiz quick" markdown>
 
@@ -400,16 +361,15 @@ Velocity counts what finished, not what it was worth. Tripled bugs are debt the 
 - [ ] Send mid-sprint requests through Hannah first
 
 <div class="quiz-why" markdown>
-Closing a story before Ava tests it moves a number, not the work. Velocity rises and cycle time drops on paper, but nothing gets tested sooner. The other three change what people do, so their metrics would move for real.
+It changes what people *type*, not what they *do*: velocity rises and cycle time drops on paper, but nothing gets tested sooner. If an action could be satisfied that way, rewrite it.
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] My verdict cites at least one signal from each of the three families
+    - [ ] My verdict cites a signal from each of the three families, and I compared it with my gut call
     - [ ] I have three actions, each with a named owner and a metric with an expected direction
     - [ ] My page has a "will not do" list and one sentence about the other team
-    - [ ] I compared my verdict with my Part 1 gut call
 
 !!! takeaway "Takeaway"
     Aim every action at a cause, give it an owner and a metric, and never set a target the team can hit by changing what it types.

@@ -15,14 +15,14 @@
     if (s.hasAttribute("data-nofoot")) return;
     const f = document.createElement("div");
     f.className = "foot";
-    f.innerHTML = `<span class="mark">${mark}${s.dataset.section || "Azure DevOps for Managers"}</span><span>${i + 1} / ${total}</span>`;
+    f.innerHTML = `<span class="mark">${mark}${s.dataset.section || "Lead Smarter with Azure DevOps"}</span><span>${i + 1} / ${total}</span>`;
     s.appendChild(f);
   });
 
   /* ---------- Scale stage to window ---------- */
   function fit() {
     const k = Math.min(window.innerWidth / 1600, window.innerHeight / 900);
-    deck.style.transform = `scale(${k})`;
+    deck.style.transform = `translate(-50%, -50%) scale(${k})`;
   }
   window.addEventListener("resize", fit);
   fit();
@@ -142,7 +142,7 @@
     const notes = s.querySelector(".notes");
     drawer.innerHTML = `<h4>Speaker notes · slide ${cur + 1}</h4>` + (notes ? notes.innerHTML : "<p>No notes for this slide.</p>");
     index.querySelectorAll("a").forEach((a, k) => a.classList.toggle("cur", k === cur));
-    document.title = (s.dataset.title || "Slides") + " · Azure DevOps for Managers";
+    document.title = (s.dataset.title || "Slides") + " · Lead Smarter with Azure DevOps";
   }
   function syncPolls(s) {
     s.querySelectorAll(".poll").forEach(p => {

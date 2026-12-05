@@ -9,13 +9,14 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 
 | Clock | Block | Minutes |
 |:-:|---|:-:|
-| 0:00 | Welcome aboard: sign-in check, set your participant ID, meet HarborPoint | 15 |
-| 0:15 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) · Parts 2–4 | 30 |
-| 0:45 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) · Parts 1–4 | 35 |
-| 1:20 | Break | 10 |
-| 1:30 | **Lab 3** · [Build Your Manager's Query Toolkit](lab-03-query-toolkit.md) · Parts 1–4 | 40 |
-| 2:10 | **Lab 4** · [The Sprint Delivery Report](lab-04-sprint-delivery-report.md) · Parts 2, 5 | 30 |
-| 2:40 | Debrief: two Monday readouts and two reports, out loud. Then your field card | 20 |
+| 0:00 | Welcome aboard: set your participant ID, meet HarborPoint | 10 |
+| 0:10 | [Azure DevOps basics](../start/basics.md): work items, Epics and Features, areas and iterations, states. Ends with your sign-in check | 10 |
+| 0:20 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) · Parts 2–4 | 30 |
+| 0:50 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) · Parts 1–4 | 35 |
+| 1:25 | Break | 10 |
+| 1:35 | **Lab 3** · [Build Your Manager's Query Toolkit](lab-03-query-toolkit.md) · Parts 1–4 | 40 |
+| 2:15 | **Lab 4** · [The Sprint Delivery Report](lab-04-sprint-delivery-report.md) · Parts 2, 5 | 30 |
+| 2:45 | Debrief: Monday readouts and reports, out loud. Then your field card | 15 |
 
 ## How today's labs connect
 
@@ -33,12 +34,12 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 <p class="hp-diagram__cap" markdown="span">Each lab hands the next one its evidence. **Day 2 builds dashboards from your Lab 3 queries.**</p>
 </div>
 
-You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman, and each lab hands the next one its evidence.
+You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman.
 
 1. **Lab 1** maps the portfolio top down: a ranked list of Epics, the Features that serve them, the teams that build them. You leave with a Feature status view built on rollup columns.
 2. **Lab 2** puts that view to work. Dana wants to know why mobile banking has fallen behind; you answer at Feature level by ten, and find that Mobile's points are high but more than half of last sprint's moved no Feature.
 3. **Lab 3** turns those one-off answers into a shared query toolkit, including the at-risk list and the orphan-work query, so nobody has to ask twice.
-4. **Lab 4** turns the toolkit into charts and a one-page status report for Dana, with a color you can defend and asks with names on them. Day 2 builds your dashboards from these queries.
+4. **Lab 4** turns the toolkit into charts and a one-page status report for Dana, with a color you can defend and asks with names on them.
 
 ## Today's takeaways
 
@@ -58,6 +59,7 @@ You start today as the new **Delivery Manager for Digital Banking**, reporting t
 
 - **Save your participant ID** on the [Welcome page](../start/index.md) or with the **Crew** chip. Every `P##` on this site fills in with it.
 - **Check your access.** You need **Basic**: a saved query must show a **Charts** tab.
+- **New to Azure DevOps, or rusty?** Read [Azure DevOps basics](../start/basics.md) (15 minutes). The session opens with a 10-minute version.
 - **Use two windows**, these labs on one side and Azure DevOps on the other. Skim the [environment map](../start/environment.md) if you haven't.
 
 !!! harbor "At the end of the day"

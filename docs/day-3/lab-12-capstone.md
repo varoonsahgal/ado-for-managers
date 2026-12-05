@@ -115,7 +115,7 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
 
 ## Phase 1 — Investigate
 
-**What does the data say about each of the six concerns?** Every later phase builds on these findings.
+**What does the data say about each of the six concerns?** Every later phase builds on these findings, so split the concerns across the crew.
 
 **You learned this in [Lab 1](../day-1/lab-01-explore-the-program.md) and [Lab 6](../day-2/lab-06-which-team-needs-help.md):** the backlog order is a decision, and no single chart is a finding.
 
@@ -149,9 +149,9 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
 <figure class="hp-shot" data-shot="lab12-pulse-survey" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Research › Member Pulse Survey Q3</span></div>
 
-![Three findings, and they pull in different directions: +28% branch demand from members 55+, 71% naming fraud their top worry in every segment, and digital-only onboarding at 2.9 / 5. Hector's request sits underneath. Read all three before you pick a side.](../assets/shots/lab12-pulse-survey.png){ loading=lazy }
+![Three findings that pull in different directions: +28% branch demand from members 55+, 71% naming fraud their top worry in every segment, and digital-only onboarding at 2.9 / 5. Read all three before you pick a side.](../assets/shots/lab12-pulse-survey.png){ loading=lazy }
 
-<figcaption markdown>Three findings, and they pull in different directions: **+28%** branch demand from members 55+, **71%** naming fraud their top worry in *every* segment, and digital-only onboarding at **2.9 / 5**. Hector's request sits underneath. Read all three before you pick a side.</figcaption>
+<figcaption markdown>Three findings that pull in different directions: **+28%** branch demand from members 55+, **71%** naming fraud their top worry in *every* segment, and digital-only onboarding at **2.9 / 5**. Read all three before you pick a side.</figcaption>
 </figure>
 
 <div class="quiz quick" markdown>
@@ -164,7 +164,7 @@ In class you run a **50-minute sprint**: Phases 1, 4, 5 and 6, with the timers o
 - [x] Not yet. It needs a number and that number's source
 
 <div class="quiz-why" markdown>
-A row is a finding only when it names a Feature or team, a number and where that number came from. Agreement isn't evidence, and recommendations come later, in Phases 5 and 6. Add the number and its source, then move on.
+Agreement isn't evidence, and recommendations come later, in Phases 5 and 6. Add the number and its source, then move on.
 </div>
 
 </div>
@@ -281,34 +281,22 @@ A row is a finding only when it names a Feature or team, a number and where that
 
 ## Phase 4 — Plan
 
-**What can PI 5 actually hold?** Capacity on one side, demand on the other, dependencies across the middle, and ranges, not dates.
+**What can PI 5 actually hold?** Capacity against demand, with dependencies in between, as ranges, not dates.
 
 **You learned this in [Lab 9](lab-09-meet-the-deadline.md):** velocity is a rate, not a promise. Subtract what's already spoken for, and answer with a range.
 
-<div class="hp-diagram" markdown>
-<p class="hp-diagram__title">Picture to remember<b>Capacity is what's left, as a range</b></p>
-<div class="hp-flow" markdown>
-<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-speedometer: **Gross** <em class="hp-big">4 sprints</em> <small>× a throughput you trust</small></div>
-<div class="hp-op">−</div>
-<div class="hp-node" style="--c:#c8962e" markdown="span">:material-calendar-remove-outline: **Spoken for** <small>holiday, mandatory work, bugs, PI 4 spill</small></div>
-<div class="hp-op">=</div>
-<div class="hp-node hp-node--key" style="--c:#2e8b57" markdown="span">:material-arrow-expand-horizontal: **Usable** <em class="hp-big">a range</em> <small>low and high, for new Feature work</small></div>
-</div>
-<p class="hp-diagram__cap" markdown="span">Start from four sprints at a rate you trust, then take out what's already spoken for. The low end assumes PI 5 looks like the last two sprints; the high end assumes your fixes work.</p>
-</div>
-
 !!! warning "Curveball incoming"
-    At the start of Phase 4 (about minute 15 in class), your instructor may hand each crew **one curveball** (see [Curveballs](#curveballs)); don't open the cards until you're told. When yours arrives, add an **"After the curveball"** row to your worksheet and show what changes. Don't start over.
+    At the start of Phase 4 (about minute 15 in class), your instructor may hand each crew **one curveball** (see [Curveballs](#curveballs)); don't open the cards until you're told. When yours arrives, add an **"After the curveball"** row to your worksheet and show what changes.
 
 !!! why "Why add a row instead of starting over"
-    Your worksheet is built from parts: throughput, then each thing already spoken for. A curveball changes one or two of those parts, so you change them and the range moves. Starting over would cost the ten minutes you have, and hide what changed, which your briefing has to show.
+    A curveball changes one or two inputs, so the range moves. Starting over would eat your ten minutes and hide what changed, which your briefing has to show.
 
 !!! challenge "Challenge: The PI 5 outlook worksheet"
     Complete both tables in your wiki page.
 
-    **A. Capacity: what each team can realistically take on in PI 5 (Sprints 17 to 20)**
+    **A. Capacity: what each team can realistically take on in PI 5 (Sprints 17 to 20).** For each usable range, the **low** end assumes PI 5 looks like the last two sprints; the **high** end assumes your fixes work.
 
-    | Team | Recent throughput (your Phase 2 choice) | Gross PI 5 (× 4 sprints) | Adjustments (holiday, mandatory work, bugs, ramp-up, spill from PI 4) | Usable range for new Feature work |
+    | Team | Recent throughput you trust | Gross PI 5 (× 4 sprints) | Adjustments (holiday, mandatory work, bugs, ramp-up, spill from PI 4) | Usable range for new Feature work |
     |---|---|---|---|---|
     | Mobile Banking | | | | |
     | Digital Accounts | | | | |
@@ -339,9 +327,8 @@ A row is a finding only when it names a Feature or team, a number and where that
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
     - **Also subtract:** Security's exam work until fieldwork in Sprint 18, the company holiday in Sprint 17, the Sprint 17 that Digital Accounts already spends on the Card Controls MVP (Lab 9), and anything from PI 4 that won't finish on time.
     - **Capacity inputs:** each team's **Velocity** report, your Lab 9 capacity math and `/Teams/Digital Accounts Availability`. In **P## Sandbox**, `P## - Instant Card Controls (planning copy)` and **Forecasting** let you test the Card Controls remainder at different velocities.
-    - **Demand inputs:** your `PI 5 candidates` query (Effort, Business Value, Time Criticality), **Sum of Story Points** and **Progress by Story Points** rollup columns on the Features backlog, and Lab 7's dependency query.
+    - **Demand inputs:** Effort, Business Value and Time Criticality (in your `PI 5 candidates` query, if you built it), **Sum of Story Points** and **Progress by Story Points** rollup columns on the Features backlog, and Lab 7's dependency query.
     - **Dependencies:** on the **HarborPoint Program Plan**, select the dependency badge on each PI 5 candidate. One candidate depends on a Core Platform Feature. One has no children to depend on anything.
-    - **Ranges:** the low is what happens if this PI looks like the last two sprints; the high, if the fixes you recommend work.
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (reference worksheet; open it only after you've filled yours)"
     A reference, not *the* answer: the ranges are reasoned judgments, and crews who reason differently from the same evidence can score just as well.
@@ -371,11 +358,8 @@ A row is a finding only when it names a Feature or team, a number and where that
 
     **So what? Branch Experience, Core Platform and Member Support have room. Digital Accounts and Security are tight. Mobile Banking can't take on new Feature work until it stabilizes, and the most valuable new Feature, Member-to-Member Transfers, can't be forecast at all.**
 
-!!! reef "Reef ahead: forecasting from the chart you proved wrong"
-    Gave Member Support 10 to 13 points a sprint from its velocity chart? That's the [Lab 11](lab-11-dashboard-wrong.md) record defect, not the team. Giving Mobile Banking ~45 "because that's its velocity" is the same trap in reverse ([Lab 6](../day-2/lab-06-which-team-needs-help.md)): one chart understates delivery, the other overstates it.
-
 !!! reef "Reef ahead: the Feature with nothing inside"
-    Member-to-Member Transfers has the joint-highest Business Value on the PI 5 list and **no child stories**. "Fits" is a guess; leaving it out drops the Feature leadership will ask about first. The honest entry is "can't forecast yet", plus a decision: who decomposes it, with Core Platform, before PI 5 Planning.
+    Member-to-Member Transfers has the joint-highest Business Value on the PI 5 list and **no child stories**. "Fits" is a guess, and leaving it out drops the Feature leadership will ask about first. The honest entry is "can't forecast yet", plus a decision: who decomposes it, with Core Platform, before PI 5 Planning.
 
 <div class="quiz quick" markdown>
 
@@ -387,7 +371,7 @@ A row is a finding only when it names a Feature or team, a number and where that
 - [ ] The program's average velocity per team
 
 <div class="quiz-why" markdown>
-When points climb but the story count stays flat, the estimates grew, not the output. A range of inflated points is still inflated. Forecast Mobile Banking in stories, then subtract its bug reserve and PI 4 spill.
+When points climb but the story count stays flat, the estimates grew, not the output ([Lab 6](../day-2/lab-06-which-team-needs-help.md)). Forecast Mobile Banking in stories, then subtract its bug reserve and PI 4 spill. Member Support is the same trap in reverse: its chart's 13 and 8 are a record defect, so use its true ~18 points ([Lab 11](lab-11-dashboard-wrong.md)).
 </div>
 
 </div>
@@ -408,7 +392,7 @@ When points climb but the story count stays flat, the estimates grew, not the ou
 **You learned this in [Lab 10](lab-10-personas.md) and [Lab 7](../day-2/lab-07-cross-team-bottleneck.md):** personas and a value score make a trade-off arguable, and most bottlenecks are priority decisions nobody made.
 
 !!! challenge "Challenge: Rank the candidates and build the decision table"
-    1. **Rank the seven PI 5 candidates.** Use a transparent value model: add Business Value and Time Criticality, then divide by Effort (the Feature-level score from Lab 10's Extra knots). Or use your own model, as long as you can show the arithmetic. Then adjust the ranking, in writing, for the **Member Pulse Survey Q3** and for **at least two of your Lab 10 personas**.
+    1. **Rank the seven PI 5 candidates** with a value model whose arithmetic you can show, such as (Business Value + Time Criticality) ÷ Effort. Then adjust the ranking, in writing, for the **Member Pulse Survey Q3** and for **at least two of your Lab 10 personas**.
     2. **Decide Hector's request.** He wants one Digital Accounts engineer moved to In-Branch Digital Onboarding. Say yes, no or "yes, but", and show the cost in your worksheet.
     3. **Build a decision table** with 3 to 5 decisions the Executive Committee must make:
 
@@ -451,13 +435,13 @@ When points climb but the story count stays flat, the estimates grew, not the ou
     4. No new Feature work for Mobile Banking until its quality bar and WIP limits hold, and Member-to-Member Transfers decomposed with Core Platform in Sprint 16 (Priya, with Diego and Nadia).
     5. What PI 5 *won't* do, e.g. Teller Workstation Refresh moves out if anything slips (Hector).
 
-    **So what? Every row gives something up: Security's exam reserve, a fifth of Card Controls' capacity, Mobile Banking's new work. Only the named decider can make those calls, so the table, not the ranking, is what you take into the room.**
+    **So what? Every row gives something up: Security's exam reserve, a fifth of Card Controls' capacity, Mobile Banking's new work.** Only the named decider can make those calls.
 
 !!! reef "Reef ahead: the loudest request wins"
-    Hector made the most specific request in the room, with a survey number behind it. "+28% branch demand" is a reason to care about branch members, not evidence that Branch Experience lacks engineers, and the transfer quietly cuts the leadership-ask Feature that guards against the survey's #1 worry. If your table approved it without a cost, add the cost.
+    Hector made the most specific request in the room, with a survey number behind it. But "+28% branch demand" is a reason to care about branch members, not evidence that Branch Experience lacks engineers, and the transfer quietly cuts the leadership-ask Feature that guards against the survey's #1 worry. If your table approved it without a cost, add the cost.
 
 !!! insight "Lighthouse insight: priorities you don't rank get ranked for you"
-    Security ranked its own work for the exam, Mobile Banking's intake decided what its sprints held, and Hector's request would quietly re-rank Digital Accounts. Each trade-off was real, and nobody with the authority made it. The point of a PI outlook isn't the forecast. It's getting the right people to make the trade-offs on purpose, with the cost in front of them.
+    Security ranked its own work for the exam, Mobile Banking's intake decided what its sprints held, and Hector's request would quietly re-rank Digital Accounts. Nobody with the authority made those trade-offs. The point of a PI outlook is getting the right people to make them on purpose, with the cost in front of them.
 
 <div class="quiz quick" markdown>
 
@@ -469,7 +453,7 @@ When points climb but the story count stays flat, the estimates grew, not the ou
 - [ ] "Security is the knot every dependency runs through."
 
 <div class="quiz-why" markdown>
-A decision row names a choice, what it costs and who makes it. The other three are findings or a ranking: they support a decision, but they don't ask anyone to make one.
+A decision row names a choice, what it costs and who makes it. The other three are findings or a ranking: they support a decision, but don't ask for one.
 </div>
 
 </div>
@@ -498,7 +482,7 @@ A decision row names a choice, what it costs and who makes it. The other three a
     5. **What we will not do in PI 5**, and who has been told.
     6. **Your curveball**: one line on how it changed the outlook.
 
-    Link the dashboard, your `PI 5 candidates` query and the evidence board. Then agree your **presentation running order**: who speaks, for how long, and who takes which kind of question.
+    Link the evidence board, plus the dashboard and `PI 5 candidates` query if you built them. Then agree your **presentation running order**: who speaks, for how long, and who takes which kind of question.
 
 <div class="timer" data-minutes="15" data-label="Recommend"></div>
 
@@ -506,7 +490,7 @@ A decision row names a choice, what it costs and who makes it. The other three a
     Reread Dana's message: what we'll deliver, how sure we are, what it costs, and what we won't do. Cut any sentence that answers none of them. Your Lab 8 briefing is a good skeleton.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    Map worksheet verdicts to bands: "fits" usually means Committed, "tight" Likely, "can't tell" Not committed. A strong bottom line often reads *"We can deliver X and Y in PI 5 with high confidence; Z depends on decision D; W can't be committed until it's sized."* Every risk needs a metric you'll watch weekly, already on your dashboard.
+    A strong bottom line often reads *"We can deliver X and Y in PI 5 with high confidence; Z depends on decision D; W can't be committed until it's sized."* Every risk needs a metric you'll watch weekly.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>An outlook is bets with odds</b></p>
@@ -519,16 +503,15 @@ A decision row names a choice, what it costs and who makes it. The other three a
 </div>
 
 !!! deliverable "Deliverables"
-    - Dashboard `P## - PI 5 Outlook` (host's ID), 8 widgets or fewer
-    - Wiki page `/Training/P##/PI 5 Outlook`: BLUF, outlook bands, risks, decision table, "will not do", curveball note
-    - Query `Shared Queries/Training/P##/PI 5 Outlook/PI 5 candidates`
+    - Wiki page `/Training/P##/PI 5 Outlook` (host's ID): BLUF, outlook bands, risks, decision table, "will not do", curveball note
     - A three-minute presentation, ready to run
+    - If you did the Extra knots: dashboard `P## - PI 5 Outlook` (8 widgets or fewer) and query `Shared Queries/Training/P##/PI 5 Outlook/PI 5 candidates`
 
 !!! checkpoint "Minimum evidence"
     - [ ] Our bottom line comes first, and it contains no single delivery date for anything uncertain
     - [ ] Every item in the outlook sits in a confidence band
     - [ ] Every decision has a named decider, and our "will not do" list has at least one item
-    - [ ] The briefing links the dashboard and the query, and a crewmate who didn't write it can present it
+    - [ ] A crewmate who didn't write the briefing can present it
 
 !!! takeaway "Takeaway"
     An outlook is a set of bets with odds: commit what's sized and staffed, tie the rest to named decisions, and say plainly what can't be committed yet.
@@ -543,7 +526,7 @@ Each crew gets **three minutes** to brief and answers **one** question card (fiv
 
 ### Exec question cards
 
-The committee draws two or three per crew, and you won't know which. Prepare for all of them.
+The committee draws one per crew in class (two or three in the full version), and you won't know which. Prepare for all of them.
 
 | # | Asked by | The question |
 |:-:|---|---|

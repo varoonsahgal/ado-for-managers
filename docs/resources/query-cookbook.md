@@ -4,18 +4,19 @@ title: "Query Cookbook"
 
 # Query Cookbook
 
-Thirty-one ready-to-use manager queries at Feature and portfolio altitude. Each recipe gives the question, the query type, the clauses and how to use the result, with the WIQL in a collapsed block. [Lab 3](../day-1/lab-03-query-toolkit.md) teaches the query types and macros these recipes use.
+Thirty-one ready-to-use manager queries at Feature and portfolio altitude. Find your question in the [recipe index](#recipe-index), then build the clauses from the recipe's table. [Lab 3](../day-1/lab-03-query-toolkit.md) teaches the query types and macros.
 
-!!! tip "How to use this page"
-    1. **Boards › Queries** › **All** › **New query**, then build the clauses from the table. Or open an existing shared query and use **More actions** (…) › **Save as**.
+!!! tip "How to use a recipe"
+    1. **Boards › Queries** › **All** › **New query**, then build the clauses from the table. Or open a shared query and use **More actions** (…) › **Save as**.
     2. Save into `Shared Queries/Training/P##/`. Only shared queries can feed dashboard widgets.
-    3. Swap in your own team and area. Examples use `Mobile Banking` and `HarborPoint\Digital`.
-    4. For project-wide Feature recipes (A2 to A6, C2, C3, D1, D2, D5), add the **sandbox fence** `Area Path` `Not Under` `HarborPoint\Training`, or participants' practice copies join your portfolio.
-    5. Only **Flat list of work items** queries can be charted. Tree and direct-links queries go on a dashboard through the **Query Results** widget.
+    3. Swap in your own team and area for `Mobile Banking` and `HarborPoint\Digital`.
+    4. Project-wide Feature recipes (A2 to A6, C2, C3, D1, D2, D5) need the **sandbox fence**, `Area Path` `Not Under` `HarborPoint\Training`, or participants' practice copies join your portfolio.
 
-In the clause tables, **(blank)** means leave **Value** empty, and `@CurrentIteration [Mobile Banking]` means the macro with the team parameter set to that team.
+    In the tables, **(blank)** means leave **Value** empty, and `@CurrentIteration [Mobile Banking]` means the macro with its team parameter set to that team.
 
 ## Recipe index
+
+Only **Flat** queries can be charted. **Tree** and **Direct links** queries reach a dashboard through the **Query Results** widget.
 
 | # | Query | Answers | Type |
 |:--|:--|:--|:--|
@@ -63,7 +64,7 @@ In the clause tables, **(blank)** means leave **Value** empty, and `@CurrentIter
 
 ### A1 · Portfolio roll-call {#a1}
 
-*Which Epics and Features make up the portfolio, and what sits under each?*
+*What makes up the portfolio, Epic by Epic?* The backbone of a portfolio review.
 
 **Type:** Tree of work items · **Type of tree:** Parent/Child · **Match top-level work items first**
 
@@ -81,7 +82,7 @@ Filters for linked work items:
 | | Work Item Type | In | `Feature,User Story` |
 | And | State | <> | `Removed` |
 
-**Use it:** a **Query Results** widget on a program dashboard, or the backbone of a portfolio review. The linked filter applies at every level, so it must list both `Feature` and `User Story`. Collapse to Features for an executive walk-through.
+**Show it:** a **Query Results** widget; collapse to Features for executives. The linked filter applies at every level, so it must list both `Feature` and `User Story`.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -109,7 +110,8 @@ Filters for linked work items:
 | And | Area Path | Not Under | `HarborPoint\Training` |
 
 **Columns:** Title, State, Assigned To, **Node Name**, Target Date, Effort, Tags.
-**Use it:** charts. **Pie** by State; **Stacked bar** of Node Name × State; **Pivot table** of Node Name × State with **Sum** of Effort. Group by **Node Name**, not Area Path, so each team gets its own bar.
+
+**Show it:** **Pie** by State; **Stacked bar** of Node Name × State; **Pivot table** of the same with **Sum** of Effort. Group by **Node Name**, not Area Path, so each team gets its own bar.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -125,7 +127,7 @@ Filters for linked work items:
 
 ### A3 · Open Features by value {#a3}
 
-*Are the most valuable, most time-critical Features the ones getting attention?*
+*Are the most valuable, most time-critical Features getting attention?* For a prioritization conversation.
 
 **Type:** Flat list of work items · **Sorting:** Business Value descending, then Time Criticality descending
 
@@ -135,7 +137,8 @@ Filters for linked work items:
 | And | State | Not In | `Closed,Removed` |
 
 **Columns:** Title, Node Name, State, Business Value, Time Criticality, Effort, Risk, Priority, Target Date.
-**Use it:** a prioritization conversation. Put it next to the Features backlog order and ask why the two lists differ. Add a rollup column on the backlog to see which high-value Features are moving.
+
+Set it beside the Features backlog order and ask why the lists differ. A rollup column on the backlog shows which high-value Features are moving.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -152,7 +155,7 @@ Filters for linked work items:
 
 ### A4 · A PI's Features {#a4}
 
-*What is planned for the next PI?*
+*What is planned for the next PI?* For PI planning and outlook work.
 
 **Type:** Flat list of work items
 
@@ -162,7 +165,7 @@ Filters for linked work items:
 | And | Iteration Path | Under | `HarborPoint\PI 5` |
 | And | State | <> | `Removed` |
 
-**Use it:** PI planning and outlook work. Chart **Pie** by Node Name, or **Pivot** Node Name × State with Sum of Effort. Variant: replace the Iteration Path clause with `Tags` `Contains` `PI5-Candidate` and compare the two lists. Any difference is a conversation.
+**Show it:** **Pie** by Node Name, or **Pivot** Node Name × State with Sum of Effort. **Variant:** swap the Iteration Path clause for `Tags` `Contains` `PI5-Candidate` and compare. Any difference is a conversation.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -176,7 +179,7 @@ Filters for linked work items:
 
 ### A5 · Features with no stories {#a5}
 
-*Which open Features haven't been broken down into work yet?*
+*Which open Features haven't been broken down yet?* Run it before PI planning.
 
 **Type:** Work items and direct links · **Return selected link types:** Child · **Only return items that do not have matching links**
 
@@ -193,7 +196,7 @@ Filters for linked work items:
 |:--|:--|:--|:--|
 | | Work Item Type | In | `User Story,Bug` |
 
-**Use it:** before PI planning. A Feature with no children can't be forecast, rolled up or tracked: it's an idea with a date on it. Lab 3's `07 Empty Features` is a variant.
+A Feature with no children can't be forecast, rolled up or tracked: it's an idea with a date on it. Lab 3's `07 Empty Features` is a variant.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -208,7 +211,7 @@ Filters for linked work items:
 
 ### A6 · Unsized or undated Features {#a6}
 
-*Which Features can't be planned because they lack a size or a date?*
+*Which Features lack a size or a date?* A Feature "definition of ready" check.
 
 **Type:** Flat list of work items
 
@@ -220,7 +223,7 @@ Filters for linked work items:
 | │ | Or | Start Date | = | (blank) |
 | └ | Or | Target Date | = | (blank) |
 
-**Use it:** a Feature "definition of ready" check. Group the three Or clauses, or the query returns every Feature with no Target Date regardless of state.
+Group the three Or clauses, or the query returns every Feature with no Target Date regardless of state.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -239,7 +242,7 @@ Filters for linked work items:
 
 ### B1 · This sprint, by Feature {#b1}
 
-*What is one team working on right now, and which Features does it serve?*
+*What is one team working on now, and for which Features?* For a weekly readout.
 
 **Type:** Flat list of work items
 
@@ -248,8 +251,9 @@ Filters for linked work items:
 | | Work Item Type | In | `User Story,Bug` |
 | And | Iteration Path | = | `@CurrentIteration [Mobile Banking]` |
 
-**Columns:** **Parent**, Title, State, Assigned To, Story Points, Tags. The Parent column shows each item's Feature (blank means no Feature).
-**Use it:** a weekly readout. Chart **Pie** by State with **Sum** of Story Points. For a hierarchy, build the same filter as a **Tree of work items** with `Feature` on top and these clauses in the linked filters: it suits a **Query Results** widget but can't be charted.
+**Columns:** **Parent** (the Feature; blank means none), Title, State, Assigned To, Story Points, Tags.
+
+**Show it:** **Pie** by State with **Sum** of Story Points. For a hierarchy, build it as a **Tree of work items** with `Feature` on top and these clauses in the linked filters: fine for a **Query Results** widget, but it can't be charted.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -263,7 +267,7 @@ Filters for linked work items:
 
 ### B2 · Sliding sprint window {#b2}
 
-*What did a team finish last sprint, what's in flight now, and what's lined up next?*
+*What did a team finish last sprint, what's in flight, and what's next?* A Monday review that rolls forward on its own.
 
 **Type:** Flat list of work items
 
@@ -275,7 +279,8 @@ Filters for linked work items:
 | └ | Or | Iteration Path | = | `@CurrentIteration + 1 [Mobile Banking]` |
 
 **Columns:** Iteration Path, Parent, Title, State, Story Points.
-**Use it:** a stand-up or Monday review that rolls forward on its own when the sprint changes. Chart a **Stacked bar** of Iteration Path × State: the chart shows only the leaf, which here is exactly the sprint name.
+
+**Show it:** a **Stacked bar** of Iteration Path × State. Charts show only the path's leaf, which here is the sprint name.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -301,7 +306,8 @@ Filters for linked work items:
 | And | State | Not In | `Closed,Removed` |
 
 **Columns:** Node Name, Parent, Title, Assigned To, Iteration Path.
-**Use it:** a **Query Tile** that turns red at 1 or more. Then open each item's **Discussion**: the tag says *that* it's blocked, the comment says *by whom*.
+
+**Show it:** a **Query Tile** that turns red at 1 or more. Then read each item's **Discussion**: the tag says *that* it's blocked, the comment says *by whom*.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -326,7 +332,8 @@ Filters for linked work items:
 | And | Tags | Contains | `unplanned` |
 
 **Columns:** Title, Parent, Story Points, Created Date, Assigned To.
-**Use it:** a tile next to the sprint burndown. Unplanned work with no parent Feature consumes capacity *and* serves no priority. The tag works only if teams use it; the Velocity report's **Planned** bar is the tag-free check.
+
+**Show it:** a tile next to the sprint burndown. Unplanned work with no parent Feature uses capacity *and* serves no priority. The tag works only if teams use it; the Velocity report's **Planned** bar is the tag-free check.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -351,7 +358,8 @@ Filters for linked work items:
 | And | Area Path | Under | `HarborPoint\Digital` |
 
 **Columns:** Assigned To, Work Item Type, Parent, Title, Changed Date.
-**Use it:** **Pivot table** with Assigned To as rows and Work Item Type as columns (count). Many active items across several parents is context switching: ask about it, don't assign blame.
+
+**Show it:** a **Pivot table**, Assigned To as rows and Work Item Type as columns (count). Many active items across several parents is context switching: ask, don't blame.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -368,7 +376,7 @@ Filters for linked work items:
 
 ### C1 · Finished last sprint {#c1}
 
-*What did a team actually finish last sprint, and which Features moved?*
+*What did a team finish last sprint, and which Features moved?* The "delivered" line of a status report.
 
 **Type:** Flat list of work items
 
@@ -379,7 +387,8 @@ Filters for linked work items:
 | And | Iteration Path | = | `@CurrentIteration - 1 [Mobile Banking]` |
 
 **Columns:** Parent, Title, Story Points, Closed Date.
-**Use it:** the "delivered" line of a status report. Read it through the Parent column: points on items with no parent didn't move any Feature. Carry-over doesn't appear here; use the **Velocity** report and each item's **History**.
+
+Read it through the Parent column: points on items with no parent moved no Feature. Carry-over doesn't appear here; use the **Velocity** report and each item's **History**.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -403,7 +412,7 @@ Filters for linked work items:
 | And | Iteration Path | Under | `HarborPoint\PI 3` |
 | And | State | <> | `Removed` |
 
-**Use it:** a **Stacked bar** of Work Item Type × State, or a **Pivot** of Node Name × State. `Under` catches the PI node (where Features sit) *and* its sprints (where stories sit).
+**Show it:** a **Stacked bar** of Work Item Type × State, or a **Pivot** of Node Name × State. `Under` catches the PI node (where Features sit) *and* its sprints (where stories sit).
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -426,7 +435,7 @@ Filters for linked work items:
 | And | State | = | `Closed` |
 | And | Closed Date | > [Field] | `Target Date` |
 
-**Use it:** a field-to-field comparison: pick the operator `> [Field]` and the Value list shows only date fields. A Feature closed weeks after its work finished also shows up, so check its children before calling it late.
+To compare two fields, pick the operator `> [Field]`; the Value list then offers only date fields. A Feature closed weeks after its work finished also shows up, so check its children before calling it late.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -452,7 +461,7 @@ Filters for linked work items:
 | And | Closed Date | >= | `@StartOfMonth - 1` |
 | And | Closed Date | < | `@StartOfMonth` |
 
-**Use it:** a **Column** chart by Work Item Type. Throughput is a count, so re-estimating can't inflate it. Compare a team with its own past, never with another team.
+**Show it:** a **Column** chart by Work Item Type. To read it, see [Throughput](metrics-field-guide.md#throughput).
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -469,7 +478,7 @@ Filters for linked work items:
 
 ### D1 · Due soon, not done {#d1}
 
-*Which Features are due in the next two weeks, or already past due, and still open?*
+*Which open Features are due in the next two weeks, or already late?*
 
 **Type:** Flat list of work items · **Sorting:** Target Date ascending
 
@@ -480,7 +489,8 @@ Filters for linked work items:
 | And | Target Date | <= | `@Today + 14` |
 
 **Columns:** Title, Node Name, State, Target Date, Risk, Tags.
-**Use it:** a **Query Tile** and a **Query Results** widget. A nearly done Feature on this list is fine: check its rollup before you escalate.
+
+**Show it:** a **Query Tile** and a **Query Results** widget. A nearly done Feature here is fine: check its rollup before you escalate.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -506,7 +516,7 @@ Filters for linked work items:
 | ┌ | And | Risk | = | `1 - High` |
 | └ | Or | Tags | Contains | `at-risk` |
 
-**Use it:** a shortlist, not a verdict: it shows what teams *say*. Combine it with D1 and the rollups, and look hardest at Features that should be on this list but aren't.
+A shortlist, not a verdict: it shows what teams *say*. Combine it with D1 and the rollups, and look hardest at Features that should be here but aren't.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -539,7 +549,8 @@ Filters for linked work items:
 | | Area Path | Not Under | `HarborPoint\Digital\Mobile Banking` |
 
 **Columns:** Work Item Type, Title, State, Area Path, Iteration Path.
-**Use it:** what a Delivery Plan can't show you. A plan draws lines only between dated cards in expanded rows on the plan; this query lists every link, including ones to items on no plan. Check the linked item's Iteration Path: a predecessor with no sprint is a risk with no date. [Lab 7](../day-2/lab-07-cross-team-bottleneck.md) builds a version for one Feature.
+
+It shows what a Delivery Plan can't: a plan draws lines only between dated cards in expanded rows, but this query lists every link, including to items on no plan. Check the linked item's Iteration Path: a predecessor with no sprint is a risk with no date. [Lab 7](../day-2/lab-07-cross-team-bottleneck.md) builds a version for one Feature.
 
 <figure class="hp-shot" data-shot="res-cookbook-dependencies" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Queries › Editor (recipe D3, Work items and direct links)</span></div>
@@ -565,7 +576,7 @@ Filters for linked work items:
 
 ### D4 · Every open dependency {#d4}
 
-*What does the whole program wait on?*
+*What does the whole program wait on?* A standing agenda item for a program sync.
 
 **Type:** Work items and direct links · **Return selected link types:** Predecessor · **Only return items that have matching links**
 
@@ -582,7 +593,7 @@ Filters for linked work items:
 |:--|:--|:--|:--|
 | | State | Not In | `Closed,Removed` |
 
-**Use it:** a standing agenda item for a program sync. Each row is "this item waits on that item". Add Area Path and Iteration Path columns: is the predecessor scheduled before the successor?
+Each row reads "this item waits on that item". Add Area Path and Iteration Path columns: is the predecessor scheduled before the successor?
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -608,7 +619,7 @@ Filters for linked work items:
 | And | State | Not In | `Closed,Removed` |
 | And | Target Date | < | `@Today` |
 
-**Use it:** a **Query Tile** that should read zero. Anything here is late or finished but never closed: two different conversations.
+**Show it:** a **Query Tile** that should read zero. Anything here is late, or finished but never closed: two different conversations.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -635,7 +646,8 @@ Filters for linked work items:
 | And | Area Path | Under | `HarborPoint\Digital` |
 
 **Columns:** Title, Node Name, Severity, Priority, State, Assigned To, Parent.
-**Use it:** a **Stacked bar** of Node Name × Severity, or a **Pivot** of Severity × Priority. Severity is impact; Priority is urgency. A Severity 1 with Priority 3 deserves a question.
+
+**Show it:** a **Stacked bar** of Node Name × Severity, or a **Pivot** of Severity × Priority. Severity is impact; Priority is urgency. A Severity 1 with Priority 3 deserves a question.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -660,7 +672,7 @@ Filters for linked work items:
 | And | Priority | <= | `2` |
 | And | Assigned To | = | (blank) |
 
-**Use it:** a **Query Tile** with a red rule at 1 or more. Leave the Area Path out on purpose: a bug filed in the wrong area is still a bug.
+**Show it:** a **Query Tile** with a red rule at 1 or more. There's no Area Path on purpose: a bug filed in the wrong area is still a bug.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -685,7 +697,7 @@ Filters for linked work items:
 | And | Tags | Contains | `escaped-defect` |
 | And | State | <> | `Closed` |
 
-**Use it:** a trend chart (**Stacked area** grouped by State) over a rolling four or eight weeks. A rising open line means bugs arrive faster than they're fixed. Keep trend queries under 1,000 items.
+**Show it:** a trend chart (**Stacked area** grouped by State) over a rolling four or eight weeks. A rising line means bugs arrive faster than they're fixed. Keep trend queries under 1,000 items.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -699,7 +711,7 @@ Filters for linked work items:
 
 ### E4 · Reopened bugs {#e4}
 
-*Are fixes sticking?*
+*Are fixes sticking?* For a quality conversation with a team lead.
 
 **Type:** Flat list of work items
 
@@ -709,7 +721,7 @@ Filters for linked work items:
 | And | State | Was Ever | `Resolved` |
 | And | State | = | `Active` |
 
-**Use it:** a quality conversation with a team lead. `Was Ever` scans history, so add `Changed Date >= @Today - 90` if the query is slow.
+`Was Ever` scans history, so add `Changed Date >= @Today - 90` if the query is slow.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -722,11 +734,11 @@ Filters for linked work items:
 
 ## F · Data hygiene
 
-Reports are only as honest as the data under them. Run these weekly; most should return close to zero. [Lab 11](../day-3/lab-11-dashboard-wrong.md) turns F1, F2, F3, F5 and F6 into a team watchlist.
+Run these weekly: most should return close to zero. [Lab 11](../day-3/lab-11-dashboard-wrong.md) turns F1, F2, F3, F5 and F6 into a team watchlist, and the [Data Hygiene Routine](templates.md#data-hygiene-routine) template is the weekly checklist.
 
 ### F1 · Stale active work {#f1}
 
-*What is "in progress" but hasn't been touched in two weeks?*
+*What is "in progress" but untouched for two weeks?*
 
 **Type:** Flat list of work items · **Sorting:** Changed Date ascending
 
@@ -736,7 +748,7 @@ Reports are only as honest as the data under them. Run these weekly; most should
 | And | State | = | `Active` |
 | And | Changed Date | < | `@Today - 14` |
 
-**Use it:** a tile. Stale items are stuck, abandoned or quietly done. Any comment resets Changed Date, so this catches neglect, not slow work. Leave Features and Epics out: nobody edits them while their stories move, so they'd flood the list. [Lab 2](../day-1/lab-02-monday-morning-manager.md) runs a 7-day version.
+**Show it:** a tile. Stale items are stuck, abandoned or quietly done. Any comment resets Changed Date, so this catches neglect, not slow work. Features and Epics stay out: nobody edits them while their stories move, so they'd flood the list. [Lab 2](../day-1/lab-02-monday-morning-manager.md) runs a 7-day version.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -761,7 +773,7 @@ Reports are only as honest as the data under them. Run these weekly; most should
 | And | State | = | `Resolved` |
 | And | Resolved Date | < | `@Today - 5` |
 
-**Use it:** a tile. Rollups and Velocity credit only **Closed** items, so work lingering in Resolved makes progress look worse than it is, or hides a testing queue. Find out which before you act.
+**Show it:** a tile. Rollups and Velocity credit only **Closed** items, so work lingering in Resolved either understates progress or hides a testing queue. Find out which before you act.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -775,7 +787,7 @@ Reports are only as honest as the data under them. Run these weekly; most should
 
 ### F3 · Unestimated stories {#f3}
 
-*Which open stories have no Story Points?*
+*Which open stories have no Story Points?* Check before forecasting.
 
 **Type:** Flat list of work items
 
@@ -786,7 +798,8 @@ Reports are only as honest as the data under them. Run these weekly; most should
 | And | Story Points | = | (blank) |
 
 **Columns:** Parent, Title, Node Name, Iteration Path.
-**Use it:** before forecasting. The Forecasting tool counts an unestimated story as zero points, so it looks free, and Velocity undercounts unestimated work that gets closed.
+
+The Forecasting tool counts an unestimated story as zero points, so it looks free. Velocity undercounts unestimated work that gets closed.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -799,7 +812,7 @@ Reports are only as honest as the data under them. Run these weekly; most should
 
 ### F4 · Orphan stories {#f4}
 
-*Which stories serve no Feature?*
+*Which stories serve no Feature?* An alignment check.
 
 **Type:** Work items and direct links · **Return selected link types:** Parent · **Only return items that do not have matching links**
 
@@ -817,7 +830,7 @@ Filters for linked work items:
 |:--|:--|:--|:--|
 | | Work Item Type | = | `Feature` |
 
-**Use it:** an alignment check. Some orphan work is healthy (small fixes, tech debt); a growing share of points on orphans means a team is busy on things no priority asked for. The backlog's **Parents** view option groups the same items under **Unparented Stories**. Lab 3's `06 Orphan work` narrows this to one team's current sprint.
+Some orphan work is healthy (small fixes, tech debt); a growing share of points on orphans means a team is busy on things no priority asked for. The backlog's **Parents** view option groups the same items under **Unparented Stories**. Lab 3's `06 Orphan work` narrows this to one team's current sprint.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -845,7 +858,7 @@ Filters for linked work items:
 | │ | Or | Iteration Path | = | `@CurrentIteration - 2 [Mobile Banking]` |
 | └ | Or | Iteration Path | = | `@CurrentIteration - 3 [Mobile Banking]` |
 
-**Use it:** items here are invisible on the current sprint board but count as open work everywhere else. Each needs a decision: move it, close it, or remove it.
+These items are invisible on the current sprint board but count as open work everywhere else. Each needs a decision: move it, close it, or remove it.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -871,7 +884,7 @@ Filters for linked work items:
 | And | Area Path | = | `HarborPoint` |
 | And | State | Not In | `Closed,Removed` |
 
-**Use it:** `=` (not `Under`) finds items on the root node itself. They appear on no delivery team's backlog or board, and any team-scoped query misses them.
+`=` (not `Under`) finds items on the root node itself. They appear on no delivery team's backlog or board, and team-scoped queries miss them.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -887,7 +900,7 @@ Filters for linked work items:
 
 ### G1 · My radar {#g1}
 
-*What am I following, where was I mentioned, and what did I touch recently?*
+*What am I following, where was I mentioned, and what did I touch recently?* Your start-of-day list.
 
 **Type:** Flat list of work items
 
@@ -897,7 +910,7 @@ Filters for linked work items:
 | │ | Or | ID | In | `@RecentMentions` |
 | └ | Or | ID | In | `@MyRecentActivity` |
 
-**Use it:** your start-of-day list. Save it in **My Queries**. These macros show each person their own items, so a shared version works for everyone too.
+Save it in **My Queries**. These macros show each person their own items, so a shared version works for everyone too.
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -949,13 +962,13 @@ Three habits that save time:
 - **Prefer macros to typed values.** A hard-coded sprint name or date is right today and quietly wrong next sprint. Typed dates also depend on your locale.
 
 !!! reef "Reef ahead: “open” isn't one clause"
-    `State <> Closed` also returns **Removed** items, and **Resolved** items count as open too. Decide what "open" means for the question, then say it explicitly: `State Not In Closed,Removed`, or `State In New,Active`.
+    `State <> Closed` also returns **Removed** items, and counts **Resolved** ones as open. Decide what "open" means for the question, then say it: `State Not In Closed,Removed`, or `State In New,Active`.
 
 ## What charts can and can't do
 
 | Limitation | What it means | Workaround |
 |:--|:--|:--|
-| Flat queries only | Tree and direct-links queries have no chart | Use a flat query, or show the tree in a **Query Results** widget |
+| Flat queries only | Tree and direct-links queries have no chart | Use a flat query, or a **Query Results** widget |
 | Shared queries only on dashboards | Charts on **My Queries** have no **Add to dashboard** and only you see them | Save into `Shared Queries/Training/P##/` first |
 | Save before charting | The **Charts** tab needs a saved query | Save, then **Charts** › **New chart** |
 | Group by lists only fields in the query | A field must be in the clauses or **Column options** | Add it as a column and save |
@@ -966,6 +979,5 @@ Three habits that save time:
 | Basic access required | Stakeholders don't see the **Charts** tab | Stakeholders can still view charts on dashboards |
 | Viewers need Read on the query | Otherwise the widget shows *Widget failed to load* | Keep dashboard queries in a folder everyone can read |
 
-
 !!! insight "Lighthouse insight"
-    A query is a **question you can re-ask** for free. Save the questions you get asked every week, name them as questions (`Features due in 14 days`), and put them where your stakeholders can run them. The best status report is one nobody has to compile.
+    Save the questions you're asked every week, name them as questions (`Features due in 14 days`), and put them where stakeholders can run them. The best status report is one nobody has to compile.

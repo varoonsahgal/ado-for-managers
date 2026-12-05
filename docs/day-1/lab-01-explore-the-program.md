@@ -47,6 +47,7 @@ Welcome aboard. Before you meet the teams, learn the portfolio. By lunch, tell m
 
 ## Before you set sail
 
+- **Hazy on the vocabulary?** If Epic, Feature, User Story, Area Path, Iteration Path or state feel unfamiliar, read [Azure DevOps basics](../start/basics.md) first. It takes about 15 minutes.
 - **Access:** Basic. You only *read* the six delivery teams' work and create nothing.
 - **Teams you'll switch between:** `HarborPoint Team` (the whole program), `Digital Portfolio` (Priya's view of both Digital teams) and `Mobile Banking`. The [environment map](../start/environment.md) lists them all.
 - **Safe to change:** **Column Options**, **View options** and filters. They're saved **per user**, so nobody else sees them.
@@ -101,7 +102,7 @@ Can you find your way around a portfolio you've never seen?
 
 ## Part 2 — Read the portfolio as a ranked list
 
-Does the portfolio's order match its stated priorities? A portfolio is an **ordered** list, and the order is a decision.
+Does the portfolio's order match its stated priorities? The charter says what leaders want; the backlog order is what teams will do first.
 
 1. **Boards › Backlogs**, team `HarborPoint Team`, level **Epics**.
 2. **Column Options** › **+ Add a column**: `Priority`, `Start Date`, `Target Date`, `Tags` and `Area Path`. Select **OK**.
@@ -115,7 +116,7 @@ Does the portfolio's order match its stated priorities? A portfolio is an **orde
 <figcaption markdown>Six Epics in portfolio order. Row 6 carries **Priority 1** and the `mandatory` tag, and it's ranked last.</figcaption>
 </figure>
 
-**You should see** six Epics in this order:
+**You should see** six Epics in this order (your columns show dates; the table shows them as sprints):
 
 | Order | Epic | Area (owner) | Priority | Runs | Tags |
 |:-:|:--|:--|:-:|:--|:--|
@@ -126,10 +127,7 @@ Does the portfolio's order match its stated priorities? A portfolio is an **orde
 | 5 | `Platform Foundations` | Core Platform | 2 | Sprint 9 → 16 | `enabler` |
 | 6 | `Compliance: Examination Readiness` | Security | **1** | Sprint 12 → **18** | `mandatory` |
 
-Your columns show calendar dates; the table translates them to sprints. The first four rows match the charter's ranking exactly. Row 6 doesn't.
-
-!!! why "Why hold the list up to the charter"
-    The charter is what leaders *said* matters. The backlog order is what teams will *do* first. New work arrives and nobody re-ranks, so the two drift apart. Putting them side by side is the fastest way to find a decision nobody made.
+The first four rows match the charter's ranking. Row 6 doesn't.
 
 !!! challenge "Challenge: Read the last row"
     Answer in one line each. Don't fix anything: this is reconnaissance.
@@ -143,13 +141,10 @@ Your columns show calendar dates; the table translates them to sprints. The firs
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     1. The backlog ranks it **last**. The charter calls it **mandatory**: a regulatory exam with a non-negotiable date. It carries Priority 1, like the top two Epics.
-    2. Its **Target Date**, the end of Sprint 18, is the only date in the portfolio HarborPoint didn't choose: regulatory exam fieldwork begins in Sprint 18, and it won't wait.
+    2. Its **Target Date**, the end of Sprint 18, is the only date in the portfolio HarborPoint didn't choose: regulatory exam fieldwork begins in Sprint 18.
     3. **Security**, which also owns the number one Epic, *Fraud Detection & Security*.
 
-    **So what?** The Compliance Epic was added in Sprint 12 and nobody re-ranked the portfolio. Delivery Plans, Forecasting and most humans read backlog order as "priority", and it says compliance matters least. Security clearly disagrees. Write down: *if the team that owns priority number one also carries the mandatory exam work, which wins when they collide?* You'll answer it on Day 2 in [Lab 7](../day-2/lab-07-cross-team-bottleneck.md).
-
-!!! insight "Lighthouse insight: the order is the decision"
-    Priority fields are opinions: three Epics here claim Priority 1. Backlog **order** is the one place where "everything is top priority" is impossible, because only one item can be first.
+    **So what?** The Compliance Epic arrived in Sprint 12 and nobody re-ranked the portfolio, so the order says compliance matters least. Write down for Priya: *if the team that owns priority number one also carries the mandatory exam work, which wins when they collide?* You'll answer it on Day 2 in [Lab 7](../day-2/lab-07-cross-team-bottleneck.md).
 
 <div class="quiz quick" markdown>
 
@@ -161,7 +156,7 @@ Your columns show calendar dates; the table translates them to sprints. The firs
 - [ ] The **Tags**
 
 <div class="quiz-why" markdown>
-Any number of items can say Priority 1. Only one can sit at the top of the backlog, and plans, forecasts and people all read the order as the rank.
+Priority fields are opinions: any number of items can say Priority 1, but only one can be first. Plans, forecasts and people all read the backlog **order** as the rank. The order is the decision.
 </div>
 
 </div>
@@ -175,19 +170,17 @@ Any number of items can say Priority 1. Only one can sit at the top of the backl
 
 ## Part 3 — One Epic, eight Features
 
-How far along is your own Epic, Digital Banking Modernization, Feature by Feature? You'll live in this view for two days, so set it up properly.
+How far along is your Epic, Digital Banking Modernization, Feature by Feature? You'll use this view for two days, so set it up carefully.
 
-Its engine is **rollup**: a column on a parent's row that summarizes its children, such as percent of Story Points Closed or total points, so you can read a Feature's status without opening it.
+The tool is **rollup**: a column on a parent's row that summarizes its children, so you can read a Feature's status without opening it.
 
 !!! predict "Make a call"
-    Before you add a column, write down two guesses. **Is the furthest-along Digital Feature also the most valuable one?** And will the Epic's overall percentage look **better or worse** than the Features on screen? This Part settles both.
+    Write down two guesses. **Is the furthest-along Digital Feature also the most valuable one?** And will the Epic's overall percentage look **better or worse** than the Features on screen?
 
 1. **Boards › Backlogs**, team `Digital Portfolio`, level **Features**.
 2. **View options**: **Parents** On, **In Progress Items** On, **Completed Child Items** On.
 3. **Column Options** › **+ Add a column**: `Area Path`, `Iteration Path`, `Target Date`, `Business Value` and `Tags`.
-4. **+ Add a rollup column** › **From quick list**: **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. Select **OK**.
-
-Analytics calculates rollup, so a cell may show a grey placeholder bar for a few seconds. If it stays grey, refresh.
+4. **+ Add a rollup column** › **From quick list**: **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. Select **OK**. A rollup cell may stay grey for a few seconds while it calculates; if it stays grey, refresh.
 
 <figure class="hp-shot" data-shot="lab01-digital-features-rollup" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Digital Portfolio › Features (Parents on, three rollup columns)</span></div>
@@ -209,14 +202,15 @@ Analytics calculates rollup, so a cell may show a grey placeholder bar for a few
 | `Spending Insights` | Digital Accounts | Active | Sprint 15 | 5 | **88%** | 43 | 89% |
 | `Real-Time Fraud Alerts` *(under Fraud Detection & Security)* | Mobile Banking | Active | Sprint 16 | 20 | **4%** | 51 | 7% |
 
-Your row order may differ from this table. Read it for six things:
+Your row order may differ. Two things to notice:
 
-- **The invisible 107 points.** The Epic row reads **58%** of **455** points, but the six Features on screen add up to 348. The other 107 are two **Closed** Features, `Mobile App Redesign` (55) and `Paperless Statements & Documents` (52): the backlog hides them (the Features **board** shows them, in **Closed**), but the Epic's rollup counts them. So the 58% looks healthier than the visible Features, which are less than half done by points. (That settles your second guess.)
-- **States.** Two delivered (the hidden pair), four in flight, two not started: the Epic's whole life story.
-- **The empty row.** `Member-to-Member Transfers`, Business Value 20 (joint highest), has no children. It's planned for PI 5 and nobody has broken it down. Fine in Sprint 14; not in Sprint 16.
-- **Two bars, two stories.** **Progress by all Work Items** counts every child, bugs included; the points bar weighs stories by estimate. `Mobile Check Deposit 2.0` reads 61% by points but 50% by items: nine open bugs pull the count down. When the bars disagree, ask which kind of work is piling up.
-- **The number that hides something.** `Instant Card Controls` reads 105 points, but four of its twenty stories have no estimate. **Sum of Story Points** can't count what nobody estimated.
-- **The Feature that isn't in the Epic.** `Real-Time Fraud Alerts` lives in Mobile Banking's area, so `Digital Portfolio` sees it, but its parent is *Fraud Detection & Security*, so it never shows up in Digital Banking Modernization's rollup. Part 5 comes back to it.
+- **The invisible 107 points.** The Epic reads **58%** of **455** points, but the six Features on screen add up to 348. The other 107 are two **Closed** Features, `Mobile App Redesign` (55) and `Paperless Statements & Documents` (52): hidden from the backlog, still counted by the Epic. So the Epic looks healthier than the Features you can see, which settles your second guess.
+- **The Feature that isn't in the Epic.** `Real-Time Fraud Alerts` is in Mobile Banking's area, so it shows here, but its parent is *Fraud Detection & Security*. It never counts toward Digital Banking Modernization. Part 5 comes back to it.
+
+??? note "Three more things this table shows"
+    - **The empty row.** `Member-to-Member Transfers`, Business Value 20, has no children. It's planned for PI 5: fine in Sprint 14, not in Sprint 16.
+    - **The Epic's life story.** Two Features delivered (the hidden pair), four in flight, two not started.
+    - **A number that hides something.** `Instant Card Controls` reads 105 points, but four of its twenty stories have no estimate. **Sum of Story Points** can't count what nobody estimated.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Rollup climbs the tree, and only Closed work counts</b></p>
@@ -227,22 +221,22 @@ Your row order may differ from this table. Read it for six things:
 <div class="hp-arrow"></div>
 <div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-layers-triple-outline: **Epic** <em class="hp-big">58%</em> <small>of 455 points, closed Features included</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">Each level adds up the level below it. The backlog hides closed Features, but the Epic's number still counts them.</p>
+<p class="hp-diagram__cap" markdown="span">Each level adds up the level below it, including the closed work a backlog hides.</p>
 </div>
 
 !!! challenge "Challenge: Is 88% good news?"
-    The most complete active Digital Feature is `Spending Insights`, at 88%. Before you tell Priya, write two sentences: what's true about it, and what question it should raise.
+    `Spending Insights` is the most complete active Digital Feature, at 88%. Write two sentences for Priya: what's true about it, and what question it should raise.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Progress says how far along something is, not whether it was the right thing to be far along on. Which columns on your screen say something about *value*?
+    Progress says how far along the work is, not whether it's the right work. Which column on your screen says something about *value*?
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    Compare **Business Value** (and, if you add it, **Time Criticality**) for `Spending Insights`, `Mobile Check Deposit 2.0`, `Instant Card Controls` and `Real-Time Fraud Alerts`. Then check who owns each: a comparison across teams is a different conversation.
+    Compare **Business Value** (and, if you add it, **Time Criticality**) for `Spending Insights`, `Mobile Check Deposit 2.0`, `Instant Card Controls` and `Real-Time Fraud Alerts`. Then check who owns each.
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
     **What's true:** `Spending Insights` is the *lowest-value* active Digital Feature: Business Value 5, Time Criticality 3. The highest-value work lags: `Real-Time Fraud Alerts` (20 and 20) is at 4%, and `Instant Card Controls` (20 and 20, requested by the EVP) hasn't started. (That answers your first guess.)
 
-    **So what?** It raises *are we working on the right things, in the right order?* Aim it precisely. Finishing `Spending Insights` is sensible: 5 points are left. Ask Digital Accounts, which owns both, why a value-5 Feature got attention ahead of a value-20 leadership ask. There may be a good reason, such as a dependency. And don't conclude Digital Accounts could have sped up Mobile's Features: capacity doesn't pour between teams.
+    **So what?** Ask *are we working on the right things, in the right order?*, and aim it precisely. Finishing `Spending Insights` is sensible: 5 points are left. Ask Digital Accounts, which owns both, why a value-5 Feature went ahead of a value-20 leadership ask. There may be a good reason, such as a dependency. Don't ask why Digital Accounts didn't help Mobile: capacity doesn't pour between teams.
 
 <div class="quiz quick" markdown>
 
@@ -254,14 +248,13 @@ Your row order may differ from this table. Read it for six things:
 - [ ] Whether the rollup is still loading
 
 <div class="quiz-why" markdown>
-The items bar counts every child the same, bugs included. The points bar only weighs stories that have estimates. When the items bar is much lower, a lot of small or unestimated work is still open. That's `Mobile Check Deposit 2.0`: 61% by points, 50% by items, because nine of its bugs are open. (Large open stories would pull the *points* bar down instead.)
+The items bar counts every child the same, bugs included; the points bar weighs only estimated stories. On your screen, `Mobile Check Deposit 2.0` reads 61% by points but 50% by items, because nine of its bugs are open.
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My `Digital Portfolio` Features backlog shows rollup progress and points
-    - [ ] I can explain why `Real-Time Fraud Alerts` is on this backlog but not under Digital Banking Modernization
     - [ ] I have two sentences on "is 88% good news?"
 
 !!! takeaway "Takeaway"
@@ -269,16 +262,14 @@ The items bar counts every child the same, bugs included. The points bar only we
 
 ## Part 4 — Four lenses on one Feature
 
-Which view should you open for which question? Azure DevOps shows a Feature in at least four places. Call each a **lens**: same work item, but each answers one kind of question best. Give each two minutes on `Mobile Check Deposit 2.0`, Digital Banking's biggest active Feature and the one due soonest.
+Which view answers which question? Azure DevOps shows a Feature in at least four places, or **lenses**. Spend two minutes in each on `Mobile Check Deposit 2.0`, Digital Banking's biggest active Feature and the one due soonest.
 
 **Lens 1: the backlog row.** On your `Digital Portfolio` Features backlog: 61% done by points, 93 points, due at the end of Sprint 14, *this* sprint.
 
-**Lens 2: the work item form.** On the same backlog, select the Feature's title.
+**Lens 2: the work item form.** On the same backlog, select the Feature's title. **Risk** reads `1 - High` and the tags include `at-risk`: someone has already flagged it. Open **History** (every change, by whom and when) and find when the Feature went **Active**.
 
-- The header and **Details** show **Priority** 1, **Risk** `1 - High`, **Business Value** 13, **Time Criticality** 13 and **Effort** 93. Effort is a number somebody *typed*; rollup is one Azure DevOps *calculated*. Here they agree. When they don't, ask which is stale.
-- **Tags**: `PI4-Committed` and `at-risk`. Someone has already flagged it.
-- **Related Work** lists the parent Epic and child stories and bugs. Count roughly; don't open them.
-- **History** shows every change, by whom and when. Find when the Feature went **Active**.
+??? note "What else the form shows"
+    The header and **Details** also show **Priority** 1, **Business Value** 13, **Time Criticality** 13 and **Effort** 93, and the second tag is `PI4-Committed`. Effort is typed by hand while rollup is calculated: here they agree, and when they don't, ask which is stale. **Related Work** lists the parent Epic and the child stories and bugs.
 
 <figure class="hp-shot" data-shot="lab01-f2-work-item-form" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Work item form › Feature › Mobile Check Deposit 2.0</span></div>
@@ -288,19 +279,19 @@ Which view should you open for which question? Azure DevOps shows a Feature in a
 <figcaption markdown>Lens 2, the form: **Risk 1 - High**, the `at-risk` tag, and a **Target Date** at the end of *this* sprint. The Discussion shows who raised the flag, and when.</figcaption>
 </figure>
 
-**Lens 3: the Feature board.** **Boards › Boards**, team `Mobile Banking`, level **Features**. Unlike the backlog, the board shows **Closed** Features too. The card's child annotations read **17/26** for stories (closed out of total) and **1/10** for bugs. Select either to expand the checklist.
+**Lens 3: the Feature board.** **Boards › Boards**, team `Mobile Banking`, level **Features**. The card's child annotations read **17/26** for stories and **1/10** for bugs (closed out of total).
 
-**Lens 4: the Delivery Plan.** **Boards › Delivery Plans** › `HarborPoint Program Plan`, Mobile Banking row. Note the calendar markers (**PI 4 System Demo**, **PI 5 Planning**, **Regulatory exam fieldwork**) and the **today** marker. The `Mobile Check Deposit 2.0` card ends a few days after today.
+**Lens 4: the Delivery Plan.** **Boards › Delivery Plans** › `HarborPoint Program Plan`, Mobile Banking row. Find the three calendar markers (**PI 4 System Demo**, **PI 5 Planning**, **Regulatory exam fieldwork**) and the **today** marker. The `Mobile Check Deposit 2.0` card ends a few days after today.
 
 !!! warning "Look, but don't drag"
-    Dragging a card on a Delivery Plan moves the real work item to another sprint; dragging its edge rewrites its dates for everyone. This plan belongs to the program office. Select titles and badges. Never drag.
+    Dragging a card on a Delivery Plan moves the real work item, and dragging its edge rewrites its dates, for everyone. Select titles and badges; never drag.
 
 <figure class="hp-shot" data-shot="lab01-program-plan-f2" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Delivery Plans › HarborPoint Program Plan</span></div>
 
-![Lens 4, the calendar: Mobile Check Deposit 2.0 ends a few days after today. The three markers (System Demo, PI 5 Planning, exam fieldwork) put every card in context, and Real-Time Fraud Alerts carries a red dependency badge.](../assets/shots/lab01-program-plan-f2.png){ loading=lazy }
+![Lens 4, the calendar: Mobile Check Deposit 2.0 ends a few days after today, and Real-Time Fraud Alerts carries a red dependency badge.](../assets/shots/lab01-program-plan-f2.png){ loading=lazy }
 
-<figcaption markdown>Lens 4, the calendar: `Mobile Check Deposit 2.0` ends a few days after **today**. The three markers (System Demo, PI 5 Planning, exam fieldwork) put every card in context, and `Real-Time Fraud Alerts` carries a **red** dependency badge.</figcaption>
+<figcaption markdown>Lens 4, the calendar: `Mobile Check Deposit 2.0` ends a few days after **today**, and `Real-Time Fraud Alerts` carries a **red** dependency badge.</figcaption>
 </figure>
 
 !!! challenge "Challenge: Match the lens to the question"
@@ -308,10 +299,10 @@ Which view should you open for which question? Azure DevOps shows a Feature in a
 
     | Question a manager gets asked | Fastest lens | What it can't tell you |
     |:--|:--|:--|
-    | How far along is it, and how big is it? | | |
+    | How far along is it, and how big? | | |
     | Why is it like this? Who changed what, and when? | | |
-    | Where is the work stuck right now? | | |
-    | When will it land, relative to other teams and our milestones? | | |
+    | Where is the work stuck? | | |
+    | When will it land, next to other teams and milestones? | | |
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Each lens has one superpower: numbers, history, flow or calendar. Match superpower to question, then think about each lens's blind spot.
@@ -324,7 +315,7 @@ Which view should you open for which question? Azure DevOps shows a Feature in a
     | Where is it stuck? | **Board**: columns, child annotations, the Stories board below | Dates; a board has no calendar |
     | When will it land, relative to others? | **Delivery Plan**: teams, dates, markers, dependency badges | Work left inside the card (unless rollup is shown) |
 
-    **So what?** A status statement that holds up combines at least two lenses: *"61% done, deadline in days"* takes the backlog **and** the calendar. In status meetings, notice which lens people quote.
+    **So what?** *"61% done, deadline in days"* takes the backlog **and** the calendar. In status meetings, notice which lens people quote.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Four lenses, four questions</b></p>
@@ -338,18 +329,19 @@ Which view should you open for which question? Azure DevOps shows a Feature in a
 </div>
 
 !!! reef "Reef ahead: the progress bar only counts Closed"
-    `Biometric Login` reads 53%, so Mobile's developers look about halfway. Check one level down: **Boards › Boards**, team `Mobile Banking`, level **Stories**, **Resolved** column. Bugs sit there too (this team manages bugs with requirements), so look for cards with Story Points: three stories, 11 points, code-complete and waiting for QA. Two are `Biometric Login`'s, one `Mobile Check Deposit 2.0`'s. Mobile Banking has one tester.
+    `Biometric Login` reads 53%. Look one level down: **Boards › Boards**, team `Mobile Banking`, level **Stories**, **Resolved** column. Skip the bugs there and find the cards with Story Points: three stories, 11 points, code-complete and waiting for QA. Two are `Biometric Login`'s, one is `Mobile Check Deposit 2.0`'s. Mobile Banking has one tester.
 
-    Rollup counts only **Closed** children, so Resolved work shows as *not done*. If those three closed today, `Biometric Login` would read about 69% and `Mobile Check Deposit 2.0` about 65%. A progress bar measures **workflow discipline** as much as progress: a team slow to close looks slower than it is, and one that closes early looks faster.
+    Rollup counts only **Closed** children, so Resolved work shows as *not done*. If those three closed today, `Biometric Login` would read about 69% and `Mobile Check Deposit 2.0` about 65%. A progress bar measures **workflow discipline** as much as progress.
 
-    While you're there, read the red column headers: **Active 16/5** and **Resolved 6/5**. The work-in-progress limit is five per column, and Active is more than three times over it. Nobody enforces it, but the board is telling you the team has started far more than it can finish.
+??? note "Also on this board: the red column headers"
+    **Active 16/5** and **Resolved 6/5** mean both columns are over their work-in-progress limit of five. Nobody enforces it, but the board is telling you the team has started far more than it can finish.
 
 <figure class="hp-shot" data-shot="lab01-mobile-stories-resolved" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Boards › Mobile Banking › Stories</span></div>
 
-![Three stories, 11 points of finished code, wait in Resolved for the team's only tester, with Resolved bugs queuing behind them. The red 16/5 and 6/5 headers mean both columns are far over their work-in-progress limit.](../assets/shots/lab01-mobile-stories-resolved.png){ loading=lazy }
+![Three stories, 11 points of finished code, wait in Resolved for the team's only tester. The red 16/5 and 6/5 headers: both columns are over their limit.](../assets/shots/lab01-mobile-stories-resolved.png){ loading=lazy }
 
-<figcaption markdown>Three stories, **11 points** of finished code, wait in Resolved for the team's only tester, with Resolved bugs queuing behind them. The red **16/5** and **6/5** headers mean both columns are far over their work-in-progress limit.</figcaption>
+<figcaption markdown>Three stories, **11 points** of finished code, wait in Resolved for the team's only tester. The red **16/5** and **6/5** headers: both columns are over their limit.</figcaption>
 </figure>
 
 <div class="quiz quick" markdown>
@@ -368,7 +360,6 @@ Only the form keeps **History**: every change, who made it and when. The plan sh
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] I looked at `Mobile Check Deposit 2.0` through all four lenses
     - [ ] My lens table has a fastest lens and a blind spot for every question
     - [ ] I can explain why `Biometric Login` is further along than 53%, and still not done
 
@@ -454,7 +445,7 @@ flowchart LR
 ```
 
 !!! insight "Lighthouse insight: Features are the unit of conversation"
-    Leadership talks in priorities and Epics; teams talk in stories. The **Feature** is where the two meet: small enough to deliver in a PI, big enough to mean something to Dana. Make Features your unit of status and treat stories as **evidence**: drop a level to prove a point, then climb back up. If you're reading status story by story to a director, you've descended too far.
+    Leadership talks in priorities and Epics; teams talk in stories. The **Feature** is where the two meet: small enough to deliver in a PI, big enough to mean something to Dana. Make Features your unit of status and treat stories as **evidence**: drop a level to prove a point, then climb back up.
 
 !!! checkpoint "Checkpoint"
     - [ ] I can say who owns and builds `Real-Time Fraud Alerts`, and which priority it serves

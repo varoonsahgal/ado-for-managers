@@ -106,13 +106,13 @@ Welcome to the hot seat. First question for you as program manager: members need
 
 ## Part 2 — Work out the real capacity
 
-**How much of that 25 will Card Controls actually get in Sprints 15 to 17?** Velocity is the rate for a normal sprint with all five engineers present. These sprints have a holiday, a vacation, an absence and a new hire. **Capacity** is what you'll actually get, once you subtract who's out and what else is promised.
+**How much will Card Controls actually get in Sprints 15 to 17?** Digital Accounts finishes a steady **25** points a sprint (Part 1), but only when all five engineers are present. These three sprints have a holiday, a vacation, an absence and a new hire. **Capacity** is what's left once you subtract who's out and what else is promised.
 
 !!! predict "Make a call"
-    Before you open anything, write down two guesses: **how many points Card Controls will actually get** across Sprints 15 to 17, and whether Dana's request is **late, tight or out of reach**. The worksheet will tell you how close you were.
+    Write down two guesses: **how many points Card Controls will get** across Sprints 15 to 17, and whether Dana's request is **late, tight or out of reach**.
 
 1. Open **Overview › Wiki** › `Teams` › `Digital Accounts Availability`. Note who is out, when, and who joins.
-2. Open **Boards › Sprints**, team `Digital Accounts`, `Sprint 16`, **Capacity** tab. Look at the **Team days off** row (2 days) and the header (**8 work days**, not 10). Nobody has entered personal time off, which is why the wiki page matters. You're viewing; don't **Save** anything.
+2. Open **Boards › Sprints**, team `Digital Accounts`, `Sprint 16`, **Capacity** tab. Look, but don't **Save** anything.
 
 <figure class="hp-shot" data-shot="lab09-capacity-s16" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Sprints › Digital Accounts › Sprint 16 › Capacity</span></div>
@@ -122,13 +122,10 @@ Welcome to the hot seat. First question for you as program manager: members need
 <figcaption markdown>**Team days off: 2 days**, and the header already says **8 work days**, not 10. The holiday is recorded, but no one's personal time off is: that's what the wiki page is for.</figcaption>
 </figure>
 
-**The conversion rate.** Digital Accounts has **five delivery engineers**: Olivia Grant, Noah Kim, Fatima Hassan, Lucas Meyer and Chloe Martin. An **engineer-day** is one engineer working one day. Five engineers for ten working days is **50 engineer-days**, and a normal sprint completes about **25 points**, so each engineer-day is worth about **0.5 points**. Crude, but good enough.
-
-!!! why "Why count in engineer-days"
-    Absences come in days: a holiday, a vacation, a few days out. Velocity comes in points. Once you know a day is worth about half a point, you can price every absence and show your working line by line. Anyone who doubts the total can check one line instead of arguing with the answer.
+**Convert days to points.** Digital Accounts has **five delivery engineers**: Olivia Grant, Noah Kim, Fatima Hassan, Lucas Meyer and Chloe Martin. Five engineers for ten working days is **50 engineer-days**, and a normal sprint completes about **25 points**, so each engineer-day is worth about **0.5 points**. Absences come in days, so now you can price each one on its own line, and anyone who doubts the total can check a line instead of arguing with the answer.
 
 !!! challenge "Challenge: The capacity worksheet"
-    **Step 1. Gross capacity.** Complete the worksheet: subtract each sprint's lost days, then multiply by 0.5.
+    **Step 1. Gross capacity.** Fill in the worksheet: subtract each sprint's lost days, then multiply by 0.5.
 
     | Sprint | Normal engineer-days | Days lost (who, why) | Available engineer-days | Points at 0.5 per day |
     |---|:-:|---|:-:|:-:|
@@ -137,16 +134,16 @@ Welcome to the hot seat. First question for you as program manager: members need
     | Sprint 17 | 50 | | | |
     | **Total** | | | | |
 
-    **Step 2. Card Controls' share.** Subtract what Digital Accounts must deliver before Card Controls gets a point:
+    **Step 2. Card Controls' share.** Subtract what Digital Accounts must deliver first:
 
-    - **Online Account Opening** is a committed PI 4 Feature, due at the end of Sprint 16
-    - **Spending Insights** is committed too, due at the end of Sprint 15
-    - Bugs and support work don't stop because a Feature is important
+    - **Online Account Opening**, a committed PI 4 Feature due at the end of Sprint 16
+    - **Spending Insights**, also committed, due at the end of Sprint 15
+    - Bugs and support work, which don't stop for an important Feature
 
     **Step 3. The judgment.** Compare what's left with Dana's 105 points. Is her request late, tight or out of reach?
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    A holiday costs every engineer a day; a vacation costs one person; a new hire adds capacity, but not at full speed. For the committed Features, open each from the **Features** backlog and look at its children left after Sprint 14.
+    A holiday costs every engineer a day; a vacation costs one person; a new hire adds capacity, but not at full speed. For the committed Features, open each from the **Features** backlog and count its children left after Sprint 14.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
     - Sprint 15: Noah Kim is out 3 days.
@@ -175,7 +172,7 @@ Welcome to the hot seat. First question for you as program manager: members need
     | **Left for Instant Card Controls** | **≈ 45** |
     | **Per sprint, over three sprints** | **≈ 15** |
 
-    **Step 3. So what? Full scope isn't late. It's impossible.** It's 105 estimated points plus four unestimated stories, and even if Digital Accounts dropped everything else, 65 is not 105. The question is no longer "can we?" but "what can members have by Sprint 17?"
+    **Step 3. So what? Full scope isn't late. It's impossible.** Even if Digital Accounts dropped everything else, 65 is not 105, and four stories aren't estimated yet. The question becomes "what can members have by Sprint 17?"
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Capacity is what's left after the subtractions</b></p>
@@ -188,11 +185,8 @@ Welcome to the hot seat. First question for you as program manager: members need
 <div class="hp-op">=</div>
 <div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-credit-card-lock-outline: **Card Controls** <em class="hp-big">≈ 45</em> <small>15 a sprint, not Dana's 35</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">The team's 25 a sprint shrinks to 65.5 over three sprints once you take out who's away. Take out what's already promised, and about 45 is left. **Forecast with what's left.**</p>
+<p class="hp-diagram__cap" markdown="span">"25 a sprint, so 75" is the most common forecast there is. Take out who's away and what's already promised, and about 45 is left. **Forecast with what's left.**</p>
 </div>
-
-!!! reef "Reef ahead: “just use the average”"
-    "The team does 25 a sprint, so three sprints is 75" is the most common forecast in any organization. Here it's wrong by 30 points, because it assumes everyone is present, all the capacity goes to one Feature, and nothing else is committed.
 
 <div class="quiz quick" markdown>
 
@@ -204,7 +198,7 @@ Welcome to the hot seat. First question for you as program manager: members need
 - [ ] Nothing: the Capacity tab shows no personal time off
 
 <div class="quiz-why" markdown>
-Velocity is the rate for a normal sprint with all five engineers present. Sprint 16 loses 10 engineer-days to the holiday and 5 to Olivia Grant, which leaves about 17.5 points for all of the team's work. The Capacity tab only shows what someone typed in, and nobody entered personal time off: that's why you read the wiki page.
+Sprint 16 loses 10 engineer-days to the holiday and 5 to Olivia Grant, which leaves about 17.5 points for all of the team's work. The Capacity tab shows only what someone typed in, and nobody typed in personal time off.
 </div>
 
 </div>
@@ -218,21 +212,21 @@ Velocity is the rate for a normal sprint with all five engineers present. Sprint
 
 ## Part 3 — Forecast in the sandbox
 
-**At an honest velocity, which Card Controls stories land by Sprint 17?** The forecast tool turns Part 2's budget into stories: it walks the backlog in order, adds up Story Points, and draws a line wherever the velocity you entered runs out for a sprint. Quick, visual and very literal.
+**At an honest velocity, which Card Controls stories land by Sprint 17?** The forecast tool walks the backlog in order, adds up Story Points, and draws a line wherever the velocity you type runs out for a sprint.
 
 **Set it up** in your sandbox:
 
-1. **Boards › Backlogs**, team `P## Sandbox`, **Stories** level.
-2. **View options**: **Parents** Off, **In Progress Items** Off, **Completed Child Items** Off, **Side Pane** Off. Then turn **Forecasting** On.
-3. Clear any filter (**Clear and dismiss filtering**). A filter disables Forecasting.
-4. Add `Story Points` and `Tags` with **Column Options**, if they aren't showing.
-5. Check the top of the list. The first item should be `P## - Card lock and unlock service and API`, with the 20 planning-copy stories following in order. If other sandbox items sit above it, right-click them › **Move to position...** and send them below the planning copy, or their Story Points will eat into your forecast.
+1. Open **Boards › Backlogs**, team `P## Sandbox`, **Stories** level.
+2. In **View options**, turn **Parents**, **In Progress Items**, **Completed Child Items** and **Side Pane** Off. Then turn **Forecasting** On.
+3. Clear any filter (**Clear and dismiss filtering**): a filter disables Forecasting.
+4. If `Story Points` and `Tags` aren't showing, add them with **Column Options**.
+5. Check that `P## - Card lock and unlock service and API`, the first of the 20 planning-copy stories, is at the top. If another sandbox item sits above it, right-click it › **Move to position...** and send it below the planning copy: its points would eat into your forecast.
 6. In the banner **Forecasting based on velocity of**, select the number and type `25`.
 
-A **Forecast** column appears on the left. Under the last story that fits in each sprint, it draws a blue line labelled with that sprint's name. The first line is **Sprint 15**: the tool always starts at the sprint *after* the team's current one.
+A **Forecast** column appears, with a blue line under the last story that fits in each sprint. The first line is **Sprint 15**, because the tool starts at the sprint *after* the team's current one.
 
 !!! challenge "Challenge: Three velocities, three answers"
-    Run the forecast at **25**, **20** and **15**. For each, record the last story above the **Sprint 17** line, the points that land by Sprint 17, and whether the whole MVP lands. The eight MVP stories are #1, #2, #3, #4, #6, #7, #8 and #9 in the original order (44 points). #5 is a "should".
+    Run the forecast at **25**, **20** and **15**. For each, record the last story above the **Sprint 17** line, the points that land by Sprint 17, and whether the whole MVP lands. The MVP is eight stories, #1 to #4 and #6 to #9 in the original order (44 points); #5 is a "should".
 
     | Velocity | Last story above the Sprint 17 line | Points by Sprint 17 | Whole MVP lands? |
     |:-:|---|:-:|:-:|
@@ -246,7 +240,7 @@ A **Forecast** column appears on the left. Under the last story that fits in eac
     Three sprints at one velocity make one cumulative budget: unused velocity carries into the next sprint.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    The budgets are 75, 60 and 45 points. Keep a running total down the Story Points column: the Sprint 17 line falls under the last story that fits the budget. Which velocity matches what Part 2 says Card Controls will actually get?
+    The budgets are 75, 60 and 45 points. Keep a running total down the Story Points column: the Sprint 17 line falls under the last story that fits. Which velocity matches Part 2?
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
     The running total, in the original order:
@@ -268,19 +262,9 @@ A **Forecast** column appears on the left. Under the last story that fits in eac
 
     At **25** (73 points) and **20** (55 points), the whole MVP lands. At **15** (42 points) it doesn't: MVP story #9, `Fraud team view of member-locked cards`, misses.
 
-    **So what? Show Dana 15.** It's the only velocity that matches Part 2: about 45 points over three sprints. Twenty-five is the team's *whole* velocity, as if the committed Features, bugs, the holiday and two absences didn't exist. Twenty is a hopeful middle with no evidence behind it.
+    **So what? Show Dana 15**, the only velocity Part 2 supports. Twenty-five ignores the committed Features, bugs, the holiday and two absences.
 
-    The Sprint 16 line is still optimistic. The tool uses one velocity for every sprint, but Sprint 16 has only 17.5 points for *all* of Digital Accounts' work, and Online Account Opening is due that sprint. The per-sprint lines are wrong even when the Sprint 17 total is right.
-
-<div class="hp-diagram" markdown>
-<p class="hp-diagram__title">Picture to remember<b>The tool believes whatever velocity you type</b></p>
-<div class="hp-flow" markdown>
-<div class="hp-node hp-node--dim" style="--c:#d64545" markdown="span">:material-speedometer: **Team average** <em class="hp-big">25</em> <small>73 points, whole MVP lands</small></div>
-<div class="hp-op">vs</div>
-<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-calculator-variant-outline: **Worked-out capacity** <em class="hp-big">15</em> <small>42 points, MVP story #9 misses</small></div>
-</div>
-<p class="hp-diagram__cap" markdown="span">Same backlog, same order, same estimates. Only the number you typed changed. **Type the capacity you worked out, not the team's average.**</p>
-</div>
+    **Even at 15, the Sprint 16 line is optimistic.** The tool uses one velocity for every sprint, but Sprint 16 has only 17.5 points for *all* of Digital Accounts' work, with Online Account Opening due that sprint.
 
 <figure class="hp-shot" data-shot="lab09-forecast-15" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Stories · Forecasting at velocity 15</span></div>
@@ -292,7 +276,7 @@ A **Forecast** column appears on the left. Under the last story that fits in eac
 
 <div class="quiz quick" markdown>
 
-**A colleague wants to show Dana the forecast at 20: "It's halfway between the average and the worst case, a fair compromise." What's the problem?**
+**A colleague wants to show Dana the forecast at 20: "It's halfway between the average and the worst case." What's the problem?**
 
 - [x] Nothing supports 20; your capacity worksheet supports 15
 - [ ] It's too cautious for a team whose velocity is this steady
@@ -300,7 +284,7 @@ A **Forecast** column appears on the left. Under the last story that fits in eac
 - [ ] The tool only accepts the velocity the team recorded
 
 <div class="quiz-why" markdown>
-The tool spends whatever velocity you type. Fifteen comes from your worksheet: about 45 points over three sprints. Twenty splits the difference between a hope and a fact, and it shows Dana 55 points she won't get. (At 20 the MVP does land, which is exactly why it's tempting.)
+Fifteen comes from your worksheet. Twenty splits the difference between a hope and a fact, and shows Dana 55 points she won't get. At 20 the MVP lands, which is exactly why it's tempting.
 </div>
 
 </div>
@@ -359,7 +343,7 @@ The tool spends whatever velocity you type. Fifteen comes from your worksheet: a
 
 ## Part 5 — Run the naive forecast on the real backlog
 
-**What would the tool have told you if you'd skipped Parts 2 to 4?** Most people run it on the real backlog at the team's average. See what that gives you.
+**What would the tool have told you if you'd skipped Parts 2 to 4?** Most people run it on the real backlog at the team's average.
 
 1. **Boards › Backlogs**, team `Digital Accounts`, **Stories** level.
 2. **View options**: **Parents** Off, **In Progress Items** Off, **Completed Child Items** Off, **Side Pane** Off, **Forecasting** On. These settings are yours alone.
@@ -404,7 +388,7 @@ The tool spends whatever velocity you type. Fifteen comes from your worksheet: a
 
 ## Part 6 — Answer Dana
 
-**What do you tell Dana?** Here's the whole calculation:
+**What do you tell Dana?** Here's the whole calculation, including the Parts you skipped in class:
 
 | Part | What you found |
 |---|---|
@@ -423,10 +407,10 @@ Thinking about this over lunch. If Digital Accounts can't do all of it, **give i
 </div>
 
 !!! challenge "Challenge: Reply in three sentences"
-    Before you read on, write a three-sentence reply to Dana. Be respectful, be specific, and offer her something better.
+    Write a three-sentence reply to Dana before you read on. Be respectful, be specific, and offer her something better.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    You compared these two teams in [Lab 6](../day-2/lab-06-which-team-needs-help.md). Recall Mobile's points against its finished stories, its plan reliability, its open bugs and the Features it already owns. Then recall which Fraud Alerts story waits on Card Controls ([Lab 7](../day-2/lab-07-cross-team-bottleneck.md)).
+    You compared these two teams in [Lab 6](../day-2/lab-06-which-team-needs-help.md): Mobile's points against its finished stories, its plan reliability, its open bugs and the Features it already owns. Which Fraud Alerts story waits on Card Controls ([Lab 7](../day-2/lab-07-cross-team-bottleneck.md))?
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (a model reply)"
     > Mobile's velocity looks highest, but points aren't comparable across teams, and Mobile's climb from 33 points to the mid-40s came with a flat 12 or so stories a sprint. They delivered 71% of their plan last sprint, carry 42 open bugs and already own two of our most at-risk Features, Check Deposit and Fraud Alerts, so moving Card Controls would put three priorities at risk instead of one. I'd rather give members the part of Card Controls they need for holiday travel by Sprint 17 with the team that knows it, and I'll send you that plan this afternoon.
@@ -434,18 +418,19 @@ Thinking about this over lunch. If Digital Accounts can't do all of it, **give i
     **So what?** Answer a resourcing idea with evidence and a better option, not just a no.
 
 !!! reef "Reef ahead: “give it to the team with the highest velocity”"
-    It sounds like a resourcing decision. It's a measurement error: points are team currency, and Mobile's are inflating ([Lab 6](../day-2/lab-06-which-team-needs-help.md)). The "fast" team is also the overloaded one. And even a healthy team new to a codebase starts slowly and slows the original team while it learns: adding people to late work tends to make it later (Brooks's law). That's why Wes Turner counts for about 2 points in Sprint 17, not the 4.5 a settled engineer would add (9 days at 0.5).
+    It sounds like a resourcing decision, but it's a measurement error: points are team currency, and Mobile's are inflating ([Lab 6](../day-2/lab-06-which-team-needs-help.md)). The "fast" team is also the overloaded one, and a team new to a codebase starts slowly: adding people to late work tends to make it later (Brooks's law).
 
 Now give Dana the real answer.
 
 !!! challenge "Challenge: Options, then a recommendation"
-    Build a short options table: at least one option each for **scope**, **resources** and **timeline**, plus "say yes and hope" as a baseline. For each: what members get by Sprint 17, the risk, and who decides. Then write your bottom-line-up-front (BLUF) note in the shape you used for Dana in [Lab 8](../day-2/lab-08-executive-status-review.md): bottom line, decisions with named owners, then evidence.
+    1. Build a short options table: at least one **scope**, one **resources** and one **timeline** option, plus "say yes and hope" as a baseline. For each, give what members get by Sprint 17, the risk, and who decides.
+    2. Write your bottom-line-up-front (BLUF) note in the shape you used in [Lab 8](../day-2/lab-08-executive-status-review.md): bottom line, decisions with named owners, then evidence.
 
 !!! why "Why every option names who decides"
-    You don't pick the option: Dana does, sometimes with others. Naming who decides turns your table into choices she can make today. "Say yes and hope" is the option nobody decides, so the calendar decides it for her in Sprint 17.
+    Dana picks the option, not you. Naming who decides turns your table into choices she can make today.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    You have three dials: what you deliver (scope), who delivers it (resources) and when (timeline). The table at the top of this Part constrains all three, and so do the two committed Features Digital Accounts can't drop.
+    You have three dials: scope, resources and timeline. The table at the top of this Part constrains all three, and so do the two committed Features Digital Accounts can't drop.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
     - "MVP minus one" gives you a real buffer: which MVP story could follow a sprint later with the least harm to members?
@@ -477,15 +462,12 @@ Now give Dana the real answer.
     >
     > **What I'm doing next.** Card lock and unlock goes first, because Fraud Alerts' auto-lock story also depends on it. I'll re-run this forecast at the start of each sprint and tell you the moment the buffer is gone.
 
-!!! insight "Lighthouse insight: forecast in ranges"
-    A single date is a promise; a range is information. "The MVP by Sprint 17 if three things hold" tells Dana what you know, what you don't, and what she can influence. Run the forecast at a pessimistic and a realistic velocity, and the gap between the lines *is* your range.
-
 !!! deliverable "Deliverable"
-    A wiki page `/Training/P##/Card Controls Outlook` (a sub-page of your `P##` page under **Overview › Wiki**) with your bottom line, the decisions you need from Dana, your forecast as a range with its conditions, your options table, and your capacity worksheet as an appendix.
+    A wiki page `/Training/P##/Card Controls Outlook` (a sub-page of your `P##` page under **Overview › Wiki**) with your bottom line, the decisions you need from Dana, your forecast as a range with its conditions, your options table and, as an appendix, your capacity worksheet.
 
 <div class="quiz quick" markdown>
 
-**Midway through Sprint 15, Spending Insights turns out to need more than the 5 points you set aside. Your note told Dana the MVP fits if the committed work finishes as planned. What do you do?**
+**Midway through Sprint 15, Spending Insights needs more than the 5 points you set aside. Your note said the MVP fits if the committed work finishes as planned. What do you do?**
 
 - [ ] Wait and report it at the end of Sprint 17
 - [ ] Ask the team to make it up with overtime
@@ -493,7 +475,7 @@ Now give Dana the real answer.
 - [x] Re-run the forecast and tell Dana, with a fallback ready
 
 <div class="quiz-why" markdown>
-Conditions are what make a range useful: they tell Dana what would change the answer, and one just did. With about one point of buffer, extra committed work comes straight out of the MVP. Re-run the forecast and bring her a fallback, such as MVP minus one: dropping scope is her decision, not yours.
+A range is only useful with its conditions, and one just broke. With about one point of buffer, extra committed work comes straight out of the MVP. Re-run the forecast and bring Dana a fallback, such as MVP minus one: dropping scope is her decision, not yours.
 </div>
 
 </div>
@@ -501,8 +483,7 @@ Conditions are what make a range useful: they tell Dana what would change the an
 !!! checkpoint "Checkpoint"
     - [ ] My reply to "give it to Mobile" is three sentences and offers a better option
     - [ ] My options table has at least one scope, one resource and one timeline option, plus a baseline
-    - [ ] My note opens with the bottom line, asks Dana for specific decisions, and gives a range with conditions
-    - [ ] It's saved at `/Training/P##/Card Controls Outlook`
+    - [ ] My note, saved at `/Training/P##/Card Controls Outlook`, opens with the bottom line, asks Dana for specific decisions, and gives a range with conditions
 
 !!! takeaway "Takeaway"
     Answer "can we?" with a range, its conditions and a better option, and never fix a deadline by handing work to the team that only looks fastest.

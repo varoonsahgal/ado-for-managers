@@ -4,7 +4,7 @@ title: "Your Azure DevOps Environment"
 
 # Your Azure DevOps Environment
 
-The field map: where HarborPoint's work lives, which team view shows what, and where *your* work goes. Skim it now; come back whenever a lab says "switch to the … team".
+The field map: where HarborPoint's work lives, which team view shows what, and where *your* work goes. Skim it now; come back whenever a lab says "switch to the … team". For what the terms mean (work item types, paths, states), start with [Azure DevOps basics](basics.md).
 
 | Setting | Value |
 |:--|:--|

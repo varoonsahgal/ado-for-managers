@@ -1,4 +1,4 @@
-# Azure DevOps for Managers: HarborPoint Labs
+# Lead Smarter with Azure DevOps: HarborPoint Labs
 
 Hands-on lab site for a course (three 3-hour sessions) that teaches managers to turn Azure DevOps data into management decisions, at the Feature and portfolio level. The labs are set in **HarborPoint Financial**, a fictional member-owned financial cooperative.
 
@@ -15,7 +15,7 @@ Pushing to `main` publishes the site through GitHub Actions (`.github/workflows/
 
 ## Slides
 
-The course deck (92 slides) lives at `docs/slides/` and is built from the partials in `slides-src/`:
+The course deck (114 slides) lives at `docs/slides/` and is built from the partials in `slides-src/`:
 
 ```bash
 .venv/bin/python tools/build_slides.py      # rebuild docs/slides/index.html

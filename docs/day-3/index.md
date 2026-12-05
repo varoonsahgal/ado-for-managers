@@ -36,7 +36,7 @@ Today moves fastest. The capstone runs on timers, so it ends on time. Five crews
 <p class="hp-diagram__cap" markdown="span">Three instruments, one lab each. **Then your crew uses all of them in the capstone.**</p>
 </div>
 
-Yesterday you briefed Dana. Today you take Ruth Ellison's chair: she retires at the end of PI 4, and you act as **Program Manager for METP** while she hands over. The first three labs sharpen three instruments, one lab each. You tell Dana how much of Instant Card Controls can land by Sprint 17, and why the "fastest" team isn't the answer. You turn Hector and Priya's branch-versus-digital argument into three members and a scoring table. Then you prove that Member Support's dashboard, not the team, has collapsed. In the last hour your crew uses all of it, plus everything from Days 1 and 2, to give the Executive Committee a realistic outlook for PI 5 and the decisions it must make.
+Yesterday you briefed Dana. Today you take Ruth Ellison's chair: she retires at the end of PI 4, and you act as **Program Manager for METP** while she hands over. You tell Dana how much of Instant Card Controls can land by Sprint 17, and why the "fastest" team isn't the answer. You turn Hector and Priya's branch-versus-digital argument into three members and a scoring table. Then you prove that Member Support's dashboard, not the team, has collapsed. In the last hour your crew uses all of it, plus everything from Days 1 and 2, to give the Executive Committee a realistic outlook for PI 5 and the decisions it must make.
 
 ## Today's takeaways
 

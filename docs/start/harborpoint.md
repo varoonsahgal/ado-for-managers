@@ -209,4 +209,4 @@ You're the manager who makes sense of the teams' work and turns it into decision
 | **3 · Setting the Course** | Acting **Program Manager, METP**, while Ruth hands over | Dana Whitfield |
 
 !!! tip "Where next"
-    Read the [environment map](environment.md) to learn where everything lives in Azure DevOps, then head to [Day 1](../day-1/index.md). Keep the [Glossary](../resources/glossary.md) handy for new terms.
+    New to Azure DevOps, or rusty? Read [Azure DevOps basics](basics.md) next. Then the [environment map](environment.md) shows where everything lives, and [Day 1](../day-1/index.md) is where the work starts. Keep the [Glossary](../resources/glossary.md) handy for new terms.

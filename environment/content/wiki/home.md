@@ -68,7 +68,7 @@ Full details are in the [Program Charter](/Program/Program-Charter).
 
 ## Training participants
 
-If you are attending the *Azure DevOps for Managers* course, start with the [Training](/Training) page. It explains your `P##` sandbox conventions. Shared delivery data for the six delivery teams is read-only for participants.
+If you are attending the *Lead Smarter with Azure DevOps* course, start with the [Training](/Training) page. It explains your `P##` sandbox conventions. Shared delivery data for the six delivery teams is read-only for participants.
 
 ## Contacts
 

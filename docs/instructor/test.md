@@ -50,6 +50,7 @@ Do each lab's in-class Parts as a student would, with the lab open in the privat
 
 <div class="hp-checklist" markdown>
 
+- [ ] **Azure DevOps basics · "Find four things".** As the test student: `HarborPoint Team` › Epics shows six Epics; `Mobile Check Deposit 2.0` on `Mobile Banking`'s Features backlog is **Active**, in `HarborPoint\Digital\Mobile Banking` and `HarborPoint\PI 4`, with parent `Digital Banking Modernization`; **Boards › Sprints** for `Mobile Banking` marks **Sprint 14** as Current.
 - [ ] **Lab 1 · Parts 2–4.** The Epics backlog on `HarborPoint Team` shows the six Epics. Rollup columns (**Progress by Story Points**) can be added on `Digital Portfolio`'s Features backlog.
 - [ ] **Lab 2 · Parts 1–4.** Velocity set to **Sum of Story Points** shows Sprints 9–13 for Mobile Banking. The stale-work query (`Changed Date < @Today - 7`) finds the items the lab names. This number depends on the date, so check it twice: Monday and Tuesday.
 - [ ] **Lab 3 · Parts 1–4.** Queries `01` to `05` save into `Shared Queries/Training/P41`. `04 Features at risk` returns the Features the lab lists.

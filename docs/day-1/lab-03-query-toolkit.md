@@ -62,7 +62,7 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 
 ## Part 1 — What is my team working on, by Feature?
 
-**The question:** which Features is my team's sprint actually serving? You answered it by eye in Lab 2. Now make it a query anyone can rerun next sprint.
+**The question:** which Features is my team's sprint serving? You answered it by eye in Lab 2; now make it a query anyone can rerun next sprint.
 
 !!! speedrun "Speed run · 6 minutes"
     Build and save `01 What is my team working on (by Feature)`: the **Features** that `Mobile Banking`'s **current sprint** stories serve, with those stories indented underneath. It must stay correct next sprint without editing.
@@ -118,19 +118,17 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 <figure class="hp-shot" data-shot="lab03-q1-tree" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Queries › Shared Queries › Training › P## › 01 What is my team working on (by Feature)</span></div>
 
-![Three Features with 14 stories nested beneath them, and then five stories hanging loose at the bottom, with no Feature above them. That's 12 points of this sprint serving no part of the portfolio.](../assets/shots/lab03-q1-tree.png){ loading=lazy }
+![Three Features hold 14 stories; five more hang loose at the bottom with no Feature above them: 12 points serving no part of the portfolio.](../assets/shots/lab03-q1-tree.png){ loading=lazy }
 
-<figcaption markdown>Three Features with 14 stories nested beneath them, and then **five stories hanging loose at the bottom**, with no Feature above them. That's 12 points of this sprint serving no part of the portfolio.</figcaption>
+<figcaption markdown>Three Features hold 14 stories; **five more hang loose at the bottom** with no Feature above them: 12 points serving no part of the portfolio.</figcaption>
 </figure>
 
-**Now count.** Mobile Banking's Sprint 14 holds **19** stories; three Features hold 14. The other **five hang loose** at the bottom, flush left: *Match linked work items first* climbs from every matching story to its parent, and these five have none.
-
-They're the 12 orphan points you spotted in Lab 2's Part 1. Here they at least show up, at the bottom where nobody looks. In a Feature rollup they don't exist at all. Part 5 hunts them down.
+**Now count.** Mobile Banking's Sprint 14 holds **19** stories; three Features hold 14. The other **five hang loose** at the bottom with no Feature above them: Lab 2's 12 orphan points. A Feature rollup never counts them. Part 5 hunts them down.
 
 !!! reef "Reef ahead: `@CurrentIteration` picks a sprint, not a team"
-    HarborPoint's teams share one set of sprints (`HarborPoint\PI 4\Sprint 14` and so on). The team parameter only tells Azure DevOps *whose calendar* to read to work out which sprint is current; it doesn't filter to that team's work. Drop the `Area Path` clause and the query returns all six teams' Sprint 14.
+    HarborPoint's teams share one set of sprints, so the team parameter only says *whose calendar* to read to find the current sprint. It doesn't filter to that team's work: drop the `Area Path` clause and you get all six teams' Sprint 14.
 
-    The opposite mistake is quieter. Point the parameter at a team whose calendar doesn't include today's sprint (one set up only for future planning, say), and Azure DevOps treats its **next** sprint as current: your "this sprint" query returns next sprint's work, and it looks believable. Always check the team parameter, especially after **Save as**: copies keep the original team.
+    The quieter mistake: a team whose calendar doesn't include today's sprint makes Azure DevOps use its **next** sprint, with believable results. After every **Save as**, check the team parameter: copies keep the original team.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>The macro picks the sprint, the area picks the team</b></p>
@@ -141,7 +139,7 @@ They're the 12 orphan points you spotted in Lab 2's Part 1. Here they at least s
 <div class="hp-op">=</div>
 <div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-target: **Result** <em class="hp-big">Mobile's Sprint 14</em> <small>rolls to Sprint 15 by itself</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">HarborPoint's teams share one set of sprints, so the team parameter only says whose calendar to read. Leave out the area clause and you get every team's sprint.</p>
+<p class="hp-diagram__cap" markdown="span">Two clauses, two jobs. You need both.</p>
 </div>
 
 <div class="quiz quick" markdown>
@@ -154,29 +152,28 @@ They're the 12 orphan points you spotted in Lab 2's Part 1. Here they at least s
 - [ ] Mobile Banking's stories from next sprint
 
 <div class="quiz-why" markdown>
-The team parameter only says whose calendar to read to find the current sprint. HarborPoint's teams share one set of sprints, so without an area clause, every team's Sprint 14 stories come back, with their Features.
+The team parameter only picks the sprint. Without an area clause, every team's Sprint 14 stories come back, with their Features.
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `Shared Queries/Training/P##` exists
-    - [ ] `01 What is my team working on (by Feature)` returns 3 Features and 14 stories
-    - [ ] I can explain why 5 of Mobile Banking's 19 sprint stories sit at the bottom with no Feature above them
+    - [ ] `01 What is my team working on (by Feature)` returns 3 Features and 14 stories, with 5 loose stories below
 
 !!! takeaway "Takeaway"
     `@CurrentIteration` keeps a query true next sprint, but it picks a sprint, not a team: pair it with an area clause and check whose calendar it reads.
 
 ## Part 2 — What's high priority, and what got done?
 
-**The questions:** what have we said matters most, and what did last sprint actually deliver? One is intent, the other evidence, and you'll be asked both every week.
+**The questions:** what have we said matters most, and what did last sprint actually deliver?
 
 ### 02 High-priority Features still open
 
 !!! predict "Make a call"
-    Write down two guesses. **How many open Features are marked Priority 1?** And if two competed for the same team, what would decide which comes first? The list and the notes under it test both.
+    Write down two guesses. **How many open Features are marked Priority 1?** And if two competed for the same team, what would decide which comes first?
 
-Build a **Flat list of work items**, because this is a plain "which items match?" question:
+Build a **Flat list of work items**:
 
 | And/Or | Field | Operator | Value |
 |:--|:--|:--|:--|
@@ -189,18 +186,14 @@ Add columns `Node Name` (the last segment of the Area Path: here, the owning tea
 
 **You should see 5 Features:** `Mobile Check Deposit 2.0`, `Instant Card Controls`, `Real-Time Fraud Alerts`, `Fraud Scoring Engine v2` and `Audit Evidence Automation`.
 
-**So what?** Read the list as a manager, not a query-writer:
-
-- **Two of the five are Security's**, the team you'll find on Day 2 spending most of its sprint on mandatory exam work.
-- **One hasn't started.** `Instant Card Controls` is New, tagged `leadership-ask`, due by the end of Sprint 17.
-- **All five say Priority 1, so the field ranks nothing.** It's [Lab 1](lab-01-explore-the-program.md)'s lesson again: the order is the decision. Use Priority to *find* candidates, and backlog rank to choose between them.
+**So what?** All five say Priority 1, so the field ranks nothing: use Priority to *find* candidates and backlog order to choose between them ([Lab 1](lab-01-explore-the-program.md)).
 
 ### 03 Completed last sprint (by Feature)
 
 !!! challenge "Challenge: What did Digital Banking finish last sprint?"
     Build a query that lists the stories **Closed** in **last sprint** by **both** Digital teams, and rolls forward by itself when Sprint 15 starts. Run it as a flat list and note the count. Then switch it to a tree grouped by Feature, and save that as `03 Completed last sprint (by Feature)`.
 
-    Which Features advanced? Which finished? And what does the gap between the two counts tell you?
+    Which Features advanced? Which finished? What does the gap between the two counts tell you?
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     "Last sprint" relative to now is a macro with an offset. "Both Digital teams" is one area with its children.
@@ -228,9 +221,6 @@ Add columns `Node Name` (the last segment of the Area Path: here, the owning tea
 
     **So what?** 22 − 15 = **7 orphan stories**, six of them Mobile's: the 23 of 44 points you found with signal E in Lab 2. Now one saved query shows it every sprint.
 
-!!! note "What the query editor can't tell you: carry-over"
-    As in Lab 2, **Was Ever** doesn't support **Iteration Path** (or **Area Path**), so carry-over lives in the **Velocity** report and each item's **History**, not in a query.
-
 <div class="quiz quick" markdown>
 
 **Priya wants two things from last sprint: a count of closed stories she can chart, and the Features that work moved. Which query types do you use?**
@@ -241,7 +231,7 @@ Add columns `Node Name` (the last segment of the Area Path: here, the owning tea
 - [ ] Direct links for both, since they show every link
 
 <div class="quiz-why" markdown>
-Only a flat list can be charted, and a tree nests each story under the Feature it serves. In `03`, the flat count (22) shows how busy Digital was. The tree (15 under Features) shows what that work bought.
+Only a flat list can be charted; a tree nests each story under the Feature it serves. In `03`, the flat count (22) shows how busy Digital was, and the tree (15 under Features) shows what that work bought.
 </div>
 
 </div>
@@ -249,14 +239,13 @@ Only a flat list can be charted, and a tree nests each story under the Feature i
 !!! checkpoint "Checkpoint"
     - [ ] `02 High-priority Features still open` returns 5 Features
     - [ ] `03 Completed last sprint (by Feature)` shows 5 Features and 15 stories; the flat list holds 22
-    - [ ] I can say in one sentence what the 7-story gap means
 
 !!! takeaway "Takeaway"
     A flat count shows activity and a tree by Feature shows what the work bought: when the count is much bigger, ask what the team did instead.
 
 ## Part 3 — Which Features are at risk?
 
-**The question:** which Features should leadership worry about? People will forward this query, so get it right. "At risk" isn't an Azure DevOps field; it's a definition you write, and everyone who uses the query inherits it.
+**The question:** which Features should leadership worry about? "At risk" isn't an Azure DevOps field: it's a definition you write, and everyone who reuses the query inherits it.
 
 !!! challenge "Challenge: Define “at risk” in one query"
     Build `04 Features at risk`. A Feature is at risk if it is **not finished** and **any** of these is true:
@@ -322,12 +311,10 @@ Only a flat list can be charted, and a tree nests each story under the Feature i
 <figcaption markdown>Eight Features, sorted by Target Date. `Agent Knowledge Base` is still Active a month past its date. `Real-Time Fraud Alerts`, the portfolio's top priority, is here only because someone set **Risk**: it has no `at-risk` tag.</figcaption>
 </figure>
 
-**Why +21 and not +30?** `@Today` moves daily, so a date window is a moving target. In week 2 of Sprint 14, 21 days reaches into Sprint 16 but stops short of its last day, when five Features are due. A 30-day window crosses that line partway through this course, and the list jumps from 8 to 12 without a single Feature changing. Pick the window on purpose.
+??? note "Why +21 and not +30?"
+    `@Today` moves daily, so a date window is a moving target. In week 2 of Sprint 14, 21 days reaches into Sprint 16 but stops short of its last day, when five Features are due. A 30-day window crosses that line partway through this course, and the list jumps from 8 to 12 without a single Feature changing. Pick the window on purpose.
 
-Now check your sentence against the evidence: **Boards › Backlogs**, team `HarborPoint Team`, **Features** level, with a **Progress by Story Points** rollup column (a per-user setting, so it's safe).
-
-!!! why "Why check the list against the backlog"
-    The query tells you which Features match your definition, not how far along they are. The rollup column adds that missing fact. A Feature at 88% and one at 4% can sit on the same list, and they are not the same news.
+Now check your sentence against how far along each Feature is: **Boards › Backlogs**, team `HarborPoint Team`, **Features** level, with a **Progress by Story Points** rollup column. A Feature at 88% and one at 4% can sit on the same list, and they are not the same news.
 
 !!! reef "Reef ahead: “Eight Features at risk, escalate them all”"
     If your sentence was "we have eight Features at risk", you just forwarded a query. Look at what the eight are:
@@ -339,10 +326,7 @@ Now check your sentence against the evidence: **Boards › Backlogs**, team `Har
     | Due soon, data you can't trust | `Omnichannel Service Requests` | Its team's states and estimates are unreliable: unknown, not "at risk" |
     | **Real delivery risk** | `Mobile Check Deposit 2.0` (61%, due this sprint), `Real-Time Fraud Alerts` (4%, priority one), `Audit Evidence Automation` (51%, mandatory exam work) | **These three are your message** |
 
-    And only `Mobile Check Deposit 2.0` carries the `at-risk` tag. `Real-Time Fraud Alerts`, 4% done and the portfolio's top priority, made the list only because someone set its Risk field. **Tags depend on humans.** A query filters what people remembered to record; it isn't a sensor.
-
-!!! insight "Lighthouse insight: a query is a reusable question, so name it like one"
-    `04 Features at risk` will outlive this sprint and probably your role. Whoever opens it next inherits your definition of risk without seeing it. So the name must carry the question, and the name or description must show the window, so readers know what "soon" means.
+    And only `Mobile Check Deposit 2.0` carries the `at-risk` tag. `Real-Time Fraud Alerts`, 4% done and the portfolio's top priority, made the list only because someone set its Risk field. **Tags depend on humans:** a query finds what people remembered to record. It isn't a sensor.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Eight matches are not eight risks</b></p>
@@ -353,7 +337,7 @@ Now check your sentence against the evidence: **Boards › Backlogs**, team `Har
 <div class="hp-op">=</div>
 <div class="hp-node hp-node--key" style="--c:#d64545" markdown="span">:material-alert-outline: **Real risks** <em class="hp-big">3</em> <small>your message to Priya</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">A query finds what matches your definition, and only what people remembered to record. Read every result before you forward it.</p>
+<p class="hp-diagram__cap" markdown="span">Read every result before you forward it.</p>
 </div>
 
 <div class="quiz quick" markdown>
@@ -366,7 +350,7 @@ Now check your sentence against the evidence: **Boards › Backlogs**, team `Har
 - [x] `@Today` moved, so the 21-day window reaches further
 
 <div class="quiz-why" markdown>
-"At risk" isn't an Azure DevOps field: it's your definition, and none of its clauses read progress or stories. `@Today` moves every day, so the window slides forward and catches Target Dates it missed before. Pick the window on purpose.
+None of your clauses read progress or stories. `@Today` moves every day, so the 21-day window slides forward and catches Target Dates it missed before. Pick the window on purpose.
 </div>
 
 </div>
@@ -374,14 +358,13 @@ Now check your sentence against the evidence: **Boards › Backlogs**, team `Har
 !!! checkpoint "Checkpoint"
     - [ ] `04 Features at risk` returns 8 Features, sorted by Target Date
     - [ ] I sorted the 8 into nearly done, data problem, untrustworthy, and real risk (3)
-    - [ ] I can explain why `Real-Time Fraud Alerts` belongs on the list though nobody tagged it
 
 !!! takeaway "Takeaway"
     A query result is a shortlist, not a verdict: triage it before you forward it, because a filter only finds what people remembered to record.
 
 ## Part 4 — How did the last PI land?
 
-**The question:** what did PI 3 (Sprints 9 to 12) complete, and what's still open? Leadership wants a scorecard, and its number is the one people will quote.
+**The question:** what did PI 3 (Sprints 9 to 12) complete, and what's still open? This scorecard's number is the one people will quote.
 
 Build `05 Last PI scorecard` as a **Flat list of work items**:
 
@@ -393,14 +376,14 @@ Build `05 Last PI scorecard` as a **Flat list of work items**:
 
 Columns: `Work Item Type`, `Title`, `State`, `Node Name`, `Iteration Path`. Sort by `Work Item Type`, then `State`.
 
-`Under` makes this work. Features are planned against the PI node (`HarborPoint\PI 3`) and stories against its sprints; `Under` catches the node and everything below it, where `=` would return only the Features. A flat list fits: you want every match, sortable and chartable.
+`Under` matters here. Features are planned against the PI node (`HarborPoint\PI 3`) and stories against its sprints; `Under` catches both, where `=` would return only the Features.
 
-**Read the Features first.** Three were planned for PI 3: `Mobile App Redesign` and `Online Appointment Scheduling`, both Closed, and `Agent Knowledge Base`, still **Active** (Part 3's data problem). Did PI 3 deliver two Features or three? Functionally three; the record says two. Someone has to decide which number the PI report uses, and fix the record.
+**You should see three Features.** `Mobile App Redesign` and `Online Appointment Scheduling` are Closed. `Agent Knowledge Base` is still **Active**: Part 3's data problem. Did PI 3 deliver two Features or three? Functionally three; the record says two.
 
-**Then the stories.** Nearly all are Closed. The five exceptions are all Member Support's, all in Sprint 12, which ended weeks ago: three still **Active** (`Escalation rules for priority members`, `Agent presence indicator`, `Request attachment virus scanning`) and two in **Resolved** (`Request status change audit log`, `Request priority levels`). Open work in a closed PI is forgotten, or finished and never closed. Neither is a delivery problem, but both make reports lie.
+**And the stories.** Nearly all are Closed. The five exceptions are all Member Support's, all in Sprint 12, which ended weeks ago: three still **Active** and two **Resolved**. Open work in a closed PI was forgotten, or finished and never closed. Neither is a delivery problem, but both make reports lie.
 
 !!! reef "Reef ahead: “open” means more than `<> Closed`"
-    The quick "still open" is `State <> Closed`. It also counts **Removed** items, descoped and never to be done, and **Resolved** ones, which may be finished and waiting to be closed. Use `State Not In Closed,Removed` for "not finished", and look at Resolved separately. One of Leo's dashboard queries makes this exact mistake; you'll audit it in Lab 11.
+    The quick "still open" is `State <> Closed`. It also counts **Removed** items, which will never be done, and **Resolved** ones, which may be finished and waiting to be closed. Use `State Not In Closed,Removed` for "not finished", and look at Resolved separately. (Lab 11 audits a dashboard query that makes this mistake.)
 
 <div class="quiz quick" markdown>
 
@@ -412,7 +395,7 @@ Columns: `Work Item Type`, `Title`, `State`, `Node Name`, `Iteration Path`. Sort
 - [ ] Count it as delivered, and leave the record as is
 
 <div class="quiz-why" markdown>
-It's the `Agent Knowledge Base` pattern: delivered, never closed. That's a record problem, not a delivery one. Decide which number is true, then fix the record, or every report that reads it repeats the error.
+It's the `Agent Knowledge Base` pattern: delivered, never closed. Fix the record, or every report that reads it repeats the error.
 </div>
 
 </div>
@@ -523,6 +506,9 @@ It's the `Agent Knowledge Base` pattern: delivered, never closed. That's a recor
 ## Part 6 — Make the toolkit travel
 
 **The question:** how will anyone else find and use it? A toolkit nobody opens is a hobby.
+
+!!! insight "Lighthouse insight: a query is a reusable question, so name it like one"
+    `04 Features at risk` will outlive this sprint and probably your role, and whoever opens it next won't see your definition. So the name must carry the question, and the name or description must show the window.
 
 <figure class="hp-shot" data-shot="lab03-toolkit-folder" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Queries › All › Shared Queries › Training › P##</span></div>

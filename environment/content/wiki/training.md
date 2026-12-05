@@ -1,6 +1,6 @@
 # Training
 
-This section belongs to participants in the **Azure DevOps for Managers** course. Each participant has a participant ID, `P01` to `P30`, given by the instructor. On this page, `P##` means your own ID.
+This section belongs to participants in the **Lead Smarter with Azure DevOps** course. Each participant has a participant ID, `P01` to `P30`, given by the instructor. On this page, `P##` means your own ID.
 
 ## Your wiki pages
 

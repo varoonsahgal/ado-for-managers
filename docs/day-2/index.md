@@ -33,8 +33,6 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 <p class="hp-diagram__cap" markdown="span">Yesterday you found answers one at a time. **Today you keep them in view, then act on them.**</p>
 </div>
 
-Yesterday you found answers one query at a time. Today you keep them in view, then act on them.
-
 1. **Lab 5** turns your Day 1 queries into a Digital Command Center and an executive cut of it. Its blocked tile and velocity widgets set up the rest of the day.
 2. **Lab 6** reads that dashboard's flow and output widgets to settle a steering-room argument: Mobile Banking, not Digital Accounts, needs help, and the help is a system fix.
 3. **Lab 7** pulls the thread behind the one blocked story: Real-Time Fraud Alerts, priority number one, waits on Security, and the real cause is a ranking nobody set. Simone Laurent gets options.

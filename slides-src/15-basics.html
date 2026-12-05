@@ -1,0 +1,213 @@
+
+<!-- =============================== AZURE DEVOPS BASICS =============================== -->
+
+<section class="slide night" data-title="Azure DevOps basics" data-part="Azure DevOps basics" data-section="Azure DevOps basics">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Before we set sail · ten minutes</div>
+    <h2>Azure DevOps basics</h2>
+    <p class="lede">Most of you use Azure DevOps already. These ten minutes make sure we all use the same words in the same way. Everything else in the course rests on three questions.</p>
+    <div class="grid3 mt-l">
+      <div class="card"><svg class="icon"><use href="#i-layers"/></svg><span class="tag">The work</span><h3>What is it?</h3><p>Work items and their types: Epic, Feature, User Story, Bug.</p></div>
+      <div class="card"><svg class="icon" style="--c:#e6b450"><use href="#i-users"/></svg><span class="tag">The addresses</span><h3>Who owns it, and when?</h3><p>Area Path, Iteration Path, and the team that ties them together.</p></div>
+      <div class="card"><svg class="icon" style="--c:#ff9c86"><use href="#i-search"/></svg><span class="tag">The views</span><h3>Where do I look?</h3><p>Backlogs, boards, sprints, queries, dashboards and plans.</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>Pace: about a minute a slide, then three minutes hands-on at the end. If the room clearly knows a slide, ask one person to explain it in a sentence and move on.</p><p>The full version is on the lab site under Start Here › Azure DevOps basics. Point anyone new at it for after class.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="Everything is a work item" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The work">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>The building block</div>
+    <h2>Everything is a work item</h2>
+    <div class="split wide-l mt" style="align-items:start">
+      <figure class="win"><div class="bar"><i></i><i></i><i></i><span>Work item form › Feature › Mobile Check Deposit 2.0</span></div><div style="position:relative"><img src="../assets/shots/lab01-f2-work-item-form.png" alt="The work item form for the Feature Mobile Check Deposit 2.0, with its title, owner, tags, state, area, iteration, planning fields and parent link."><span class="pin sm" style="--x:20.7%; --y:5.6%">1</span><span class="pin sm" style="--x:42%; --y:11.2%">2</span><span class="pin sm" style="--x:14.5%; --y:18.1%">3</span><span class="pin sm" style="--x:46.5%; --y:21.6%">4</span><span class="pin sm" style="--x:68.5%; --y:45.5%">5</span><span class="pin sm" style="--x:96.2%; --y:92%">6</span></div></figure>
+      <ol class="legend-list" style="padding:0; margin:0; gap:12px">
+        <li style="font-size:22px"><b>Type, ID, title</b> and the one person it's <b>Assigned To</b></li>
+        <li style="font-size:22px"><b>Tags</b>: free-text labels, such as <code>at-risk</code></li>
+        <li style="font-size:22px"><b>State</b>: where it is in its life</li>
+        <li style="font-size:22px"><b>Area</b>: who owns it. <b>Iteration</b>: when it's planned</li>
+        <li style="font-size:22px"><b>Fields</b>: Priority, Risk, Business Value, Target Date…</li>
+        <li style="font-size:22px"><b>Links</b>: its parent and children. <b>History</b> keeps every change</li>
+      </ol>
+    </div>
+    <div class="callout key mt-s"><b class="t">Why it matters</b>Backlogs, boards, queries, charts and dashboards are all views of these same records. When a view looks wrong, open the work item.</div>
+  </div>
+  <aside class="notes"><p>A work item is one record: a Feature, a story, a bug. Its type decides which fields it has and which states it moves through.</p><p>The History tab (the clock icon at the top right of the form) records every change: who, what and when. Lab 1 and Lab 11 lean on it.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="Epic, Feature, Story, Bug, Task" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The work">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Work item types · the Agile process</div>
+    <h2>Five types. The difference is size.</h2>
+    <table class="t tight mt" style="font-size:21px">
+      <tr><th style="width:15%">Type</th><th style="width:33%">What it is</th><th style="width:22%">Size</th><th>HarborPoint example</th></tr>
+      <tr><td><b>Epic</b></td><td>A strategic outcome</td><td>Months · several teams</td><td>Digital Banking Modernization</td></tr>
+      <tr class="ok"><td><b>Feature ★</b></td><td>A capability members or the business would notice</td><td>Weeks · one team owns it · lands within a PI</td><td>Mobile Check Deposit 2.0</td></tr>
+      <tr><td><b>User Story</b></td><td>One slice of a Feature, from the user's side</td><td>Days · fits in one sprint</td><td>Deposit limit check before submission</td></tr>
+      <tr><td><b>Bug</b></td><td>Something that doesn't work as it should</td><td>Usually days</td><td>Check deposit fails for images larger than 5 MB</td></tr>
+      <tr><td><b>Task</b></td><td>One step of a story: build, test, review</td><td>Hours</td><td><i>Not used at HarborPoint, or in this course</i></td></tr>
+    </table>
+    <div class="callout insight mt"><b class="t">A quick test: who notices when it's done?</b>An Epic: the Executive Committee. A Feature: members, or a business owner. A story: the Product Owner at the sprint review. A Task: only the person who did it.</div>
+  </div>
+  <aside class="notes"><p>HarborPoint uses the Agile process. Other processes rename the story level (Scrum calls it a Product Backlog Item, Basic calls it an Issue), but the shape is the same.</p><p>HarborPoint's bugs sit on the Stories backlog beside the stories ("bugs managed with requirements"), and they're normally not estimated.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="How strategy reaches the teams" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The work">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Parent and child links</div>
+    <h2>You live at the Feature level</h2>
+    <div class="flow mt">
+      <div class="node" style="--c:#061322"><b>Priority</b>Protect every member</div>
+      <svg class="arr" viewBox="0 0 40 24"><use href="#i-arrow"/></svg>
+      <div class="node" style="--c:#12355b"><b>Epic</b>Fraud Detection &amp; Security</div>
+      <svg class="arr" viewBox="0 0 40 24"><use href="#i-arrow"/></svg>
+      <div class="node" style="--c:#0f8b8d; transform:scale(1.08); box-shadow:0 0 0 6px rgba(230,180,80,.6), 0 24px 50px -20px rgba(6,19,34,.8)"><b>Feature ★</b>Real-Time Fraud Alerts</div>
+      <svg class="arr" viewBox="0 0 40 24"><use href="#i-arrow"/></svg>
+      <div class="node" style="--c:#eef4f7; color:var(--ink)"><b>Story / Bug</b>Fraud alert preferences in app settings</div>
+    </div>
+    <p class="small mt-s">Each arrow is a <b>Parent → Child</b> link. Progress bars, tree queries and the backlog's <b>Parents</b> view all climb these links.</p>
+    <div class="split mt" style="grid-template-columns:1fr 1fr; gap:40px">
+      <div class="callout insight"><b class="t">Why Features</b>Big enough to matter to an executive. Small enough for one team to own and deliver inside a PI.</div>
+      <div class="callout key"><b class="t">The rule</b>Drop one level down to <i>prove</i> a Feature-level point. Then climb back up. If you're reading status story by story to a director, you've descended too far.</div>
+    </div>
+  </div>
+  <aside class="notes"><p>Stories and bugs are evidence. The Feature is the unit of conversation between leadership and teams.</p><p>A story with no parent still gets done, but it moves no Feature and serves no priority. Lab 2 shows how much of a sprint that can be.</p></aside>
+</section>
+
+<section class="slide night" data-title="Make a call: name the type" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The work">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Make a call</div>
+    <h2>Epic, Feature, Story, Bug or Task?</h2>
+    <table class="t mt" style="font-size:26px">
+      <tr><th>The work</th><th style="width:34%">Your call</th></tr>
+      <tr><td>Show members their deposit limit before they submit</td><td><span class="frag pillr green" style="display:inline-block">Story</span> <span class="frag" style="display:inline-block; font-size:19px; color:var(--muted)">fits in a sprint</span></td></tr>
+      <tr><td>Modernize how members bank online and on their phones</td><td><span class="frag pillr green" style="display:inline-block">Epic</span> <span class="frag" style="display:inline-block; font-size:19px; color:var(--muted)">many Features, many teams</span></td></tr>
+      <tr><td>The app crashes when you switch accounts during a deposit</td><td><span class="frag pillr green" style="display:inline-block">Bug</span> <span class="frag" style="display:inline-block; font-size:19px; color:var(--muted)">it's broken</span></td></tr>
+      <tr><td>Members deposit a check by photo, with instant feedback</td><td><span class="frag pillr green" style="display:inline-block">Feature</span> <span class="frag" style="display:inline-block; font-size:19px; color:var(--muted)">members notice it; one team owns it</span></td></tr>
+      <tr><td>Write the automated tests for the limit check</td><td><span class="frag pillr green" style="display:inline-block">Task</span> <span class="frag" style="display:inline-block; font-size:19px; color:var(--muted)">a step of a story</span></td></tr>
+    </table>
+  </div>
+  <aside class="notes"><p>Read each line and let the room call it before you advance. Each click reveals an answer, then its reason.</p><p>The tells: if it fits in one sprint, it's a story. If members would notice it and one team can own it within a PI, it's a Feature. If it takes several Features, it's an Epic.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="Area Path and Iteration Path" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The addresses">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Every work item has two addresses</div>
+    <h2>Area says <span class="hl">who</span>. Iteration says <span class="hl">when</span>.</h2>
+    <div class="grid2 mt">
+      <div class="card accent" style="--c:var(--teal)">
+        <span class="tag">Area Path</span>
+        <h3>Which team owns it</h3>
+<pre class="tree">HarborPoint
+├─ Digital
+│  ├─ <b>Mobile Banking</b>
+│  └─ Digital Accounts
+├─ Security
+├─ Core Platform
+├─ Branch Experience
+└─ Member Support</pre>
+      </div>
+      <div class="card accent" style="--c:var(--brass)">
+        <span class="tag" style="color:var(--brass)">Iteration Path</span>
+        <h3>When it's planned</h3>
+<pre class="tree">HarborPoint
+├─ PI 3   Sprints 9–12
+├─ PI 4   Sprints 13–16
+│  └─ <b>Sprint 14</b>   ◀ now
+└─ PI 5   Sprints 17–20</pre>
+        <p class="mt-s" style="font-size:20px">Stories go in a sprint. HarborPoint's Features sit on a PI.</p>
+      </div>
+    </div>
+    <div class="callout key mt-s"><b class="t">A team is a lens</b>A team is the areas it owns plus the sprints it follows. Most views show one team at a time, so pick the wrong team and the work you want seems to vanish.</div>
+  </div>
+  <aside class="notes"><p>Area Path decides which team's backlog an item shows up on. Iteration Path decides which sprint, or which PI, it's planned for.</p><p>Owning isn't building: a Feature's area is its owning team, while its stories can sit in other teams' areas. Lab 1 shows a Feature built by three teams.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="The calendar" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The addresses">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Iterations: where we are in time</div>
+    <h2>It's <span class="hl">Sprint 14, week 2</span>. Always.</h2>
+    <p class="lede">Two-week sprints. Four sprints to a Program Increment (PI). The labs never quote calendar dates, only sprint and PI names.</p>
+    <div class="mt-l">
+      <div class="pis"><div>PI 3 · last PI</div><div style="color:var(--teal)">PI 4 · current</div><div>PI 5 · next PI</div></div>
+      <div class="timeline">
+        <div class="sp past">S9</div><div class="sp past">S10</div><div class="sp past">S11</div><div class="sp past">S12</div>
+        <div class="sp cur">S13</div><div class="sp now">S14 ◆</div><div class="sp cur">S15</div><div class="sp cur">S16</div>
+        <div class="sp next">S17</div><div class="sp next">S18</div><div class="sp next">S19</div><div class="sp next">S20</div>
+      </div>
+      <div class="markers">
+        <div class="mk" style="--x:45.8%; --c:#b8862a">Today</div>
+        <div class="mk" style="--x:62.5%; --c:var(--teal)">Holiday · 2 days</div>
+        <div class="mk" style="--x:70.8%; --c:var(--teal)">Holiday · 1 day</div>
+        <div class="mk" style="--x:79.2%; --c:var(--red)">Regulatory exam fieldwork</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p>"Previous sprint" = Sprint 13. "Last PI" = PI 3. The PI 4 System Demo and PI 5 Planning sit at the end of Sprint 16. Sprint 17 has a one-day holiday too.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="States: what counts as done" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The work">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>A work item's life</div>
+    <h2>Only <span class="hl">Closed</span> counts as done.</h2>
+    <div class="flow mt-l">
+      <div class="node" style="--c:#5a6b7d"><b>New</b>Not started</div>
+      <svg class="arr" viewBox="0 0 40 24"><use href="#i-arrow"/></svg>
+      <div class="node" style="--c:#0f8b8d"><b>Active</b>Someone is working on it</div>
+      <svg class="arr" viewBox="0 0 40 24"><use href="#i-arrow"/></svg>
+      <div class="node" style="--c:#b8862a"><b>Resolved</b>Built, waiting for test or sign-off</div>
+      <svg class="arr" viewBox="0 0 40 24"><use href="#i-arrow"/></svg>
+      <div class="node" style="--c:#2e8b57; transform:scale(1.06); box-shadow:0 0 0 6px rgba(46,139,87,.35), 0 24px 50px -20px rgba(6,19,34,.6)"><b>Closed ✓</b>Done</div>
+    </div>
+    <p class="small mt">Stories, Features and Epics have a fifth state, <b>Removed</b>: cancelled, and out of every count.</p>
+    <div class="callout reef mt"><b class="t">Resolved is not done</b>Progress bars, Velocity and burndowns credit only Closed work. A story waiting in Resolved feels finished to the team, and counts as unfinished on every chart.</div>
+  </div>
+  <aside class="notes"><p>Board columns can have their own names, such as "Ready for QA". Each column maps to one of these states, and the charts read the state.</p><p>Lab 1 meets this on Mobile Banking's board: finished work waiting for the team's only tester.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="Where to look" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The views">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Same work items, six views</div>
+    <h2>Where to look</h2>
+    <div class="grid3 mt compact stacked">
+      <div class="card"><svg class="icon"><use href="#i-layers"/></svg><span class="tag">Boards › Backlogs</span><h3>Backlog</h3><p>A ranked list. The order is the plan. Pick a level: Epics, Features or Stories.</p></div>
+      <div class="card"><svg class="icon" style="--c:var(--plum)"><use href="#i-dash"/></svg><span class="tag">Boards › Boards</span><h3>Board</h3><p>The same items as cards in columns. Shows where work is waiting.</p></div>
+      <div class="card"><svg class="icon" style="--c:var(--brass)"><use href="#i-timer"/></svg><span class="tag">Boards › Sprints</span><h3>Sprint</h3><p>One team's current two weeks: what it planned, and how it's going.</p></div>
+      <div class="card"><svg class="icon" style="--c:var(--navy)"><use href="#i-search"/></svg><span class="tag">Boards › Queries</span><h3>Query</h3><p>Any question, across any teams. Saved queries feed charts and dashboards.</p></div>
+      <div class="card"><svg class="icon" style="--c:var(--ocean)"><use href="#i-bars"/></svg><span class="tag">Overview › Dashboards</span><h3>Dashboard</h3><p>Tiles built from queries and team reports. The view at a glance.</p></div>
+      <div class="card"><svg class="icon" style="--c:var(--coral)"><use href="#i-calendar"/></svg><span class="tag">Boards › Delivery Plans</span><h3>Delivery Plan</h3><p>Many teams' Features on one calendar, with their dependencies.</p></div>
+    </div>
+    <div class="callout key mt"><b class="t">Two selectors decide what you see</b>The <b>team</b> (top left) and the <b>backlog level</b> (top right). When something seems to be missing, check both first.</div>
+  </div>
+  <aside class="notes"><p>Day 1 lives in backlogs, boards, sprints and queries. Day 2 adds dashboards and Delivery Plans.</p><p>Velocity and the Cumulative Flow Diagram sit on each team's backlog, under the Analytics tab.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="Four numbers you'll hear all week" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The views">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>The numbers</div>
+    <h2>Four numbers you'll hear all week</h2>
+    <div class="grid4 mt-l">
+      <div class="card accent" style="--c:var(--teal)"><svg class="icon"><use href="#i-scale"/></svg><h3>Story Points</h3><p>A team's size estimate for a story, compared with its other stories: 1, 2, 3, 5, 8, 13.</p></div>
+      <div class="card accent" style="--c:var(--navy)"><svg class="icon" style="--c:var(--navy)"><use href="#i-bars"/></svg><h3>Velocity</h3><p>The points (or items) a team Closed per sprint. Teams use it to plan the next one.</p></div>
+      <div class="card accent" style="--c:var(--brass)"><svg class="icon" style="--c:var(--brass)"><use href="#i-users"/></svg><h3>Capacity</h3><p>What a team can actually take on, after holidays and time off.</p></div>
+      <div class="card accent" style="--c:var(--coral)"><svg class="icon" style="--c:var(--coral)"><use href="#i-layers"/></svg><h3>Rollup</h3><p>A parent's progress, added up from its children's Closed work.</p></div>
+    </div>
+    <div class="callout insight mt-l"><b class="t">Keep this in mind all week</b>Every number in Azure DevOps is built from fields people fill in: estimates, states, links. When those are wrong, so is the number.</div>
+  </div>
+  <aside class="notes"><p>Definitions only. Lab 2 shows what velocity can and can't tell you, Lab 6 compares the metrics, and Lab 9 turns capacity into a forecast.</p><p>Running long? Skip this slide: each number is taught again in the lab that uses it.</p></aside>
+</section>
+
+<section class="slide night" data-title="Your turn: find it in HarborPoint" data-part="Azure DevOps basics" data-section="Azure DevOps basics · Your turn">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Your turn · 3 minutes · look, don't touch</div>
+    <h2>Find four things in HarborPoint</h2>
+    <ol class="legend-list mt" style="padding:0; gap:22px">
+      <li style="font-size:25px"><b>Boards › Backlogs</b>, team <code>HarborPoint Team</code>, level <b>Epics</b>. How many Epics? <span class="frag pillr green" style="display:inline-block; margin-left:10px">Six</span></li>
+      <li style="font-size:25px">Switch the team to <code>Mobile Banking</code>, level <b>Features</b>. Open <b>Mobile Check Deposit 2.0</b>. What are its State, Area and Iteration? <span class="frag pillr green" style="display:inline-block; margin-left:10px">Active · Digital\Mobile Banking · PI 4</span></li>
+      <li style="font-size:25px">On the same form, under <b>Related Work</b>: which Epic is its parent? <span class="frag pillr green" style="display:inline-block; margin-left:10px">Digital Banking Modernization</span></li>
+      <li style="font-size:25px"><b>Boards › Sprints</b>, team <code>Mobile Banking</code>. Which sprint is marked <b>Current</b>? <span class="frag pillr green" style="display:inline-block; margin-left:10px">Sprint 14</span></li>
+    </ol>
+    <div class="callout mt-l" style="--c:var(--brass-bright)"><b class="t">Can't get in?</b>Pair with a neighbor for now. We'll fix your sign-in at the break.</div>
+  </div>
+  <aside class="notes"><p>This doubles as the sign-in check. Walk the room while they work, then advance to reveal the four answers.</p><p>If anyone lands on an empty backlog, it's almost always the team selector or the backlog level: the two selectors from three slides ago.</p></aside>
+</section>

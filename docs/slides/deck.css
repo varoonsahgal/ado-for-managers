@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HarborPoint slide deck: "Azure DevOps for Managers"
+   HarborPoint slide deck: "Lead Smarter with Azure DevOps"
    A 1600×900 stage, scaled to fit. Palette shared with the lab site.
    ========================================================================== */
 :root {
@@ -19,8 +19,10 @@ html, body { margin: 0; height: 100%; background: #030b15; overflow: hidden; }
 body { font-family: var(--sans); color: var(--text); -webkit-font-smoothing: antialiased; }
 
 /* ---------- Stage ---------- */
-.viewport { position: fixed; inset: 0; display: grid; place-items: center; }
-.deck { position: relative; width: 1600px; height: 900px; transform-origin: center center; flex: none; }
+/* The stage's center sits on the window's center at any size or zoom. (A grid or flex
+   center pins a stage wider than the window to the left edge before scaling.) */
+.viewport { position: fixed; inset: 0; overflow: hidden; }
+.deck { position: absolute; left: 50%; top: 50%; width: 1600px; height: 900px; transform-origin: center center; transform: translate(-50%, -50%); }
 .slide {
   position: absolute; inset: 0; overflow: hidden; display: none;
   padding: 84px 104px 92px; background: var(--paper); color: var(--text);
@@ -329,7 +331,7 @@ body:hover .ctrl, .ctrl:focus-within { opacity: 1; }
 @media print {
   html, body { overflow: visible; background: #fff; height: auto; }
   .viewport { position: static; display: block; }
-  .deck { transform: none !important; width: 1600px; height: auto; }
+  .deck { position: static; transform: none !important; width: 1600px; height: auto; }
   .slide { display: block !important; position: relative; width: 1600px; height: 900px; page-break-after: always; break-after: page; }
   .frag { opacity: 1 !important; transform: none !important; }
   .poll .opt { opacity: 1 !important; }
@@ -381,3 +383,9 @@ ol.keys li b { font-weight: 620; color: var(--ink); }
 .poll.answered:not(:has(.right)) .opt { opacity: 1; }
 
 .compactticks ul.ticks li { font-size: 24px; } .compactticks .card { padding: 22px 28px; } .compact .tofeat { margin-top: 6px !important; }
+
+/* ---------- Basics: Area and Iteration trees ---------- */
+pre.tree { font-family: var(--mono); font-size: 21px; line-height: 1.42; color: var(--ink); margin: 12px 0 0; padding: 16px 20px; background: #f6f9fb; border: 1px solid var(--line); border-radius: 14px; white-space: pre; overflow: hidden; }
+pre.tree b { color: var(--teal-deep); }
+.pin.sm { width: 34px; height: 34px; margin: -17px 0 0 -17px; font-size: 17px; box-shadow: 0 0 0 4px rgba(230, 180, 80, .35), 0 8px 14px -6px rgba(0, 0, 0, .5); }
+.stacked .card .icon { display: block; margin-bottom: 6px; }

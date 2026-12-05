@@ -52,7 +52,7 @@ The Executive Committee is nervous about Lighthouse. "Delays" is all I keep hear
 
 ## Part 1 — Choose your two risks
 
-**Which two risks deserve Dana's ten minutes?** She asked for two, not ten. Choose before you build anything: a dashboard built before you know your argument turns into a wall of widgets.
+**The question:** which two risks deserve Dana's ten minutes? Choose before you build anything, or your dashboard turns into a wall of widgets.
 
 !!! challenge "Challenge: Triage the candidates"
     Seven things someone has called "a delay" this week. Rank them by threat to the **portfolio priorities**, and pick the **two** you'd put in front of the Executive Committee. For each one you *don't* pick, write one line on why.
@@ -67,10 +67,10 @@ The Executive Committee is nervous about Lighthouse. "Delays" is all I keep hear
     | **Member Support velocity** | "Their chart fell off a cliff: 18, 17, 19, then 13, then 8" |
     | **Fraud Scoring Engine v2** | Target Date moved back two sprints |
 
-    Use any view: your Command Center, the Features backlogs, Velocity reports, your Lab 7 plan. Spend at most 8 minutes. A good risk has a **portfolio priority** at stake, **evidence** you can show, and a **decision** someone senior can make.
+    Use any view, for at most 8 minutes. A good risk has a **portfolio priority** at stake, **evidence** you can show, and a **decision** someone senior can make.
 
 !!! why "Why write a line for each one you drop"
-    Dana has heard "delays" from three directions, so she may ask about any of the seven. A one-line reason for each one you drop lets you answer "what about that one?" in seconds. It also shows you weighed it, not missed it.
+    Dana may ask about any of the seven. A one-line reason lets you answer "what about that one?" in seconds, and shows you weighed it rather than missed it.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Some candidates are symptoms of one cause, so group them first. Then ask of each: which Epic does it serve, where does that Epic rank, and would anyone above Priya have to decide something?
@@ -95,22 +95,7 @@ The Executive Committee is nervous about Lighthouse. "Delays" is all I keep hear
     **So what?** Seven "delays" collapse into two risks with two owners: a trade only Simone can make, and a team only Dana can protect. Everything else is a watch item or a data question, worth one line in your briefing.
 
 !!! reef "Reef ahead: the loudest chart in the room"
-    A velocity line that drops from 19 to 8 in two sprints looks like an emergency. It isn't: the team delivered about as much as ever and stopped closing its stories. Escalate it and you trigger a rescue nobody needs, aimed at a team that, in Carmen Diaz's words, "has never worked harder." Before you escalate a trend, ask how the number is made.
-
-<div class="quiz quick" markdown>
-
-**A team lead flags a late Feature. The evidence is solid, but the Feature serves a low-ranked Epic, and the lead can fix it by re-planning their own backlog. Should it be one of your two risks?**
-
-- [ ] Yes. The evidence is solid, and a late Feature is late
-- [ ] Yes. Make it a third risk, so Dana sees the whole picture
-- [ ] No. The evidence isn't strong enough to show an executive
-- [x] No. No top priority is at stake, and the lead can fix it
-
-<div class="quiz-why" markdown>
-A risk earns Dana's time only when a portfolio priority is at stake, the evidence holds up and someone senior has to decide. This one passes only the evidence test. Give it one line as a watch item at most: she asked for two risks, not ten.
-</div>
-
-</div>
+    Member Support's velocity drop from 19 to 8 looks like an emergency. It isn't: the team delivered about as much as ever and stopped closing its stories. Escalate it and you aim a rescue at a team that, in Carmen Diaz's words, "has never worked harder." Before you escalate a trend, ask how the number is made.
 
 !!! checkpoint "Checkpoint"
     - [ ] I picked two risks, each tied to a portfolio priority, with evidence and a decision owner
@@ -121,9 +106,7 @@ A risk earns Dana's time only when a portfolio priority is at stake, the evidenc
 
 ## Part 2 — Build the executive view
 
-**What does Dana need to see to believe your two risks?** Your [Lab 5](lab-05-command-center.md) Exec View covered Digital Banking. This dashboard covers the whole program, so the program-wide `04 Features at risk` query now fits. Every widget is evidence for one of *your* risks, or for overall health.
-
-The target: seven widgets, each answering one question.
+**The question:** what does Dana need to see to believe your two risks? Unlike your [Lab 5](lab-05-command-center.md) Exec View, this dashboard covers the whole program, so the program-wide `04 Features at risk` query fits. The target: seven widgets, each evidence for one of *your* risks or for overall health.
 
 | # | Widget | Question it answers | Decision it informs |
 |:-:|---|---|---|
@@ -138,7 +121,7 @@ The target: seven widgets, each answering one question.
 Lay it out in reading order: the BLUF panel across the top, the three tiles beneath it, then the two charts, then Fraud Alerts.
 
 !!! predict "Make a call"
-    Before you build tile 4, guess: **how many Features tagged `PI4-Committed` are Closed today?** And if that number is low, **should the tile turn red?** The tile and the reef after it will test both answers.
+    Before you build tile 4, guess: **how many Features tagged `PI4-Committed` are Closed today?** And if that number is low, **should the tile turn red?**
 
 !!! speedrun "Speed run · 12 minutes"
     Create the project dashboard `P## - METP Executive Status` with the seven widgets above, saving every query in `Shared Queries/Training/P##/`. Give each tile **conditional formatting** that turns it red when the number is bad, and write your thresholds into the BLUF panel's legend. The BLUF text waits for Part 3.
@@ -146,7 +129,7 @@ Lay it out in reading order: the BLUF panel across the top, the three tiles bene
 <div class="timer" data-minutes="12" data-label="Speed run"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Start empty, or copy your Lab 5 Exec View (**⋯** › **+ Copy Dashboard**, which also copies its queries) and cut it down. Query widgets need **shared** queries, charts need **flat lists**, and only Query Results shows a direct-links query.
+    Start empty, then bring over the Lab 5 Exec View widgets you want with **⋯** › **Copy to Dashboard**. Avoid **+ Copy Dashboard**: it duplicates every query, leaving two copies to maintain. Query widgets need **shared** queries, charts need **flat lists**, and only Query Results shows a direct-links query.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
     You need four flat queries, plus Lab 7's direct-links query:
@@ -159,7 +142,7 @@ Lay it out in reading order: the BLUF panel across the top, the three tiles bene
     In the Query Tile configuration, set **Default background color** to your "bad" color and **+ Add rule** for the good case. For the bug trend, use a **Burndown** widget filtered to bugs from the start of Sprint 9 (the widget you read on the Program Overview in Lab 4).
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
-    **1. The dashboard.** Open `P## - Digital Banking Exec View` › **⋯** › **+ Copy Dashboard**, or **Overview › Dashboards** › **+ New Dashboard**. **Name** `P## - METP Executive Status`. **Dashboard Type** **Project Dashboard**. Tick **Automatically refresh the dashboard every 5 minutes**. If you copy, set **Select folder location for queries** to `Shared Queries/Training/P##`, then delete any widget that isn't in the table.
+    **1. The dashboard.** **Overview › Dashboards** › **+ New Dashboard**. **Name** `P## - METP Executive Status`. **Dashboard Type** **Project Dashboard**. Tick **Automatically refresh the dashboard every 5 minutes**. To reuse a Lab 5 widget, open your Exec View in normal view and use **⋯** › **Copy to Dashboard** on that widget.
 
     **2. The queries.** **Boards › Queries** › **New query**, query type **Flat list of work items**. Save each in `Shared Queries/Training/P##/`.
 
@@ -215,9 +198,6 @@ Lay it out in reading order: the BLUF panel across the top, the three tiles bene
 
     **So what?** Every colored tile points at one of your two risks. The one tile that could start a false alarm, PI 4 Features closed, stays grey on purpose.
 
-!!! why "Why write your thresholds down"
-    A color with no written rule is just an opinion. With the rule in the panel's legend, Dana can see why a tile is red, and red means the same thing next week as it does this week.
-
 <figure class="hp-shot" data-shot="lab08-tile-rules" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - METP Executive Status › Query Tile › Configuration</span></div>
 
@@ -226,13 +206,11 @@ Lay it out in reading order: the BLUF panel across the top, the three tiles bene
 <figcaption markdown>Flip the usual pattern: make the **default** color the bad news (red) and write one rule for the good case (**green at 0**). The tile is red until the problem is actually gone. Operators on offer: `<`, `>`, `<=`, `>=`, `<>` and `=`.</figcaption>
 </figure>
 
-Look at the stacked bar: one Member Support Feature is still **New**, even though its team is building it. That's another reason not to take Member Support's numbers at face value until Lab 11.
-
 !!! reef "Reef ahead: a number with no baseline"
-    "Zero of 13 committed Features closed" sounds like a fire. It isn't: PI 4 is four sprints long, you're in week 2 of the second, and Features usually close near their Target Dates. Check Deposit was due this sprint and won't close; the other 12 aren't due yet. That's why tile 4 has no red rule. Give every executive number a comparison: against plan, last month, or a threshold you wrote down.
+    "Zero of 13 committed Features closed" sounds like a fire. It isn't: PI 4 is four sprints long, you're in week 2 of the second, and Features usually close near their Target Dates. Only Check Deposit is due now, and it won't close; the other 12 aren't due yet. That's why tile 4 has no red rule. Give every executive number a comparison: against plan, last month, or a threshold you wrote down.
 
 !!! insight "Lighthouse insight: a dashboard is an argument for a decision"
-    You met cockpit versus windscreen in Lab 5. Here is the test for every widget on the windscreen: "If this number changed tomorrow, would Dana do anything differently?" If not, it belongs on your Command Center.
+    Test every widget on an executive view: "If this number changed tomorrow, would Dana do anything differently?" If not, it belongs on your Command Center.
 
 <div class="quiz quick" markdown>
 
@@ -244,26 +222,23 @@ Look at the stacked bar: one Member Support Feature is still **New**, even thoug
 - [ ] Add it, with a red rule so it stands out
 
 <div class="quiz-why" markdown>
-Ask of every widget: "If this number changed tomorrow, would Dana do anything differently?" A count of new work items points at neither of your risks and at no decision. If it belongs anywhere, it's on your Command Center.
+Busyness isn't a decision. The count points at neither of your risks, so Dana would do nothing differently if it changed.
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `P## - METP Executive Status` has at most seven widgets, each tied to a question in the table
-    - [ ] My tiles read 8, 4 and 0, and two of them change color at a threshold I wrote down
-    - [ ] Fraud Alerts' dependencies are visible without leaving the dashboard
+    - [ ] My tiles read 8, 4 and 0, and two change color at a threshold I wrote down
 
 !!! takeaway "Takeaway"
     Every widget on an executive view answers a question and points at a decision, and every number sits next to a threshold or a baseline.
 
 ## Part 3 — Write the BLUF
 
-**What's the answer, and what do you need?** Your dashboard has a placeholder for those two sentences.
+**The question:** what's the answer, and what do you need? **Bottom line up front** (BLUF) means the answer first, then the detail in order of importance: an executive who stops after two sentences should still know what to do.
 
-**Bottom line up front** means the answer first, then the detail in order of importance. An executive who stops after two sentences should still know what to do.
-
-First, translate. The Executive Committee doesn't think in Story Points, so connect each indicator to what it means for members and for HarborPoint.
+First, translate. The Executive Committee doesn't think in Story Points.
 
 !!! challenge "Challenge: From metric to member"
     Complete one line per indicator. The middle column is the hard one.
@@ -300,10 +275,15 @@ First, translate. The Executive Committee doesn't think in Story Points, so conn
 <div class="hp-arrow"></div>
 <div class="hp-node" style="--c:#c8962e" markdown="span">:material-gavel: **Decision** <small>Simone's trade, or a formal date move</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">**The middle step is your briefing.** Executives act on what members will feel, not on percentages. Every number you show gets a member meaning and a decision.</p>
+<p class="hp-diagram__cap" markdown="span">**The middle step is your briefing.** Executives act on what members will feel, not on percentages.</p>
 </div>
 
-Now write. Open **Overview › Wiki** › `Templates` › `Executive Briefing (BLUF)` and copy its contents. On your `/Training/P##` page, open **⋯** › **Add sub-page**, name it `Executive Briefing`, paste, and fill it in, on one page. The template follows BLUF order: **Bottom line**, **Decisions needed**, **Top risks**, **Evidence**, **Options considered**, **What happens next**. Decisions sit second because they're what Dana reads for.
+Now write:
+
+1. Open **Overview › Wiki** › `Templates` › `Executive Briefing (BLUF)` and copy its contents.
+2. On your `/Training/P##` page, select **⋯** › **Add sub-page**, name it `Executive Briefing` and paste.
+3. Fill it in, on one page, as the deliverable below describes.
+4. Paste your bottom line, the decisions needed and your thresholds legend into the dashboard's **Markdown** widget, with "Updated: Sprint 14, week 2" at the top.
 
 !!! deliverable "Deliverable"
     `/Training/P##/Executive Briefing`, one page, with:
@@ -311,11 +291,9 @@ Now write. Open **Overview › Wiki** › `Templates` › `Executive Briefing (B
     1. **Bottom line** in two sentences or fewer: are we going to make it, and what do you need?
     2. **Decisions needed**, each naming the decider (Dana, Simone, or both) and a choice they can say yes or no to
     3. **The two risks**, each with three lines of evidence and its member impact
-    4. **Options** for each risk, short, with the one you recommend (link your Lab 7 options page and your Lab 6 help plan for detail)
+    4. **Options** for each risk, short, with the one you recommend (link your Lab 7 options page and Lab 6 help plan)
     5. **What I'll watch next week**, as measurable signals
     6. A link to `P## - METP Executive Status`
-
-    Then paste your two-sentence bottom line, the decisions needed and your thresholds legend into the dashboard's **Markdown** widget, with "Updated: Sprint 14, week 2" at the top.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Write the bottom line last, then move it to the top. Each decision is something one person can say yes or no to: "Support for Mobile" is not; "Approve no mid-sprint intake for Mobile for two sprints" is.
@@ -366,13 +344,13 @@ Now write. Open **Overview › Wiki** › `Templates` › `Executive Briefing (B
 <figure class="hp-shot" data-shot="lab08-bluf-page" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Training › P## › Executive Briefing</span></div>
 
-![The highlighted blocks are what Dana reads for: two sentences that answer are we going to make it? and what do you need?, and decisions that each name one decider and can be answered yes or no. Each risk carries three lines of evidence and a member impact.](../assets/shots/lab08-bluf-page.png){ loading=lazy }
+![Dana reads the highlighted blocks: two sentences that answer are we going to make it? and what do you need?, and decisions that each name one decider.](../assets/shots/lab08-bluf-page.png){ loading=lazy }
 
-<figcaption markdown>The highlighted blocks are what Dana reads for: two sentences that answer *are we going to make it?* and *what do you need?*, and decisions that each name one decider and can be answered yes or no. Each risk carries three lines of evidence and a member impact.</figcaption>
+<figcaption markdown>Dana reads the highlighted blocks: two sentences that answer *are we going to make it?* and *what do you need?*, and decisions that each name one decider.</figcaption>
 </figure>
 
 !!! reef "Reef ahead: RAG without evidence"
-    "Overall status: Amber" gives an executive nothing to act on, and a color picked by feel invites the watermelon you met in [Lab 4](../day-1/lab-04-sprint-delivery-report.md). If your briefing has a RAG, attach the rule that set it: "Red, because a committed PI 4 objective cannot land by its date without a decision." Better still, lead with the decision.
+    "Overall status: Amber" gives an executive nothing to act on, and a color picked by feel invites the watermelon you met in [Lab 4](../day-1/lab-04-sprint-delivery-report.md). If you use a RAG, attach the rule: "Red, because a committed PI 4 objective cannot land by its date without a decision."
 
 <div class="quiz quick" markdown>
 
@@ -384,15 +362,14 @@ Now write. Open **Overview › Wiki** › `Templates` › `Executive Briefing (B
 - [ ] "Lighthouse has seven reported delays. Below, I rank each one and explain my method."
 
 <div class="quiz-why" markdown>
-Two sentences should answer "are we going to make it?" and "what do you need?". Only the first opening does both. The bug count is true, but it leaves Dana guessing what to do, and "Amber" with no rule gives her nothing to act on.
+Only the first answers both "are we going to make it?" and "what do you need?". The bug count is true but leaves Dana guessing what to do.
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] My briefing's first two sentences answer "are we going to make it?" and "what do you need?"
-    - [ ] Each risk has three lines of evidence and a member impact
-    - [ ] Every decision names one decider and can be answered yes or no
+    - [ ] My first two sentences answer "are we going to make it?" and "what do you need?"
+    - [ ] Each risk has three lines of evidence and a member impact; each decision names one decider
     - [ ] The dashboard's Markdown panel carries the bottom line, the decisions and the thresholds
 
 !!! takeaway "Takeaway"

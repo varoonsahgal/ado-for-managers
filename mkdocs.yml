@@ -1,6 +1,6 @@
-site_name: Azure DevOps for Managers
+site_name: Lead Smarter with Azure DevOps
 site_description: >-
-  Hands-on labs for managers: turn Azure DevOps data into management intelligence.
+  Lead smarter with Azure DevOps: hands-on labs that turn work items into decisions you can defend.
   Three 3-hour sessions through HarborPoint Financial, from portfolio priorities and
   Features to dashboards, delivery metrics, forecasting and strategic decisions.
 site_author: Varoon Sahgal
@@ -136,6 +136,7 @@ markdown_extensions:
   - pymdownx.inlinehilite
   - pymdownx.keys
   - pymdownx.smartsymbols
+  - sane_lists  # honor a list's first number, so step 4 after a figure stays 4
   - pymdownx.snippets:
       auto_append:
         - includes/abbreviations.md
@@ -156,6 +157,7 @@ nav:
   - Start Here:
       - start/index.md
       - Meet HarborPoint: start/harborpoint.md
+      - Azure DevOps Basics: start/basics.md
       - Your Azure DevOps Environment: start/environment.md
   - Day 1 · Charting the Waters:
       - day-1/index.md

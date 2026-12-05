@@ -116,7 +116,7 @@ Saw Hector's note. **58%** of new members start online, and **41%** of those app
 
 ## Part 2 — Develop the personas
 
-**Who are the members, and where exactly does the journey break for each?** Three starter personas live in the wiki, with sections marked **To be developed**. You'll finish them in your own space, so nobody overwrites anyone else.
+**Who are the members, and where does the journey break for each?** Three starter personas live in the wiki, with sections marked **To be developed**. You'll finish copies in your own space, so nobody overwrites anyone else. In class, develop one persona fully and skim the other two.
 
 | Persona | Who they are | What the starter page already says |
 |---|---|---|
@@ -124,13 +124,13 @@ Saw Hector's note. **58%** of new members start online, and **41%** of those app
 | **Jordan Reyes** | 24, first job as an apprentice marine electrician | Mobile-only, applies at **11 pm**, expects instant approval, **abandons at friction** |
 | **Amara Okafor** | 37, military spouse who relocates every 2 to 3 years, runs a small online business | Starts online and **finishes in branch**. Needs **save-and-resume** and **remote document upload** |
 
-1. Open **Overview › Wiki** › `Research` › `Onboarding Research Findings` in a second tab. Every claim you add today should trace back to it or to a starter persona.
-2. Open `Templates` › `Persona Canvas` and note its sections.
-3. Create your copies. Open `/Training/P##` (create it now if an earlier lab didn't), use its **⋯** menu › **Add sub-page** to add `Personas`, and under it add one sub-page per persona with the persona's full name.
-4. On each starter page, select **Edit**, copy the whole Markdown, and paste it into your copy. Then close the original **without saving**.
-5. Fill every section marked **To be developed** (four or five per persona). Use the canvas as your checklist: a **Quote** in the member's own voice, **Goals**, **Frustrations**, **Behaviors**, **Channels and devices**, **Needs from this service**, **Journey**, **Acceptance criteria hooks** and **Evidence**. Keep every starter heading, and add any canvas heading it lacks.
+1. Open **Overview › Wiki** › `Research` › `Onboarding Research Findings` in a second tab. Every claim you add should trace back to it or to a starter persona.
+2. Open `Templates` › `Persona Canvas`. Its sections are your checklist.
+3. Open `/Training/P##` (create it if an earlier lab didn't). Use its **⋯** menu › **Add sub-page** to add `Personas`, and under that, one sub-page per persona, named with the persona's full name.
+4. On each starter page, select **Edit**, copy all the Markdown, and paste it into your copy. Close the original **without saving**.
+5. Fill every section marked **To be developed**. Keep every starter heading, and add any canvas heading it lacks.
 
-The research numbers you'll keep reaching for, from `/Research/Onboarding Research Findings`:
+The numbers you'll keep reaching for, from `Onboarding Research Findings`:
 
 | Finding | Number |
 |---|---|
@@ -142,12 +142,12 @@ The research numbers you'll keep reaching for, from `/Research/Onboarding Resear
 | Members who start online, then visit a branch, and **re-enter their data** | **83%** of the time |
 
 !!! challenge "Challenge: Map the journey, find the break"
-    For each persona, add a short journey table to their page. Use these six stages as rows: **Discover**, **Apply**, **Verify identity**, **Fund and first use**, **Go digital**, **Second product (first 12 months)**.
+    Add a journey table to each persona's page, with these six stages as rows: **Discover**, **Apply**, **Verify identity**, **Fund and first use**, **Go digital**, **Second product (first 12 months)**.
 
     | Stage | Channel | What they do | Where it breaks for them | Evidence |
     |---|---|---|---|---|
 
-    Every persona needs at least one **break**: a moment where HarborPoint loses them, slows them down or makes them repeat themselves. Each break needs evidence (a research number or a line from the starter persona). Mark anything without evidence *(assumption)*.
+    Find at least one **break** per persona: a moment where HarborPoint loses them, slows them down or makes them repeat themselves. Give each break evidence (a research number or a line from the starter persona), and mark anything without evidence *(assumption)*.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     The research hands you one break per persona. Find the number that describes each persona's worst moment: at the camera, in the branch chair, or halfway between.
@@ -171,7 +171,7 @@ The research numbers you'll keep reaching for, from `/Research/Onboarding Resear
 
     **Her quote:** *"I've moved four times in ten years. Don't make me tell you who I am twice in one week."* A quote is a design tool, not a fact: don't invent a statistic to go with it.
 
-    **So what? A break with evidence is a backlog candidate; a break marked *(assumption)* is a research question.** Amara's re-entry break carries the 83%, so it goes forward to Part 3.
+    **So what?** Amara's re-entry break carries the 83%, so it goes forward to Part 3.
 
 <figure class="hp-shot" data-shot="lab10-persona-wiki" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Training › P## › Personas › Amara Okafor</span></div>
@@ -192,11 +192,11 @@ The research numbers you'll keep reaching for, from `/Research/Onboarding Resear
 <div class="hp-arrow"></div>
 <div class="hp-node" style="--c:#7a4e9e" markdown="span">:material-cellphone-off: **Go digital** <em class="hp-big">62%</em> <small>Dee: over-60s who never go digital</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">Each member breaks at a different stage, and each break has a number behind it. **A break with evidence is a backlog candidate; a break without one is a research question.**</p>
+<p class="hp-diagram__cap" markdown="span">Each member breaks at a different stage. **A break with evidence is a backlog candidate; a break without one is a research question.**</p>
 </div>
 
 !!! reef "Reef ahead: designing for the average member"
-    Average the three personas and you get a 43-year-old with medium digital confidence who applies in the early evening and is happy in either channel. Nobody like that walks into Port Haven, and nobody's break shows in that average. "58% start online" also means 42% don't, including the members Hector says hold the most products. Design for the extremes, and the middle usually comes along.
+    Average the three personas and you get a 43-year-old with medium digital confidence who is happy in either channel. Nobody like that walks into Port Haven, and nobody's break shows in that average. Design for the extremes, and the middle usually comes along.
 
 <div class="quiz quick" markdown>
 
@@ -208,14 +208,14 @@ The research numbers you'll keep reaching for, from `/Research/Onboarding Resear
 - [x] Keep it, marked *(assumption)*, as a question to research
 
 <div class="quiz-why" markdown>
-Unmarked, a guess reads like a finding, and someone will build on it. The 58% says where members start, not what they'd pay, so it isn't evidence for this line. Marked *(assumption)*, the line becomes a research question, not a backlog candidate.
+Unmarked, a guess reads like a finding, and someone will build on it; marked, it's a question worth researching. The 58% says where members start, not what they'd pay.
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] My three persona pages exist under `/Training/P##/Personas/` with every **To be developed** section completed
-    - [ ] Each persona has a journey table with at least one break backed by evidence
+    - [ ] My persona pages exist under `/Training/P##/Personas/`, with every **To be developed** section completed (in class: at least one)
+    - [ ] Each completed persona has a journey table with at least one break backed by evidence
     - [ ] Anything I made up is marked *(assumption)*
 
 !!! takeaway "Takeaway"
@@ -223,7 +223,7 @@ Unmarked, a guess reads like a finding, and someone will build on it. The 58% sa
 
 ## Part 3 — Put the personas into Azure DevOps
 
-**How does a persona change what the team actually builds?** A persona that lives only in the wiki is a poster. On a story it can appear in three places, and only one changes the product:
+**How does a persona change what the team actually builds?** On a story, a persona can appear in three places, and only one changes the product:
 
 | Where the persona appears | What it does |
 |---|---|
@@ -235,29 +235,34 @@ Unmarked, a guess reads like a finding, and someone will build on it. The 58% sa
 
 ### Create the Feature
 
-1. **Boards › Backlogs**, team `P## Sandbox`, **Features** level. Select **New Work Item**, choose `Feature`, and title it `P## - Member Onboarding Redesign`.
-2. Open it and set:
-    - **Area Path** `HarborPoint\Training\P##` and **Iteration Path** `HarborPoint`, which leaves it unscheduled
-    - **Business Value**, **Time Criticality** and **Effort**: your judgment, on the portfolio's scales. Both real onboarding Features have Business Value 13 and Time Criticality 8. Is yours more or less urgent? Say why in one sentence in the **Description**.
-    - **Description**: the Feature's purpose, links to your three persona pages, and one line on which Epic you'd put it under
-3. **Save**. Leave **Parent** empty: the real Epics are read-only for you, and choosing one is a decision in its own right (see the Captain's log).
+1. Open **Boards › Backlogs**, team `P## Sandbox`, **Features** level. Select **New Work Item**, choose `Feature`, and title it `P## - Member Onboarding Redesign`.
+2. Open it and set **Area Path** `HarborPoint\Training\P##` and **Iteration Path** `HarborPoint` (unscheduled).
+3. Set **Business Value**, **Time Criticality** and **Effort** on the portfolio's scales. Both real onboarding Features have Business Value 13 and Time Criticality 8: is yours more or less urgent?
+4. In **Description**, write the Feature's purpose, one sentence on its urgency, links to your persona pages, and the Epic you'd put it under.
+5. **Save**. Leave **Parent** empty: the real Epics are read-only for you.
 
 ### Write persona-driven stories
 
-Add the stories as children of your Feature: on the Features backlog, hover its row and select the **+** at the left (**Add: User Story, Bug**) › **User Story**. A story created this way already has its Parent link and inherits the Feature's Area and Iteration. For each story:
+On the Features backlog, hover your Feature's row and select the **+** at the left (**Add: User Story, Bug**) › **User Story**. A story added this way already has its Parent link and the Feature's Area and Iteration. For each story, set:
 
 - **Title** in the member's voice, prefixed `P## - `
 - **Tags**: exactly one of `persona-dee`, `persona-jordan` or `persona-amara`
 - **Acceptance Criteria**: 2 or 3 Given/When/Then statements, specific to that persona
-- **Story Points**: a rough estimate. Use the real stories you found in Part 1 as anchors (for example, `ID document capture with auto-crop` is a 5)
-- **Iteration Path** `HarborPoint`. Stories added with the row **+** inherit it; stories created any other way pick up your sandbox's current sprint, so check before you save.
-- **A link to the persona's wiki page**: save the story first, then open its **Links** tab (the chain icon next to **History**) › **Add link** › **Existing item**. Set **Link type** to **Wiki page**, select **Find page**, and filter by the persona's name. Pick *your* copy under `Training › P## › Personas`, select **Add link**, then **Save**. (The **Related Work** panel on the Details tab offers only work-item link types.)
+- **Story Points**: a rough estimate. For scale, `ID document capture with auto-crop` is a 5
+- **Iteration Path** `HarborPoint`. A story created any other way picks up your sandbox's current sprint, so check it.
+
+Then link the story to its persona page:
+
+1. **Save** the story and open its **Links** tab (the chain icon next to **History**), not the **Related Work** panel, which can't link wiki pages.
+2. Select **Add link** › **Existing item**, and set **Link type** to **Wiki page**.
+3. Select **Find page**, filter by the persona's name, and pick *your* copy under `Training › P## › Personas`.
+4. Select **Add link**, then **Save**.
 
 !!! why "Why link each story to its persona page"
-    The tag says which persona. The link shows who that is. Anyone picking up the story can open the persona page from it and see the journey, the break and the number behind it. Without the link, the evidence stays in the wiki, away from the people building the story.
+    The tag says which persona; the link shows who that is. Anyone picking up the story can open the journey, the break and the number behind it.
 
 !!! warning "Tags are forever (almost)"
-    Tags can't be renamed or deleted in the web UI, and spelling is matched exactly: `persona-amara` on one story and `persona_amara` on the next makes two personas. Copy the tag from this lab. In [Lab 11](lab-11-dashboard-wrong.md) you'll see what three spellings of one idea do to a dashboard.
+    Tags can't be renamed or deleted in the web UI, and spelling must match exactly: `persona-amara` and `persona_amara` are two personas. Copy the tag from this lab.
 
 <figure class="hp-shot" data-shot="lab10-story-form" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Work item › User Story › Links tab</span></div>
@@ -276,7 +281,7 @@ Add the stories as children of your Feature: on the Features backlog, hover its 
 
     Then add a comment to your Feature answering: why would the generic story *"As a member, I want to verify my identity so that I can open an account"* fail two of these three members?
 
-    Finish with **3 to 6 more stories** (6 to 9 in total) that fix the other breaks on your journey maps.
+    In class, stop there. Afterwards, add **3 to 6 more stories** (6 to 9 in total) that fix the other breaks on your journey maps.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Ask what "done" means *to that member*: the time of day, the channel, who's with them, and what they must never have to do twice.
@@ -300,9 +305,9 @@ Add the stories as children of your Feature: on the Features backlog, hover its 
     - Given Amara saved her application online, when she arrives at any branch, then staff open it with zero fields re-entered.
     - Given she uploads documents remotely, when she resumes later on another device, then the uploads are still attached.
 
-    **So what? A generic story passes testing and fails members.** Its natural implementation is Jordan's online camera flow. Dee gets a channel she doesn't trust and no named person. Amara gets verified online, then re-verified in branch, because nothing says her data must follow her. The three stories share a capability; only their acceptance criteria differ, and that difference is what gets built.
+    **So what? A generic story passes testing and fails members.** Its natural build is Jordan's online camera flow. Dee gets a channel she doesn't trust and no named person. Amara gets verified online, then re-verified in branch, because nothing says her data must follow her.
 
-    **More stories that fit the journeys:** Jordan sees his application status and what's missing at any hour. Amara resumes on a different device. Dee gets digital banking set up in branch by the person who opened her account, with fraud alerts explained. Branch onboarding is shortened from 47 minutes for members who started online.
+    **More stories that fit the journeys:** Jordan sees his application status at any hour. Amara resumes on a different device. Dee gets digital banking set up in branch by the person who opened her account. Branch onboarding gets shorter than 47 minutes for members who started online.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>One capability, three definitions of done</b></p>
@@ -311,11 +316,11 @@ Add the stories as children of your Feature: on the Features backlog, hover its 
 <div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-cellphone: **Jordan** <em class="hp-big">11 pm</em> <small>phone camera, a decision in minutes</small></div>
 <div class="hp-node" style="--c:#c8962e" markdown="span">:material-swap-horizontal: **Amara** <em class="hp-big">Zero</em> <small>fields re-entered at the branch</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">The same ID check, written three ways. Only the acceptance criteria differ, and **the criteria are what the team builds and tests**.</p>
+<p class="hp-diagram__cap" markdown="span">The same ID check, written three ways. Only the acceptance criteria differ.</p>
 </div>
 
-!!! insight "Lighthouse insight: tags today, a field when it's settled"
-    A tag is free and instant, and you can filter boards and queries by it. It can't be made required, though, and it drifts the moment two people spell it differently. A custom **Persona** picklist on an inherited process is consistent, can be required, and charts cleanly, but only a Project Collection Administrator can add it, and it changes **every project** on that process, immediately. Use tags while you're still learning which personas matter; move to a field once the list is stable and someone owns it. Either way, write the vocabulary down where people will see it.
+??? note "Tags today, a field when it's settled"
+    A tag is free and instant, but it can't be made required, and it drifts the moment two people spell it differently. A custom **Persona** picklist on an inherited process is consistent, can be required, and charts cleanly, but only a Project Collection Administrator can add it, and it changes **every project** on that process, immediately. Use tags while you're learning which personas matter; move to a field once the list is stable and someone owns it.
 
 <div class="quiz quick" markdown>
 
@@ -327,14 +332,14 @@ Add the stories as children of your Feature: on the Features backlog, hover its 
 - [ ] Nothing until Persona becomes a required field
 
 <div class="quiz-why" markdown>
-The title says who it's for and the tag lets you count it, but the team builds and tests against the criteria. If a named staff member and a receipt aren't in them, Dee doesn't get them. A required Persona field would only make the label harder to skip.
+If a named staff member and a receipt aren't in the criteria, Dee doesn't get them. A required Persona field would only make the label harder to skip.
 </div>
 
 </div>
 
 !!! checkpoint "Checkpoint"
     - [ ] `P## - Member Onboarding Redesign` exists in `HarborPoint\Training\P##` with Business Value, Time Criticality, Effort and a Description
-    - [ ] It has 6 to 9 child stories, each with one persona tag, Given/When/Then criteria, Story Points and a Wiki link to its persona
+    - [ ] It has 6 to 9 child stories (in class: three), each with one persona tag, Given/When/Then criteria, Story Points and a Wiki link to its persona
     - [ ] Three of them are ID verification, and my Feature comment explains why one generic story would fail
 
 !!! takeaway "Takeaway"
@@ -342,18 +347,18 @@ The title says who it's for and the tag lets you count it, but the team builds a
 
 ## Part 4 — Prioritize by member impact
 
-**Which fix goes first, and can you defend the order to both Hector and Priya?** Each will read your order as a verdict on their channel, so make the reasoning visible enough that they argue with your inputs, not with you.
+**Which fix goes first, and can you defend the order to both Hector and Priya?** Each will read your order as a verdict on their channel, so make the reasoning visible enough to argue with.
 
 <figure class="hp-shot" data-shot="lab10-sandbox-backlog" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Stories (Parents on)</span></div>
 
 ![Your starting point: one Feature, six stories, three personas, in the order you wrote them. The three ID-verification stories sit side by side: one capability, built three different ways.](../assets/shots/lab10-sandbox-backlog.png){ loading=lazy }
 
-<figcaption markdown>Your starting point: one Feature, six stories, three personas, in the order you wrote them. The three ID-verification stories sit side by side: one capability, built three different ways. Scoring will pull them apart.</figcaption>
+<figcaption markdown>Your starting point: your Feature and its persona stories, in the order you wrote them. The three ID-verification stories sit side by side; scoring will pull them apart.</figcaption>
 </figure>
 
 !!! predict "Make a call"
-    Before you score anything, write down two guesses: **which persona's story will finish at the top**, and whether your top 3 will lean **branch, digital or a mix**. You'll find out whether the arithmetic agrees with you, and then whether you agree with the arithmetic.
+    Before you score anything, write down two guesses: **which persona's story will finish at the top**, and whether your top 3 will lean **branch, digital or a mix**.
 
 !!! challenge "Challenge: Score it, then defend it"
     1. Create the wiki page `/Training/P##/Onboarding Priorities` with this table, one row per story:
@@ -361,13 +366,10 @@ The title says who it's for and the tag lets you count it, but the team builds a
         | Story | Persona | Journey stage | Reach (1–3) | Impact (1–3) | Confidence | Effort (points) | Score |
         |---|---|---|---|---|---|---|---|
 
-        **Score = Reach × Impact × Confidence ÷ Effort.** **Reach** is how many members this break touches. **Impact** is how much fixing it changes what happens to them. Use **Confidence** 1.0 when a research number supports your inputs, 0.8 when it partly does, and 0.5 when it's an assumption. Next to every Reach and Impact, cite the number you used.
+        **Score = Reach × Impact × Confidence ÷ Effort.** **Reach** is how many members this break touches; **Impact** is how much fixing it changes what happens to them. **Confidence** is 1.0 when a research number supports your inputs, 0.8 when it partly does, and 0.5 when it's an assumption, so evidence beats a hopeful guess. Cite the number behind every Reach and Impact.
 
     2. Order your stories in the sandbox: **Boards › Backlogs**, team `P## Sandbox`, **Stories** level, **Parents** on. Clear any filter (a filtered backlog can't be reordered), collapse your other sandbox Features, and drag your stories into score order under `P## - Member Onboarding Redesign`.
     3. Under the table, justify your **top 3** in one sentence each, with a number in every sentence.
-
-!!! why "Why score Confidence at all"
-    Without it, a research number and a hopeful guess count the same. Confidence lowers the score of a story built on assumptions, so between two equal stories, the one with evidence wins. It also shows where better research could change the order.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Each persona has one headline number. Ask which one describes the most members, and which one describes the deepest loss. Those two aren't always the same story.
@@ -395,20 +397,17 @@ The title says who it's for and the tag lets you count it, but the team builds a
     **So what? Every story in that top 3 serves a member who started online. Dee isn't in it.** Read the reef below before you send it.
 
 !!! reef "Reef ahead: equating digital adoption with value"
-    If your top 3 is all digital, check what you were measuring. Reach × funnel impact counts **heads through the door**, not what happens next. Branch-onboarded members hold **2.1** products after a year; digital-only members hold **1.4**. A model that leaves that out will steadily trade relationship depth for login counts, and call it progress. And the 62% of over-60s who never activate digital may not be a failure to fix: they may be well-served members who become exposed if branches change.
+    If your top 3 is all digital, check what you were measuring. Reach × funnel impact counts **heads through the door**, not what happens next: branch-onboarded members hold **2.1** products after a year, digital-only members **1.4**.
 
     Add a column, **Value per member (1–3)**, and re-score. If Dee's story climbs, your model didn't change the facts. It changed the **objective**, and choosing the objective is a leadership decision. The portfolio already names both candidates: *Digital that feels human* (priority 2) and *Branches as relationship hubs* (priority 4).
-
-!!! reef "Reef ahead: the loudest stakeholder picks"
-    Order the backlog by whoever wrote last, and it changes every week. Send the scoring table to Hector and Priya and ask, "Which input is wrong?" A disagreement about one Reach score takes ten minutes; a disagreement about channels takes a whole PI.
 
 !!! deliverable "Deliverable"
     `/Training/P##/Onboarding Priorities` with:
 
     - your scoring table, with the number behind every input, and the optional Value column
     - your top 3, one sentence each
-    - a **three-sentence recommendation** to Priya and Hector: what goes first and why, which real Feature should own each of your top 3 (Online Account Opening or In-Branch Digital Onboarding), and the one decision you need from them, such as a single owner for the onboarding journey or a link between the two Features
-    - links to your three persona pages and your sandbox Feature
+    - a **three-sentence recommendation** to Priya and Hector: what goes first and why, which real Feature should own each of your top 3 (Online Account Opening or In-Branch Digital Onboarding), and the one decision you need from them, such as a single owner for the onboarding journey
+    - links to your persona pages and your sandbox Feature
 
 <div class="quiz quick" markdown>
 
@@ -420,7 +419,7 @@ The title says who it's for and the tag lets you count it, but the team builds a
 - [ ] Average his ranking with Priya's and use that
 
 <div class="quiz-why" markdown>
-A visible model lets him argue with an input instead of with you, and one Reach score takes ten minutes to settle. If he says the model leaves out that branch members hold 2.1 products to digital's 1.4, he's right: add the Value column, and let leadership choose the objective.
+A visible model lets him argue with an input instead of with you: one Reach score takes ten minutes to settle, a channel war takes a whole PI. If he says it leaves out relationship value, he's right: add the Value column.
 </div>
 
 </div>

@@ -16,11 +16,11 @@ next_hook: "A steering slide just did what your legend forbids: Mobile Banking's
 ---
 
 !!! briefing "Mission briefing"
-    Yesterday you answered Priya one query at a time. That won't scale to every Monday, or to Priya asking at 7:40 while you're on the train.
+    Yesterday you answered Priya one query at a time. That won't scale.
 
-    Today you build the **Digital Command Center**: one project dashboard for current work, delivered Features, urgent bugs, Feature progress and risk, built from your [Lab 3](../day-1/lab-03-query-toolkit.md) query toolkit plus a few Analytics widgets.
+    Today you build the **Digital Command Center**: one project dashboard for current work, delivered Features, urgent bugs, Feature progress and risk, built from your [Lab 3](../day-1/lab-03-query-toolkit.md) queries plus a few Analytics widgets.
 
-    Then the harder part: you cut it down. Dana Whitfield doesn't want thirteen widgets. She wants to know whether Digital is on course and what you need from her.
+    Then you cut it down. Dana Whitfield doesn't want thirteen widgets. She wants to know whether Digital is on course and what you need from her.
 
     **Done looks like:**
 
@@ -57,10 +57,10 @@ Your queries yesterday were exactly right. Now I'd like to stop asking for them.
 
 ## Part 1 — Start with questions, not widgets
 
-What is this page *for*? The most common dashboard is a wall of every widget the builder found. Nobody can read a wall, so decide the questions before you open the catalog.
+**The question:** what is this page *for*? Decide before you open the widget catalog, or you'll build a wall of widgets nobody can read.
 
 !!! challenge "Challenge: Five questions"
-    Write down the **five questions** your Command Center must answer for Priya, one line each, in her words. Next to each, write **who acts on the answer** and **how often** they'd look. Keep the list: Part 6 tests the dashboard against it.
+    Write down the **five questions** your Command Center must answer for Priya, one line each, in her words. Next to each, write **who acts on the answer** and **how often** they'd look.
 
     Constraint: at least one question is about **Features**, not stories, and at least one is about what could go wrong *next* sprint.
 
@@ -86,14 +86,11 @@ What is this page *for*? The most common dashboard is a wall of every widget the
     **So what? This list is your spec:** Part 3 turns it into a widget plan, and Part 6 tests the page against it.
 
 !!! why "Why one Feature question and one forward question"
-    Stories are the teams' level of detail. Priya tracks Features: the commitments with target dates. And a page of only past numbers shows damage already done. A forward question, like which Features are due in the next three weeks, gives her time to act.
-
-!!! insight "Lighthouse insight: a dashboard is a set of answers"
-    A widget that answers no one's question is decoration; two that answer the same one are noise. When the dashboard grows, and it will, the five questions are your **removal test**.
+    Priya tracks Features, the commitments with target dates, not stories. And past numbers show damage already done; a forward question (which Features are due in the next three weeks?) gives her time to act.
 
 <div class="quiz quick" markdown>
 
-**Grace finds a chart she likes and asks you to add it to your Command Center. What decides whether it goes on?**
+**Grace finds a chart she likes and asks you to add it. What decides whether it goes on?**
 
 - [ ] Whether there's still an empty slot on the page
 - [ ] Whether it looks good beside the other charts
@@ -101,7 +98,7 @@ What is this page *for*? The most common dashboard is a wall of every widget the
 - [ ] Whether it uses Analytics data, not a query
 
 <div class="quiz-why" markdown>
-Your five questions are the removal test. A chart that answers none of them is decoration, however good it looks, and an empty slot is no reason to fill it.
+The five questions are your **removal test**. A widget that answers none of them is decoration, however good it looks; two that answer the same one are noise.
 </div>
 
 </div>
@@ -115,7 +112,7 @@ Your five questions are the removal test. A chart that answers none of them is d
 
 ## Part 2 — Create the dashboard and its header
 
-Before it holds a number, the page must say whose it is, what it answers and how fresh it is.
+**The question:** before reading a single number, can a stranger tell whose page this is, what it answers and how fresh it is?
 
 !!! speedrun "Speed run · 6 minutes"
     Create a self-refreshing **project** dashboard named `P## - Digital Command Center`. Add a **Markdown** widget across the top: owner, purpose, last review, a color legend, and links to the Program Charter wiki page, the **HarborPoint Program Plan** and your query folder.
@@ -159,7 +156,7 @@ Before it holds a number, the page must say whose it is, what it answers and how
 
 <div class="quiz quick" markdown>
 
-**Leo opens your Command Center while you're away and sees a red tile. What tells him what red means, and whether anyone still looks after the page?**
+**Leo opens your Command Center and sees a red tile. What tells him what red means, and whether anyone still looks after the page?**
 
 - [ ] The tile's title
 - [x] The Markdown header
@@ -167,7 +164,7 @@ Before it holds a number, the page must say whose it is, what it answers and how
 - [ ] The query behind the tile
 
 <div class="quiz-why" markdown>
-Only the header carries the legend (red = act today), the owner and the last review. Auto-refresh keeps the numbers current, but it can't tell Leo whether anyone still checks the thresholds behind them.
+Only the header carries the legend, the owner and the last review. Auto-refresh keeps the numbers current; it can't say whether anyone still checks them.
 </div>
 
 </div>
@@ -181,11 +178,11 @@ Only the header carries the legend (red = act today), the owner and the last rev
 
 ## Part 3 — Wire up the queries
 
-Which numbers should turn red, and which items sit behind them? Query widgets give you both: counts that change color, and lists you can click into.
+**The question:** which numbers should turn red, and which items sit behind them?
 
 ### The blueprint
 
-This is the page you build in Parts 3 and 4, mapped to Part 1's model questions. Each section heading below names the question it serves.
+Parts 3 and 4 build this page from Part 1's model questions. Each section below names the question it serves.
 
 | Question | Widget(s) that answer it | Built in |
 |:--|:--|:-:|
@@ -196,9 +193,7 @@ This is the page you build in Parts 3 and 4, mapped to Part 1's model questions.
 | **Q5** Risk and alignment? | Features at risk tile · Blocked tile · Orphans tile | 3a, 3c, 3d |
 | *Why* Q1 or Q2 looks wrong | Cumulative Flow · Cycle Time (diagnostics) | 4b |
 
-Your questions differ? Add a row for each. A widget that fits no row doesn't get built.
-
-Query widgets need a **shared** query (not *My Queries*), and charts need a **flat list**. Anything in `Shared Queries/Training/P##/` qualifies.
+A widget that fits no row doesn't get built. Query widgets need a **shared** query (anything in `Shared Queries/Training/P##/`); charts need a **flat list**.
 
 ### 3a. Q5 · The risk tile (and a trap)
 
@@ -224,17 +219,17 @@ Query widgets need a **shared** query (not *My Queries*), and charts need a **fl
 2. **Configure**: **Title** `Features at risk`. **Query**: `Shared Queries/Training/P##/04 Features at risk` (from Lab 3).
 3. **Conditional formatting** › **+ Add rule**: amber **If number of work items** `>=` `1`. Add a second rule: red `>=` `3`. **Save**.
 
-Before you read on, write one sentence: what would Priya conclude from that number?
+Before you read on: what would Priya conclude from that number?
 
 !!! reef "Reef ahead: the right query on the wrong page"
-    Your tile says **8**, in red. On a page titled *Digital Banking*, Priya reads "eight Digital Features are at risk". There are three: the Lab 3 query covers the **whole program**, so it also counts Member Support, Branch Experience, Security and Core Platform Features. Every widget inherits its query's or team's **scope**, and that must match the page title. Skip the check and the dashboard starts lying.
+    Your tile says **8**, in red. On a page titled *Digital Banking*, Priya reads "eight Digital Features are at risk". There are three: the Lab 3 query covers the **whole program**. Every widget inherits its query's or team's **scope**, and that scope must match the page title.
 
 Fix it without breaking Lab 3:
 
 4. Open `04 Features at risk` in **Boards › Queries**, add a clause **outside** the OR group: `And` `Area Path` `Under` `HarborPoint\Digital`. Use **Save as** (not **Save**) to `CC - Digital Features at risk`.
 5. Back on the dashboard, point the tile at `CC - Digital Features at risk`.
 
-**You should see 3:** `Mobile Check Deposit 2.0`, `Spending Insights` and `Real-Time Fraud Alerts`. Real-Time Fraud Alerts serves the Fraud Epic, but Mobile Banking owns it, so it's Digital's to deliver and belongs here.
+**You should see 3:** `Mobile Check Deposit 2.0`, `Spending Insights` and `Real-Time Fraud Alerts` (it serves the Fraud Epic, but Mobile Banking owns it, so it belongs here).
 
 ??? info "Under the hood: WIQL"
     ```sql
@@ -268,37 +263,25 @@ A count says *how many*. Priya's next question is always *which ones*.
 
 6. **Add Widget** › `Query Results` › **Add**. **Configure**: **Title** `Digital Features at risk`, **Query** `CC - Digital Features at risk`, **Width** `4`. Under **Display Columns**, move `Title`, `State`, `Target Date`, `NodeName`, `Risk` and `Tags` into **Selected columns** and drop `ID`.
 
-    The widget offers only the saved query's columns. If one is missing, add it in the query's **Column options** and **Save** first.
+    Column missing? The widget offers only the saved query's columns, so add it in the query's **Column options** and **Save** first.
 
-Read the rows: `Spending Insights` is close to its Target Date but 88% done, `Mobile Check Deposit 2.0` is due this sprint at 61%, and `Real-Time Fraud Alerts` is 4% done. One count, three very different conversations.
+**You should see** one count become three different conversations: `Spending Insights` is close to its Target Date but 88% done, `Mobile Check Deposit 2.0` is due this sprint at 61%, and `Real-Time Fraud Alerts` is 4% done.
 
 ### 3c. Q3, Q5 · Urgent bugs and blocked work
 
 !!! predict "Make a call"
-    Before you build these two tiles, write down a guess: **how many open Priority 1 and 2 bugs do the two digital teams have between them, and how do they split?** A number and a rough split is enough.
+    Guess before you build: **how many open Priority 1 and 2 bugs do the two digital teams have, and how do they split?**
 
-7. Create two flat queries in `Shared Queries/Training/P##/` and give each a Query Tile:
+7. Create two flat queries in `Shared Queries/Training/P##/`:
 
-    **`CC - Open P1-P2 bugs (Digital)`** (Flat list of work items)
+| Query (flat list) | Clauses |
+|:--|:--|
+| `CC - Open P1-P2 bugs (Digital)` | `Work Item Type` `=` `Bug` · `Area Path` `Under` `HarborPoint\Digital` · `State` `<>` `Closed` · `Priority` `<=` `2` |
+| `CC - Blocked work (Digital)` | `Area Path` `Under` `HarborPoint\Digital` · `Tags` `Contains` `blocked` · `State` `Not In` `Closed,Removed` |
 
-    | And/Or | Field | Operator | Value |
-    |:--|:--|:--|:--|
-    | | Work Item Type | = | `Bug` |
-    | And | Area Path | Under | `HarborPoint\Digital` |
-    | And | State | <> | `Closed` |
-    | And | Priority | <= | `2` |
+8. Give each a Query Tile. Bugs: amber `>=` `1`, red `>=` `10`. Blocked: red `>=` `1` (a blocked item is a request for help, and one is enough).
 
-    **`CC - Blocked work (Digital)`** (Flat list of work items)
-
-    | And/Or | Field | Operator | Value |
-    |:--|:--|:--|:--|
-    | | Area Path | Under | `HarborPoint\Digital` |
-    | And | Tags | Contains | `blocked` |
-    | And | State | Not In | `Closed,Removed` |
-
-8. Tile rules: for bugs, amber `>=` `1`, red `>=` `10`. For blocked, red `>=` `1` (a blocked item is a request for help, and one is enough).
-
-**Check your call.** The bugs tile shows **18** open P1/P2 bugs, all Mobile Banking's (4 Priority 1, 14 Priority 2); add `Node Name` as a column to see the split. **Blocked** shows **1**: Mobile Banking's `Member confirms or denies a flagged transaction`, waiting on Security's API. [Lab 7](lab-07-cross-team-bottleneck.md) pulls that thread.
+**Check your call.** Bugs: **18**, all Mobile Banking's (4 Priority 1, 14 Priority 2). Blocked: **1**, Mobile Banking's `Member confirms or denies a flagged transaction`, waiting on Security's API. [Lab 7](lab-07-cross-team-bottleneck.md) pulls that thread.
 
 ### 3d. Q5 · The orphan tile
 
@@ -326,7 +309,7 @@ Read the rows: `Spending Insights` is close to its Target Date but 88% done, `Mo
 
     **Expected result: 6.** Five are Mobile Banking's (`Dark mode polish for redesigned screens`, `Upgrade analytics SDK`, `Holiday promo banner (marketing request)`, `App Store listing refresh`, `Upgrade push notification SDK`) and one is Digital Accounts' (`Statement search by date range`).
 
-    **So what? Six orphans are not six problems.** SDK upgrades are legitimate unparented work; a marketing banner added on day 3 is a conversation about who may add work mid-sprint.
+    **So what? Six orphans are not six problems.** SDK upgrades are legitimate unparented work; a marketing banner added on day 3 raises who may add work mid-sprint.
 
     ??? info "Under the hood: WIQL"
         ```sql
@@ -348,57 +331,36 @@ Read the rows: `Spending Insights` is close to its Target Date but 88% done, `Mo
 <figcaption markdown>Two **conditional formatting** rules turn a count into a signal: amber from 1, red from 5. A count of 6 matches both, and the tile shows red. List your rules from mild to severe.</figcaption>
 </figure>
 
-!!! insight "Lighthouse insight: a threshold is a policy"
-    A tile that turns red at 10 bugs makes a rule: *ten urgent bugs is an emergency*. Did anyone agree? Put thresholds in the legend, agree them with the people they judge, and change them deliberately, or every color is your opinion wearing a uniform.
-
-<div class="quiz quick" markdown>
-
-**Diego sees the urgent-bugs tile turn red and asks, "Who decided ten bugs is an emergency?" What's your best move?**
-
-- [ ] Tell him 18 urgent bugs is obviously too many
-- [ ] Raise the red rule to 20, so the tile shows amber
-- [ ] Remove the color rules, so nobody argues about them
-- [x] Agree the threshold with him and Grace; add it to the legend
-
-<div class="quiz-why" markdown>
-A threshold is a policy: red at 10 says ten urgent bugs is an emergency. It carries weight only if the people it judges agreed to it and every reader can see it. Arguing over 18, or quietly moving the line, leaves the color as your opinion.
-</div>
-
-</div>
-
 !!! checkpoint "Checkpoint"
     - [ ] My risk tile and list read `CC - Digital Features at risk` and show **3** Features
     - [ ] I have tiles for urgent bugs (at least 18), blocked work (1) and orphan stories this sprint (6), each with color rules
-    - [ ] I can say which of my five questions each tile answers
 
 !!! takeaway "Takeaway"
     Check every reused query's scope against the page title, and put a list beside each count so every number comes with names.
 
 ## Part 4 — Add the charts and team metrics
 
-Q1 and Q2 ask about trends: is the sprint on track, is delivery steady? Two query charts show the work's shape; five Analytics widgets show delivery and flow, each for exactly one **team**.
+**The question:** is the sprint on track, and is delivery steady (Q1, Q2)? Query charts show the shape of the work; Analytics widgets show delivery and flow for one **team** each.
 
 ### 4a. Q1, Q2, Q4 · Two query charts
 
-9. Create two flat queries and add a **Chart for Work Items** widget for each (**Add Widget** › `Chart for Work Items` › **Configure**). If you built `10 Digital Features (chart)` in [Lab 4](../day-1/lab-04-sprint-delivery-report.md), it already returns the same 9 Features: reuse it instead of the first query.
+9. Create the two flat queries below. Before you save each, add `Node Name`, `State`, `Story Points`, `Parent` and `Tags` as columns: a chart can group only by fields in its query. (Built `10 Digital Features (chart)` in [Lab 4](../day-1/lab-04-sprint-delivery-report.md)? It returns the same 9 Features: reuse it for the first.)
 
 | Query (flat list) | Clauses | Chart |
 |:--|:--|:--|
 | `CC - Digital Features by State` | `Work Item Type` `=` `Feature` · `Area Path` `Under` `HarborPoint\Digital` · `State` `<>` `Removed` | **Pie**, **Group by** `State`, **Count** |
 | `CC - Current sprint stories (Digital)` | `Work Item Type` `=` `User Story` · `Area Path` `Under` `HarborPoint\Digital` · `Iteration Path` `=` `@CurrentIteration` (team `Mobile Banking`) | **Stacked bar**, **Y-axis** `Node Name`, **Group by** `State`, **Count** |
 
-Before saving, add `Node Name`, `State`, `Story Points`, `Parent` and `Tags` as columns on both: charts can only group by fields in the query.
+10. Add a **Chart for Work Items** widget for each query (**Add Widget** › `Chart for Work Items` › **Configure**), set as in the **Chart** column.
 
 **You should see:**
 
-- **Features by State:** 9 Features. **Active 5**, **New 2**, **Closed 2**. The ninth is Real-Time Fraud Alerts, owned by Mobile (see 3a).
-- **Current sprint stories:** Mobile Banking **19** (Closed 4, Resolved 3, Active 7, New 5) and Digital Accounts **9** (Closed 4, Active 3, New 2). Switch **Aggregation** to **Sum** of `Story Points` for a moment: 65 points against 26. Notice how much of Mobile's bar is *Resolved*; [Lab 6](lab-06-which-team-needs-help.md) comes back to it.
-
-Unlike the Queries page, this widget can also **Group by** `Tags` (Extra knot 1).
+- **Features by State:** 9 Features: **Active 5**, **New 2**, **Closed 2**. (The ninth is Real-Time Fraud Alerts, owned by Mobile.)
+- **Current sprint stories:** Mobile Banking **19** (Closed 4, Resolved 3, Active 7, New 5) and Digital Accounts **9** (Closed 4, Active 3, New 2). Switch **Aggregation** to **Sum** of `Story Points` for a moment: 65 points against 26. Notice Mobile's *Resolved* stories: [Lab 6](lab-06-which-team-needs-help.md) comes back to them.
 
 ### 4b. Q1, Q2 · Delivery and flow, one team at a time
 
-10. Add these five Analytics widgets. Each arrives set to the default team, `HarborPoint Team`, with a plausible chart. For each, set **Team** first, then put the team's name in the **Title**. (In the **Team** box, select the text, type `Mobile Banking` and press **Enter**.)
+11. Add these five Analytics widgets. Each arrives set to the default team, `HarborPoint Team`, so set **Team** first (select the text in the box, type the team name, press **Enter**), then put the team's name in the **Title**.
 
 | Widget | Title | Key settings |
 |:--|:--|:--|
@@ -409,7 +371,7 @@ Unlike the Queries page, this widget can also **Group by** `Tags` (Extra knot 1)
 | **Cycle Time** | `Cycle time · Mobile Banking` | **Team** `Mobile Banking` · **Work items** **Work item type** `User Story` · **Rolling period (days)** `80` |
 
 !!! why "Why show planned work and total scope"
-    Completed points on their own can look like steady growth. **Planned** beside **Completed** shows whether a team delivers what it promised. **Total scope** shows work added after the sprint began. Together they answer Q1 and Q2: is the sprint on track, and is delivery steady?
+    Completed points alone can look like steady growth. **Planned** beside **Completed** shows whether a team delivers what it promised; **total scope** shows work added mid-sprint.
 
 <figure class="hp-shot" data-shot="lab05-velocity-config" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - Digital Command Center › Edit › Velocity › Configuration</span></div>
@@ -424,19 +386,29 @@ Unlike the Queries page, this widget can also **Group by** `Tags` (Extra knot 1)
 - **Mobile Banking velocity:** Completed 33, 37, 41, 45, 44 for Sprints 9 to 13, against Planned 38, 44, 50, 56, 62. Sprint 14 shows 12 so far against 60 planned.
 - **Digital Accounts velocity:** Completed 24, 26, 25, 24, 26 against Planned 26, 26, 25, 27, 26. Sprint 14 shows 10 so far.
 - **Sprint burndown:** a **Total Scope Increase** of 5 points (60 became 65 mid-sprint) and 12 points completed.
-- **CFD and Cycle Time:** just confirm they render; Lab 6 reads them.
+- **CFD and Cycle Time:** just confirm they render; Lab 6 reads them. The CFD includes Mobile's 42 open bugs (the team manages bugs with requirements). Leave them in.
 
-The CFD includes bugs: Mobile Banking manages bugs with requirements, so its 42 open bugs flow through the same columns and compete for the same people. Leave them in.
+<div class="quiz quick" markdown>
 
-!!! reef "Reef ahead: the widget that reports on the wrong team"
-    Leave **Team** as offered and you may chart the program team, the default team or the last team you viewed, and every chart looks plausible. On `HarborPoint Team`, Velocity adds six teams' estimates into one meaningless number. Copied widgets keep their original team. The defense is step 10's habit: **Team first, title second.**
+**A colleague uses Copy to Dashboard on your `Velocity · Mobile Banking` widget and retitles the copy `Velocity · Digital Accounts`. Which team does it show?**
+
+- [x] Mobile Banking, the team it was copied from
+- [ ] Digital Accounts, because the title says so
+- [ ] HarborPoint Team, the default team
+- [ ] Whichever team she viewed last
+
+<div class="quiz-why" markdown>
+A copy keeps its original **Team** setting; a title is only text someone typed. Hence **Team first, title second**.
+</div>
+
+</div>
 
 !!! reef "Reef ahead: velocity on a manager's wall"
-    Two velocity charts side by side invite the comparison [Lab 4](../day-1/lab-04-sprint-delivery-report.md) ruled out: Mobile's 44 is not "better" than Digital Accounts' 26, because Story Points are each team's private currency. Keep both widgets in **separate columns** and add to your legend: *Velocity is per team; never compare across teams.*
+    Two velocity charts side by side invite the comparison [Lab 4](../day-1/lab-04-sprint-delivery-report.md) ruled out: Mobile's 44 isn't "better" than Digital Accounts' 26, because Story Points are each team's private currency. Add to your legend: *Velocity is per team; never compare across teams.*
 
 ### 4c. Arrange it
 
-In edit mode, drag widgets into reading order. People read top-left first and rarely scroll. A layout that works:
+In edit mode, drag widgets into reading order. People read top-left first and rarely scroll:
 
 | Row | Left | | | Right |
 |:-:|:--|:--|:--|:--|
@@ -445,7 +417,7 @@ In edit mode, drag widgets into reading order. People read top-left first and ra
 | 3 | Sprint 14 burndown · Mobile | Velocity · Mobile | Velocity · Digital Accounts | |
 | 4 | Flow · Mobile (CFD) | Cycle time · Mobile | | |
 
-Top row: *is anything on fire?* Second row: *where are the Features?* Below the fold: diagnostics for when the top rows look wrong.
+Top row: *is anything on fire?* Second row: *where are the Features?* Below: diagnostics for when the top rows look wrong.
 
 <figure class="hp-shot" data-shot="lab05-command-center-full" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - Digital Command Center</span></div>
@@ -455,33 +427,17 @@ Top row: *is anything on fire?* Second row: *where are the Features?* Below the 
 <figcaption markdown>Every team-scoped widget names its team in the title, and the tiles read **3 / 18 / 1 / 6**.</figcaption>
 </figure>
 
-<div class="quiz quick" markdown>
-
-**A colleague uses Copy to Dashboard on your `Velocity · Mobile Banking` widget, then renames her copy `Velocity · Digital Accounts`. Which team's data does the copy show?**
-
-- [x] Mobile Banking, the team it was copied from
-- [ ] Digital Accounts, because the title says so
-- [ ] HarborPoint Team, the default team
-- [ ] Whichever team she viewed last
-
-<div class="quiz-why" markdown>
-A copy keeps its original **Team** setting, and a title is only text someone typed. So the chart still shows Mobile Banking, now labeled Digital Accounts. That's why the habit is Team first, title second.
-</div>
-
-</div>
-
 !!! checkpoint "Checkpoint"
-    - [ ] Features by State shows 9 Features (Active 5, New 2, Closed 2)
-    - [ ] Current sprint stories shows Mobile Banking 19 and Digital Accounts 9, stacked by State
+    - [ ] My charts show 9 Features, and 19 Mobile Banking and 9 Digital Accounts stories this sprint
     - [ ] All five Analytics widgets read the right team and name it in the title
-    - [ ] The tiles sit in the top row and the diagnostics below them
+    - [ ] The tiles sit in the top row, the diagnostics below
 
 !!! takeaway "Takeaway"
     An Analytics widget reads exactly one team and looks plausible whichever team that is, so set Team first and name the team in the title.
 
 ## Part 5 — Cut it down for executives
 
-Which widgets would Dana decide anything from? You need all thirteen on a bad Tuesday. Dana needs about five, every time.
+**The question:** which widgets would Dana decide anything from? You need all thirteen on a bad Tuesday. Dana needs about five, every time.
 
 !!! challenge "Challenge: The executive cut"
     Create `P## - Digital Banking Exec View` with **at most six widgets** from your Command Center. For each widget you **drop**, write one line on why; for each you **keep**, the question Dana would ask that it answers.
@@ -529,7 +485,7 @@ Which widgets would Dana decide anything from? You need all thirteen on a bad Tu
 </figure>
 
 !!! insight "Lighthouse insight: managers need diagnostics; executives need decisions"
-    A manager's dashboard is a cockpit: dense, diagnostic, read daily by someone who knows every gauge. An executive's is a windscreen: a few big things, each tied to a decision. A chart can't tell Dana "this will miss, and here's the choice". Your header can.
+    A manager's dashboard is a cockpit: dense, diagnostic, read daily by someone who knows every gauge. An executive's is a windscreen: a few big things, each tied to a decision. No chart can tell Dana "this will miss, and here's the choice". Your header can.
 
 !!! checkpoint "Checkpoint"
     - [ ] `P## - Digital Banking Exec View` has at most six widgets, copied from the Command Center
@@ -541,11 +497,26 @@ Which widgets would Dana decide anything from? You need all thirteen on a bad Tu
 
 ## Part 6 — Share it and keep it honest
 
-Can someone else read your page cold, and will it still be true next month? A dashboard is a promise that someone keeps it true; make the promise explicit.
+**The question:** can someone else read your page cold, and will it still be true next month?
 
-11. **Who can edit:** **Overview › Dashboards**, hover your Command Center row, **⋮** › **Security**. As creator you hold **Edit dashboard**, **Delete dashboard** and **Manage Permissions**; everyone in the project can already *view* it. Close the dialog without changing anything, unless you want to name a co-owner.
-12. **Freshness:** confirm auto-refresh is on (**⋯** › **Dashboard settings**). Analytics widgets lag edits by up to about 30 seconds and trend widgets use daily snapshots, so "live" means "a few minutes old": fine for a manager.
-13. **Ownership and cadence:** add one line to your header: `Reviewed every Monday before stand-up; thresholds agreed with Diego and Grace.` (Write what's true for you.)
+12. **Who can edit:** **Overview › Dashboards**, hover your Command Center row, **⋮** › **Security**. As creator you hold **Edit dashboard**, **Delete dashboard** and **Manage Permissions**; everyone in the project can already *view* it. Close the dialog without changing anything, unless you want to name a co-owner.
+13. **Freshness:** confirm auto-refresh is on (**⋯** › **Dashboard settings**). Analytics widgets lag edits by up to about 30 seconds and trend widgets use daily snapshots, so "live" means "a few minutes old": fine for a manager.
+14. **Ownership and cadence:** add one line to your header: `Reviewed every Monday before stand-up; thresholds agreed with Diego and Grace.` (Write what's true for you.)
+
+<div class="quiz quick" markdown>
+
+**Diego sees the urgent-bugs tile turn red and asks, "Who decided ten bugs is an emergency?" What's your best move?**
+
+- [ ] Tell him 18 urgent bugs is obviously too many
+- [ ] Raise the red rule to 20, so the tile shows amber
+- [ ] Remove the color rules, so nobody argues about them
+- [x] Agree the threshold with him and Grace; add it to the legend
+
+<div class="quiz-why" markdown>
+**A threshold is a policy**: red at 10 says ten urgent bugs is an emergency. It carries weight only if the people it judges agreed to it and every reader can see it.
+</div>
+
+</div>
 
 !!! challenge "Challenge: The 30-second test"
     Pair up. Your partner opens your **Command Center** (**Overview › Dashboards**, filter by your `P##`). Read them your five Part 1 questions and start a 30-second timer. They answer from the dashboard alone, with no queries and no help from you. Then swap.
@@ -574,7 +545,7 @@ Can someone else read your page cold, and will it still be true next month? A da
     **So what? Every miss names a fix:** a widget to retitle, move or re-scope. The fix matters more than the score.
 
 !!! reef "Reef ahead: the dashboard nobody owns"
-    In [Lab 11](../day-3/lab-11-dashboard-wrong.md), Leo's Member Support dashboard still shows last sprint as "current", and a director believes her team has collapsed. A stale dashboard is **worse than no dashboard**: no dashboard makes people ask, and a stale one answers them wrongly.
+    In [Lab 11](../day-3/lab-11-dashboard-wrong.md), Leo's Member Support dashboard still shows last sprint as "current", and a director believes her team has collapsed. A stale dashboard is **worse than none**: no dashboard makes people ask, and a stale one answers them wrongly.
 
 !!! checkpoint "Checkpoint"
     - [ ] I opened my dashboard's **Security** dialog and know who can edit it

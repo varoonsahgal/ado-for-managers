@@ -6,6 +6,8 @@ title: "Glossary"
 
 Plain-language definitions for the Azure DevOps and management terms in the labs, with a HarborPoint example where it helps and the lab that teaches each one.
 
+New to Azure DevOps? [Azure DevOps basics](../start/basics.md) explains the core terms in fifteen minutes.
+
 **Jump to:** [Azure DevOps terms](#azure-devops-terms) · [Management terms](#management-terms) · [Course terms](#course-terms)
 
 ## Azure DevOps terms
@@ -25,11 +27,26 @@ Backlog levels
 Backlog order
 :   The ranking you see on a backlog, stored in the hidden **Stack Rank** field. Dragging an item changes it for everyone who sees that backlog, so never drag or bulk-edit a shared one. Priority fields are opinions; the order is the real ranking ([Lab 1](../day-1/lab-01-explore-the-program.md)).
 
+Board
+:   The same backlog items as cards in columns, one column per stage of the team's workflow (**Boards › Boards**). It shows where work is waiting. Column names can differ from state names, but each column maps to a state ([Lab 1](../day-1/lab-01-explore-the-program.md)).
+
+Bug
+:   A work item for something that doesn't work as it should. At HarborPoint, bugs sit on the Stories backlog next to the stories and are normally not estimated. *Example:* `Check deposit fails for images larger than 5 MB`.
+
+Dashboard
+:   A page of widgets (**Overview › Dashboards**) built from saved queries and team reports. Everyone in the project can see project dashboards ([Lab 5](../day-2/lab-05-command-center.md)).
+
 Delivery Plan
 :   A calendar view (**Boards › Delivery Plans**) of up to 20 team backlogs side by side, by sprint, with rollup progress, markers for key dates and dependency lines. It's a live editing surface: dragging a card changes the real work item. *Example:* **HarborPoint Program Plan** ([Lab 7](../day-2/lab-07-cross-team-bottleneck.md)).
 
 Dependency (predecessor and successor)
 :   A **Predecessor/Successor** link says one item must finish before another. A Delivery Plan draws the line red when the predecessor's end date falls after the successor's; equal end dates never count as a conflict. Plans draw only links between dated items on the plan, so pair every plan with a direct-links query ([Lab 7](../day-2/lab-07-cross-team-bottleneck.md), [cookbook D3](query-cookbook.md#d3)).
+
+Epic
+:   The largest work item: a strategic outcome that takes months and several teams, delivered through its Features. *Example:* `Digital Banking Modernization`.
+
+Feature
+:   A capability members or the business would notice, owned by one team and delivered within a PI. Its children are stories and bugs. This course works at the Feature level. *Example:* `Mobile Check Deposit 2.0`.
 
 In-context report
 :   A chart built into a page rather than a dashboard: the **Analytics** tab on a backlog (Velocity, CFD) or a sprint (Burndown Trend). Its settings are personal to you; use **Copy to Dashboard** to share it.
@@ -40,17 +57,32 @@ Inherited process
 Iteration path
 :   A tree of time boxes. *Example:* `HarborPoint\PI 4\Sprint 14`. Stories go in sprints; HarborPoint's Features sit on the PI node that contains their target sprint.
 
+Links (Parent/Child and others)
+:   Connections between work items. **Parent/Child** builds the hierarchy (Epic › Feature › Story) that rollups, tree queries and the **Parents** view climb. **Predecessor/Successor** records dependencies, and **Related** is context only ([environment map](../start/environment.md#link-types)).
+
 Macro
 :   A query placeholder that resolves when the query runs, such as `@Me`, `@Today - 14` or `@CurrentIteration`. Macros keep saved queries correct as time moves on. `@CurrentIteration` picks a sprint, not a team: pair it with an area clause ([Lab 3](../day-1/lab-03-query-toolkit.md), [macro cheat sheet](query-cookbook.md#macro-cheat-sheet)).
 
 Portfolio backlog
 :   The Features and Epics backlogs: ordered lists of the big work. *Example:* the **HarborPoint Team** Epics backlog is the portfolio's ranked priority list.
 
+Process
+:   The template that defines a project's work item types, fields and states. HarborPoint uses **Agile**: Epic › Feature › User Story, plus Bug and Task. The Scrum and Basic processes name the story level differently. See also *Inherited process*.
+
+Query
+:   A saved question about work items (**Boards › Queries**): conditions on fields such as type, state, area and dates. Shared queries feed charts and dashboard widgets ([Lab 3](../day-1/lab-03-query-toolkit.md)).
+
 Query types
 :   **Flat list of work items** for lists and charts (the only type you can chart), **Work items and direct links** for "what's missing?" (dependencies, orphans, empty Features) and **Tree of work items** for "what does this work serve?" ([Lab 3](../day-1/lab-03-query-toolkit.md)).
 
 Rollup
 :   A backlog column on a parent's row that summarizes its descendants, through Parent/Child links: a progress bar or a total. Progress counts only **Closed** descendants, and a Feature with no children shows nothing. *Example:* **Progress by Story Points** on the Features backlog ([Lab 1](../day-1/lab-01-explore-the-program.md)).
+
+Sprint
+:   A fixed time box, two weeks at HarborPoint, in which a team plans and finishes stories. Sprints are iterations, and four make a PI. *Example:* `HarborPoint\PI 4\Sprint 14`, the current sprint.
+
+State
+:   Where a work item is in its life. In the Agile process: **New**, **Active**, **Resolved**, **Closed**, plus **Removed** for cancelled stories, Features and Epics. See *State category* for what counts as done.
 
 State category
 :   The bucket each state belongs to: **Proposed**, **In Progress**, **Resolved**, **Completed** or **Removed**. Charts and rollups read the category, not the state name, and only **Completed** (Closed) counts as done. A story in Resolved is not done ([Lab 1](../day-1/lab-01-explore-the-program.md)).
@@ -61,11 +93,17 @@ Story Points
 Tags
 :   Free-text labels on work items for cross-cutting slices. *Example:* `PI4-Committed`, `blocked`. Spelling matters: a query for one spelling misses the others, and a tag finds only what people remembered to record ([Lab 3](../day-1/lab-03-query-toolkit.md), [Lab 11](../day-3/lab-11-dashboard-wrong.md)).
 
+Task
+:   One step of a story (build, test, review), usually sized in hours. HarborPoint's teams don't use Tasks, and neither does this course.
+
 Team
 :   A group with its own areas, sprints, backlogs, boards and dashboards. Most Boards views and metrics belong to one team, picked in the team selector. *Example:* **Digital Portfolio** is a portfolio team that sees both digital delivery teams.
 
 Team days off
 :   Days the whole team isn't working, such as a company holiday, set on the sprint's **Capacity** tab. Burndown ideal lines and capacity respect them; the Forecasting tool does not ([Lab 9](../day-3/lab-09-meet-the-deadline.md)).
+
+User Story
+:   One slice of a Feature, written from the user's point of view, small enough to finish in one sprint and estimated in Story Points. *Example:* `Deposit limit check before submission`.
 
 Velocity
 :   Work a team completed per sprint, as a sum of Story Points or a count of items, from the **Velocity** report or widget. It measures estimates, so it tells you how busy a team was, not what it delivered. Useful for a team's own planning; meaningless for comparing teams ([Lab 2](../day-1/lab-02-monday-morning-manager.md), [Metrics Field Guide](metrics-field-guide.md#velocity)).
@@ -75,6 +113,9 @@ Widget
 
 WIQL
 :   Work Item Query Language, the SQL-like text behind every saved query. You rarely need to write it, but reading it helps when you share or debug queries.
+
+Work item
+:   One record of work, such as an Epic, Feature, User Story or Bug, with a type, title, state, owner, Area and Iteration Paths, fields, links and history. Every backlog, board, query and dashboard is a view of work items ([Azure DevOps basics](../start/basics.md)).
 
 Work item templates
 :   Team-scoped presets that pre-fill fields on a new or existing work item, managed under **Project settings › Boards › Team configuration › Templates**. Useful for standard Feature intake.

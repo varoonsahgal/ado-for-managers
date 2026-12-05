@@ -118,7 +118,7 @@ Subject: HarborPoint course: please sign in before Wednesday
 Hi <name>,
 
 You're in the <morning 9:00-12:00 / afternoon 1:00-4:00> Eastern cohort
-of "Azure DevOps for Managers", Wednesday to Friday.
+of "Lead Smarter with Azure DevOps", Wednesday to Friday.
 
 Your participant ID:  P<NN>
 Your account:         student<NN>@<your-domain>.onmicrosoft.com
@@ -132,7 +132,9 @@ Please do this by Tuesday 5 PM (10 minutes):
 3. Open the course site: https://varoonsahgal.github.io/ado-for-managers/
    Select "Crew" at the top and enter your ID, then tick the
    checklist on the "Start Here" page.
-4. Reply "done", or tell me what went wrong.
+4. New to Azure DevOps, or rusty? Read "Azure DevOps basics"
+   under Start Here (15 minutes).
+5. Reply "done", or tell me what went wrong.
 
 Bring a laptop and your phone. Two screens help but aren't required.
 ```

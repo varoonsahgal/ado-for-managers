@@ -4,13 +4,14 @@ title: "Templates"
 
 # Templates
 
-Copy-ready Markdown for the write-ups managers produce every week. Each pastes straight into an Azure DevOps wiki page: use the copy button at the top right of each block.
+Copy-ready Markdown for the write-ups managers produce every week. Pick one from the table, copy it with the button at the top right of its block, and paste it into an Azure DevOps wiki page.
 
-!!! tip "How to use these templates"
-    - Create your page under **Overview › Wiki** at `/Training/P##/<page name>`, paste the template, then replace every `[bracketed]` prompt.
-    - The project wiki also holds `/Templates/Status Report`, `/Templates/Executive Briefing (BLUF)` and `/Templates/Persona Canvas`, in the same shape. If a lab points you at the wiki copy, use that one.
-    - Link evidence instead of pasting screenshots: a link stays current, a screenshot goes stale by Friday.
-    - Delete any section you don't need. A short page that gets read beats a complete one that doesn't.
+!!! tip "How to use a template"
+    1. Create your page under **Overview › Wiki** at `/Training/P##/<page name>`, paste, and replace every `[bracketed]` prompt.
+    2. Link evidence instead of pasting screenshots: a link stays current; a screenshot is stale by Friday.
+    3. Cut any section your reader won't ask about. A short page that gets read beats a complete one that doesn't.
+
+    The project wiki holds `/Templates/Status Report`, `/Templates/Executive Briefing (BLUF)` and `/Templates/Persona Canvas` in the same shape. If a lab points you at the wiki copy, use that one.
 
 | Template | Use it when | Length | Practiced in |
 |:--|:--|:--|:--|
@@ -26,7 +27,7 @@ Copy-ready Markdown for the write-ups managers produce every week. Each pastes s
 
 ## Status Report
 
-**How to use it:** one page, Feature level, honest colors. Write the RAG definitions once and keep them identical every week, or the colors mean nothing. Every color needs a one-line reason and a link to the evidence.
+**How to use it:** one page, Feature level, honest colors. Keep the RAG definitions identical every week, or the colors mean nothing. Give every color a one-line reason and a link to the evidence.
 
 ```markdown
 # Status Report: [Initiative or team] · [Sprint NN], [PI N]
@@ -65,11 +66,11 @@ Copy-ready Markdown for the write-ups managers produce every week. Each pastes s
 ```
 
 !!! reef "Reef ahead: the watermelon"
-    Green outside, red inside. If every Feature is green but the remaining points exceed what the team can finish before the Target Date, the report is wrong, not the data. Check what's left against the time left before you pick a color.
+    Green outside, red inside. If every Feature is green but the remaining points exceed what the team can finish before the Target Date, the report is wrong, not the data. Check work left against time left before you pick a color.
 
 ## Executive Briefing (BLUF)
 
-**How to use it:** **B**ottom **L**ine **U**p **F**ront. The first three lines must stand alone: a reader who stops there still knows the answer and what you need. Ask each decision of one named person.
+**How to use it:** **B**ottom **L**ine **U**p **F**ront. The first three lines must stand alone: a reader who stops there knows the answer and what you need. Ask each decision of one named person.
 
 ```markdown
 # [Topic]: Executive Briefing · [Sprint NN]
@@ -105,7 +106,7 @@ Copy-ready Markdown for the write-ups managers produce every week. Each pastes s
 
 ## Options Matrix
 
-**How to use it:** list at least five real options plus a **do-nothing baseline**, so the decider sees the cost of not deciding. Every option needs a named decider: whoever's priority gives way. Close with a recommendation in exactly five sentences.
+**How to use it:** list at least five real options plus a **do-nothing baseline**, so the decider sees the cost of not deciding. Name a decider for every option: whoever's priority gives way. Close with a recommendation in exactly five sentences.
 
 ```markdown
 # Options: [The problem in one line]
@@ -131,7 +132,7 @@ Copy-ready Markdown for the write-ups managers produce every week. Each pastes s
 
 ## Dependency Escalation
 
-**How to use it:** when your Feature waits on another team's work and talking hasn't fixed it. Stay factual and blame-free: the other team is usually doing exactly what its priorities told it to. Send it to both team leads and the person who owns the competing priorities.
+**How to use it:** only once talking hasn't fixed it. Stay factual and blame-free: the other team is usually doing exactly what its priorities told it to. Send it to both team leads and whoever owns the competing priorities.
 
 ```markdown
 # Dependency escalation: [Successor Feature] waits on [Predecessor item]
@@ -164,7 +165,7 @@ Copy-ready Markdown for the write-ups managers produce every week. Each pastes s
 
 ## PI Outlook
 
-**How to use it:** forecast in **ranges** from each team's own recent rate (throughput, or velocity where its points are trustworthy), minus what's already spoken for. A range with named assumptions survives an executive's questions; a single number doesn't.
+**How to use it:** forecast in **ranges** from each team's own recent rate (throughput, or velocity where its points are trustworthy), minus what's already spoken for. A range with named assumptions survives an executive's questions; a single number doesn't. Method: [Forecast ranges](metrics-field-guide.md#forecast-ranges).
 
 ```markdown
 # PI [N] Outlook · prepared in [Sprint NN]
@@ -199,7 +200,7 @@ Copy-ready Markdown for the write-ups managers produce every week. Each pastes s
 
 ## Persona Canvas
 
-**How to use it:** one canvas per persona. Ground every line in research and cite it; mark anything else as an assumption. Then turn the needs into persona-tagged stories whose acceptance criteria change what gets built.
+**How to use it:** one canvas per persona. Ground every line in research and cite it; mark anything else as an assumption. Then turn needs into persona-tagged stories whose acceptance criteria change what gets built.
 
 ```markdown
 # Persona: [Name], [age]
@@ -245,7 +246,7 @@ Evidence: [dashboard link] · [query links]
 
 ## Data Hygiene Routine
 
-**How to use it:** 15 minutes a week for each team or portfolio you report on. Run the [hygiene queries](query-cookbook.md#f-data-hygiene), fix what you own, and *ask* the owning team about the rest. Never fix another team's data for them: that hides the habit that caused it.
+**How to use it:** 15 minutes a week per team or portfolio you report on. Run the [hygiene queries](query-cookbook.md#f-data-hygiene), fix what you own, and *ask* the owning team about the rest. Never fix another team's data for them: that hides the habit that caused it.
 
 ```markdown
 # Weekly data hygiene · [Team / scope] · [Sprint NN], week [1/2]
@@ -306,4 +307,4 @@ Evidence: [dashboard link] · [query links]
 ```
 
 !!! insight "Lighthouse insight"
-    A template is a thinking tool, not a form. Its value is the prompts it forces you to answer: *what's the bottom line, who decides, what does it cost, how do we know?* Skip a prompt only when you're sure the reader won't ask it.
+    A template is a thinking tool, not a form. Its value is the questions it makes you answer: *what's the bottom line, who decides, what does it cost, how do we know?*

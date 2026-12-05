@@ -18,7 +18,7 @@ next_hook: "Priya liked the report, but she doesn't want to ask for one every Mo
 !!! briefing "Mission briefing"
     Leadership wants a Digital Banking update: what was delivered, what's outstanding, what's at risk. The evidence already sits in the toolkit you just built, two teams' Velocity reports and your Lab 1 Features backlog. Now make it something a busy executive can read in two minutes and trust.
 
-    Charts are the obvious tool and the most dangerous: a chart persuades before anyone checks it, and the same data says "on track" or "in trouble" depending on what you count, the window you pick and what you compare. So build the charts, make some lie on purpose, then write a report that survives the CIO asking "how do you know?"
+    Charts are the obvious tool and the most dangerous: a chart persuades before anyone checks it. So build the charts, learn how they mislead, then write a report that survives the CIO asking "how do you know?"
 
     **Done looks like**, one line per Part:
 
@@ -113,7 +113,11 @@ The first question in any status meeting: did each team deliver what it said it 
 
 ### Read the Velocity reports
 
-You opened these in [Lab 2](lab-02-monday-morning-manager.md). For each Digital team: **Boards › Backlogs**, the team, **Stories** level, **Analytics** tab, **View full report** on the **Velocity** card, **Velocity by** **Sum of Story Points**. Hover over the bars for **Planned**, **Completed** and **Incomplete**, and this time read the five-sprint trend.
+You opened these in [Lab 2](lab-02-monday-morning-manager.md). For each Digital team:
+
+1. **Boards › Backlogs**, the team, level **Stories**, **Analytics** tab.
+2. **View full report** on the **Velocity** card, with **Velocity by** set to **Sum of Story Points**.
+3. Hover over the bars and read the five-sprint trend, not just Sprint 13.
 
 Fill in Sprint 13:
 
@@ -141,13 +145,12 @@ Fill in Sprint 13:
 
     **So what?** The trend matters as much as the sprint. Mobile's completion rate has fallen every sprint: 87%, 84%, 82%, 80%, then 71%. Digital Accounts has completed at least 89% of its plan in each of the last five sprints, and all of it in three.
 
-    **Rising points, flat count.** Switch **Velocity by** to **Count of Work Items**. Mobile's bars flatten to roughly a dozen stories a sprint while its points climbed from 33 to 45. [Lab 6](../day-2/lab-06-which-team-needs-help.md) takes that apart.
+    **Rising points, flat count.** Switch **Velocity by** to **Count of Work Items**: Mobile's bars flatten to roughly a dozen stories a sprint while its points climbed from 33 to 45. [Lab 6](../day-2/lab-06-which-team-needs-help.md) takes that apart.
 
 !!! reef "Reef ahead: “Mobile delivered 44, Digital Accounts only 26”"
-    If you answered "Mobile Banking", you treated two teams' Story Points as one currency. Each team sizes its own work, so 44 Mobile points and 26 Digital Accounts points compare no better than 44 euros and 26 dollars. The only fair comparison is each team **against its own plan**: **Completed ÷ Planned**. On that measure, Digital Accounts did everything it promised and Mobile missed by almost a third.
+    If you answered "Mobile Banking", you treated two teams' Story Points as one currency. Each team sizes its own work, so 44 Mobile points and 26 Digital Accounts points compare no better than 44 euros and 26 dollars. The fair comparison is each team **against its own plan**: **Completed ÷ Planned**. Digital Accounts did everything it promised; Mobile missed by almost a third.
 
-    Three more things the Velocity chart won't say out loud:
-
+??? note "Three more things the Velocity chart won't tell you"
     - **Planned is a day-one snapshot.** The 5 unplanned points Mobile added mid-sprint (Lab 2's signal D) never appear as planned work.
     - **Resolved isn't Completed.** Mobile's 11 points in Resolved, waiting for its one tester, count as not done ([Lab 1's reef](lab-01-explore-the-program.md)).
     - **Bugs with no sprint are invisible.** Velocity counts only work planned into a sprint, and Mobile's bugs sit on the backlog with none, so fixes never show up here.
@@ -161,7 +164,7 @@ Fill in Sprint 13:
 <div class="hp-op">=</div>
 <div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-target: **Completion rate** <em class="hp-big">71%</em> <small>Digital Accounts: 26 ÷ 26 = 100%</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">Points are each team's private currency, so 44 against 26 compares nothing. Read Completed ÷ Planned, and its trend, instead.</p>
+<p class="hp-diagram__cap" markdown="span">Read Completed ÷ Planned, and its trend, for each team on its own.</p>
 </div>
 
 ### Chart this sprint, by team and state
@@ -195,11 +198,11 @@ Fill in Sprint 13:
 </figure>
 
 !!! why "Why chart the same stories twice"
-    The bar chart counts stories, so a small story weighs the same as a large one. The pivot adds up Story Points, so it shows how much of the planned work is done. Use the bar to see where stories wait, and the pivot to see how much is left.
+    The bar counts stories, so a small story weighs the same as a large one: use it to see where stories wait. The pivot sums Story Points: use it to see how much is left.
 
-**So what?** Six or seven days into a ten-day sprint, Digital Accounts has closed 38% of its points; Mobile Banking **18%**. Even if all three Resolved stories pass QA today, Mobile reaches 35%, with 29 points still Active and 13 not started. This sprint is going the way the last one went.
+**So what?** Six or seven days into a ten-day sprint, Digital Accounts has closed 38% of its points; Mobile Banking **18%**. Even if all three Resolved stories pass QA today, Mobile reaches 35%. This sprint is going the way the last one went.
 
-!!! info "What query charts can't do"
+??? info "What query charts can't do"
     Plan your report around these limits:
 
     | You want to… | Reality |
@@ -221,7 +224,7 @@ Fill in Sprint 13:
 - [ ] The number of stories it completed
 
 <div class="quiz-why" markdown>
-One sprint is a point, not a direction. Mobile's 80% looked fine on its own, but it was one step in a steady fall: 87%, 84%, 82%, 80%, then 71%. Another team's number can't help, because each team sizes its own work.
+One sprint is a point, not a direction. Mobile's 80% looked fine on its own, but it was one step in a steady fall: 87%, 84%, 82%, 80%, then 71%.
 </div>
 
 </div>
@@ -229,7 +232,6 @@ One sprint is a point, not a direction. Mobile's 80% looked fine on its own, but
 !!! checkpoint "Checkpoint"
     - [ ] I recorded Sprint 13 Planned vs Completed for both teams (62/44 and 26/26), and the trend
     - [ ] My pivot shows Mobile Banking at 12 of 65 points Closed and 11 in Resolved
-    - [ ] I can say why comparing the two teams' velocity is meaningless
 
 !!! takeaway "Takeaway"
     Story Points are each team's private currency, so judge a team by Completed ÷ Planned and its trend, never by its points against another team's.
@@ -269,7 +271,7 @@ Open **Overview › Dashboards** › `HarborPoint Program Overview` and scroll t
 
 **You should see** Mobile Banking's bars climb from **9** to **42**, steepening in Sprint 13. Digital Accounts' widget stays low and flat, ending at **4**.
 
-!!! info "Why not a trend chart on your query?"
+??? info "Why not a trend chart on your query?"
     The **Charts** tab offers trend types too (**Stacked area**, **Area**, **Line**, with a **Rolling period** of up to a year), but they replay the work-tracking change log, and HarborPoint's history was loaded in one go, so here they start the day the environment was built.
 
     **Burndown**, **Burnup**, **Velocity**, **CFD** and the cycle-time widgets read **Analytics**, which uses each change's business date. Prefer them for trends in your own projects too: they span sprints, filter by team, and show total scope beside the open count.
@@ -339,25 +341,28 @@ Now answer what Dana asked: what's true, what it means, and what you need from h
     State your scope (the Epic's 8 Features, plus `Real-Time Fraud Alerts` because Mobile Banking owns it) and the as-of point (Sprint 14, week 2).
 
 !!! why "Why state your scope and as-of point"
-    Your numbers depend on both. Count Digital's Features by the teams that build them and you get 9. Count them by the Epic they serve and you get 8, because `Real-Time Fraud Alerts` is built by Mobile Banking but serves the fraud Epic. And every number moves as the sprint goes on. Say both up front, and Marcus checks your numbers instead of arguing about them.
+    Your numbers depend on both. Count Digital's Features by the teams that build them and you get 9; count them by the Epic they serve and you get 8, because `Real-Time Fraud Alerts` serves the fraud Epic. And every number moves as the sprint goes on. Say both up front, and Marcus checks your numbers instead of arguing about them.
 
 !!! deliverable "Deliverable"
     A wiki page `/Training/P##/Sprint Delivery Report`.
 
     1. **Overview › Wiki** › open `/Templates/Status Report`, select **Edit**, copy its Markdown, then close without saving.
-    2. On your `/Training/P##` page (from Lab 2), open the **⋯** menu › **Add sub-page**, name it `Sprint Delivery Report`, and paste the template. Its eight headings map onto the five parts above: **Summary** (1), **Delivered this period** and **Delivery health** (2), **Feature status** (3), **Risks and issues** and **Dependencies** (4), **Asks** (5). Keep **Sources**: it's where "how do you know?" gets answered.
-    3. **Live data:** the wiki can embed a query's results as a live table. Copy the query's ID from its URL (the long code after `/query/`), then type these two lines into the page:
+    2. Hover over your `/Training/P##` page, open its **⋯** menu › **Add sub-page**, name it `Sprint Delivery Report`, and paste the template. (No `P##` page yet? Add it under `Training` the same way.) Keep the template's **Sources** heading: it's where "how do you know?" gets answered.
+    3. **Live data:** to embed a query's results as a live table, copy the query's ID from its URL (the long code after `/query/`) and type these two lines, with your own ID:
 
         ```text
         :::query-table 851900e9-bdd6-4099-8b23-3e0ff3827cd8
         :::
         ```
 
-        Swap in your own ID. Try it with `04 Features at risk`: the page shows *Showing 8 results* and the rows, refreshed every time someone opens it.
-    4. **Charts:** the wiki can't embed a live query chart. Paste a screenshot labeled with the as-of sprint, because it won't update.
+        Try it with `04 Features at risk`: the page shows *Showing 8 results* and the rows, refreshed every time someone opens it.
+    4. **Charts:** the wiki can't embed a live query chart. Paste a screenshot labeled with the as-of sprint.
 
-    !!! tip "Wiki tip: `#` plus a number is a link"
-        In the wiki (and work item Discussion), `#1365` becomes a live link to work item 1365, with its title and state. A gift for evidence: link the Feature, don't just name it. Also a trap: "priority #1" links to whatever work item is number 1. Write "priority one".
+??? note "How the template's headings map to the five parts"
+    **Summary** (1), **Delivered this period** and **Delivery health** (2), **Feature status** (3), **Risks and issues** and **Dependencies** (4), **Asks** (5).
+
+??? tip "Wiki tip: `#` plus a number is a link"
+    In the wiki (and work item Discussion), `#1365` becomes a live link to work item 1365, with its title and state: link the Feature, don't just name it. The trap: "priority #1" links to whatever work item is number 1. Write "priority one".
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Bottom line first, then the evidence. For progress, use the **Digital Portfolio** Features backlog with its **Progress by Story Points** rollup (Lab 1). Your Lab 3 queries already hold the risks.
@@ -398,21 +403,16 @@ Now answer what Dana asked: what's true, what it means, and what you need from h
 
     *Evidence: `Shared Queries/Training/P##` queries 03, 04, 06, 10 to 12, and the Mobile Banking and Digital Accounts Velocity reports.*
 
-    **So what?** From the first line and the asks alone, Dana should know what's wrong and what she has to decide.
-
 <figure class="hp-shot" data-shot="lab04-status-report" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Training › P## › Sprint Delivery Report</span></div>
 
-![A model one-pager: a colour with a sentence, scope and as-of stated up front, a Feature table, three evidenced risks and a live query table. Typing #1365 turned into a live link to the Feature.](../assets/shots/lab04-status-report.png){ loading=lazy }
+![A model one-pager: a color with a sentence, scope and as-of up front, a Feature table, three evidenced risks and a live query table.](../assets/shots/lab04-status-report.png){ loading=lazy }
 
-<figcaption markdown>A model one-pager: a colour **with a sentence**, scope and as-of stated up front, a Feature table, three evidenced risks and a live query table. Typing `#1365` turned into a live link to the Feature.</figcaption>
+<figcaption markdown>A model one-pager: a color **with a sentence**, scope and as-of up front, a Feature table, three evidenced risks and a live query table.</figcaption>
 </figure>
 
 !!! reef "Reef ahead: the watermelon"
     The easiest status to write is **Green**: most Features are Active, one closed last sprint, one team is flawless. That's a **watermelon**: green outside, red inside. The second easiest is **Amber with no explanation**, averaging a red team and a green team into a color that describes neither. If you can't name the evidence for your color, you've chosen a mood.
-
-!!! insight "Lighthouse insight: a status report is a request for decisions"
-    Lab 2's readout was the short version. Dana needs what's true, what it means, and what you need from her. End every risk in an ask, and give every ask a name: a report that asks for nothing hands all the risk back to you.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>A status report is a request for decisions</b></p>
@@ -436,7 +436,7 @@ Now answer what Dana asked: what's true, what it means, and what you need from h
 - [x] An ask: who must decide what, by when
 
 <div class="quiz-why" markdown>
-A report that asks for nothing hands all the risk back to you. The model report ends this risk with an ask of a named person: Simone Laurent, for a decision on the Fraud Alerts dependency.
+A report that asks for nothing hands all the risk back to you. The model report ends this risk with an ask of a named person: Simone Laurent, for a decision on the dependency.
 </div>
 
 </div>
