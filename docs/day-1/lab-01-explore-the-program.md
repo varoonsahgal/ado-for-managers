@@ -61,6 +61,14 @@ How many Features does **Digital Banking Modernization** have, counting the clos
 
 <div class="hunt-where" markdown>
 **8**: two Closed, four Active, two New. Fastest: `Shared Queries/HarborPoint Reports/Portfolio - Epics and Features`, or the `Digital Portfolio` Features **board**, whose Closed column shows the two the backlog hides. The backlog says six, and it isn't wrong: Round 4 explains.
+
+<figure class="hp-shot" data-shot="lab01-digital-features-board-closed" markdown>
+<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Boards › Digital Portfolio › Features</span></div>
+
+![The board's Closed column holds the two Features the backlog hides: Paperless Statements & Documents (20 of 20 stories) and Mobile App Redesign (19 of 19). Eight Features, not six.](../assets/shots/lab01-digital-features-board-closed.png){ loading=lazy }
+
+<figcaption markdown>The board's **Closed** column holds the two Features the backlog hides: `Paperless Statements & Documents` (20 of 20 stories) and `Mobile App Redesign` (19 of 19). Eight Features, not six.</figcaption>
+</figure>
 </div>
 </div>
 
@@ -138,6 +146,14 @@ Does the portfolio's order match its stated priorities? The charter says what le
 1. **Boards › Backlogs**, team `HarborPoint Team`, level **Epics**.
 2. **Column Options › + Add a column**: `Priority`, `Target Date`, `Tags` and `Area Path`. Select **OK**.
 3. In a second tab, **Overview › Wiki › Program › Program Charter**: the FY2027 priorities.
+
+<figure class="hp-shot" data-shot="lab01-program-charter-priorities" markdown>
+<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Program › Program Charter › FY2027 portfolio priorities</span></div>
+
+![The charter's own ranking. The bottom row is Mandatory, not optional, and the only date HarborPoint didn't pick: exam fieldwork begins in Sprint 18. Now compare it with row 6 of the Epics backlog.](../assets/shots/lab01-program-charter-priorities.png){ loading=lazy }
+
+<figcaption markdown>The charter's own ranking. The bottom row is **Mandatory**, not optional, and the only date HarborPoint didn't pick: *exam fieldwork begins in Sprint 18*. Now compare it with row 6 of the Epics backlog.</figcaption>
+</figure>
 
 !!! challenge "Challenge: Read the last row"
     Three minutes. One line each; fix nothing, this is reconnaissance.
@@ -296,6 +312,14 @@ Every number a manager quotes from Azure DevOps rests on five fields being right
 
 <div class="hunt-where" markdown>
 `Travel notice saved to member profile` is **Resolved**. Open it: the Discussion says it's deployed and approved. Set its **State** to **Closed** and watch `Travel notice in the app` jump. Rollup counts only **Closed**. Resolved is finished code, not finished work, and the bar is right to say so.
+
+<figure class="hp-shot" data-shot="lab01-sandbox-resolved-story" markdown>
+<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Work item form › User Story › Travel notice saved to member profile</span></div>
+
+![The evidence. State Resolved, and Ruth's comment: deployed, and approved by Compliance. That's what makes Closing it a correction rather than a cosmetic.](../assets/shots/lab01-sandbox-resolved-story.png){ loading=lazy }
+
+<figcaption markdown>The evidence. State **Resolved**, and Ruth's comment: deployed, and approved by Compliance. That's what makes Closing it a correction rather than a cosmetic.</figcaption>
+</figure>
 </div>
 </div>
 
@@ -388,6 +412,12 @@ The story was deployed and approved: the work was done, the record wasn't. Closi
 
 </div>
 
+<div class="msg" data-initials="RE" data-tone="teal" markdown>
+<p class="msg-head"><strong>Ruth Ellison</strong><span>Program Manager, METP · 9:05 AM</span></p>
+
+Seven is the average. Now look at the number you wrote down before you touched anything. The gap between that and nine is how many faults you'd have reported to Priya as *progress*. Every backlog you'll ever inherit has a version of these. Nobody planted them.
+</div>
+
 **Fresh Eyes line 2:** *how many of the real portfolio's bars rest on links and states nobody has checked?*
 
 !!! checkpoint "Checkpoint"
@@ -475,6 +505,12 @@ Progress says how far along the work is, not whether it's the right work. Finish
 </div>
 
 **Fresh Eyes line 3:** *the most complete Digital Feature is the least valuable one; was that a choice?*
+
+<div class="msg" data-initials="PR" data-tone="teal" markdown>
+<p class="msg-head"><strong>Priya Raman</strong><span>Director, Digital Banking · 11:34 AM</span></p>
+
+Three things that look odd, each with the screen it came from and a number. The last one nobody has said out loud in six months. Keep the list; you'll need it at ten tomorrow, when Dana asks why mobile has fallen behind.
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] My `Digital Portfolio` Features backlog shows the three rollup columns (Lab 2 and Lab 4 use it)
@@ -736,6 +772,13 @@ Only a Delivery Plan puts several teams, dates, milestone markers and dependency
     3. **Build your Feature status view once.** On your Features backlog, add **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. Column settings are per user, so nobody else is affected, and you can retire the "how far along" spreadsheet.
 
 ## Key takeaways
+
+<div class="hp-stats" markdown>
+<div class="hp-stat" style="--c:#d64545"><b>Row 6</b><span>where the mandatory Epic sits. The order is the decision</span></div>
+<div class="hp-stat" style="--c:#2e8b57"><b>40% of 35</b><span>the number that told you all nine faults were fixed</span></div>
+<div class="hp-stat" style="--c:#c8962e"><b>107 points</b><span>closed work the backlog hides and the Epic still counts</span></div>
+<div class="hp-stat" style="--c:#12355b"><b>2 lenses</b><span>the minimum behind any status claim you repeat</span></div>
+</div>
 
 - **Know where the answer lives.** View and team context decide what you see: the backlog shows six Digital Features, the Epic has eight.
 - **The order is the decision.** Priority fields are opinions; backlog order is the real ranking. When rank and reality disagree, find out who should decide.

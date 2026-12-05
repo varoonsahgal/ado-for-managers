@@ -276,3 +276,15 @@ lab01-sandbox-epic-after:
 lab01-sandbox-feature-b-greyed:
   bar: "Boards › Backlogs › P## Sandbox › Stories (Parents on)"
   caption: "The Feature your team doesn't own shows as a parent row with an ⓘ marker: its stories are in your area, the Feature isn't. At the bottom, under *Unparented Stories*, the orphan that counts toward nothing."
+
+lab01-digital-features-board-closed:
+  bar: "Boards › Boards › Digital Portfolio › Features"
+  caption: "The board's **Closed** column holds the two Features the backlog hides: `Paperless Statements & Documents` (20 of 20 stories) and `Mobile App Redesign` (19 of 19). Eight Features, not six."
+
+lab01-program-charter-priorities:
+  bar: "Overview › Wiki › Program › Program Charter › FY2027 portfolio priorities"
+  caption: "The charter's own ranking. The bottom row is **Mandatory**, not optional, and the only date HarborPoint didn't pick: *exam fieldwork begins in Sprint 18*. Now compare it with row 6 of the Epics backlog."
+
+lab01-sandbox-resolved-story:
+  bar: "Work item form › User Story › Travel notice saved to member profile"
+  caption: "The evidence. State **Resolved**, and Ruth's comment: deployed, and approved by Compliance. That's what makes Closing it a correction rather than a cosmetic."
