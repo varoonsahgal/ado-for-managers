@@ -68,7 +68,7 @@ Almost every view in **Boards** (backlogs, boards, sprints, Velocity, CFD, `@Cur
 | **Core Platform** | `HarborPoint\Core Platform` | Features, Stories | Sprint 9 – Sprint 20 | as above |
 | **Branch Experience** | `HarborPoint\Branch Experience` | Features, Stories | Sprint 9 – Sprint 20 | as above |
 | **Member Support** | `HarborPoint\Member Support` | Features, Stories | Sprint 9 – Sprint 20 | as above |
-| **P## Sandbox** (yours) | `HarborPoint\Training\P##` | Features, Stories | **Sprint 14 – Sprint 20 only** | Your own practice backlog. You're its team administrator |
+| **P## Sandbox** (yours) | `HarborPoint\Training\P##` | Epics, Features, Stories | **Sprint 14 – Sprint 20 only** | Your own practice backlog. You're its team administrator |
 
 <figure class="hp-shot" data-shot="start-env-team-selector" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › team selector</span></div>
@@ -207,7 +207,7 @@ Everything you create carries your participant ID. Save it on the [Welcome page]
 | Wiki pages | `/Training/P##/<page>` | `/Training/P##/Sprint Delivery Report` |
 | Work items | Only in your sandbox area `HarborPoint\Training\P##`; titles start with `P## - ` | `P## - Member Onboarding Redesign` |
 
-Your sandbox isn't empty. It holds practice copies for Day 3, `P## - Instant Card Controls (planning copy)` (Lab 9) and `P## - Omnichannel Service Requests (sandbox)` (Lab 11), and your query folder may already hold a `Lab 11 - Inherited queries` subfolder. Leave them alone until the lab that uses them. If `Shared Queries/Training/P##/` doesn't exist yet, you'll create it in [Lab 3](../day-1/lab-03-query-toolkit.md).
+Your sandbox isn't empty. It holds `P## - Travel Notice Pilot (training)`, a small Epic with nine planted faults for [Lab 1](../day-1/lab-01-explore-the-program.md), plus practice copies for Day 3, `P## - Instant Card Controls (planning copy)` (Lab 9) and `P## - Omnichannel Service Requests (sandbox)` (Lab 11), and your query folder may already hold a `Lab 11 - Inherited queries` subfolder. Leave each alone until the lab that uses it. If `Shared Queries/Training/P##/` doesn't exist yet, you'll create it in [Lab 3](../day-1/lab-03-query-toolkit.md).
 
 !!! warning "The read-only rule"
     The six delivery teams' work items, backlog order, estimates, boards and team settings are shared by everyone in the room. **Never** edit, move, re-order or re-estimate their items, and never change their team or board settings. Per-user things are fine: column options, view options, filters, and the settings of in-context reports only change *your* view. Everything you change for real happens in your sandbox or under your `P##` names.

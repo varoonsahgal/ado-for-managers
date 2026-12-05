@@ -264,3 +264,15 @@ start-env-team-selector:
 res-metrics-cycle-time:
   bar: "Overview › Dashboards › Cycle Time widget (Core Platform, User Story, last 60 days)"
   caption: "Each dot is a completed story (bigger dots are several on one day); the line is the moving average and the shaded band is the spread. Core Platform's reads **4 days on average across 30 stories**, in a steady band. Healthy usually looks boring."
+
+lab01-sandbox-epic-before:
+  bar: "Boards › Backlogs › P## Sandbox › Epics (expanded, with rollup columns)"
+  caption: "Ruth's present, before you touch it: the Epic reads **30% of 30**, `Travel dates picker` sits beside the Features instead of under one, and the branch Feature carries an ⓘ: its Area Path belongs to another team."
+
+lab01-sandbox-epic-after:
+  bar: "Boards › Backlogs › P## Sandbox › Epics (all nine faults fixed)"
+  caption: "All nine fixed: the Epic reads **40% of 35**, `Travel notice in the app` is **50% of 20** and on top, the branch Feature has a date, and the finished Feature has gone to Closed."
+
+lab01-sandbox-feature-b-greyed:
+  bar: "Boards › Backlogs › P## Sandbox › Stories (Parents on)"
+  caption: "The Feature your team doesn't own shows as a parent row with an ⓘ marker: its stories are in your area, the Feature isn't. At the bottom, under *Unparented Stories*, the orphan that counts toward nothing."

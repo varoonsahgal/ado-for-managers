@@ -438,6 +438,84 @@
 .md-typeset .timer.is-done .timer-display { color: var(--hp-red); }
 @keyframes hp-pulse { 50% { box-shadow: 0 0 0 8px color-mix(in srgb, var(--hp-red) 20%, transparent); } }
 
+/* ---------- 8b. Treasure hunt: typed answers, instant check, score ---------- */
+.md-typeset .hunt {
+  margin: 1.5em 0; padding: 1rem 1.15rem 1rem;
+  border-radius: var(--hp-radius); background: var(--hp-surface);
+  border: 1px solid var(--hp-border); box-shadow: var(--hp-shadow);
+  counter-reset: huntq;
+}
+.md-typeset .hunt-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; margin: 0 0 .85rem; }
+.md-typeset .hunt-title {
+  font-size: .58rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--hp-plum); background: color-mix(in srgb, var(--hp-plum) 12%, transparent);
+  padding: .15rem .55rem; border-radius: 99px;
+}
+[data-md-color-scheme="slate"] .md-typeset .hunt-title { color: #c9a8e6; }
+.md-typeset .hunt-score { font-family: var(--hp-display); font-weight: 600; color: var(--hp-muted); font-size: .8rem; }
+.md-typeset .hunt-score b { font-size: 1.3rem; color: var(--hp-heading); margin-right: .15rem; }
+.md-typeset .hunt.is-complete .hunt-score b { color: var(--hp-kelp); }
+.md-typeset .hunt-rank { font-size: .62rem; font-weight: 700; color: var(--hp-muted); padding: .12rem .55rem; border-radius: 99px; border: 1px dashed var(--hp-border-strong); }
+.md-typeset .hunt.is-complete .hunt-rank { color: var(--hp-kelp); border-style: solid; border-color: var(--hp-kelp); }
+.md-typeset .hunt-head .timer { margin: 0 0 0 auto; padding: .35rem .7rem; box-shadow: none; }
+.md-typeset .hunt-q {
+  position: relative; counter-increment: huntq;
+  margin: 0 0 .5rem; padding: .7rem .85rem .65rem 2.7rem;
+  border-radius: 12px; border: 1px solid var(--hp-border); background: var(--hp-surface-2);
+  transition: border-color .2s, background .2s;
+}
+.md-typeset .hunt-q::before {
+  content: counter(huntq); position: absolute; left: .75rem; top: .72rem;
+  width: 1.35rem; height: 1.35rem; display: grid; place-items: center; border-radius: 50%;
+  font-weight: 800; font-size: .62rem;
+  background: color-mix(in srgb, var(--hp-navy) 10%, transparent); color: var(--hp-heading);
+}
+.md-typeset .hunt-q > p:first-child { margin: 0 0 .5rem; font-size: .78rem; font-weight: 600; color: var(--hp-heading); line-height: 1.45; }
+.md-typeset .hunt-row { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin: 0; }
+.md-typeset .hunt-in {
+  flex: 1 1 12rem; min-width: 9rem;
+  font: inherit; font-size: .74rem; padding: .38rem .7rem;
+  border-radius: 10px; border: 1px solid var(--hp-border-strong);
+  background: var(--hp-surface); color: var(--hp-text);
+}
+.md-typeset .hunt-in:focus-visible { outline: 2px solid var(--hp-teal); outline-offset: 1px; }
+.md-typeset .hunt-in:disabled { opacity: .75; }
+.md-typeset .hunt-row button {
+  font: inherit; font-size: .64rem; font-weight: 700; padding: .34rem .8rem; border-radius: 99px; cursor: pointer;
+  border: 1px solid var(--hp-border-strong); background: var(--hp-surface); color: var(--hp-heading);
+}
+.md-typeset .hunt-row .hunt-check { background: var(--hp-teal); border-color: var(--hp-teal); color: #fff; }
+.md-typeset .hunt-row button:disabled { cursor: default; opacity: .55; }
+.md-typeset .hunt-status { flex-basis: 100%; font-size: .66rem; font-weight: 700; min-height: 1em; margin: 0; }
+.md-typeset .hunt-q.is-wrong { animation: hp-shake .4s; }
+.md-typeset .hunt-q.is-wrong .hunt-status { color: var(--hp-red); }
+.md-typeset .hunt-q.is-ok { border-color: var(--hp-kelp); background: color-mix(in srgb, var(--hp-kelp) 9%, var(--hp-surface)); }
+.md-typeset .hunt-q.is-ok::before { content: "✓"; background: var(--hp-kelp); color: #fff; }
+.md-typeset .hunt-q.is-ok .hunt-status { color: var(--hp-kelp); }
+.md-typeset .hunt-q.is-shown { border-color: var(--hp-brass); background: color-mix(in srgb, var(--hp-brass) 9%, var(--hp-surface)); }
+.md-typeset .hunt-q.is-shown::before { background: var(--hp-brass); color: #fff; }
+.md-typeset .hunt-q.is-shown .hunt-status { color: color-mix(in srgb, var(--hp-brass) 70%, var(--hp-heading)); }
+.md-typeset .hunt-where { display: none; }
+.md-typeset .hunt-q.is-ok .hunt-where, .md-typeset .hunt-q.is-shown .hunt-where {
+  display: block; margin-top: .6rem; padding: .6rem .85rem .55rem;
+  border-radius: 10px; font-size: .74rem;
+  background: color-mix(in srgb, var(--hp-brass) 9%, var(--hp-surface)); border-left: 3px solid var(--hp-brass);
+  animation: hp-rise .35s var(--hp-ease);
+}
+.md-typeset .hunt-where::before {
+  content: attr(data-label); display: block; margin-bottom: .25rem;
+  font-size: .56rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+  color: color-mix(in srgb, var(--hp-brass) 70%, var(--hp-heading));
+}
+.md-typeset .hunt-where > p { margin: 0 0 .4rem; }
+.md-typeset .hunt-where > :last-child { margin-bottom: 0; }
+.md-typeset .hunt-foot { display: flex; gap: .9rem; justify-content: flex-end; margin-top: .35rem; }
+.md-typeset .hunt-foot button { font: inherit; font-size: .64rem; font-weight: 600; color: var(--hp-muted); background: none; border: 0; cursor: pointer; text-decoration: underline; }
+@media print {
+  .md-typeset .hunt-row, .md-typeset .hunt-foot, .md-typeset .hunt-head .timer { display: none !important; }
+  .md-typeset .hunt-where { display: block !important; margin-top: .5rem; }
+}
+
 /* ---------- 9. Chips, buttons, sea state ---------- */
 .hp-chip {
   display: inline-flex; align-items: center; gap: .35rem;
@@ -1129,6 +1207,8 @@
 .md-typeset .hp-flow--cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.4rem, 1fr)); gap: .55rem; }
 .md-typeset .hp-flow--cards:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); }
 .md-typeset .hp-flow--cards:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, 1fr); }
+.md-typeset .hp-flow--cards:has(> :nth-child(5):last-child) { grid-template-columns: repeat(5, 1fr); }
+@media screen and (max-width: 59.9375em) { .md-typeset .hp-flow--cards:has(> :nth-child(5):last-child) { grid-template-columns: repeat(3, 1fr); } }
 @media screen and (max-width: 44.9375em) { .md-typeset .hp-flow--cards:has(> :nth-child(4):last-child), .md-typeset .hp-flow--cards:has(> :nth-child(6):last-child) { grid-template-columns: repeat(2, 1fr); } }
 .md-typeset .hp-diagram__cap { margin: .9rem auto 0; max-width: 40rem; text-align: center; font-size: .7rem; line-height: 1.5; color: var(--hp-muted); }
 .md-typeset .hp-diagram__cap strong { color: var(--hp-heading); }

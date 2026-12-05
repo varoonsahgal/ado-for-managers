@@ -25,16 +25,16 @@ field_card: true
 
 - **Know where the answer lives.** View and team context decide what you see: the backlog shows six Digital Features, the Epic has eight.
 - **The order is the decision.** Priority fields are opinions; backlog order is the real ranking. When rank and reality disagree, find out who should decide.
-- **Rollup is your status report.** Rollup columns put an Epic's Feature status on one screen. They show how far along the work is, not whether it's the right work.
-- **Match the lens to the question.** The **backlog** for how far, the **form** for why, the **board** for where it's stuck, the **plan** for when. A claim that holds up uses at least two.
+- **Five fields carry every number.** Parent link, Area Path, Iteration Path, State and estimate. Nine faults in those fields hid 7 points of finished work and 7 of unseen scope; check the fields before you believe the bar.
+- **Rollup is your status report.** Rollup columns put an Epic's Feature status on one screen, closed work included. They show how far along the work is, not whether it's the right work.
 - **Progress bars count only Closed.** Resolved work shows as not done, so know what "done" means on a team's board before you quote its percentage.
 - **Owns, serves, builds.** Area Path, Parent link and the children's areas answer three different questions. Cross-team Features hide in the gaps.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
 1. **Hold your ranking up to the light.** Lay the Epics (or top-level) backlog your leadership treats as the portfolio beside your last written priority list. Note every disagreement, and who could settle it.
-2. **Build your Feature status view once.** On your Features backlog, add **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. Column settings are per user, so nobody else is affected, and you can retire the "how far along" spreadsheet.
-3. **Ask one team what "done" means.** Find your most important Feature's owning team board and count the finished-but-not-Closed work. That's how much your progress bars understate.
+2. **Run Ruth's nine on one real Feature.** Pick your most important Feature and check its tree for each fault: stories parented to the wrong level or to nothing, items in the wrong area, stories on a PI node, finished work in Resolved, missing dates and estimates. Count what you find before you quote its percentage again.
+3. **Build your Feature status view once.** On your Features backlog, add **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. Column settings are per user, so nobody else is affected, and you can retire the "how far along" spreadsheet.
 
 </div>
 

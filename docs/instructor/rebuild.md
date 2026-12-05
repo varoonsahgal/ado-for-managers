@@ -75,6 +75,7 @@ $PY -m harborpoint.provision --org https://dev.azure.com/YOUR-ORG \
 
 <div class="hp-checklist" markdown>
 
+- [ ] **Lab 1 screenshots** are already in the repo (captured from a P03 sandbox on Dec 5). Recapture only if the backlog UI has changed: as `student41`, open **Boards › Backlogs**, team `P41 Sandbox`, level **Epics**, add the columns the lab lists, and capture the expanded Epic before you fix anything, the Stories backlog with **Parents** on, and the Epic again after all nine fixes. Save each with `tools/shot.py` as `lab01-sandbox-epic-before`, `lab01-sandbox-feature-b-greyed` and `lab01-sandbox-epic-after`, run `python tools/embed_shots.py`, and commit. Then use P42 for class, since P41 is no longer pristine.
 - [ ] The log ends with `Done in … min` and a **MANUAL FOLLOW-UPS** list. Open `out/provision-dec.log` and work through the list:
     - **Shared Queries › Training › Security:** `[HarborPoint]\Contributors` has **Contribute: Allow**. Students save their queries here, so this one matters most.
     - **Delivery Plans › HarborPoint Program Plan:** the three markers show (PI 4 System Demo, PI 5 Planning, Regulatory exam fieldwork). If not, add them under **Settings › Markers**.

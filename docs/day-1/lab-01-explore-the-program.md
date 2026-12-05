@@ -3,12 +3,13 @@ title: "Explore HarborPoint's Transformation Program"
 lab: 1
 day: 1
 module: "Module 1 · Azure DevOps from a Manager's Perspective"
-duration: 45
+duration: 60
 class_minutes: 30
-class_parts: [2, 3, 4]
-sea_state: calm
+class_parts: [1, 2, 3, 4]
+class_unit: Round
+sea_state: choppy
 role: "Delivery Manager, Digital Banking"
-summary: "Trace the portfolio from strategic priority to Epic to Feature, see one Feature through four lenses, and find out who really owns what."
+summary: "Your first morning: a treasure hunt through a portfolio you've never seen, nine faults Ruth planted in a backlog of your own, and an Epic whose numbers tell you when you've fixed them all."
 one_thing: "The backlog order is the decision. When it disagrees with reality, don't quietly fix the list: find out who should decide, and ask them."
 next_title: "Lab 2 · The Monday Morning Manager Challenge"
 next_url: "day-1/lab-02-monday-morning-manager/"
@@ -16,135 +17,161 @@ next_hook: "Back from a week's leave, you find 140 unread messages and one that 
 ---
 
 !!! briefing "Mission briefing"
-    You've just been appointed **Delivery Manager, Digital Banking** at HarborPoint Financial, reporting to Priya Raman. You inherit a slice of the **Member Experience Transformation Program**, the multi-year program everyone calls *Project Lighthouse*: six delivery teams, six Epics, twenty-four Features, none of which you've seen.
+    You've just been appointed **Delivery Manager, Digital Banking** at HarborPoint Financial, reporting to Priya Raman. You inherit a slice of the **Member Experience Transformation Program**, the multi-year program everyone calls *Project Lighthouse*: six teams, six Epics, twenty-four Features, none of which you've seen.
 
-    You know Azure DevOps, but not *this* portfolio. Learn it top down, from strategic priority to Epic to Feature, and drop to stories only when a Feature question needs evidence.
+    You know Azure DevOps. You don't know *this* portfolio, and Priya wants fresh eyes on it before lunch. Four rounds, thirty minutes, and you keep score.
 
     **Done looks like:**
 
-    - Part 1: portfolio facts found fast, each with its source view.
-    - Part 2: the six Epics in rank order, and the one whose rank raises a question.
-    - Part 3: one screen showing how far along every Digital Feature is.
-    - Part 4: the right view for each management question.
-    - Part 5: who owns a Feature, who builds it and which priority it serves.
-
-    Along the way, write down three questions for Priya.
+    - **Round 1:** eight portfolio facts found against the clock
+    - **Round 2:** the one Epic whose rank and facts disagree
+    - **Round 3:** nine planted faults found and fixed in your own backlog, until the Epic reads **40% of 35 points**
+    - **Round 4:** Priya's portfolio on one screen, and the 107 points it hides
 
 <div class="msg" data-initials="PR" data-tone="teal" markdown>
 <p class="msg-head"><strong>Priya Raman</strong><span>Director, Digital Banking · 8:12 AM</span></p>
 
-Welcome aboard. Before you meet the teams, learn the portfolio. By lunch, tell me what every Digital Feature is for, who's building it and how far along it is. Not the sprint detail, just the shape of the thing. If anything looks odd, write it down. Fresh eyes are the only time anyone notices.
+Welcome aboard. Before you meet the teams, learn the portfolio. I've got ten minutes at 11:30. Don't bring me a status report; bring me **three things that look odd**. Everyone who's been here six months has stopped seeing them.
 </div>
 
 ## What you'll walk away with
 
-- Find portfolio facts fast, and know which view and team each came from
-- Read a portfolio as a **ranked list**, and notice when ranking and reality disagree
-- Build a Feature status view with **rollup** columns, without opening a work item
-- Pick the right **lens** (backlog, form, board or Delivery Plan) for each management question
-- Know what a progress bar measures, and when it understates the truth
+- Find portfolio facts fast, and know which view and team context each came from
+- Read a portfolio as a **ranked list**, and notice when rank and reality disagree
+- Repair the five things that break a backlog's numbers: parent links, Area Path, Iteration Path, state and estimates
+- Build a Feature status view with **rollup** columns, and know what its bars do and don't count
 - Tell apart who **owns** a Feature, which priority it **serves**, and who **builds** it
 
-## Before you set sail
+## How this lab plays
 
-- **Hazy on the vocabulary?** If Epic, Feature, User Story, Area Path, Iteration Path or state feel unfamiliar, read [Azure DevOps basics](../start/basics.md) first. It takes about 15 minutes.
-- **Access:** Basic. You only *read* the six delivery teams' work and create nothing.
-- **Teams you'll switch between:** `HarborPoint Team` (the whole program), `Digital Portfolio` (Priya's view of both Digital teams) and `Mobile Banking`. The [environment map](../start/environment.md) lists them all.
-- **Safe to change:** **Column Options**, **View options** and filters. They're saved **per user**, so nobody else sees them.
-- **Never change:** the real teams' backlog order, states, estimates or board settings. If you catch yourself dragging a card, let go.
-- **Time-box:** 30 minutes in class: Parts 2, 3 and 4. Don't skip Part 3's column setup: Lab 2 uses it. Parts 1 and 5 are Extra knots for after class.
+- **Pair up.** One drives Azure DevOps, the other reads the clues and types the answers. Swap after Round 2.
+- **Type your answers into the boxes.** They check themselves. Two misses and a **Show me** button appears; a revealed answer scores nothing.
+- **Rounds 1, 2 and 4 are read-only** on the six real teams. **Round 3 is in your sandbox**, where anything goes.
+- **Keep a Fresh Eyes list.** Each round ends with one line for Priya. Round 7 turns them into a page.
+- **Access:** Basic. Teams you'll use: `HarborPoint Team`, `Digital Portfolio`, `Mobile Banking` and your own `P## Sandbox` ([environment map](../start/environment.md)). Column and view options are saved per user: change them freely.
 
-## Part 1 — Prove you know your way around
+## Round 1 — Treasure hunt
 
-Can you find your way around a portfolio you've never seen?
+Eight clues, seven minutes, any view you like. The answer scores the point; knowing *where* it lives is the prize.
 
-!!! speedrun "Speed run · 10 minutes"
-    Answer all seven, using any view, and note where you found each answer.
+<div class="hunt" data-title="Treasure hunt" data-minutes="7" data-timer-label="Seven minutes" data-ranks="Deckhand|Bosun|Harbor Pilot" markdown>
 
-    1. How many Features does **Digital Banking Modernization** have, counting the closed ones?
-    2. Which team owns **Mobile Check Deposit 2.0**?
-    3. Which Epic sits at the top of the portfolio?
-    4. Which *active* Digital Banking Feature is the most complete, and how complete is it?
-    5. Which Digital Banking Feature has no child work at all?
-    6. Which Feature has work in **three** different teams?
-    7. What's the current sprint, and which PI is it in?
+<div class="hunt-q" data-accept="8|eight" data-answer="8 Features" markdown>
+How many Features does **Digital Banking Modernization** have, counting the closed ones?
 
-<div class="timer" data-minutes="10" data-label="Speed run"></div>
+<div class="hunt-where" markdown>
+**8**: two Closed, four Active, two New. Fastest: `Shared Queries/HarborPoint Reports/Portfolio - Epics and Features`, or the `Digital Portfolio` Features **board**, whose Closed column shows the two the backlog hides. The backlog says six, and it isn't wrong: Round 4 explains.
+</div>
+</div>
 
-??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Most answers live on a **portfolio backlog**, seen through a team whose area covers the work: `HarborPoint Team` sees every delivery team, `Digital Portfolio` both Digital teams. **Shared Queries** also has a ready-made tree.
+<div class="hunt-q" data-accept="mobile" data-answer="Mobile Banking" markdown>
+Which team owns **Mobile Check Deposit 2.0**?
 
-??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    - **Boards › Backlogs**, team `HarborPoint Team`, level **Epics**: row order is the portfolio rank.
-    - Team `Digital Portfolio`, level **Features**, **Parents** on, plus a **Progress by Story Points** rollup column. Closed Features never appear on a backlog; they're in the **Closed** column of the Features *board*.
-    - `Shared Queries/HarborPoint Reports/Portfolio - Epics and Features` lists every Epic's Features, closed ones included.
-    - For "three teams", expand a `cross-team` Feature and add **Node Name**.
-    - **Boards › Sprints**: the sprint selector marks the **Current** sprint.
+<div class="hunt-where" markdown>
+**Mobile Banking.** Its **Area Path**, on any Features backlog or on the form: `HarborPoint\Digital\Mobile Banking`. Owning isn't building: Round 6 finds a Feature where the two split.
+</div>
+</div>
 
-??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
-    | # | Answer | Where it's fastest |
-    |:-:|:--|:--|
-    | 1 | **8 Features** (two Closed, four Active, two New) | `Portfolio - Epics and Features` query, or the `Digital Portfolio` Features **board**. The backlog shows six: it hides closed items at its own level |
-    | 2 | **Mobile Banking** | **Area Path** (or **Node Name**) on any Features backlog |
-    | 3 | **Fraud Detection & Security** | `HarborPoint Team` Epics backlog, first row |
-    | 4 | **Spending Insights, 88%** | **Progress by Story Points** rollup, `Digital Portfolio` Features backlog |
-    | 5 | **Member-to-Member Transfers** (no children, no rollup) | Same backlog: empty progress cell, no expand arrow |
-    | 6 | **Real-Time Fraud Alerts**: children in Mobile Banking, Security and Core Platform | `HarborPoint Team` Features backlog, expanded, with **Node Name** |
-    | 7 | **Sprint 14**, in **PI 4** (`HarborPoint\PI 4\Sprint 14`) | **Boards › Sprints**, sprint selector, **Current** badge |
+<div class="hunt-q" data-accept="detection|frauddetection|fraudsecurity" data-answer="Fraud Detection &amp; Security" markdown>
+Which Epic sits at the **top** of the portfolio?
 
-    **So what?** Question 1: the backlog says six Features, the Epic has eight. Two views, two answers, and neither is wrong.
+<div class="hunt-where" markdown>
+**Fraud Detection & Security.** **Boards › Backlogs**, team `HarborPoint Team`, level **Epics**, row 1. No column shows the rank; the row order *is* the rank.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="spending|insights" data-answer="Spending Insights, 88%" markdown>
+Which **active** Digital Banking Feature is the most complete by Story Points, and how complete?
+
+<div class="hunt-where" markdown>
+**Spending Insights, 88%.** The `Digital Portfolio` Features backlog with a **Progress by Story Points** rollup column (**Column Options › Add a rollup column**). If you didn't have one, you will after Round 4.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="transfer|membertomember|m2m|member2member" data-answer="Member-to-Member Transfers" markdown>
+Which Digital Banking Feature has **no child work at all**?
+
+<div class="hunt-where" markdown>
+**Member-to-Member Transfers.** Same backlog: no expand arrow, an empty progress cell. Planned for PI 5 and not yet broken down. Fine in Sprint 14, not in Sprint 16.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="alert|realtime" data-answer="Real-Time Fraud Alerts" markdown>
+Which Feature has stories in **three** different teams' areas?
+
+<div class="hunt-where" markdown>
+**Real-Time Fraud Alerts.** `HarborPoint Team` Features backlog: expand a Feature tagged `cross-team` and add the **Node Name** column. Mobile Banking, Security and Core Platform all build it.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="14+4" data-answer="Sprint 14, in PI 4" markdown>
+Which sprint is **current**, and which PI is it in?
+
+<div class="hunt-where" markdown>
+**Sprint 14, PI 4.** **Boards › Sprints**, any team: the sprint picker marks **Current**. The path reads `HarborPoint\PI 4\Sprint 14`.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="mandatory" data-answer="mandatory" markdown>
+**Bonus.** Which tag does the **last-ranked** Epic carry?
+
+<div class="hunt-where" markdown>
+`mandatory`. Row 6 of the `HarborPoint Team` Epics backlog, with **Tags** added as a column. A mandatory Epic ranked last? Hold that thought for Round 2.
+</div>
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] I answered all seven and know where each answer lives
+    - [ ] I scored at least 6 of 8, and I can say which view each answer came from
 
 !!! takeaway "Takeaway"
-    The view and team context decide what you're shown, so check where a number came from before you repeat it.
+    The view and the team context decide what you're shown, so check where a number came from before you repeat it.
 
-## Part 2 — Read the portfolio as a ranked list
+## Round 2 — Spot the odd one out
 
 Does the portfolio's order match its stated priorities? The charter says what leaders want; the backlog order is what teams will do first.
 
-1. **Boards › Backlogs**, team `HarborPoint Team`, level **Epics**.
-2. **Column Options** › **+ Add a column**: `Priority`, `Start Date`, `Target Date`, `Tags` and `Area Path`. Select **OK**.
-3. In a second browser tab, open **Overview › Wiki** › `Program` › `Program Charter` and find the FY2027 priorities.
+!!! predict "Make a call"
+    Before you look: which Epic do you expect ranked **first**, and which **last**? Write both down.
 
-<figure class="hp-shot" data-shot="lab01-epics-backlog" markdown>
+1. **Boards › Backlogs**, team `HarborPoint Team`, level **Epics**.
+2. **Column Options › + Add a column**: `Priority`, `Target Date`, `Tags` and `Area Path`. Select **OK**.
+3. In a second tab, **Overview › Wiki › Program › Program Charter**: the FY2027 priorities.
+
+!!! challenge "Challenge: Read the last row"
+    Three minutes. One line each; fix nothing, this is reconnaissance.
+
+    1. Which row's **position** disagrees with its own **fields**, and how?
+    2. Which fact on screen makes it more urgent than its rank suggests?
+    3. Which team owns it, and which *other* Epic does that team own?
+
+??? pilot "Harbor Pilot · Hint 1: Take a bearing"
+    Compare three signals on one row: position, the **Priority** field, the **Target Date**. Then compare the **Area Path** of rows 1 and 6.
+
+??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
+    | Order | Epic | Area (owner) | Priority | Runs | Tags |
+    |:-:|:--|:--|:-:|:--|:--|
+    | 1 | `Fraud Detection & Security` | Security | 1 | Sprint 9 → 20 | |
+    | 2 | `Digital Banking Modernization` | Digital | 1 | Sprint 9 → 20 | |
+    | 3 | `Customer Support Modernization` | Member Support | 2 | Sprint 9 → 19 | |
+    | 4 | `Branch Experience Transformation` | Branch Experience | 2 | Sprint 9 → 20 | |
+    | 5 | `Platform Foundations` | Core Platform | 2 | Sprint 9 → 16 | `enabler` |
+    | 6 | `Compliance: Examination Readiness` | Security | **1** | Sprint 12 → **18** | `mandatory` |
+
+    1. **Row 6** is ranked last, carries **Priority 1** like the top two, and the charter calls it **mandatory**.
+    2. Its **Target Date**, the end of Sprint 18, is the only date HarborPoint didn't choose: regulatory exam fieldwork begins then.
+    3. **Security**, which also owns the number one Epic.
+
+    **So what?** The Compliance Epic arrived in Sprint 12 and nobody re-ranked the portfolio. *If the team that owns priority number one also carries the mandatory exam work, which wins when they collide?* You'll answer that in [Lab 7](../day-2/lab-07-cross-team-bottleneck.md).
+
+    <figure class="hp-shot" data-shot="lab01-epics-backlog" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Epics</span></div>
 
 ![Six Epics in portfolio order. Row 6 carries Priority 1 and the mandatory tag, and it's ranked last.](../assets/shots/lab01-epics-backlog.png){ loading=lazy }
 
 <figcaption markdown>Six Epics in portfolio order. Row 6 carries **Priority 1** and the `mandatory` tag, and it's ranked last.</figcaption>
 </figure>
-
-**You should see** six Epics in this order (your columns show dates; the table shows them as sprints):
-
-| Order | Epic | Area (owner) | Priority | Runs | Tags |
-|:-:|:--|:--|:-:|:--|:--|
-| 1 | `Fraud Detection & Security` | Security | 1 | Sprint 9 → 20 | |
-| 2 | `Digital Banking Modernization` | Digital | 1 | Sprint 9 → 20 | |
-| 3 | `Customer Support Modernization` | Member Support | 2 | Sprint 9 → 19 | |
-| 4 | `Branch Experience Transformation` | Branch Experience | 2 | Sprint 9 → 20 | |
-| 5 | `Platform Foundations` | Core Platform | 2 | Sprint 9 → 16 | `enabler` |
-| 6 | `Compliance: Examination Readiness` | Security | **1** | Sprint 12 → **18** | `mandatory` |
-
-The first four rows match the charter's ranking. Row 6 doesn't.
-
-!!! challenge "Challenge: Read the last row"
-    Answer in one line each. Don't fix anything: this is reconnaissance.
-
-    1. What does this list say about the Compliance Epic, and what does the charter say?
-    2. Which fact on screen makes row 6 more urgent than its position suggests?
-    3. Which team owns it, and which *other* Epic does that team own?
-
-??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Compare three signals on the same row: position, the **Priority** field and the **Target Date**. Then compare the **Area Path** of rows 1 and 6.
-
-??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
-    1. The backlog ranks it **last**. The charter calls it **mandatory**: a regulatory exam with a non-negotiable date. It carries Priority 1, like the top two Epics.
-    2. Its **Target Date**, the end of Sprint 18, is the only date in the portfolio HarborPoint didn't choose: regulatory exam fieldwork begins in Sprint 18.
-    3. **Security**, which also owns the number one Epic, *Fraud Detection & Security*.
-
-    **So what?** The Compliance Epic arrived in Sprint 12 and nobody re-ranked the portfolio, so the order says compliance matters least. Write down for Priya: *if the team that owns priority number one also carries the mandatory exam work, which wins when they collide?* You'll answer it on Day 2 in [Lab 7](../day-2/lab-07-cross-team-bottleneck.md).
 
 <div class="quiz quick" markdown>
 
@@ -161,26 +188,254 @@ Priority fields are opinions: any number of items can say Priority 1, but only o
 
 </div>
 
+!!! insight "Lighthouse insight: a backlog can't hold two rankings"
+    Priority fields, tags and charters are *claims*. The backlog order is the *decision*, because it's the one ranking that plans, forecasts and teams actually read. When a claim and the order disagree, the fix is never to sort the list by a column. It's to find the person whose decision is missing, and ask for it.
+
+**Fresh Eyes line 1:** *the mandatory Epic is ranked last; who should decide where it belongs?*
+
 !!! checkpoint "Checkpoint"
-    - [ ] I can name the portfolio's six Epics in rank order
-    - [ ] I wrote down why the Compliance Epic's position is a question worth asking
+    - [ ] I wrote down which Epic's rank is a question worth asking, and why
 
 !!! takeaway "Takeaway"
     Backlog order is the portfolio's real ranking: when it disagrees with reality, a decision is missing, so ask who should make it.
 
-## Part 3 — One Epic, eight Features
+## Round 3 — Ruth's nine faults
 
-How far along is your Epic, Digital Banking Modernization, Feature by Feature? You'll use this view for two days, so set it up carefully.
+<div class="msg" data-initials="RE" data-tone="teal" markdown>
+<p class="msg-head"><strong>Ruth Ellison</strong><span>Program Manager, METP · 8:40 AM</span></p>
 
-The tool is **rollup**: a column on a parent's row that summarizes its children, so you can read a Feature's status without opening it.
+I've left you a present in your sandbox: a small pilot from the archive, **Travel Notice Pilot**. I roughed up its data the way real backlogs get roughed up. **Nine things are wrong.** Find them, fix them, and the numbers will tell you when you're done. I've been doing this to new delivery managers for thirty years. Most find seven.
+</div>
+
+Every number a manager quotes from Azure DevOps rests on five fields being right. Break one and a bar lies, a plan goes blank or a sprint comes up empty. This round you break nothing and fix everything.
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Five fields under every number</b></p>
+<div class="hp-flow hp-flow--cards" markdown>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-file-tree-outline: **Parent link** <small>which Feature, which Epic it counts toward</small></div>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-account-group-outline: **Area Path** <small>whose backlog it appears on</small></div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">:material-calendar-month-outline: **Iteration Path** <small>which sprint, or which PI, will show it</small></div>
+<div class="hp-node" style="--c:#7a4e9e" markdown="span">:material-progress-check: **State** <small>whether rollup counts it as done</small></div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-counter: **Estimate** <small>how much it weighs in the bar</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">Nine faults, five fields. Every one of them is a field somebody didn't set, and every one changes a number a manager would quote.</p>
+</div>
+
+**Set up your view (2 minutes):**
+
+1. **Boards › Backlogs**, team **`P## Sandbox`**, level **Epics**.
+2. **View options**: **In Progress Items** On and **Completed Child Items** On. On the Features and Stories levels, also switch **Parents** On.
+3. **Column Options › + Add a column**: `State`, `Area Path`, `Iteration Path`, `Target Date`, `Priority`, `Business Value`, `Story Points`. Then **+ Add a rollup column › From quick list**: **Progress by Story Points** and **Sum of Story Points**. **OK**.
+4. Expand the Epic `P## - Travel Notice Pilot (training)` and everything under it.
+
+<figure class="hp-shot" data-shot="lab01-sandbox-epic-before" markdown>
+<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Epics (expanded, with rollup columns)</span></div>
+
+![Ruth's present, before you touch it: the Epic reads 30% of 30, Travel dates picker sits beside the Features instead of under one, and the branch Feature carries an ⓘ: its Area Path belongs to another team.](../assets/shots/lab01-sandbox-epic-before.png){ loading=lazy }
+
+<figcaption markdown>Ruth's present, before you touch it: the Epic reads **30% of 30**, `Travel dates picker` sits beside the Features instead of under one, and the branch Feature carries an ⓘ: its Area Path belongs to another team.</figcaption>
+</figure>
+
+<div class="hp-stats" markdown>
+<div class="hp-stat" style="--c:#d64545"><b>30% of 30</b><span>where the Epic starts</span></div>
+<div class="hp-stat" style="--c:#2e8b57"><b>40% of 35</b><span>where it ends, all nine fixed</span></div>
+<div class="hp-stat" style="--c:#c8962e"><b>23% → 50%</b><span>Travel notice in the app, and nobody wrote code</span></div>
+<div class="hp-stat" style="--c:#12355b"><b>4 of 9</b><span>fixes that never move the Epic's bar at all</span></div>
+</div>
 
 !!! predict "Make a call"
-    Write down two guesses. **Is the furthest-along Digital Feature also the most valuable one?** And will the Epic's overall percentage look **better or worse** than the Features on screen?
+    The Epic reads **30% of 30 points**. From this screen alone, how many of the nine faults can you name before you touch anything? Write the number down.
+
+!!! challenge "Challenge: Find and fix all nine"
+    Each clue names a *kind* of fault. Find the item, type its name, then fix it in Azure DevOps. Watch the Epic's bar as you go: it ends at **40% of 35 points**, and `P## - Travel notice in the app` ends at **50% of 20**. Everything you touch is yours; nothing here is real work.
+
+<div class="hunt" data-title="Ruth's nine faults" data-minutes="11" data-timer-label="Eleven minutes" data-ranks="Deckhand|Bosun|Harbor Pilot" data-reveal-label="The fix" markdown>
+
+<div class="hunt-q" data-accept="picker|dates" data-answer="Travel dates picker" markdown>
+**Skipped a level.** A story is parented straight to the Epic instead of to its Feature, so no Feature's progress counts it. Which story?
+
+<div class="hunt-where" markdown>
+`Travel dates picker` sits directly under the Epic, next to the Features. It's Closed, so the Stories backlog hides it: open it from this tree, and under **Related Work** change its **Parent** to `P## - Travel notice in the app`. The Epic's number doesn't move (it already counted the story as a descendant), but the Feature's does: 2 more finished points.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="push|notification|expire" data-answer="Push notification when a travel notice expires" markdown>
+**Orphan.** A story serves no Feature and no Epic: no parent at all. Which story?
+
+<div class="hunt-where" markdown>
+`Push notification when a travel notice expires`. On the **Stories** backlog with **Parents** on it hangs at the bottom under no parent. Parent it to `P## - Travel notice in the app`. The Epic's total rises by 3 points: work it never knew it had.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="branch|phone" data-answer="Travel notice at the branch and by phone (Area Path is HarborPoint\Training)" markdown>
+**Wrong area.** The Epic has three child Features, but your Features backlog shows two. Which is missing, and what field is wrong?
+
+<div class="hunt-where" markdown>
+`P## - Travel notice at the branch and by phone` has its **Area Path** set to `HarborPoint\Training`, the parent node, so your team doesn't own it. In the Epic's tree, and on your Stories backlog with **Parents** on, it carries an ⓘ marker ("owned by another team"); on your Features backlog it isn't there at all. Open it and set **Area** to `HarborPoint\Training\P##`. It appears on your Features backlog at once. Same lesson as the real portfolio: a team sees only its own area.
+
+<figure class="hp-shot" data-shot="lab01-sandbox-feature-b-greyed" markdown>
+<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Stories (Parents on)</span></div>
+
+![The Feature your team doesn't own shows as a parent row with an ⓘ marker: its stories are in your area, the Feature isn't. At the bottom, under Unparented Stories, the orphan that counts toward nothing.](../assets/shots/lab01-sandbox-feature-b-greyed.png){ loading=lazy }
+
+<figcaption markdown>The Feature your team doesn't own shows as a parent row with an ⓘ marker: its stories are in your area, the Feature isn't. At the bottom, under *Unparented Stories*, the orphan that counts toward nothing.</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="hunt-q" data-accept="staff" data-answer="Branch staff can record a travel notice" markdown>
+**Scheduled to a PI, not a sprint.** One story's Iteration Path is the PI node, so no sprint will ever show it. Which story?
+
+<div class="hunt-where" markdown>
+`Branch staff can record a travel notice`: its **Iteration Path** column reads `HarborPoint\PI 4`. Set it to `HarborPoint\PI 4\Sprint 15`. Features live on PI nodes; stories live in sprints.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="saved|profile" data-answer="Travel notice saved to member profile" markdown>
+**Finished, but not done.** A story has shipped and been approved, yet the progress bar counts it as not done. Which story?
+
+<div class="hunt-where" markdown>
+`Travel notice saved to member profile` is **Resolved**. Open it: the Discussion says it's deployed and approved. Set its **State** to **Closed** and watch `Travel notice in the app` jump. Rollup counts only **Closed**. Resolved is finished code, not finished work, and the bar is right to say so.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="policy|limits" data-answer="Travel notice policy and limits" markdown>
+**Done in every way but one.** A Feature's stories are all Closed and its Target Date has passed, yet it's still open. Which Feature?
+
+<div class="hunt-where" markdown>
+`P## - Travel notice policy and limits`: 100% of 4 points, Target Date at the end of Sprint 13, still **Active**. Set its **State** to **Closed**. The Epic's points don't change, and it still shows under the Epic (you turned on **Completed Child Items**), but it vanishes from your **Features** backlog: closed items hide at their own level. What changes is every list of "open Features" and every plan it was still sitting on.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="branch|phone" data-answer="Travel notice at the branch and by phone (no Target Date)" markdown>
+**No date.** A Feature has no Target Date, so no plan can place it and no "due soon" query can find it. Which Feature?
+
+<div class="hunt-where" markdown>
+`P## - Travel notice at the branch and by phone` again: an empty **Target Date** cell. Set it to the **last day of Sprint 16** (**Boards › Sprints** shows the dates). Two faults on one Feature is normal: the item nobody can see is the item nobody maintains.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="intheapp|app" data-answer="Travel notice in the app" markdown>
+**Ranked wrong.** One Feature's fields say "first" and its position says "last". Which Feature?
+
+<div class="hunt-where" markdown>
+`P## - Travel notice in the app`: **Priority 1**, **Business Value 13**, due at the end of **Sprint 15**, ranked below a Priority 3 discovery Feature and a Priority 2 Feature due later. On your **Features** backlog, drag it to the top. The same disagreement you found in Round 2, only here you *are* the one who decides.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="edit|cancel" data-answer="Edit or cancel a travel notice" markdown>
+**A size nobody recorded.** A story's estimate is written where no rollup can read it. Which story?
+
+<div class="hunt-where" markdown>
+`Edit or cancel a travel notice` has an empty **Story Points** cell. Its Description says *refinement estimate: 2 points*. Enter **2**. **Sum of Story Points** can't count what nobody typed, which is exactly why `Instant Card Controls` reads 105 points in the real portfolio with four stories unestimated.
+</div>
+</div>
+
+</div>
+
+**You should see** when all nine are fixed:
+
+| Item | Before | After |
+|:--|:--|:--|
+| `P## - Travel Notice Pilot (training)` (Epic) | 30% of **30** points | **40% of 35** points |
+| `P## - Travel notice in the app` | 23% of 13, ranked **last** | **50% of 20**, ranked **first** |
+| `P## - Travel notice at the branch and by phone` | not on your backlog, no date | 0% of 11, due end of Sprint 16 |
+| `P## - Travel notice policy and limits` | Active at 100% | **Closed**, gone from the Features backlog |
+
+If a rollup cell stays grey, refresh: it recalculates in the background.
+
+<figure class="hp-shot" data-shot="lab01-sandbox-epic-after" markdown>
+<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Epics (all nine faults fixed)</span></div>
+
+![All nine fixed: the Epic reads 40% of 35, Travel notice in the app is 50% of 20 and on top, the branch Feature has a date, and the finished Feature has gone to Closed.](../assets/shots/lab01-sandbox-epic-after.png){ loading=lazy }
+
+<figcaption markdown>All nine fixed: the Epic reads **40% of 35**, `Travel notice in the app` is **50% of 20** and on top, the branch Feature has a date, and the finished Feature has gone to Closed.</figcaption>
+</figure>
+
+!!! reef "Reef ahead: the Feature that got better without anyone writing code"
+    `Travel notice in the app` went from **23% to 50%** in ten minutes and the pilot didn't change at all. Nine data faults were hiding 7 points of finished work and 7 points of unseen scope. A progress bar measures **data discipline** as much as progress: before you quote one, ask what "done" means on that team's board, and whether the links underneath it are whole.
+
+??? pilot "Harbor Pilot · Which fix changed which number"
+    | Fix | Epic (points) | Feature A (points) | Anything else |
+    |:--|:--|:--|:--|
+    | Re-parent the skipped story | no change | +2 total, +2 done | |
+    | Parent the orphan | +3 total | +3 total | |
+    | Fix the Feature's area | no change | | Feature B appears on your backlog |
+    | Sprint, not PI | no change | | The story appears in Sprint 15 |
+    | Close the Resolved story | +5 done | +5 done | |
+    | Close the finished Feature | no change | | It leaves the backlog and every open-Features list |
+    | Set the Target Date | no change | | Feature B can sit on a plan |
+    | Re-rank | no change | | Your Features backlog now reads like the priority it claims |
+    | Enter the estimate | +2 total | +2 total | |
+
+    Four of nine fixes didn't move the Epic's bar at all. The bar is one lens; a Feature with no date, in the wrong area, scheduled to no sprint, is invisible to three others.
+
+!!! insight "Lighthouse insight: data hygiene is a management lever"
+    The cheapest status improvement you will ever make is a link. Nobody worked harder, nothing shipped sooner, and `Travel notice in the app` went from 23% to 50% because its record finally matched its reality. The reverse is the trap: a team that closes work *to* move a bar. The difference is evidence. Ruth's Resolved story carried a Discussion saying it was deployed; that's what made closing it a correction and not a cosmetic. When your bars jump, ask which kind of change made them jump.
+
+<div class="quiz quick" markdown>
+
+**You've closed the Resolved story and the Feature's bar jumped from 23% to 48%. What did you actually change about the pilot?**
+
+- [ ] Nothing: the work was finished either way, you corrected the record
+- [ ] You accepted untested work as done
+- [ ] You moved 5 points of work into this sprint
+- [x] Nothing about the pilot; you made the data say what the Discussion already said
+
+<div class="quiz-why" markdown>
+The story was deployed and approved: the work was done, the record wasn't. Closing it corrects the data. The trap is the reverse move: closing work *because* it would improve the bar, which the second option describes. The Discussion is your evidence that this was the first case, not the second.
+</div>
+
+</div>
+
+**Fresh Eyes line 2:** *how many of the real portfolio's bars rest on links and states nobody has checked?*
+
+!!! checkpoint "Checkpoint"
+    - [ ] My Epic `P## - Travel Notice Pilot (training)` reads **40% of 35 points**
+    - [ ] `P## - Travel notice in the app` reads **50% of 20** and sits at the top of my Features backlog
+    - [ ] `P## - Travel notice at the branch and by phone` is on my backlog with a Target Date, and `Travel notice policy and limits` is Closed
+
+!!! takeaway "Takeaway"
+    Five fields carry every number you'll ever quote (parent, area, iteration, state, estimate), so when a bar surprises you, check the fields before you believe the bar.
+
+## Round 4 — Now for real: Priya's portfolio on one screen
+
+Same view, real stakes. Build the status view you'll use for two days: every Digital Feature, how far along, how big, who owns it, when it's due, without opening a work item.
+
+!!! predict "Make a call"
+    Will the Epic's overall percentage look **better or worse** than the Features on screen? Round 3 just showed you a Feature disappear. Decide before you build.
 
 1. **Boards › Backlogs**, team `Digital Portfolio`, level **Features**.
 2. **View options**: **Parents** On, **In Progress Items** On, **Completed Child Items** On.
-3. **Column Options** › **+ Add a column**: `Area Path`, `Iteration Path`, `Target Date`, `Business Value` and `Tags`.
-4. **+ Add a rollup column** › **From quick list**: **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. Select **OK**. A rollup cell may stay grey for a few seconds while it calculates; if it stays grey, refresh.
+3. **Column Options › + Add a column**: `Area Path`, `Target Date`, `Business Value`, `Tags`. **+ Add a rollup column › From quick list**: **Progress by Story Points**, **Sum of Story Points**, **Progress by all Work Items**. **OK**.
+
+<div class="hunt" data-title="The missing points" data-ranks="Deckhand|Bosun|Harbor Pilot" markdown>
+
+<div class="hunt-q" data-accept="58+455" data-answer="58% of 455 points" markdown>
+What does the Epic **Digital Banking Modernization** read: percent done by Story Points, and total points?
+
+<div class="hunt-where" markdown>
+**58% of 455.** The Epic row, with **Parents** on. Keep both numbers: you're about to test them.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="348" data-answer="348 points" markdown>
+Add up **Sum of Story Points** for the Features you can see under it. What's the total?
+
+<div class="hunt-where" markdown>
+**348**: 93 + 51 + 0 + 105 + 56 + 43. The Epic says 455. Something is counted that you can't see.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="closed|redesign|paperless|hidden" data-answer="Two Closed Features: Mobile App Redesign (55) and Paperless Statements &amp; Documents (52)" markdown>
+Where are the other **107** points?
+
+<div class="hunt-where" markdown>
+In **two Closed Features**, `Mobile App Redesign` (55) and `Paperless Statements & Documents` (52). A backlog never shows closed items at its own level, exactly as your Feature C left the Features backlog in Round 3, but the Epic's rollup still counts them. Find them in the `Digital Portfolio` Features **board**, Closed column. So the Epic looks healthier than the Features you can see, which settles your call.
+</div>
+</div>
+
+</div>
 
 <figure class="hp-shot" data-shot="lab01-digital-features-rollup" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Digital Portfolio › Features (Parents on, three rollup columns)</span></div>
@@ -190,27 +445,7 @@ The tool is **rollup**: a column on a parent's row that summarizes its children,
 <figcaption markdown>The Epic reads **58% of 455 points**, but its six visible Features add up to only 348. Note `Spending Insights` at **88%** and `Real-Time Fraud Alerts` at **4%**.</figcaption>
 </figure>
 
-**You should see** Digital Banking Modernization's six open Features, plus one under a different Epic:
-
-| Feature | Owning team | State | Target | Business Value | Progress (points) | Story Points | Progress (all items) |
-|:--|:--|:--|:--|:-:|:-:|:-:|:-:|
-| `Mobile Check Deposit 2.0` | Mobile Banking | Active | **Sprint 14** | 13 | 61% | 93 | 50% |
-| `Biometric Login` | Mobile Banking | Active | Sprint 16 | 8 | 53% | 51 | 44% |
-| `Member-to-Member Transfers` | Mobile Banking | New | Sprint 20 | 20 | *(empty)* | 0 | *(empty)* |
-| `Instant Card Controls` | Digital Accounts | New | Sprint 17 | 20 | 0% | 105 | 0% |
-| `Online Account Opening` | Digital Accounts | Active | Sprint 16 | 13 | 59% | 56 | 65% |
-| `Spending Insights` | Digital Accounts | Active | Sprint 15 | 5 | **88%** | 43 | 89% |
-| `Real-Time Fraud Alerts` *(under Fraud Detection & Security)* | Mobile Banking | Active | Sprint 16 | 20 | **4%** | 51 | 7% |
-
-Your row order may differ. Two things to notice:
-
-- **The invisible 107 points.** The Epic reads **58%** of **455** points, but the six Features on screen add up to 348. The other 107 are two **Closed** Features, `Mobile App Redesign` (55) and `Paperless Statements & Documents` (52): hidden from the backlog, still counted by the Epic. So the Epic looks healthier than the Features you can see, which settles your second guess.
-- **The Feature that isn't in the Epic.** `Real-Time Fraud Alerts` is in Mobile Banking's area, so it shows here, but its parent is *Fraud Detection & Security*. It never counts toward Digital Banking Modernization. Part 5 comes back to it.
-
-??? note "Three more things this table shows"
-    - **The empty row.** `Member-to-Member Transfers`, Business Value 20, has no children. It's planned for PI 5: fine in Sprint 14, not in Sprint 16.
-    - **The Epic's life story.** Two Features delivered (the hidden pair), four in flight, two not started.
-    - **A number that hides something.** `Instant Card Controls` reads 105 points, but four of its twenty stories have no estimate. **Sum of Story Points** can't count what nobody estimated.
+Two more things on this screen, for later: `Real-Time Fraud Alerts` is in a Mobile Banking area but its parent is *Fraud Detection & Security*, not your Epic (Round 6 picks that up), and `Instant Card Controls` reads 105 points with four of its twenty stories unestimated, Ruth's ninth fault in the wild.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Rollup climbs the tree, and only Closed work counts</b></p>
@@ -224,52 +459,49 @@ Your row order may differ. Two things to notice:
 <p class="hp-diagram__cap" markdown="span">Each level adds up the level below it, including the closed work a backlog hides.</p>
 </div>
 
-!!! challenge "Challenge: Is 88% good news?"
-    `Spending Insights` is the most complete active Digital Feature, at 88%. Write two sentences for Priya: what's true about it, and what question it should raise.
-
-??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Progress says how far along the work is, not whether it's the right work. Which column on your screen says something about *value*?
-
-??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    Compare **Business Value** (and, if you add it, **Time Criticality**) for `Spending Insights`, `Mobile Check Deposit 2.0`, `Instant Card Controls` and `Real-Time Fraud Alerts`. Then check who owns each.
-
-??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
-    **What's true:** `Spending Insights` is the *lowest-value* active Digital Feature: Business Value 5, Time Criticality 3. The highest-value work lags: `Real-Time Fraud Alerts` (20 and 20) is at 4%, and `Instant Card Controls` (20 and 20, requested by the EVP) hasn't started. (That answers your first guess.)
-
-    **So what?** Ask *are we working on the right things, in the right order?*, and aim it precisely. Finishing `Spending Insights` is sensible: 5 points are left. Ask Digital Accounts, which owns both, why a value-5 Feature went ahead of a value-20 leadership ask. There may be a good reason, such as a dependency. Don't ask why Digital Accounts didn't help Mobile: capacity doesn't pour between teams.
-
 <div class="quiz quick" markdown>
 
-**A Feature reads 75% by Story Points but only 45% by all work items. What should you check first?**
+**`Spending Insights` is the most complete active Digital Feature at 88%. Its Business Value is 5; `Real-Time Fraud Alerts` (value 20) is at 4% and `Instant Card Controls` (value 20, the EVP's ask) hasn't started. What do you tell Priya?**
 
-- [ ] Nothing. The points bar is the one that counts
-- [x] Open bugs, or other items with no points, piling up under it
-- [ ] Large stories that are still open
-- [ ] Whether the rollup is still loading
+- [ ] Good news: the most complete Feature is nearly there
+- [x] It's true, and it's the lowest-value active Feature; ask Digital Accounts why it went ahead of a value-20 leadership ask
+- [ ] Bad news: 88% means it's late
+- [ ] Move Digital Accounts onto Fraud Alerts
 
 <div class="quiz-why" markdown>
-The items bar counts every child the same, bugs included; the points bar weighs only estimated stories. On your screen, `Mobile Check Deposit 2.0` reads 61% by points but 50% by items, because nine of its bugs are open.
+Progress says how far along the work is, not whether it's the right work. Finishing `Spending Insights` is sensible (5 points left). The sharp question is why a value-5 Feature went ahead of `Instant Card Controls`, which the same team owns. There may be a good reason, such as a dependency, so ask before you judge. Don't ask why Digital Accounts didn't help Mobile: capacity doesn't pour between teams.
 </div>
 
 </div>
+
+**Fresh Eyes line 3:** *the most complete Digital Feature is the least valuable one; was that a choice?*
 
 !!! checkpoint "Checkpoint"
-    - [ ] My `Digital Portfolio` Features backlog shows rollup progress and points
-    - [ ] I have two sentences on "is 88% good news?"
+    - [ ] My `Digital Portfolio` Features backlog shows the three rollup columns (Lab 2 and Lab 4 use it)
+    - [ ] I can explain where the 107 points are
 
 !!! takeaway "Takeaway"
-    A rollup column turns a Features backlog into a one-screen status report, but it tells you how far along the work is, not whether it's the right work.
+    A rollup column turns a Features backlog into a one-screen status report; it tells you how far along the work is, not whether it's the right work, and it counts closed work the backlog hides.
 
-## Part 4 — Four lenses on one Feature
+## Round 5 — Four lenses on one Feature
 
-Which view answers which question? Azure DevOps shows a Feature in at least four places, or **lenses**. Spend two minutes in each on `Mobile Check Deposit 2.0`, Digital Banking's biggest active Feature and the one due soonest.
+Azure DevOps shows a Feature in at least four places. Priya fires four questions about `Mobile Check Deposit 2.0`, Digital Banking's biggest active Feature and the one due soonest. Answer each, and note which view answered it fastest.
 
-**Lens 1: the backlog row.** On your `Digital Portfolio` Features backlog: 61% done by points, 93 points, due at the end of Sprint 14, *this* sprint.
+<div class="hunt" data-title="Four questions, four lenses" data-ranks="Deckhand|Bosun|Harbor Pilot" markdown>
 
-**Lens 2: the work item form.** On the same backlog, select the Feature's title. **Risk** reads `1 - High` and the tags include `at-risk`: someone has already flagged it. Open **History** (every change, by whom and when) and find when the Feature went **Active**.
+<div class="hunt-q" data-accept="61+93" data-answer="61% of 93 points" markdown>
+"How far along is it, and how big?"
 
-??? note "What else the form shows"
-    The header and **Details** also show **Priority** 1, **Business Value** 13, **Time Criticality** 13 and **Effort** 93, and the second tag is `PI4-Committed`. Effort is typed by hand while rollup is calculated: here they agree, and when they don't, ask which is stale. **Related Work** lists the parent Epic and the child stories and bugs.
+<div class="hunt-where" markdown>
+**61% of 93 points**, due at the end of **this** sprint. **Lens 1, the backlog row** on your `Digital Portfolio` Features backlog: every Feature at once, but no *why*.
+</div>
+</div>
+
+<div class="hunt-q" data-accept="high|atrisk|1" data-answer="Risk 1 - High, tagged at-risk" markdown>
+"Has anyone already flagged it? What's its Risk, and which tag says so?"
+
+<div class="hunt-where" markdown>
+**Risk `1 - High`**, tagged `at-risk`. **Lens 2, the work item form.** Select the title. **History** shows every change, by whom and when; the Discussion holds the comment that came with the tag. One item at a time, but the only lens with a memory.
 
 <figure class="hp-shot" data-shot="lab01-f2-work-item-form" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Work item form › Feature › Mobile Check Deposit 2.0</span></div>
@@ -278,13 +510,22 @@ Which view answers which question? Azure DevOps shows a Feature in at least four
 
 <figcaption markdown>Lens 2, the form: **Risk 1 - High**, the `at-risk` tag, and a **Target Date** at the end of *this* sprint. The Discussion shows who raised the flag, and when.</figcaption>
 </figure>
+</div>
+</div>
 
-**Lens 3: the Feature board.** **Boards › Boards**, team `Mobile Banking`, level **Features**. The card's child annotations read **17/26** for stories and **1/10** for bugs (closed out of total).
+<div class="hunt-q" data-accept="17+26|17" data-answer="17 of 26 stories" markdown>
+"How many of its stories are done, out of how many?"
 
-**Lens 4: the Delivery Plan.** **Boards › Delivery Plans** › `HarborPoint Program Plan`, Mobile Banking row. Find the three calendar markers (**PI 4 System Demo**, **PI 5 Planning**, **Regulatory exam fieldwork**) and the **today** marker. The `Mobile Check Deposit 2.0` card ends a few days after today.
+<div class="hunt-where" markdown>
+**17 of 26** stories, and **1 of 10** bugs. **Lens 3, the Features board**: **Boards › Boards**, team `Mobile Banking`, level **Features**. The card's child annotations say it. Columns show where work waits; a board has no calendar.
+</div>
+</div>
 
-!!! warning "Look, but don't drag"
-    Dragging a card on a Delivery Plan moves the real work item, and dragging its edge rewrites its dates, for everyone. Select titles and badges; never drag.
+<div class="hunt-q" data-accept="demo|system" data-answer="PI 4 System Demo, at the end of Sprint 16" markdown>
+"On the program plan, which milestone comes first after today?"
+
+<div class="hunt-where" markdown>
+**PI 4 System Demo**, end of Sprint 16. **Lens 4, the Delivery Plan**: **Boards › Delivery Plans › HarborPoint Program Plan**, the Mobile Banking row. The `Mobile Check Deposit 2.0` card ends a few days after the **today** line, and `Real-Time Fraud Alerts` carries a red dependency badge. **Look, don't drag:** dragging a card moves the real work item for everyone.
 
 <figure class="hp-shot" data-shot="lab01-program-plan-f2" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Delivery Plans › HarborPoint Program Plan</span></div>
@@ -293,29 +534,10 @@ Which view answers which question? Azure DevOps shows a Feature in at least four
 
 <figcaption markdown>Lens 4, the calendar: `Mobile Check Deposit 2.0` ends a few days after **today**, and `Real-Time Fraud Alerts` carries a **red** dependency badge.</figcaption>
 </figure>
+</div>
+</div>
 
-!!! challenge "Challenge: Match the lens to the question"
-    For each question, fill in the fastest lens and one thing it *can't* tell you.
-
-    | Question a manager gets asked | Fastest lens | What it can't tell you |
-    |:--|:--|:--|
-    | How far along is it, and how big? | | |
-    | Why is it like this? Who changed what, and when? | | |
-    | Where is the work stuck? | | |
-    | When will it land, next to other teams and milestones? | | |
-
-??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Each lens has one superpower: numbers, history, flow or calendar. Match superpower to question, then think about each lens's blind spot.
-
-??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
-    | Question | Fastest lens | What it can't tell you |
-    |:--|:--|:--|
-    | How far along, how big? | **Backlog row with rollup**: every Feature at once | Whether the remaining work fits before the target, or why it's stuck |
-    | Why is it like this? | **Work item form**: History, Discussion, tags, links | Anything about *other* Features: one item at a time |
-    | Where is it stuck? | **Board**: columns, child annotations, the Stories board below | Dates; a board has no calendar |
-    | When will it land, relative to others? | **Delivery Plan**: teams, dates, markers, dependency badges | Work left inside the card (unless rollup is shown) |
-
-    **So what?** *"61% done, deadline in days"* takes the backlog **and** the calendar. In status meetings, notice which lens people quote.
+</div>
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Four lenses, four questions</b></p>
@@ -328,15 +550,18 @@ Which view answers which question? Azure DevOps shows a Feature in at least four
 <p class="hp-diagram__cap" markdown="span">**How far, why, where, when.** A status claim that holds up uses at least two lenses.</p>
 </div>
 
-!!! reef "Reef ahead: the progress bar only counts Closed"
-    `Biometric Login` reads 53%. Look one level down: **Boards › Boards**, team `Mobile Banking`, level **Stories**, **Resolved** column. Skip the bugs there and find the cards with Story Points: three stories, 11 points, code-complete and waiting for QA. Two are `Biometric Login`'s, one is `Mobile Check Deposit 2.0`'s. Mobile Banking has one tester.
+!!! challenge "Challenge: Find the 11 points the bar refuses to count"
+    `Biometric Login` reads 53%. Somewhere on Mobile Banking's boards sit **11 points of finished code** that rollup calls *not done*. Find them, and say why they're stuck.
 
-    Rollup counts only **Closed** children, so Resolved work shows as *not done*. If those three closed today, `Biometric Login` would read about 69% and `Mobile Check Deposit 2.0` about 65%. A progress bar measures **workflow discipline** as much as progress.
+??? pilot "Harbor Pilot · Hint 1: Take a bearing"
+    You met this in Round 3: finished isn't Closed. Which column on a Stories board means "finished, waiting"?
 
-??? note "Also on this board: the red column headers"
-    **Active 16/5** and **Resolved 6/5** mean both columns are over their work-in-progress limit of five. Nobody enforces it, but the board is telling you the team has started far more than it can finish.
+??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
+    **Boards › Boards**, team `Mobile Banking`, level **Stories**, the **Resolved** column. Skip the bugs; three stories carry points: 11 in all, code complete and waiting for QA. Two are `Biometric Login`'s, one is `Mobile Check Deposit 2.0`'s. Mobile Banking has **one tester**. Close them and Biometric Login would read about 69%.
 
-<figure class="hp-shot" data-shot="lab01-mobile-stories-resolved" markdown>
+    Also on this board: **Active 16/5** and **Resolved 6/5** in red. Both columns are over their work-in-progress limit of five. Nobody enforces it, but the board is telling you the team has started far more than it can finish.
+
+    <figure class="hp-shot" data-shot="lab01-mobile-stories-resolved" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Boards › Mobile Banking › Stories</span></div>
 
 ![Three stories, 11 points of finished code, wait in Resolved for the team's only tester. The red 16/5 and 6/5 headers: both columns are over their limit.](../assets/shots/lab01-mobile-stories-resolved.png){ loading=lazy }
@@ -360,15 +585,15 @@ Only the form keeps **History**: every change, who made it and when. The plan sh
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] My lens table has a fastest lens and a blind spot for every question
+    - [ ] I answered all four questions and can name the lens for each
     - [ ] I can explain why `Biometric Login` is further along than 53%, and still not done
 
 !!! takeaway "Takeaway"
     No single view gives a Feature's status. Pair at least two, and check the board before you quote a progress bar.
 
-## Part 5 — Who owns what
+## Round 6 — Who owns what
 
-Part 3 left a loose end: a Feature on your backlog that isn't in your Epic. Who owns it, and does the same team build it? Three fields answer three questions that managers mix up all the time:
+Round 4 left a loose end: a Feature on Priya's backlog that isn't in her Epic. Three fields answer three questions managers mix up all the time:
 
 | Question | Where Azure DevOps records it |
 |:--|:--|
@@ -376,36 +601,20 @@ Part 3 left a loose end: a Feature on your backlog that isn't in your Epic. Who 
 | Which priority does it **serve**? | Its **Parent** link, the Epic above it |
 | Who actually **builds** it? | The **Area Paths of its children** |
 
-Usually one team answers all three. Watch for the Features where the answers split.
-
-The area tree is HarborPoint's org chart for work:
-
-```text
-HarborPoint                     ← HarborPoint Team (root plus every delivery area, with sub-areas)
-├── Digital                     ← Digital Portfolio (includes sub-areas: sees both teams below)
-│   ├── Mobile Banking          ← Mobile Banking
-│   └── Digital Accounts        ← Digital Accounts
-├── Security                    ← Security
-├── Core Platform               ← Core Platform
-├── Branch Experience           ← Branch Experience
-├── Member Support              ← Member Support
-└── Training\P##                ← your P## Sandbox (left out of HarborPoint Team)
-```
-
-A delivery team sees only its own area. `Digital Portfolio` and `HarborPoint Team` include sub-areas, which is why Priya sees both Digital teams on one backlog. `HarborPoint Team` leaves out `Training`, so sandboxes never clutter program views. If an item "goes missing", suspect the team selector first.
+The area tree is HarborPoint's org chart for work. A delivery team sees only its own area; `Digital Portfolio` and `HarborPoint Team` include sub-areas, which is why Priya sees both Digital teams on one backlog, and `HarborPoint Team` leaves out `Training`, so your sandbox never clutters program views. You felt this in Round 3: one wrong Area Path and a Feature fell off your backlog.
 
 !!! challenge "Challenge: Priority one, built by whom?"
-    One Feature serves the portfolio's **number one** priority, yet a **Digital** team owns and mostly builds it, which makes it partly your problem. Find it, then answer:
+    One Feature serves the portfolio's **number one** priority, yet a **Digital** team owns and mostly builds it. Find it, then answer:
 
     1. Which team owns it, and which Epic does it serve?
     2. How many of its child stories sit in each team's area, and how many points?
     3. Whose progress report will it show up in, and whose will it be missing from?
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    You met it in Part 3: the Feature on the `Digital Portfolio` backlog whose parent isn't Digital Banking Modernization. To see all its children, you need a team whose area covers *every* builder.
+    You named it in Round 1, clue 6. To see all its children, you need a team whose area covers *every* builder.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    **Boards › Backlogs**, team `HarborPoint Team`, level **Features**, **Parents** On and **Completed Child Items** On. Add **Node Name** and **Story Points** columns. Expand the Feature under *Fraud Detection & Security*. Leave the bugs among its children out of your count.
+    **Boards › Backlogs**, team `HarborPoint Team`, level **Features**, **Parents** On and **Completed Child Items** On. Add **Node Name** and **Story Points**. Expand the Feature under *Fraud Detection & Security*. Leave the bugs out of your count.
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
     **`Real-Time Fraud Alerts`**, tagged `cross-team`. **Mobile Banking** owns it; it serves *Fraud Detection & Security*, priority number one.
@@ -417,11 +626,9 @@ A delivery team sees only its own area. `Digital Portfolio` and `HarborPoint Tea
     | Core Platform | 2 | 8 |
     | **Total** | **11** | **51** (2 done, 4%) |
 
-    It counts toward Simone Laurent's Epic, *Fraud Detection & Security*, and is missing from Priya's, *Digital Banking Modernization*, though a Digital team owns it and does most of the building.
+    It counts toward Simone Laurent's Epic and is missing from Priya's, though a Digital team owns it and does most of the building. **So what?** Report Digital's progress Epic by Epic and the Digital Feature most likely to hurt the program is invisible. Put it on your Fresh Eyes list.
 
-    **So what?** Report Digital's progress Epic by Epic and the Digital Feature most likely to hurt the program is invisible. Put it on your list for Priya.
-
-<figure class="hp-shot" data-shot="lab01-f9-children-by-area" markdown>
+    <figure class="hp-shot" data-shot="lab01-f9-children-by-area" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Features › Real-Time Fraud Alerts expanded</span></div>
 
 ![One Feature, three builders. Node Name shows seven stories in Mobile Banking (30 points), two in Security (13) and two in Core Platform (8). Mobile's bugs ride along in the same tree.](../assets/shots/lab01-f9-children-by-area.png){ loading=lazy }
@@ -429,30 +636,37 @@ A delivery team sees only its own area. `Digital Portfolio` and `HarborPoint Tea
 <figcaption markdown>One Feature, three builders. **Node Name** shows seven stories in Mobile Banking (30 points), two in Security (13) and two in Core Platform (8). Mobile's bugs ride along in the same tree.</figcaption>
 </figure>
 
-```mermaid
-flowchart LR
-    P1["Priority 1<br/>Protect every member"] --> E1["Epic<br/>Fraud Detection & Security<br/>owner: Simone Laurent"]
-    E1 --> F9["Feature<br/>Real-Time Fraud Alerts<br/>owned by Mobile Banking"]
-    F9 --> MB["7 stories · 30 pts<br/>Mobile Banking"]
-    F9 --> SEC["2 stories · 13 pts<br/>Security"]
-    F9 --> CP["2 stories · 8 pts<br/>Core Platform"]
-    classDef serve fill:#e8f1fb,stroke:#2c6aa0,color:#0f2a44
-    classDef own fill:#fff4e0,stroke:#d4881c,color:#4a3008
-    classDef build fill:#e8f5ee,stroke:#2e8b57,color:#123d26
-    class P1,E1 serve
-    class F9 own
-    class MB,SEC,CP build
-```
-
 !!! insight "Lighthouse insight: Features are the unit of conversation"
     Leadership talks in priorities and Epics; teams talk in stories. The **Feature** is where the two meet: small enough to deliver in a PI, big enough to mean something to Dana. Make Features your unit of status and treat stories as **evidence**: drop a level to prove a point, then climb back up.
 
 !!! checkpoint "Checkpoint"
     - [ ] I can say who owns and builds `Real-Time Fraud Alerts`, and which priority it serves
-    - [ ] I know which two teams include sub-areas, and why that matters
 
 !!! takeaway "Takeaway"
     Owns, serves and builds are three different questions, and the Feature most likely to hurt you is the one where the three answers split.
+
+## Round 7 — Fresh eyes for Priya
+
+It's 11:20. You have three Fresh Eyes lines and ten minutes to make them a page.
+
+!!! deliverable "Deliverable"
+    A wiki page `/Training/P##/Fresh Eyes` with **three questions** for Priya, each with the view it came from and one number.
+
+    1. **Overview › Wiki**, find `Training`, hover it, open its **⋯** menu, **Add sub-page**, name it `P##`, save.
+    2. Add `Fresh Eyes` beneath `P##` the same way. Lab 2 adds its readout next to it.
+
+??? pilot "Harbor Pilot · A model page"
+    > 1. **The mandatory Epic is ranked last.** *Compliance: Examination Readiness* carries Priority 1 and a regulator's date in Sprint 18, and sits at row 6 of the Epics backlog. Who decides where it belongs, and when do we tell Security which of its two Epics wins? *(HarborPoint Team › Epics backlog)*
+    > 2. **Our most complete Feature is our least valuable.** `Spending Insights` is 88% done at Business Value 5, while `Instant Card Controls` (value 20, Dana's ask) hasn't started and `Real-Time Fraud Alerts` (value 20) is at 4%. Was that sequence a choice? *(Digital Portfolio › Features backlog, rollup)*
+    > 3. **Our riskiest Feature isn't in our Epic.** `Real-Time Fraud Alerts` is owned and mostly built by Mobile Banking but serves *Fraud Detection & Security*, so a Digital Epic report never shows it. How do we want it reported? *(HarborPoint Team › Features, Node Name)*
+
+    Three questions, three views, three numbers, no adjectives. That's a Fresh Eyes page.
+
+!!! checkpoint "Checkpoint"
+    - [ ] `/Training/P##/Fresh Eyes` exists with three questions, each naming its view
+
+!!! takeaway "Takeaway"
+    Fresh eyes are a one-time asset: write down what looks odd on your first day, with the view that showed it, before the portfolio starts looking normal.
 
 ## Knowledge check
 
@@ -473,15 +687,15 @@ Plans, forecasts and people read backlog order as rank. A mandatory Epic with a 
 
 <div class="quiz" markdown>
 
-**Biometric Login shows 53% by Story Points, and two of its stories (8 points) sit in Resolved, waiting for QA. What should you tell Priya?**
+**A Feature on a real team's backlog reads 40% by Story Points. Which of these would make the bar understate the truth?**
 
-- [ ] It's 53% done, so it's behind schedule
-- [x] Development is further along than 53%, but the work isn't done until it's tested, and testing is the constraint
-- [ ] It's really about 69% done, so report 69%
-- [ ] The rollup is broken and can't be trusted
+- [ ] A story scheduled to the wrong sprint
+- [x] Finished stories left in Resolved, and finished stories with no parent link
+- [ ] A Feature with no Target Date
+- [ ] The Feature being ranked too low
 
 <div class="quiz-why" markdown>
-Rollup counts only Closed work. 69% claims untested work as done; 53% hides where the work is stuck. The useful message names the constraint: one tester for the whole team.
+Rollup counts Closed descendants, reached through Parent links. Finished work in Resolved counts as not done, and finished work with no parent isn't counted at all. The other three faults are real, but they hide the Feature from sprints, plans and priority, not from its own progress bar.
 </div>
 
 </div>
@@ -505,28 +719,27 @@ Only a Delivery Plan puts several teams, dates, milestone markers and dependency
 
 !!! log "Captain's log"
     1. Where does your portfolio *ranking* live today: backlog order, a slide, or someone's head? Do they agree?
-    2. When you report status upward, do you use Epics, Features or stories? Which does your leadership want?
+    2. Of Ruth's nine faults, which three would you find in your own backlog this afternoon? Which one would surprise your leadership most?
     3. Think of a Feature one team "owns" but three build. Whose report shows it, and whose misses it?
-    4. What does "done" mean on your teams' boards, and how much finished-but-not-closed work hides in your progress bars?
-    5. Which of the four lenses do you use least? What question have you been answering the slow way?
+    4. What does "done" mean on your teams' boards, and how much finished-but-not-Closed work hides in your progress bars?
 
 !!! bonus "Extra knots"
-    1. **The program's front window.** Open **Overview › Dashboards** › `HarborPoint Program Overview`. For each widget, note the question it answers and its lens. Which Part 4 question does it *not* answer? Keep your notes for Lab 5's Extra knots.
-    2. **Who spans the most teams?** On the `HarborPoint Team` Epics backlog, expand each Epic into its Features and add **Node Name**. Which Epics have more than one owning team, and which team appears under the most Epics?
-    3. **The Feature that won't close.** On the `HarborPoint Team` Features backlog, find a Feature at 100% progress but still **Active**. Check its **Target Date**. What does it do to a portfolio report? (You'll meet it again in Lab 3 and on Day 3.)
+    1. **Break it again, on purpose.** In your sandbox, move one closed story under `Travel notice in the app` to Resolved, then back. Watch which rollup columns react, and how long they take. Now you know what a lagging bar looks like.
+    2. **The program's front window.** Open **Overview › Dashboards › HarborPoint Program Overview**. For each widget, note the question it answers and its lens. Which of the four lens questions does it *not* answer? Keep your notes for Lab 5.
+    3. **The Feature that won't close.** On the `HarborPoint Team` Features backlog, find a real Feature at 100% progress but still **Active**, Ruth's sixth fault in the wild. Check its **Target Date**. What does it do to a portfolio report? (You'll meet it again in Lab 3 and on Day 3.)
 
 !!! harbor "Back in your own harbor"
     Three moves for your first week back, about 30 minutes in your own Azure DevOps:
 
     1. **Hold your ranking up to the light.** Lay the Epics (or top-level) backlog your leadership treats as the portfolio beside your last written priority list. Note every disagreement, and who could settle it.
-    2. **Build your Feature status view once.** On your Features backlog, add **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. Column settings are per user, so nobody else is affected, and you can retire the "how far along" spreadsheet.
-    3. **Ask one team what "done" means.** Find your most important Feature's owning team board and count the finished-but-not-Closed work. That's how much your progress bars understate.
+    2. **Run Ruth's nine on one real Feature.** Pick your most important Feature and check its tree for each fault: stories parented to the wrong level or to nothing, items in the wrong area, stories on a PI node, finished work in Resolved, missing dates and estimates. Count what you find before you quote its percentage again.
+    3. **Build your Feature status view once.** On your Features backlog, add **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. Column settings are per user, so nobody else is affected, and you can retire the "how far along" spreadsheet.
 
 ## Key takeaways
 
 - **Know where the answer lives.** View and team context decide what you see: the backlog shows six Digital Features, the Epic has eight.
 - **The order is the decision.** Priority fields are opinions; backlog order is the real ranking. When rank and reality disagree, find out who should decide.
-- **Rollup is your status report.** Rollup columns put an Epic's Feature status on one screen. They show how far along the work is, not whether it's the right work.
-- **Match the lens to the question.** The **backlog** for how far, the **form** for why, the **board** for where it's stuck, the **plan** for when. A claim that holds up uses at least two.
+- **Five fields carry every number.** Parent link, Area Path, Iteration Path, State and estimate. Nine faults in those fields hid 7 points of finished work and 7 of unseen scope; check the fields before you believe the bar.
+- **Rollup is your status report.** Rollup columns put an Epic's Feature status on one screen, closed work included. They show how far along the work is, not whether it's the right work.
 - **Progress bars count only Closed.** Resolved work shows as not done, so know what "done" means on a team's board before you quote its percentage.
 - **Owns, serves, builds.** Area Path, Parent link and the children's areas answer three different questions. Cross-team Features hide in the gaps.

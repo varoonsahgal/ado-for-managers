@@ -121,8 +121,31 @@ class GeneratorStructureTests(unittest.TestCase):
         for p in ("P01", "P05"):
             self.assertIn(f"{p} - Omnichannel Service Requests (sandbox)", titles)
             self.assertIn(f"{p} - Instant Card Controls (planning copy)", titles)
-            self.assertEqual(sum(t.startswith(f"{p} - ") for t in titles), 2 + 18 + 20)
+            self.assertIn(f"{p} - Travel Notice Pilot (training)", titles)
+            self.assertEqual(sum(t.startswith(f"{p} - ") for t in titles), (1 + 3 + 11) + (1 + 18) + (1 + 20))
         self.assertNotIn("P06 - Agent queue view", titles)
+        sandbox_teams = [t for t in d["teams"] if t.get("participant")]
+        self.assertTrue(all(t["backlog_levels"] == {"epics": True, "features": True, "stories": True}
+                            for t in sandbox_teams))
+
+    def test_lab1_sandbox_faults(self):
+        d = dataset(participants=2)
+        items = {w["key"]: w for w in d["work_items"]}
+        final = lambda k: {kk: vv for r in items[k]["revisions"] for kk, vv in r["fields"].items()}
+        epic, a, b, c = "P02-L1", "P02-L1-A", "P02-L1-B", "P02-L1-C"
+        self.assertEqual(items[epic]["type"], "Epic")
+        self.assertEqual([items[k]["parent"] for k in (a, b, c)], [epic] * 3)
+        self.assertEqual(items["P02-L1-02"]["parent"], epic)          # skipped its Feature
+        self.assertIsNone(items["P02-L1-03"]["parent"])                # orphan
+        self.assertEqual(final(b)["System.AreaPath"], "HarborPoint\\Training")  # outside the sandbox
+        self.assertNotIn("Microsoft.VSTS.Scheduling.TargetDate", final(b))
+        self.assertEqual(final("P02-L1-07")["System.IterationPath"], "HarborPoint\\PI 4")
+        self.assertEqual(final("P02-L1-01")["System.State"], "Resolved")
+        self.assertEqual(final(c)["System.State"], "Active")
+        self.assertNotIn("Microsoft.VSTS.Scheduling.StoryPoints", final("P02-L1-05"))
+        ranks = [final(k)["Microsoft.VSTS.Common.StackRank"] for k in (c, b, a)]
+        self.assertEqual(ranks, sorted(ranks))                          # A, the Priority 1 Feature, is last
+        self.assertTrue(all(r["by"] == "Ruth Ellison" for k in (epic, a, b, c) for r in items[k]["revisions"]))
 
 
 class WorldBibleFactsTests(unittest.TestCase):
@@ -138,6 +161,7 @@ class WorldBibleFactsTests(unittest.TestCase):
         o = f.out
         self.assertEqual([o["velocity"]["Member Support"][n]["done"] for n in range(9, 14)], [18, 17, 19, 13, 8])
         self.assertEqual(o["lab3_at_risk"], ["F2", "F7", "F9", "F13", "F15", "F19", "F21", "F23"])
+        self.assertEqual(o["lab1"]["P01"]["after"], {"epic": (14, 35), "A": (10, 20), "B": (0, 11), "C": (4, 4)})
         self.assertEqual(o["features"]["F2"]["pct"], 61)
         self.assertEqual(o["security_compliance"]["pct"], 58)
 

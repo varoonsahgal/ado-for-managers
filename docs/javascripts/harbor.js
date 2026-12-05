@@ -3,6 +3,7 @@
    - Participant ID personalization (P## -> your ID)
    - Persistent checkpoints, lab progress and completion
    - Knowledge-check quizzes
+   - Treasure hunts (typed answers, self-checking, scored)
    - Speed-run timers
    - Home-page voyage progress
    Works with Material's instant navigation via document$.
@@ -372,6 +373,138 @@
     });
   }
 
+
+  /* ---------- treasure hunts: type an answer, get it checked, keep score ---------- */
+  function huntNorm(s) { return String(s || "").toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, ""); }
+  function huntMatch(answer, accept) {
+    const n = huntNorm(answer);
+    if (!n) return false;
+    const nums = (String(answer).match(/\d+/g) || []).map((x) => String(parseInt(x, 10)));
+    return String(accept || "").split("|").some((alt) => alt.split("+").every((tok) => {
+      const t = tok.trim();
+      if (!t) return true;
+      if (/^\d+$/.test(t)) return nums.indexOf(String(parseInt(t, 10))) !== -1;
+      return n.indexOf(huntNorm(t)) !== -1;
+    }));
+  }
+
+  function initHunts() {
+    document.querySelectorAll(".md-content .hunt").forEach((hunt, hi) => {
+      if (hunt.dataset.ready) return;
+      hunt.dataset.ready = "1";
+      const qs = Array.from(hunt.querySelectorAll(".hunt-q"));
+      if (!qs.length) return;
+      const key = "hp.hunt:" + pageKey() + ":" + hi;
+      const ranks = (hunt.dataset.ranks || "").split("|").filter(Boolean);
+      const label = hunt.dataset.revealLabel || "Where it lives";
+      let state = store.get(key, []);
+      const save = () => store.set(key, state);
+
+      const head = document.createElement("div");
+      head.className = "hunt-head";
+      head.innerHTML = '<span class="hunt-title"></span><span class="hunt-score"><b>0</b> of ' + qs.length + "</span>" +
+        '<span class="hunt-rank" hidden></span>';
+      head.querySelector(".hunt-title").textContent = hunt.dataset.title || "Treasure hunt";
+      if (hunt.dataset.minutes) {
+        const t = document.createElement("div");
+        t.className = "timer";
+        t.dataset.minutes = hunt.dataset.minutes;
+        t.dataset.label = hunt.dataset.timerLabel || "Clock";
+        head.appendChild(t);
+      }
+      hunt.insertBefore(head, hunt.firstChild);
+      const foot = document.createElement("div");
+      foot.className = "hunt-foot";
+      foot.innerHTML = '<button type="button" class="hunt-reveal">Reveal the rest</button>' +
+        '<button type="button" class="hunt-reset">Start over</button>';
+      hunt.appendChild(foot);
+
+      const score = () => {
+        const ok = state.filter((x) => x === "ok").length;
+        head.querySelector(".hunt-score b").textContent = ok;
+        const r = head.querySelector(".hunt-rank");
+        if (ranks.length) {
+          const ratio = ok / qs.length;
+          const idx = ratio >= 0.85 ? ranks.length - 1 : ratio >= 0.5 ? Math.min(1, ranks.length - 1) : 0;
+          r.textContent = ranks[idx];
+          r.hidden = false;
+        }
+        hunt.classList.toggle("is-complete", ok === qs.length);
+        return ok;
+      };
+
+      const settle = (q, i, how, quiet) => {
+        const input = q.querySelector(".hunt-in");
+        const status = q.querySelector(".hunt-status");
+        state[i] = how;
+        save();
+        q.classList.remove("is-wrong");
+        q.classList.add(how === "ok" ? "is-ok" : "is-shown");
+        input.disabled = true;
+        q.querySelectorAll(".hunt-row button").forEach((b) => { b.disabled = true; });
+        if (how === "ok") status.textContent = "Found it.";
+        else { status.textContent = "Revealed. No point this time."; input.value = q.dataset.answer || ""; }
+        const where = q.querySelector(".hunt-where");
+        if (where) where.dataset.label = label;
+        const ok = score();
+        if (!quiet && how === "ok" && ok === qs.length) {
+          confetti();
+          toast("Full marks!", "Every clue found." + (ranks.length ? " Rating: " + ranks[ranks.length - 1] + "." : ""), ICON.medal);
+        }
+      };
+
+      qs.forEach((q, i) => {
+        q.dataset.tries = "0";
+        const row = document.createElement("form");
+        row.className = "hunt-row";
+        row.innerHTML = '<input class="hunt-in" type="text" autocomplete="off" spellcheck="false" placeholder="Type your answer" aria-label="Your answer">' +
+          '<button type="submit" class="hunt-check">Check</button>' +
+          '<button type="button" class="hunt-show" hidden>Show me</button>' +
+          '<span class="hunt-status" aria-live="polite"></span>';
+        const where = q.querySelector(".hunt-where");
+        if (where) q.insertBefore(row, where); else q.appendChild(row);
+        const input = row.querySelector("input");
+        const status = row.querySelector(".hunt-status");
+        const show = row.querySelector(".hunt-show");
+        row.addEventListener("submit", (e) => {
+          e.preventDefault();
+          if (state[i]) return;
+          if (huntMatch(input.value, q.dataset.accept)) { settle(q, i, "ok"); return; }
+          const tries = (parseInt(q.dataset.tries || "0", 10) || 0) + 1;
+          q.dataset.tries = String(tries);
+          q.classList.remove("is-wrong");
+          void q.offsetWidth;
+          q.classList.add("is-wrong");
+          status.textContent = tries === 1 ? "Not that one. Look again." : "Still not it. Name the item, or use Show me.";
+          if (tries >= 2) show.hidden = false;
+          input.focus();
+        });
+        show.addEventListener("click", () => settle(q, i, "shown"));
+        if (state[i]) settle(q, i, state[i], true);
+      });
+
+      foot.querySelector(".hunt-reveal").addEventListener("click", () => {
+        qs.forEach((q, i) => { if (!state[i]) settle(q, i, "shown", true); });
+      });
+      foot.querySelector(".hunt-reset").addEventListener("click", () => {
+        state = [];
+        save();
+        qs.forEach((q) => {
+          q.classList.remove("is-ok", "is-shown", "is-wrong");
+          q.dataset.tries = "0";
+          const input = q.querySelector(".hunt-in");
+          input.disabled = false;
+          input.value = "";
+          q.querySelectorAll(".hunt-row button").forEach((b) => { b.disabled = false; });
+          q.querySelector(".hunt-show").hidden = true;
+          q.querySelector(".hunt-status").textContent = "";
+        });
+        score();
+      });
+      score();
+    });
+  }
+
   /* ---------- toast ---------- */
   let toastTimer = null;
   function toast(title, text, icon) {
@@ -472,6 +605,7 @@
     initCheckpoints();
     initCompleteButtons();
     initQuizzes();
+    initHunts();
     initTimers();
     initReset();
     initHome();

@@ -11,7 +11,7 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 |:-:|---|:-:|
 | 0:00 | Welcome aboard: set your participant ID, meet HarborPoint | 10 |
 | 0:10 | [Azure DevOps basics](../start/basics.md): work items, Epics and Features, areas and iterations, states. Ends with your sign-in check | 10 |
-| 0:20 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) · Parts 2–4 | 30 |
+| 0:20 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) · Rounds 1–4 | 30 |
 | 0:50 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) · Parts 1–4 | 35 |
 | 1:25 | Break | 10 |
 | 1:35 | **Lab 3** · [Build Your Manager's Query Toolkit](lab-03-query-toolkit.md) · Parts 1–4 | 40 |
@@ -23,7 +23,7 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Today in one picture<b>Map it, answer it, save it, report it</b></p>
 <div class="hp-flow" markdown>
-<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-map-outline: **Lab 1** <em class="hp-big">Map</em> <small>the portfolio and a status view</small></div>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-map-outline: **Lab 1** <em class="hp-big">Map</em> <small>the portfolio, then fix nine faults in your own</small></div>
 <div class="hp-arrow"></div>
 <div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-message-reply-text-outline: **Lab 2** <em class="hp-big">Answer</em> <small>why Mobile fell behind</small></div>
 <div class="hp-arrow"></div>
@@ -36,7 +36,7 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 
 You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman.
 
-1. **Lab 1** maps the portfolio top down: a ranked list of Epics, the Features that serve them, the teams that build them. You leave with a Feature status view built on rollup columns.
+1. **Lab 1** is a game with a point: a treasure hunt through the portfolio, the Epic whose rank and facts disagree, then nine faults Ruth planted in your own sandbox backlog, fixed until the Epic's numbers say you're done. You leave with a Feature status view built on rollup columns, and a feel for the five fields under every number.
 2. **Lab 2** puts that view to work. Dana wants to know why mobile banking has fallen behind; you answer at Feature level by ten, and find that Mobile's points are high but more than half of last sprint's moved no Feature.
 3. **Lab 3** turns those one-off answers into a shared query toolkit, including the at-risk list and the orphan-work query, so nobody has to ask twice.
 4. **Lab 4** turns the toolkit into charts and a one-page status report for Dana, with a color you can defend and asks with names on them.

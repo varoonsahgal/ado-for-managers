@@ -723,7 +723,8 @@ class Generator:
         cal = self.cal
         rng = self.rng("sandbox", pid)
         area = f"Training\\{pid}"
-        keys = []
+        # Lab 1 mini-portfolio: Ruth's nine faults
+        l1_feature_keys, l1_story_keys = self.build_sandbox_lab1(pid, area)
         # Lab 9 planning copy of F5
         f9 = self.new_item(f"{pid}-L9", "Feature", None)
         f9.create(cal.day(14, 3), {
@@ -795,8 +796,66 @@ class Generator:
                 elif st == "Closed":
                     it.transition(cal.day(14, rng.choice([3, 4, 5])), "Closed")
             l11_keys.append(it.key)
-        self.sandbox_rank += l9_keys + l11_keys
-        self.sandbox_features += [f9.key, f11.key]
+        self.sandbox_rank += l1_story_keys + l9_keys + l11_keys
+        self.sandbox_features += l1_feature_keys + [f9.key, f11.key]
+
+    def build_sandbox_lab1(self, pid: str, area: str) -> tuple[list[str], list[str]]:
+        """Section 9, Lab 1: one Epic, three Features and eleven stories with nine planted faults.
+
+        Ruth prepared the set in Sprint 13. Each fault is a different Module 1 fix, and fixing them all
+        moves the Epic from 30% of 30 points to 40% of 35 (sc.SANDBOX_L1_ROLLUP).
+        """
+        cal = self.cal
+        e = self.new_item(f"{pid}-L1", "Epic", None)
+        e.create(cal.day(13, 1), {
+            F_TITLE: f"{pid} - {sc.SANDBOX_L1_EPIC}", F_AREA: full_area(area), F_ITER: full_pi(4), F_PRIORITY: 2,
+            F_START: date_field(cal.start(13)), F_TARGET: date_field(cal.finish(16)),
+            "Microsoft.VSTS.Common.BusinessValue": 13, "Microsoft.VSTS.Common.TimeCriticality": 8,
+            "Microsoft.VSTS.Common.Risk": sc.RISK_LABEL[2], "Microsoft.VSTS.Common.ValueArea": "Business",
+            "System.Description": sc.SANDBOX_L1_EPIC_DESCRIPTION})
+        e.transition(cal.day(13, 1), "Active")
+        e.meta.update(sandbox=pid, lab=1)
+        feats: dict[str, Item] = {}
+        for f in sc.SANDBOX_L1_FEATURES:
+            it = self.new_item(f"{pid}-L1-{f['code']}", "Feature", e.key)
+            fields = {
+                F_TITLE: f"{pid} - {f['title']}", F_AREA: full_area(f["area"] or area), F_ITER: full_pi(4),
+                F_PRIORITY: f["priority"], F_START: date_field(cal.start(f["start"])),
+                "Microsoft.VSTS.Common.BusinessValue": f["bv"], "Microsoft.VSTS.Common.TimeCriticality": f["tc"],
+                "Microsoft.VSTS.Common.Risk": sc.RISK_LABEL[2], "Microsoft.VSTS.Common.ValueArea": "Business",
+                "System.Description": f"<p>{f['description']}</p>"}
+            if f["target"]:
+                fields[F_TARGET] = date_field(cal.finish(f["target"]))
+            it.create(cal.day(13, 1), fields)
+            if f["state"] == "Active":
+                it.transition(cal.day(13, 2) if f["code"] == "C" else cal.day(14, 1), "Active")
+            it.meta.update(sandbox=pid, lab=1, code=f["code"])
+            feats[f["code"]] = it
+        story_keys = []
+        activate_day = {1: 2, 2: 2, 4: 1, 5: 4}  # Sprint 14 day each Sprint 14 story went Active
+        for x in sc.SANDBOX_L1_STORIES:
+            parent = e.key if x["parent"] == "EPIC" else (feats[x["parent"]].key if x["parent"] else None)
+            it = self.new_item(f"{pid}-L1-{x['n']:02d}", "User Story", parent)
+            it.meta.update(sandbox=pid, lab=1, n=x["n"], spec=x)
+            sp = x["sprint"]
+            iteration = full_pi(4) if sp == "PI4" else full_iter(sp)
+            created = cal.day(13, 1) if sp == 13 else cal.day(13, 5 if x["parent"] == "B" else 4)
+            fields = self.story_fields(f"{pid} - {x['title']}", area, x["pts"], (), None, iteration)
+            if x.get("description"):
+                fields["System.Description"] = f"<p>{x['description']}</p>"
+            it.create(created, fields)
+            st = x["state"]
+            if st in ("Active", "Resolved", "Closed"):
+                it.transition(cal.day(13, 3) if sp == 13 else cal.day(14, activate_day.get(x["n"], 2)), "Active")
+            if st == "Resolved":
+                it.transition(cal.day(14, 5), "Resolved", comment=x.get("comment"))
+            elif st == "Closed":
+                if sp == 13:
+                    it.transition(cal.day(13, 8 if x["n"] == 10 else 9), "Closed")
+                else:
+                    it.transition(cal.day(14, 3 if x["n"] == 4 else 4), "Closed")
+            story_keys.append(it.key)
+        return [e.key] + [feats[f["code"]].key for f in sc.SANDBOX_L1_FEATURES], story_keys
 
     # ------------------------------------------------------------------ recent touches
     def add_recent_touches(self):
@@ -1076,7 +1135,8 @@ class Generator:
         for t in sc.DELIVERY_TEAMS:
             out.append(team(t, [(sc.TEAM_AREA[t], False)], (False, True, True), sc.ALL_SPRINTS))
         for p in pids:
-            out.append(team(f"{p} Sandbox", [(f"Training\\{p}", False)], (False, True, True), tuple(range(14, 21)),
+            # Epics on, so the Lab 1 mini-portfolio's Epic shows on the sandbox backlog with its rollup.
+            out.append(team(f"{p} Sandbox", [(f"Training\\{p}", False)], (True, True, True), tuple(range(14, 21)),
                             participant=p))
         return out
 

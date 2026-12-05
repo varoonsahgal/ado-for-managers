@@ -18,7 +18,7 @@ next_hook: "Your scratch queries answered Priya once, and only you can see them.
 !!! briefing "Mission briefing"
     You took a week of leave you'd booked before accepting the job. Now it's Sprint 14, week 2, and one of your 140 unread messages matters: Dana, the EVP, asked Priya why mobile banking has fallen behind.
 
-    Priya needs an answer by ten: a Feature-level picture she can repeat to Dana, not a story-by-story tour. Lab 1 gave you the portfolio's shape; now put it to work. Every claim needs evidence you can open when Marcus asks "how do you know?"
+    Priya needs an answer by ten: a Feature-level picture she can repeat to Dana, not a story-by-story tour. Lab 1 gave you the portfolio's shape and a healthy distrust of unexamined bars; now put both to work. Every claim needs evidence you can open when Marcus asks "how do you know?"
 
     **Done looks like:** five bottom-line-up-front (BLUF) bullets on a wiki page, each backed by a view or query you can open in ten seconds. Parts 1–4 answer Priya's four questions (what each team is on, what shipped, what's unfinished, what needs us); Part 5 turns them into bullets.
 
@@ -412,7 +412,7 @@ Your signal lines already tell one story. Part 5 writes it down.
     A wiki page `/Training/P##/Monday Readout`: your five bullets, with links to the evidence (the table's last column) beneath.
 
     1. Open **Overview › Wiki** and find `Training`.
-    2. Create your `P##` page: hover over `Training`, open its **⋯** menu, choose **Add sub-page**, name it `P##` and save.
+    2. If `P##` doesn't exist yet (Lab 1's Round 7 creates it): hover over `Training`, open its **⋯** menu, choose **Add sub-page**, name it `P##` and save.
     3. Add `Monday Readout` beneath `P##` the same way.
 
     For a starting shape, see `/Templates/Executive Briefing (BLUF)`.

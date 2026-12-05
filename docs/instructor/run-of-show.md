@@ -38,14 +38,14 @@ description: Minute-by-minute plans for three 3-hour sessions, for both cohorts.
 |:-:|:-:|---|---|
 | 9:00 | 1:00 | **Welcome** · 10 | Opening slides and the room rules (below). Everyone opens the course site and enters their ID under **Crew** |
 | 9:10 | 1:10 | **Azure DevOps basics** · 10 | The basics slides, about a minute each; skip any the room already knows. End on "Find four things in HarborPoint": everyone opens the project, which is your sign-in check. Anyone stuck pairs with a neighbor; fix them at the break |
-| 9:20 | 1:20 | **Lab 1** · Parts 2–4 · 30 | Show the lab's opening slide, then let them work. Make sure everyone does Part 3's column setup: Lab 2 needs it |
+| 9:20 | 1:20 | **Lab 1** · Rounds 1–4 · 30 | Pair them up (one drives, one navigates). Show the "How Lab 1 plays" slide, start the Round 1 timer on your screen too, and take hunt scores by show of hands at 7 minutes. In Round 3 walk the room watching for Epics that read **40% of 35**; the two faults most people miss are the Feature in the wrong area and the Feature left Active at 100%. Make sure everyone builds Round 4's rollup view: Lab 2 needs it |
 | 9:50 | 1:50 | **Lab 2** · Parts 1–4 · 35 | In Part 4 they build three signals, not six. Ask for the "Make a call" guesses out loud before Signal E |
 | 10:25 | 2:25 | **Break** · 10 | Fix anyone who couldn't sign in. Walk the room. Who's behind? |
 | 10:35 | 2:35 | **Lab 3** · Parts 1–4 · 40 | Everyone saves queries `01`–`05` in their own **Shared Queries › Training** folder. Day 2 needs `04` |
 | 11:15 | 3:15 | **Lab 4** · Parts 2 and 5 · 30 | Call time at 18 minutes left: the report is the point, not the chart |
-| 11:45 | 3:45 | **Debrief** · 15 | One person gives their Monday readout (Lab 2's bottom line), two read their report. Ask the room for one unsupported claim in each. Close with the field card |
+| 11:45 | 3:45 | **Debrief** · 15 | Three people read one Fresh Eyes line from Lab 1. One person gives their Monday readout (Lab 2's bottom line), two read their report. Ask the room for one unsupported claim in each. Close with the field card |
 
-<div class="hp-session__foot" markdown>**Running late?** In the basics, skip "Four numbers you'll hear all week": each lab teaches its own number. Do Lab 4 Part 2 as a demo on your screen, and give the room its full 18 minutes for the report.</div>
+<div class="hp-session__foot" markdown>**Running late?** In the basics, skip "Four numbers you'll hear all week": each lab teaches its own number. In Lab 1, cut Round 1 to five minutes and call time on Round 3 at seven faults: Ruth says that's what most people find anyway. Do Lab 4 Part 2 as a demo on your screen, and give the room its full 18 minutes for the report.</div>
 </div>
 
 ## Session 2 · The Lighthouse

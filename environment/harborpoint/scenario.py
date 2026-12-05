@@ -829,6 +829,86 @@ SANDBOX_L11_ITEMS = [
     _b(18, "Legacy form migration", None, "Removed", None),
 ]
 
+
+# Lab 1 sandbox mini-portfolio: "Ruth's nine faults". One Epic, three Features and eleven stories in each
+# participant's sandbox, each fault a different Module 1 fix (parent links, area, iteration, state, dates,
+# rank, estimates). Fixed, the Epic reads 40% of 35 points and Feature A 50% of 20 (see SANDBOX_L1_ROLLUP).
+SANDBOX_L1_EPIC = "Travel Notice Pilot (training)"
+SANDBOX_L1_EPIC_DESCRIPTION = (
+    "<p><b>Training copy, prepared by Ruth Ellison.</b> A small pilot from the archive: members tell HarborPoint "
+    "when they travel, so card transactions abroad are not blocked.</p>"
+    "<p>I have roughed up its data the way real backlogs get roughed up. <b>Nine things are wrong.</b> Find them, "
+    "fix them, and the numbers will tell you when you are done. Nothing here is real work: change whatever you "
+    "like.</p>")
+
+
+def _f(code, title, priority, bv, tc, start, target, state, description, area=None):
+    return dict(code=code, title=title, priority=priority, bv=bv, tc=tc, start=start, target=target, state=state,
+                description=description, area=area)
+
+
+# Backlog order before the fix is this list's order: the Priority 1 Feature due soonest sits last (fault 8).
+# target None = no Target Date (fault 7). area "Training" = the parent area, outside the sandbox team (fault 3).
+SANDBOX_L1_FEATURES = [
+    _f("C", "Travel notice policy and limits", 3, 3, 3, 13, 13, "Active",
+       "Discovery with the Fraud team: rules, limits and eligible countries."),
+    _f("B", "Travel notice at the branch and by phone", 2, 8, 5, 15, None, "New",
+       "Branch staff and phone agents record a travel notice for members who do not use the app.", area="Training"),
+    _f("A", "Travel notice in the app", 1, 13, 13, 14, 15, "Active",
+       "Members set, edit and cancel a travel notice in the mobile app."),
+]
+
+
+def _s(n, title, parent, pts, state, sprint, **kw):
+    return dict(n=n, title=title, parent=parent, pts=pts, state=state, sprint=sprint, **kw)
+
+
+# parent: Feature code, "EPIC" (fault 1: skipped its Feature) or None (fault 2: orphan).
+# sprint "PI4" = scheduled to the PI node, not a sprint (fault 4). pts None = never estimated (fault 9).
+SANDBOX_L1_STORIES = [
+    _s(1, "Travel notice saved to member profile", "A", 5, "Resolved", 14,
+       comment="Deployed to the pilot branch on Thursday. Member-facing copy approved by Compliance."),
+    _s(2, "Travel dates picker", "EPIC", 2, "Closed", 14),
+    _s(3, "Push notification when a travel notice expires", None, 3, "New", 15),
+    _s(4, "Choose countries from a list", "A", 3, "Closed", 14),
+    _s(5, "Edit or cancel a travel notice", "A", None, "Active", 14,
+       description="Refinement estimate: 2 points. Agreed in refinement, never entered."),
+    _s(6, "Travel notice applies to all cards on the account", "A", 5, "New", 15),
+    _s(7, "Branch staff can record a travel notice", "B", 5, "New", "PI4"),
+    _s(8, "Phone agents can record a travel notice", "B", 3, "New", 16),
+    _s(9, "Member receives confirmation by their preferred channel", "B", 3, "New", 16),
+    _s(10, "Define travel notice rules with the Fraud team", "C", 2, "Closed", 13),
+    _s(11, "Decide maximum notice length and eligible countries", "C", 2, "Closed", 13),
+]
+
+# (fault id, what is wrong, the fix). The lab's answer key and facts.md both derive from this list.
+SANDBOX_L1_FAULTS = [
+    ("skipped_feature", "Travel dates picker is parented straight to the Epic, skipping its Feature",
+     "Parent it to Travel notice in the app"),
+    ("orphan", "Push notification when a travel notice expires has no parent at all",
+     "Parent it to Travel notice in the app"),
+    ("wrong_area", "Travel notice at the branch and by phone sits in HarborPoint\\Training, outside your team",
+     "Set its Area Path to your sandbox"),
+    ("pi_not_sprint", "Branch staff can record a travel notice is scheduled to the PI 4 node, not a sprint",
+     "Set its Iteration Path to Sprint 15"),
+    ("resolved_not_closed", "Travel notice saved to member profile is deployed but left in Resolved",
+     "Close it"),
+    ("feature_left_active", "Travel notice policy and limits is still Active with every story Closed and its date past",
+     "Close the Feature"),
+    ("no_target", "Travel notice at the branch and by phone has no Target Date",
+     "Set it to the end of Sprint 16"),
+    ("rank_last", "Travel notice in the app (Priority 1, value 13, due soonest) is ranked last of the three",
+     "Drag it to the top of your Features backlog"),
+    ("unestimated", "Edit or cancel a travel notice has no Story Points; refinement agreed 2",
+     "Enter 2 Story Points"),
+]
+
+# Rollup by Story Points (Closed only), (done, total), before and after the nine fixes.
+SANDBOX_L1_ROLLUP = {
+    "before": {"epic": (9, 30), "A": (3, 13), "B": (0, 11), "C": (4, 4)},
+    "after": {"epic": (14, 35), "A": (10, 20), "B": (0, 11), "C": (4, 4)},
+}
+
 PROGRESS_COMMENTS = [
     "Progress update: implementation underway, no blockers.",
     "Paired on this today; remaining work is error handling.",

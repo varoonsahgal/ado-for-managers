@@ -659,17 +659,32 @@
     <div>
       <div class="eyebrow">Lab 1 · Module 1 · A manager's view of Azure DevOps</div>
       <h2>Explore HarborPoint's Transformation Program</h2>
-      <div class="msg tone-teal"><div class="av">PR</div><div><div class="who"><b>Priya Raman</b>Director, Digital Banking · 8:12 AM</div><p class="say">Before you meet the teams, learn the portfolio. By lunch, tell me what every Digital Feature is for, who's building it and how far along it is.</p></div></div>
-      <div class="lab-meta"><span class="chip">30 min in class</span><span class="chip"><span class="sea" data-s="1"><i></i><i></i><i></i><i></i></span>Calm</span><span class="chip">You: Delivery Manager, Digital Banking</span></div>
+      <div class="msg tone-teal"><div class="av">PR</div><div><div class="who"><b>Priya Raman</b>Director, Digital Banking · 8:12 AM</div><p class="say">Before you meet the teams, learn the portfolio. I've got ten minutes at 11:30. Don't bring me a status report; bring me <b>three things that look odd</b>. Everyone who's been here six months has stopped seeing them.</p></div></div>
+      <div class="lab-meta"><span class="chip">30 min in class · 4 rounds</span><span class="chip"><span class="sea" data-s="2"><i></i><i></i><i></i><i></i></span>Choppy</span><span class="chip">In pairs: one drives, one navigates</span></div>
     </div>
-    <div class="lab-art"><figure class="win"><div class="bar"><i></i><i></i><i></i><span>Work item form › Feature › Mobile Check Deposit 2.0</span></div><img src="../assets/shots/lab01-f2-work-item-form.png" alt=""></figure><div class="lab-num">01</div></div>
+    <div class="lab-art"><figure class="win"><div class="bar"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Epics</span></div><img src="../assets/shots/lab01-epics-backlog.png" alt=""></figure><div class="lab-num">01</div></div>
   </div>
-  <aside class="notes"><p>Six teams, six Epics, twenty-four Features, and you've never seen any of them. Work top down: priority, Epic, Feature. Drop to stories only when a Feature question needs evidence.</p></aside>
+  <aside class="notes"><p>Six teams, six Epics, twenty-four Features, and you've never seen any of them. Pair people up now: one drives Azure DevOps, the other reads the clues and types answers into the lab page. Swap after Round 2.</p></aside>
+</section>
+
+<section class="slide chart-paper d1" data-title="How Lab 1 plays" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Four rounds, thirty minutes, keep score</div>
+    <h2>You type the answers. The page checks them.</h2>
+    <div class="grid4 mt-l">
+      <div class="card accent" style="--c:var(--plum)"><span class="tag" style="color:var(--plum)">Round 1 · 7 min</span><h3>Treasure hunt</h3><p>Eight clues about a portfolio you've never seen. Any view you like.</p></div>
+      <div class="card accent" style="--c:var(--navy)"><span class="tag">Round 2 · 5 min</span><h3>Spot the odd one out</h3><p>Six Epics in rank order. One row's position disagrees with its own fields.</p></div>
+      <div class="card accent" style="--c:var(--coral)"><span class="tag" style="color:var(--coral)">Round 3 · 13 min</span><h3>Ruth's nine faults</h3><p>Your own sandbox backlog, nine planted faults. Fix them until the Epic reads <b>40% of 35</b>.</p></div>
+      <div class="card accent" style="--c:var(--teal)"><span class="tag">Round 4 · 5 min</span><h3>Now for real</h3><p>Priya's portfolio on one screen, and the 107 points it hides.</p></div>
+    </div>
+    <div class="callout key mt-l" style="font-size:26px"><b class="t">Rules</b>Rounds 1, 2 and 4 are read-only on the six real teams. Round 3 is your sandbox: change anything. Two misses on a clue and a <b>Show me</b> button appears; a revealed answer scores nothing.</div>
+  </div>
+  <aside class="notes"><p>Start the Round 1 timer on your screen as well as theirs. Ranks: Deckhand, Bosun, Harbor Pilot. Every round ends with one "Fresh Eyes" line for Priya; Round 7, after class, turns the lines into a wiki page.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="The order is the decision" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Read the portfolio as a ranked list</div>
+    <div class="eyebrow"><span class="pip"></span>Round 2 · Read the portfolio as a ranked list</div>
     <h2>Three Epics say Priority 1. Only one can be first.</h2>
     <figure class="win mt" style="position:relative"><div class="bar"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Epics</span></div><img src="../assets/shots/lab01-epics-backlog.png" alt="Six Epics in portfolio order; the mandatory Compliance Epic carries Priority 1 and is ranked last."><span class="pin" style="--x:5.8%; --y:93%">!</span></figure>
     <div class="grid3 mt">
@@ -681,9 +696,54 @@
   <aside class="notes"><p>The Compliance Epic was added in Sprint 12 and nobody re-ranked. Security owns both #1 and #6. Question to write down: when they collide, which one wins? Lab 7 answers it.</p></aside>
 </section>
 
+<section class="slide chart-paper d1" data-title="Round 3 · Ruth's nine faults" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Round 3 · your sandbox · P## Sandbox › Epics, rollup columns on</div>
+    <h2>Nine faults. Five fields. One Epic that tells you when you're done.</h2>
+    <div class="split wide-l mt" style="align-items:start">
+      <div class="grid3 compact">
+        <div class="card"><h3>Skipped a level</h3><p>A story parented to the Epic, not its Feature.</p></div>
+        <div class="card"><h3>Orphan</h3><p>A story with no parent at all.</p></div>
+        <div class="card"><h3>Wrong area</h3><p>A Feature outside your team's area: gone from your backlog.</p></div>
+        <div class="card"><h3>PI, not sprint</h3><p>A story scheduled to the PI node.</p></div>
+        <div class="card"><h3>Finished, not done</h3><p>Deployed and approved, still Resolved.</p></div>
+        <div class="card"><h3>Done but open</h3><p>Every story Closed, the Feature still Active.</p></div>
+        <div class="card"><h3>No date</h3><p>A Feature no plan can place.</p></div>
+        <div class="card"><h3>Ranked wrong</h3><p>Fields say first, position says last.</p></div>
+        <div class="card"><h3>Unrecorded size</h3><p>An estimate in the Description, not the field.</p></div>
+      </div>
+      <div>
+        <div class="stat sm"><b style="--c:var(--coral)">30% of 30</b><span>where the Epic <b>starts</b></span></div>
+        <div class="stat sm mt"><b style="--c:var(--teal)">40% of 35</b><span>where it <b>ends</b> when all nine are fixed</span></div>
+        <div class="callout insight mt"><b class="t">Parent · Area · Iteration · State · Estimate</b>Every number a manager quotes rests on these five fields being right.</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p>Don't name the items; the clues on the lab page name the kind of fault, and they find the item. Walk the room and watch the Epic rows: 30% of 30 at the start, 40% of 35 when done, Travel notice in the app at 50% of 20 and on top. Ruth's line: most new delivery managers find seven. The two most missed are the wrong area (the Feature isn't on the backlog, so nobody looks for it) and the Feature left Active at 100%.</p></aside>
+</section>
+
+<section class="slide reefy d1" data-title="Reef: the Feature that got better without code" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
+  <div class="content">
+    <div class="eyebrow"><svg class="icon sm" style="--c:#ff9c86"><use href="#i-reef"/></svg>Reef ahead</div>
+    <h2>Travel notice in the app: 23% to 50%. Nobody wrote a line of code.</h2>
+    <div class="split wide-l mt" style="align-items:start">
+      <div>
+        <div class="grid2">
+          <div class="stat sm"><b style="--c:#ff9c86">7</b><span>points of <b>finished</b> work the bar couldn't see: Resolved, or linked to the wrong parent</span></div>
+          <div class="stat sm"><b style="--c:#e6b450">7</b><span>points of <b>unseen scope</b>: an orphan and an estimate nobody typed</span></div>
+        </div>
+        <p class="big mt" style="font-size:25px">A progress bar measures <b>data discipline</b> as much as progress.</p>
+        <div class="callout mt" style="--c:#ff9c86; background:rgba(255,255,255,.08); color:#f6e6e1"><b class="t">Before you quote a percentage</b>Ask what "done" means on that team's board, and whether the links under the bar are whole. Mobile Banking has 11 points of finished code sitting in Resolved right now.</div>
+      </div>
+      <div class="meter" style="height:62px; align-self:center"><i style="--w:40%; --c:var(--teal)">14 done</i><i style="--w:60%; --c:rgba(255,255,255,.18)">21 left · the Epic after the fixes</i></div>
+    </div>
+  </div>
+  <aside class="notes"><p>Four of the nine fixes didn't move the Epic's bar at all: area, iteration, the Feature's state and its date. The bar is one lens. A Feature with no date, in the wrong area, scheduled to no sprint, is invisible to three others. The trap in the other direction: closing work because it would improve the bar. The Discussion on the Resolved story is the evidence that this fix was honest.</p></aside>
+</section>
+
 <section class="slide chart-paper d1" data-title="The invisible 107 points" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Rollup: one screen of Feature status</div>
+    <div class="eyebrow"><span class="pip"></span>Round 4 · Rollup: one screen of Feature status</div>
     <h2>The Epic says 58%. Where did 107 points go?</h2>
     <figure class="win mt"><div class="bar"><i></i><i></i><i></i><span>Boards › Backlogs › Digital Portfolio › Features (Parents on, three rollup columns)</span></div><img src="../assets/shots/lab01-digital-features-rollup.png" alt="Digital Features with Progress by Story Points, Sum of Story Points and Progress by all Work Items rollup columns."></figure>
     <div class="mt">
@@ -691,12 +751,12 @@
       <p class="small mt-s">A backlog never shows closed items at its own level, but the Epic's rollup still counts them: <b>Mobile App Redesign</b> (55) and <b>Paperless Statements</b> (52). Find them in the Features board's Closed column.</p>
     </div>
   </div>
-  <aside class="notes"><p>Setup: team Digital Portfolio, Features level, Parents on, add Progress by Story Points, Sum of Story Points, Progress by all Work Items. A parent's percentage can look healthier than the children you're looking at.</p></aside>
+  <aside class="notes"><p>Setup: team Digital Portfolio, Features level, Parents on, add Progress by Story Points, Sum of Story Points, Progress by all Work Items. A parent's percentage can look healthier than the children you're looking at. They just watched their own Feature C vanish from the backlog when they closed it: same mechanism.</p></aside>
 </section>
 
 <section class="slide night d1" data-title="Make a call: is 88% good news?" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Make a call</div>
+    <div class="eyebrow"><span class="pip"></span>Round 4 · Make a call</div>
     <h2>Spending Insights is 88% done. Good news?</h2>
     <div class="split mt" style="align-items:start">
       <div class="poll" data-reveal=".ans">
@@ -720,7 +780,7 @@
 
 <section class="slide chart-paper d1" data-title="Four lenses on one Feature" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Same Feature, four views: Mobile Check Deposit 2.0</div>
+    <div class="eyebrow"><span class="pip"></span>Round 5, after class · Same Feature, four views: Mobile Check Deposit 2.0</div>
     <h2>Match the lens to the question</h2>
     <div class="grid4 mt-l lenses">
       <div class="card accent" style="--c:var(--navy)"><svg class="icon" style="--c:var(--navy)"><use href="#i-layers"/></svg><span class="tag">Backlog + rollup</span><h3>How far?</h3><p>Every Feature at once. Can't say <i>why</i>.</p></div>
@@ -730,31 +790,12 @@
     </div>
     <div class="callout insight mt-l" style="font-size:28px"><b class="t">The habit</b>A status claim that holds up uses at least <b>two</b> lenses.</div>
   </div>
-  <aside class="notes"><p>Example: "61% done, deadline in days" takes the backlog and the calendar. Look, but don't drag: on a Delivery Plan, dragging a card moves the real work item for everyone.</p></aside>
-</section>
-
-<section class="slide reefy d1" data-title="Reef: progress bars count only Closed" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
-  <div class="content">
-    <div class="eyebrow"><svg class="icon sm" style="--c:#ff9c86"><use href="#i-reef"/></svg>Reef ahead</div>
-    <h2>Biometric Login says 53%. It's further along.</h2>
-    <div class="split wide-r mt" style="align-items:start">
-      <div>
-        <div class="grid2">
-          <div class="stat sm"><b style="--c:#ff9c86">8</b><span>points of Biometric Login (2 stories) waiting in <b>Resolved</b></span></div>
-          <div class="stat sm"><b style="--c:#e6b450">1</b><span>tester for the whole Mobile team</span></div>
-        </div>
-        <p class="big mt" style="font-size:25px">Rollup counts only <b>Closed</b>. Close those two stories and Biometric Login reads about <b>69%</b>.</p>
-        <div class="callout mt" style="--c:#ff9c86; background:rgba(255,255,255,.08); color:#f6e6e1"><b class="t">Before you quote a percentage</b>Find out what "done" means on that team's board.</div>
-      </div>
-      <figure class="win" style="max-height:580px"><div class="bar"><i></i><i></i><i></i><span>Boards › Boards › Mobile Banking › Stories</span></div><img src="../assets/shots/lab01-mobile-stories-resolved.png" alt="Mobile Banking's Stories board with Resolved work waiting for QA and column headers over their WIP limits." style="object-fit:cover; object-position:top; height:470px"></figure>
-    </div>
-  </div>
-  <aside class="notes"><p>Across Mobile, three stories (11 finished points) wait for the same tester, and the Active column reads 16/5 against a WIP limit of 5. Don't report 69%: that claims untested work as done. Don't report 53% bare either: it hides where the work is stuck. Name the constraint, one tester.</p></aside>
+  <aside class="notes"><p>One minute, as a preview: Round 5 is an after-class round. Example: "61% done, deadline in days" takes the backlog and the calendar. Look, but don't drag: on a Delivery Plan, dragging a card moves the real work item for everyone.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="Owns, serves, builds" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Three questions managers mix up</div>
+    <div class="eyebrow"><span class="pip"></span>Round 6, after class · Three questions managers mix up</div>
     <h2>Owns ≠ serves ≠ builds</h2>
     <div class="split wide-r mt" style="align-items:start">
       <div>
@@ -786,14 +827,14 @@
       <ol class="keys">
         <li><b>Know where the answer lives.</b></li>
         <li><b>The order is the decision.</b></li>
+        <li><b>Five fields carry every number.</b></li>
         <li><b>Rollup is your status report.</b></li>
-        <li><b>Match the lens to the question.</b></li>
         <li><b>Progress bars count only Closed.</b></li>
         <li><b>Owns, serves, builds.</b></li>
       </ol>
     </div>
   </div>
-  <aside class="notes"><p><b>Know where the answer lives.</b> View and team context decide what you see: the backlog shows six Digital Features, the Epic has eight.</p><p><b>The order is the decision.</b> Priority fields are opinions; backlog order is the real ranking. When rank and reality disagree, find out who should decide.</p><p><b>Rollup is your status report.</b> Rollup columns put an Epic's Feature status on one screen. They show how far along the work is, not whether it's the right work.</p><p><b>Match the lens to the question.</b> The <b>backlog</b> for how far, the <b>form</b> for why, the <b>board</b> for where it's stuck, the <b>plan</b> for when. A claim that holds up uses at least two.</p><p><b>Progress bars count only Closed.</b> Resolved work shows as not done, so know what "done" means on a team's board before you quote its percentage.</p><p><b>Owns, serves, builds.</b> Area Path, Parent link and the children's areas answer three different questions. Cross-team Features hide in the gaps.</p><p>Generated from Lab 1's one thing and Key takeaways. Ask: which of these would have changed a decision you made last month?</p></aside>
+  <aside class="notes"><p><b>Know where the answer lives.</b> View and team context decide what you see: the backlog shows six Digital Features, the Epic has eight.</p><p><b>The order is the decision.</b> Priority fields are opinions; backlog order is the real ranking. When rank and reality disagree, find out who should decide.</p><p><b>Five fields carry every number.</b> Parent link, Area Path, Iteration Path, State and estimate. Nine faults in those fields hid 7 points of finished work and 7 of unseen scope; check the fields before you believe the bar.</p><p><b>Rollup is your status report.</b> Rollup columns put an Epic's Feature status on one screen, closed work included. They show how far along the work is, not whether it's the right work.</p><p><b>Progress bars count only Closed.</b> Resolved work shows as not done, so know what "done" means on a team's board before you quote its percentage.</p><p><b>Owns, serves, builds.</b> Area Path, Parent link and the children's areas answer three different questions. Cross-team Features hide in the gaps.</p><p>Generated from Lab 1's one thing and Key takeaways. Ask: which of these would have changed a decision you made last month?</p></aside>
 </section>
 
 <!-- ---------- Lab 2 ---------- -->

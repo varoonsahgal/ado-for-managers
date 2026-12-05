@@ -184,6 +184,23 @@ EXPECTED = {
         15: ("Bug", "Active", None, None, None, "Training"), 16: ("Bug", "Active", None, None, None, "P"),
         17: ("User Story", "Removed", None, None, None, "P"), 18: ("User Story", "Removed", None, None, None, "P"),
     },
+    "sandbox_l1": {  # Lab 1 mini-portfolio: Ruth's nine faults (World Bible section 9)
+        "epic": "Travel Notice Pilot (training)",
+        "before": {"epic": (9, 30), "A": (3, 13), "B": (0, 11), "C": (4, 4)},
+        "after": {"epic": (14, 35), "A": (10, 20), "B": (0, 11), "C": (4, 4)},
+        "faults": {
+            "skipped_feature": ["Travel dates picker"],
+            "orphan": ["Push notification when a travel notice expires"],
+            "wrong_area": ["Travel notice at the branch and by phone"],
+            "pi_not_sprint": ["Branch staff can record a travel notice"],
+            "resolved_not_closed": ["Travel notice saved to member profile"],
+            "feature_left_active": ["Travel notice policy and limits"],
+            "no_target": ["Travel notice at the branch and by phone"],
+            "rank_last": ["Travel notice in the app"],
+            "unestimated": ["Edit or cancel a travel notice"],
+        },
+        "rank_order": ["C", "B", "A"],
+    },
     "default_team_areas": [("", False), ("Digital", True), ("Security", True), ("Core Platform", True),
                            ("Branch Experience", True), ("Member Support", True)],
 }
@@ -472,6 +489,7 @@ class Facts:
         self.staleness_facts()
         self.lab9_facts()
         self.sandbox_facts()
+        self.lab1_sandbox_facts()
         self.team_facts()
         return self
 
@@ -714,7 +732,9 @@ class Facts:
 
     def portfolio_queries(self):
         E, now = EXPECTED, self.now
-        feats = [w for w in self.items if w.type == "Feature"]  # all Features, sandboxes included
+        # Real Features only: every portfolio query fences out HarborPoint\\Training, and the sandboxes hold
+        # Features that would otherwise match (Lab 1's Priority 1 Feature due in Sprint 15, one with no date).
+        feats = [w for w in self.items if w.type == "Feature" and self.real(w)]
         horizon = (now + dt.timedelta(days=21)).date()
         risk = []
         for f in feats:
@@ -744,7 +764,7 @@ class Facts:
         self.check("e2.features", E["e2_features"], dict(count=len(e2), Closed=c["Closed"], Active=c["Active"],
                                                          New=c["New"]))
         self.check("f9.child_areas", E["f9_child_areas"], len(self.out["features"]["F9"]["child_areas"]))
-        epics = sorted([w for w in self.items if w.type == "Epic"],
+        epics = sorted([w for w in self.items if w.type == "Epic" and self.real(w)],  # sandbox Epics sit in Training
                        key=lambda w: w.snaps[0]["Microsoft.VSTS.Common.StackRank"])
         self.check("epic_order", E["epic_order"], [e.key for e in epics])
         self.check("e6_created", E["e6_created"], self.sprint_day_of(self.by_key["E6"].created))
@@ -917,6 +937,67 @@ class Facts:
                        len(kyle) == 2 and all((self.now.date() - w.times[-1].date()).days >= 25 for w in kyle))
         self.out["sandboxes"] = res
 
+    def lab1_sandbox_facts(self):
+        """Ruth's nine faults: each sandbox Epic carries the planted problems, and the fixes land on the numbers."""
+        E = EXPECTED["sandbox_l1"]
+        epics = [w for w in self.items if w.type == "Epic" and w.title.endswith(E["epic"])]
+        strip = lambda w: w.title.split(" - ", 1)[1]
+        rank = lambda w: w.snaps[0]["Microsoft.VSTS.Common.StackRank"]
+        res = {}
+        for e in epics:
+            pid = e.title.split(" - ")[0]
+            area = f"{P}\\Training\\{pid}"
+            feats = sorted([w for w in self.items if w.type == "Feature" and w.parent == e.key], key=rank)
+            code = {f.key: f.key.rsplit("-", 1)[1] for f in feats}
+            stories = [w for w in self.items if w.type == "User Story" and w.key.startswith(f"{pid}-L1-")]
+            fkeys = {f.key for f in feats}
+
+            def roll(ws, fix=False):
+                pts = lambda w: (w.pts() or (2 if fix else 0))
+                done = lambda w: w.final["System.State"] == "Closed" or (fix and w.final["System.State"] == "Resolved")
+                return (sum(pts(w) for w in ws if done(w)), sum(pts(w) for w in ws))
+
+            under_epic = [w for w in stories if w.parent == e.key or w.parent in fkeys]
+            before = {"epic": roll(under_epic), **{code[f.key]: roll([w for w in stories if w.parent == f.key]) for f in feats}}
+            # After the fixes: the Epic-parented story and the orphan belong to Feature A, the Resolved story
+            # closes, the unestimated story gets its 2 points.
+            a_key = next(f.key for f in feats if code[f.key] == "A")
+            intended = lambda w: a_key if (w.parent in (None, e.key)) else w.parent
+            after = {"epic": roll(stories, fix=True),
+                     **{code[f.key]: roll([w for w in stories if intended(w) == f.key], fix=True) for f in feats}}
+            self.check(f"lab1.{pid}.rollup_before", E["before"], before)
+            self.check(f"lab1.{pid}.rollup_after", E["after"], after)
+            kids = {f.key: [w for w in stories if w.parent == f.key] for f in feats}
+            faults = {
+                "skipped_feature": [strip(w) for w in stories if w.parent == e.key],
+                "orphan": [strip(w) for w in stories if not w.parent],
+                "wrong_area": [strip(f) for f in feats if f.area != area],
+                "pi_not_sprint": [strip(w) for w in stories if self.sprint_of_path(w.final["System.IterationPath"]) is None],
+                "resolved_not_closed": [strip(w) for w in stories if w.final["System.State"] == "Resolved"],
+                "feature_left_active": [strip(f) for f in feats if f.final["System.State"] == "Active" and kids[f.key]
+                                        and all(w.final["System.State"] == "Closed" for w in kids[f.key])],
+                "no_target": [strip(f) for f in feats if not f.final.get("Microsoft.VSTS.Scheduling.TargetDate")],
+                "rank_last": [strip(feats[-1])] if feats else [],
+                "unestimated": [strip(w) for w in stories if w.final.get("Microsoft.VSTS.Scheduling.StoryPoints") is None],
+            }
+            self.check(f"lab1.{pid}.faults", E["faults"], faults)
+            self.check(f"lab1.{pid}.rank_order", E["rank_order"], [code[f.key] for f in feats])
+            self.check(f"lab1.{pid}.wrong_area_is_training", f"{P}\\Training",
+                       next((f.area for f in feats if f.area != area), None))
+            self.check(f"lab1.{pid}.pi_node", f"{P}\\PI 4",
+                       next((w.final["System.IterationPath"] for w in stories
+                             if self.sprint_of_path(w.final["System.IterationPath"]) is None), None))
+            self.check(f"lab1.{pid}.epic_active", "Active", e.final["System.State"])
+            self.check(f"lab1.{pid}.titles_prefixed", True,
+                       all(w.title.startswith(f"{pid} - ") for w in [e] + feats + stories))
+            self.check(f"lab1.{pid}.ruth_made_it", True,
+                       all(r["by"] == "Ruth Ellison" for w in [e] + feats + stories for r in w.revs))
+            res[pid] = dict(before=before, after=after, faults={k: v[0] for k, v in faults.items() if v})
+        sandboxes = [t for t in self.data["teams"] if t.get("participant")]
+        self.check("lab1.one_epic_per_sandbox", len(sandboxes), len(epics))
+        self.check("team.sandbox_epics_level", True, all(t["backlog_levels"]["epics"] for t in sandboxes))
+        self.out["lab1"] = res
+
     def team_facts(self):
         E = EXPECTED
         teams = {t["name"]: t for t in self.data["teams"]}
@@ -1019,6 +1100,17 @@ class Facts:
         L.append(f"\n## Lab 9 forecast (sandbox planning copies)\n\n- {o['lab9']}")
         L.append(f"- Digital Accounts backlog (top 20 open): {o['da_backlog_top']}")
         L.append(f"\n## Sandboxes\n\n- {o['sandboxes']}")
+        L.append("\n## Lab 1 sandbox: Ruth's nine faults (rollup by Story Points, done/total)\n")
+        L.append("| Sandbox | Epic before | Epic after | A before | A after | B | C |")
+        L.append("|---|---|---|---|---|---|---|")
+        for pid, r in sorted(o.get("lab1", {}).items()):
+            b, a = r["before"], r["after"]
+            L.append(f"| {pid} | {fmt(b['epic'])} | {fmt(a['epic'])} | {fmt(b['A'])} | {fmt(a['A'])} | {fmt(a['B'])} | {fmt(a['C'])} |")
+        first = next(iter(sorted(o.get("lab1", {}).items())), None)
+        if first:
+            L.append("")
+            for k, v in first[1]["faults"].items():
+                L.append(f"- `{k}`: {v}")
         L.append("\n## All checks\n")
         L.append("| Check | Result |")
         L.append("|---|---|")
