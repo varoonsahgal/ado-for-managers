@@ -189,7 +189,7 @@ Carry-over shows only as the gap: Mobile planned 62 and completed 44. Another te
 `Mobile Check Deposit 2.0` is due in a few working days, so start there.
 
 !!! challenge "Challenge: Will Mobile Check Deposit 2.0 make it?"
-    Give a yes or no, and three pieces of evidence that would convince Marcus. Answer at Feature level; open stories only as evidence. Ten minutes, in pairs; the hints are there if you stall.
+    Give a yes or no, and three pieces of evidence that would convince Marcus. Answer at Feature level; open stories only as evidence. Ten minutes; the hints are there if you stall.
 
 <div class="timer" data-minutes="10" data-label="Investigation"></div>
 

@@ -44,8 +44,7 @@ Welcome aboard. Before you meet the teams, learn the portfolio. I've got ten min
 
 ## How this lab plays
 
-- **Pair up.** One drives Azure DevOps, the other reads the clues and types the answers. Swap after Round 2.
-- **Type your answers into the boxes.** They check themselves. Two misses and a **Show me** button appears; a revealed answer scores nothing.
+- **Work on your own.** Type your answers into the boxes. They check themselves. Two misses and a **Show me** button appears; a revealed answer scores nothing.
 - **Rounds 1, 2 and 4 are read-only** on the six real teams. **Round 3 is in your sandbox**, where anything goes.
 - **Keep a Fresh Eyes list.** Each round ends with one line for Priya. After class, Round 7 turns them into a page.
 - **Access:** Basic. Teams you'll use: `HarborPoint Team`, `Digital Portfolio`, `Mobile Banking` and your own `P## Sandbox` ([environment map](../start/environment.md)). Column and view options are saved per user: change them freely.
@@ -241,7 +240,7 @@ Every number a manager quotes from Azure DevOps rests on five fields being right
 !!! challenge "Challenge: Beat Ruth"
     Each clue names a *kind* of fault. Find the item, type its name, then fix it in Azure DevOps. Watch the Epic's bar as you go: it ends at **40% of 35 points**, and `P## - Travel notice in the app` ends at **50% of 20**. Everything you touch is yours; nothing here is real work.
 
-    **Scoring, in pairs, twelve minutes.** Ruth's average new delivery manager finds seven. Seven makes you a Bosun; all nine, a Harbor Pilot. Halfway through, check the Epic's total: if it still reads **30**, you haven't found the orphan yet.
+    **Scoring: twelve minutes.** Ruth's average new delivery manager finds seven. Seven makes you a Bosun; all nine, a Harbor Pilot. Halfway through, check the Epic's total: if it still reads **30**, you haven't found the orphan yet.
 
     **When time is called**, stop hunting. Open *Which fix changed which number* below and make the fixes you missed with the room, so your Epic reads **40% of 35** before Round 4.
 

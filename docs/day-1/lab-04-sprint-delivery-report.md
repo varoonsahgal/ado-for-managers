@@ -304,7 +304,7 @@ True data tells false stories easily, and you'll spot a misleading chart faster 
     **The lie:** the pie counts **matches**, not risks, and weighs each the same. You triaged these eight in Lab 3: three are nearly done, Member Support's two are a data problem and an unknown, and the three real delivery risks include *both* of Mobile's. The honest view is your triage table: three rows, each with what's left against the time left. Day 2's [Lab 5](../day-2/lab-05-command-center.md) puts this same query on a dashboard tile, where it says **8** in red, and you'll fix it there.
 
 !!! challenge "Challenge: Catch two more · 5 minutes"
-    Your instructor shows two real HarborPoint views, each with a headline. For each, write **what makes it misleading** and **what you'd show instead**. Pairs; two lines each.
+    Your instructor shows two real HarborPoint views, each with a headline. For each, write **what makes it misleading** and **what you'd show instead**. Two lines each.
 
     1. **"The bug situation is under control."** The last two bars of Mobile Banking's bug Burndown widget at the bottom of **Overview › Dashboards › HarborPoint Program Overview**.
     2. **"Mobile Banking delivers 70% more than Digital Accounts."** The Sprint 13 **Completed** bars on the two teams' Velocity reports.

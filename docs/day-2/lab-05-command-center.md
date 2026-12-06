@@ -27,7 +27,7 @@ next_hook: "A steering slide just did what your legend forbids: Mobile Banking's
     - five written questions the page must answer (Part 1)
     - `P## - Digital Command Center`, with a header and every widget tied to one of those questions (Parts 2–4)
     - `P## - Digital Banking Exec View`, six widgets or fewer (Part 5)
-    - a partner who answers your five questions from your dashboard in thirty seconds (Part 6)
+    - a dashboard that answers your five questions in thirty seconds, cold (Part 6)
 
 <div class="msg" data-initials="PR" data-tone="teal" markdown>
 <p class="msg-head"><strong>Priya Raman</strong><span>Director, Digital Banking · 8:05 AM</span></p>
@@ -519,14 +519,14 @@ Top row: *is anything on fire?* Second row: *where are the Features?* Below: dia
 </div>
 
 !!! challenge "Challenge: The 30-second test"
-    Pair up. Your partner opens your **Command Center** (**Overview › Dashboards**, filter by your `P##`). Read them your five Part 1 questions and start a 30-second timer. They answer from the dashboard alone, with no queries and no help from you. Then swap.
+    Close every other tab, open your **Command Center** cold (**Overview › Dashboards**, filter by your `P##`), and start a 30-second timer. Answer your five Part 1 questions from the dashboard alone: no queries, no scrolling past the first screen, and say each answer out loud so you can't fudge it.
 
-    Score one point per correct answer. Anything under 5/5 tells you which widget to fix, move or rename.
+    Score one point per answer you gave inside the time with no hesitation. Anything under 5/5 tells you which widget to fix, move or rename. Better still, send the link to a colleague later and watch them try.
 
 <div class="timer" data-minutes="1" data-label="30-second test: call time at 0:30"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Notice *where* your partner hesitates. Unsure what a number means: a **title or legend** problem. Unsure where to look: a **layout** problem. A wrong answer: a **scope** problem.
+    Notice *where* you hesitated. Unsure what a number means: a **title or legend** problem. Unsure where to look: a **layout** problem. A wrong answer: a **scope** problem.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
     The usual fixes: titles that are questions or plain statements (`Urgent bugs (P1-P2, both teams)` beats `Query Tile`), team names in every team-scoped title, the answer to Q5 in the top row, and the diagnostics below the fold.
@@ -550,7 +550,7 @@ Top row: *is anything on fire?* Second row: *where are the Features?* Below: dia
 !!! checkpoint "Checkpoint"
     - [ ] I opened my dashboard's **Security** dialog and know who can edit it
     - [ ] My header names an owner and a review cadence
-    - [ ] A partner scored my dashboard in the 30-second test, and I fixed at least one thing they stumbled on
+    - [ ] I ran the 30-second test cold, and I fixed at least one thing I stumbled on
 
 !!! takeaway "Takeaway"
     A dashboard isn't finished until it has a named owner, its last review on the page, and a reader who can use it cold.

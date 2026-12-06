@@ -9,7 +9,7 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 
 | Clock | Block | Minutes |
 |:-:|---|:-:|
-| 0:00 | Welcome aboard: set your participant ID, find your pair, hear Dana's question | 8 |
+| 0:00 | Welcome aboard: set your participant ID, hear Dana's question | 8 |
 | 0:08 | [Azure DevOps basics](../start/basics.md) in three slides: work items and their tree, the two paths, what counts as done | 6 |
 | 0:14 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) · Rounds 1–4. Round 1 is your sign-in check | 34 |
 | 0:48 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) · Parts 1 and 3, with Part 2 as a demo | 22 |
