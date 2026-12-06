@@ -85,6 +85,20 @@ I've left you a present in your sandbox: a small pilot from the archive, **Trave
 <figcaption markdown>Ruth's present, before you touch it: the Epic reads **30% of 30**, `Travel dates picker` sits beside the Features instead of under one, and the branch Feature carries an ⓘ: its Area Path belongs to another team.</figcaption>
 </figure>
 
+<div class="quiz quick" markdown>
+
+**Your Epic reads 30% of 30 points. Where does the 30 come from?**
+
+- [x] The Story Points of every story linked beneath it
+- [ ] The Epic's own Story Points field
+- [ ] Every story in your sandbox's area
+
+<div class="quiz-why" markdown>
+Rollup follows parent links down the tree and adds up every estimate it finds. A story with no parent, or no number in Story Points, adds nothing, even when it sits in your area. Watch the total as you hunt: each time it grows, you've found work that was always there but never counted.
+</div>
+
+</div>
+
 **How to hunt.** Don't open items one at a time. Read the tree top to bottom and look for four kinds of odd:
 
 | Look for | What it looks like on screen | The field behind it |
@@ -94,14 +108,7 @@ I've left you a present in your sandbox: a small pilot from the archive, **Trave
 | **A state that doesn't match the facts** | A Feature at 100% that's still Active. A story that has shipped but isn't Closed | State |
 | **An order or a date that doesn't fit** | A Priority 1 Feature ranked last. An Iteration Path that names a PI instead of a sprint | Rank, Iteration Path |
 
-Three of the nine are visible in the screenshot above before you click anything. The rest take one more look: a column, a Feature's stories, or an item's Discussion.
-
-<div class="hp-stats" markdown>
-<div class="hp-stat" style="--c:#d64545"><b>30% of 30</b><span>where the Epic starts</span></div>
-<div class="hp-stat" style="--c:#2e8b57"><b>40% of 35</b><span>where it ends, all nine fixed</span></div>
-<div class="hp-stat" style="--c:#c8962e"><b>23% → 50%</b><span>Travel notice in the app, and nobody wrote code</span></div>
-<div class="hp-stat" style="--c:#12355b"><b>4 of 9</b><span>fixes that never move the Epic's bar at all</span></div>
-</div>
+Some faults show in the tree before you click anything. Others take one more look: a column, a Feature's stories, or an item's Discussion.
 
 !!! predict "Make a call"
     Look at your expanded tree. Without opening anything, how many of the nine faults can you already see? Write the number down. Ruth will ask for it at the end.
@@ -128,7 +135,7 @@ Three of the nine are visible in the screenshot above before you click anything.
 </div>
 
 <div class="hunt-q" data-accept="push|notification|expire" data-answer="Push notification when a travel notice expires" markdown>
-**Orphan.** One story has no parent at all, so it counts toward nothing. Which story?
+**Orphan.** One story has no parent at all, so no Feature or Epic counts it. Which story?
 
 <div class="hunt-where" markdown>
 `Push notification when a travel notice expires`. On the **Stories** backlog with **Parents** on, it sits at the very bottom under *Unparented Stories*. Set its **Parent** to `P## - Travel notice in the app`. The Epic's total grows by 3 points: work it never knew it had.
@@ -136,7 +143,7 @@ Three of the nine are visible in the screenshot above before you click anything.
 </div>
 
 <div class="hunt-q" data-accept="branch|phone" data-answer="Travel notice at the branch and by phone (Area Path is HarborPoint\Training)" markdown>
-**Wrong area.** The Epic has three Features, but your Features backlog shows only two. Which Feature is missing, and why?
+**Wrong area.** The Epic has three Features, but only two of them show on your Features backlog. Which one is missing, and why?
 
 <div class="hunt-where" markdown>
 `P## - Travel notice at the branch and by phone` has its **Area Path** set to `HarborPoint\Training`, one level above yours, so your team doesn't own it. In the tree it carries an ⓘ marker ("owned by another team"); on your Features backlog it isn't there at all. Open it and set **Area** to `HarborPoint\Training\P##`. It appears on your Features backlog straight away. A team's backlog shows only its own area, here and in the real portfolio.
@@ -243,22 +250,16 @@ If a rollup cell stays grey, refresh the page: it recalculates in the background
 
     Four of the nine fixes never moved the Epic's bar. The bar is one lens. A Feature with no date, in the wrong area, scheduled to no sprint, is invisible to three others.
 
-!!! insight "Lighthouse insight: the Feature that got better without anyone writing code"
-    `Travel notice in the app` went from **23% to 50%** in ten minutes, and the pilot itself didn't change at all. Nine wrong fields were hiding 7 points of finished work and 7 points of work nobody had counted. A progress bar measures how well the data is kept as much as how much work is done.
-
-    There's a trap on the other side: a team that closes work *to* move a bar. The difference is evidence. Ruth's Resolved story had a Discussion saying it was deployed and approved, so closing it corrected the record. When a bar jumps, ask which kind of change made it jump.
-
 <div class="quiz quick" markdown>
 
-**You closed the Resolved story and the Feature's bar jumped from 23% to 48%. What did you actually change about the pilot?**
+**Closing the Resolved story made `Travel notice in the app` jump. What did you change about the pilot itself?**
 
-- [ ] Nothing: the work was finished either way, you corrected the record
+- [ ] You finished 5 more points of work
 - [ ] You accepted untested work as done
-- [ ] You moved 5 points of work into this sprint
-- [x] Nothing about the pilot; you made the data say what the Discussion already said
+- [x] Nothing. You made the record say what the Discussion already said
 
 <div class="quiz-why" markdown>
-The story was deployed and approved: the work was done, the record wasn't. Closing it corrects the data. The trap is the reverse move, closing work *because* it would improve the bar, which the second option describes. The Discussion is your evidence that this was the first case, not the second.
+The story was deployed and approved, so the work was done and only the record was wrong. Across all nine fixes, `Travel notice in the app` went from **23% to 50%** and nobody wrote a line of code: a bar measures how well the data is kept as much as how much work is done. The trap is the reverse move, closing work *because* it lifts the bar. The Discussion is the evidence that tells the two apart.
 </div>
 
 </div>
@@ -293,6 +294,14 @@ Seven is the average. Now look at the number you wrote down before you touched a
 1. **Boards › Backlogs**, team `Digital Portfolio`, level **Features**.
 2. **View options**: turn **Parents**, **In Progress Items** and **Completed Child Items** On.
 3. **Column Options › + Add a column**: `Area Path`, `Target Date`, `Business Value`, `Tags`. Then **+ Add a rollup column › From quick list**: **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. **OK**.
+
+<figure class="hp-shot" data-shot="lab01-digital-features-rollup" markdown>
+<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Digital Portfolio › Features (Parents on, three rollup columns)</span></div>
+
+![The Digital Portfolio Features backlog with Parents on: the Digital Banking Modernization Epic row on top, six active Features under it, and three rollup columns on the right.](../assets/shots/lab01-digital-features-rollup.png){ loading=lazy }
+
+<figcaption markdown>Check your view against this: the Epic row on top (that's **Parents**), six active Features under it, and three rollup columns on the right.</figcaption>
+</figure>
 
 **Then test it.** Read the Epic's two numbers, add up its Features, and find the gap.
 
@@ -332,19 +341,6 @@ In **two Closed Features**: `Mobile App Redesign` (55) and `Paperless Statements
 
 </div>
 
-<figure class="hp-shot" data-shot="lab01-digital-features-rollup" markdown>
-<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Digital Portfolio › Features (Parents on, three rollup columns)</span></div>
-
-![The Epic reads 58% of 455 points, but its six visible Features add up to only 348. Note Spending Insights at 88% and Real-Time Fraud Alerts at 4%.](../assets/shots/lab01-digital-features-rollup.png){ loading=lazy }
-
-<figcaption markdown>The Epic reads **58% of 455 points**, but its six visible Features add up to only 348. Note `Spending Insights` at **88%** and `Real-Time Fraud Alerts` at **4%**.</figcaption>
-</figure>
-
-**Two more things to notice, for later:**
-
-- `Real-Time Fraud Alerts` sits in a Mobile Banking area, but its parent is *Fraud Detection & Security*, not this Epic. Round 5 comes back to it.
-- `Instant Card Controls` reads 105 points, and four of its twenty stories have no estimate. That's Ruth's ninth fault, out in the real world.
-
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Rollup climbs the tree, and only Closed work counts</b></p>
 <div class="hp-flow" markdown>
@@ -357,17 +353,21 @@ In **two Closed Features**: `Mobile App Redesign` (55) and `Paperless Statements
 <p class="hp-diagram__cap" markdown="span">Each level adds up the level below it, closed work included, even when the backlog hides it.</p>
 </div>
 
+**Two more things on this screen, for later:**
+
+- `Real-Time Fraud Alerts` sits in a Mobile Banking area, but its parent is *Fraud Detection & Security*, not this Epic. Round 5 comes back to it.
+- `Instant Card Controls` reads 105 points, and four of its twenty stories have no estimate. That's Ruth's ninth fault, out in the real world.
+
 <div class="quiz quick" markdown>
 
-**`Spending Insights` is the most complete active Digital Feature, at 88%. Its Business Value is 5. `Real-Time Fraud Alerts` (value 20) is at 4%, and `Instant Card Controls` (value 20, Dana's ask) hasn't started. What do you tell Priya?**
+**`Spending Insights` is Digital's most complete active Feature, at 88%, with Business Value 5. `Real-Time Fraud Alerts` (value 20) is at 4%, and `Instant Card Controls` (value 20, Dana's ask) hasn't started. What do you tell Priya?**
 
 - [ ] Good news: the most complete Feature is nearly there
-- [x] It's true, and it's the lowest-value active Feature; ask Digital Accounts why it went ahead of a value-20 leadership ask
-- [ ] Bad news: 88% means it's late
+- [x] It's the lowest-value active Feature; ask Digital Accounts why it went ahead of a value-20 leadership ask
 - [ ] Move Digital Accounts onto Fraud Alerts
 
 <div class="quiz-why" markdown>
-Progress tells you how far along the work is, not whether it's the right work. Finishing `Spending Insights` makes sense: only 5 points are left. The sharp question is why a value-5 Feature went ahead of `Instant Card Controls`, which the same team owns. There may be a good reason, such as a dependency, so ask before you judge. And don't ask why Digital Accounts didn't help Mobile: capacity doesn't pour from one team into another.
+Progress tells you how far along the work is, not whether it's the right work. Finishing `Spending Insights` makes sense: only 5 points are left. The sharp question is why a value-5 Feature went ahead of `Instant Card Controls`, which the same team owns. There may be a good reason, such as a dependency, so ask before you judge. And moving a team onto another team's Feature rarely helps: capacity doesn't pour from one team into another.
 </div>
 
 </div>
@@ -461,18 +461,14 @@ One row fails all three. That's your odd one out.
 **A director tells you three Epics are all "Priority 1". Where do you look to see which one the teams will actually work on first?**
 
 - [ ] The **Priority** field
-- [x] The **backlog order**
 - [ ] The **Target Date**
-- [ ] The **Tags**
+- [x] The **backlog order**
 
 <div class="quiz-why" markdown>
-Priority fields are opinions: any number of items can say Priority 1, but only one can be first. Plans, forecasts and people all read the backlog **order** as the rank. The order is the decision.
+Priority fields are claims: any number of items can say Priority 1, but only one can be first. Plans, forecasts and people all read the backlog **order** as the rank, so the order is the decision. When a claim and the order disagree, don't sort by the field. Find the person whose decision is missing, and ask for it.
 </div>
 
 </div>
-
-!!! insight "Lighthouse insight: a backlog can't hold two rankings"
-    Priority fields, tags and charters are *claims*. The backlog order is the *decision*, because it's the one ranking that plans, forecasts and teams actually read. When a claim and the order disagree, the fix is never to sort the list by a column. It's to find the person whose decision is missing, and ask for it.
 
 **Fresh Eyes line 3:** *the mandatory Epic is ranked last; who should decide where it belongs?*
 
@@ -550,6 +546,20 @@ Priority fields are opinions: any number of items can say Priority 1, but only o
 <p class="hp-diagram__cap" markdown="span">**How far, why, where, when.** A status claim that holds up uses at least two lenses.</p>
 </div>
 
+<div class="quiz quick" markdown>
+
+**Priya asks: "Who moved the target date on Mobile Check Deposit 2.0, and when?" Which lens do you open?**
+
+- [ ] The Delivery Plan
+- [x] The work item form, and its **History**
+- [ ] The backlog with rollup columns
+
+<div class="quiz-why" markdown>
+Only the form keeps **History**: every change, who made it and when. The plan shows where the date is now, not who moved it.
+</div>
+
+</div>
+
 !!! challenge "Challenge: Find the 11 points the bar refuses to count"
     `Biometric Login` reads 53%. Somewhere on Mobile Banking's boards sit **11 points of finished code** that the progress bar calls *not done*. Find them, and say why they're stuck.
 
@@ -568,21 +578,6 @@ Priority fields are opinions: any number of items can say Priority 1, but only o
 
 <figcaption markdown>Three stories, **11 points** of finished code, wait in Resolved for the team's only tester. The red **16/5** and **6/5** headers: both columns are over their limit.</figcaption>
 </figure>
-
-<div class="quiz quick" markdown>
-
-**Priya asks: "Who moved the target date on Mobile Check Deposit 2.0, and when?" Which lens do you open?**
-
-- [ ] The Delivery Plan
-- [x] The work item form, and its **History**
-- [ ] The Features board
-- [ ] The backlog with rollup columns
-
-<div class="quiz-why" markdown>
-Only the form keeps **History**: every change, who made it and when. The plan shows where the date is now, not who moved it.
-</div>
-
-</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] I answered all four questions and can name the lens for each
@@ -636,6 +631,20 @@ The area tree is HarborPoint's org chart for work. A delivery team sees only its
 <figcaption markdown>One Feature, three builders. **Node Name** shows seven stories in Mobile Banking (30 points), two in Security (13) and two in Core Platform (8). Mobile's bugs ride along in the same tree.</figcaption>
 </figure>
 
+<div class="quiz quick" markdown>
+
+**Next PI, a Mobile Banking Feature under Priya's Epic has two stories in Core Platform's area. Whose progress do those two stories count toward?**
+
+- [x] Priya's Epic, through the Feature they're linked to
+- [ ] Core Platform's Epic, because that's where they sit
+- [ ] Nobody's, until someone moves them into Mobile's area
+
+<div class="quiz-why" markdown>
+Rollup follows parent links, whatever area a child sits in. The area decides whose **backlog** shows the stories; the parent decides whose **progress** they count toward. That's how `Real-Time Fraud Alerts` counts all 51 points toward Simone's Epic and none toward Priya's.
+</div>
+
+</div>
+
 !!! insight "Lighthouse insight: Features are the unit of conversation"
     Leadership talks in priorities and Epics. Teams talk in stories. The **Feature** is where the two meet: small enough to deliver in a PI, big enough to mean something to Dana. Make Features your unit of status, and treat stories as **evidence**: drop a level to prove a point, then climb back up.
 
@@ -648,6 +657,20 @@ The area tree is HarborPoint's org chart for work. A delivery team sees only its
 ## Round 6 — Fresh eyes for Priya
 
 It's 11:20. You have three Fresh Eyes lines and ten minutes to turn them into a page.
+
+<div class="quiz quick" markdown>
+
+**Which of these is a Fresh Eyes line Priya can use at 11:30?**
+
+- [ ] "Security looks overloaded, and the backlog needs a cleanup."
+- [ ] "Re-rank the Epics by Priority so Compliance moves up."
+- [x] "The mandatory Compliance Epic sits at row 6 of 6 on the Epics backlog. Who decides where it belongs?"
+
+<div class="quiz-why" markdown>
+A usable line is a question, with the view it came from and one fact anyone can check. "Overloaded" is an impression nobody can check. "Re-rank" is a verdict on a portfolio you met this morning, and sorting by a field is the move Round 3 warned against.
+</div>
+
+</div>
 
 !!! deliverable "Deliverable"
     A wiki page `/Training/P##/Fresh Eyes` with **three questions** for Priya, each with the view it came from and one number.
