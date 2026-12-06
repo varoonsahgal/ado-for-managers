@@ -19,15 +19,15 @@ field_card: true
 
 ### [Explore HarborPoint's Transformation Program](../day-1/lab-01-explore-the-program.md)
 
-<p class="hp-fc__one">The backlog order is the decision. When it disagrees with reality, don't quietly fix the list: find out who should decide, and ask them.</p>
+<p class="hp-fc__one">Five fields carry every number you'll quote: parent, area, iteration, state and estimate. When a bar surprises you, check the fields before you believe the bar.</p>
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Know where the answer lives.** View and team context decide what you see: the backlog shows six Digital Features, the Epic has eight.
-- **The order is the decision.** Priority fields are opinions; backlog order is the real ranking. When rank and reality disagree, find out who should decide.
 - **Five fields carry every number.** Parent link, Area Path, Iteration Path, State and estimate. Nine faults in those fields hid 7 points of finished work and 7 of unseen scope; check the fields before you believe the bar.
-- **Rollup is your status report.** Rollup columns put an Epic's Feature status on one screen, closed work included. They show how far along the work is, not whether it's the right work.
 - **Progress bars count only Closed.** Resolved work shows as not done, so know what "done" means on a team's board before you quote its percentage.
+- **Rollup is your status report.** Rollup columns put an Epic's Feature status on one screen, closed work included. They show how far along the work is, not whether it's the right work.
+- **Know where the answer lives.** View and team context decide what you see: the backlog shows six Digital Features, the Epic counts eight.
+- **The order is the decision.** Priority fields are opinions; backlog order is the real ranking. When rank and reality disagree, find out who should decide.
 - **Owns, serves, builds.** Area Path, Parent link and the children's areas answer three different questions. Cross-team Features hide in the gaps.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>

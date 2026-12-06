@@ -412,7 +412,7 @@ In class, you write this at the end of the day as [Lab 4](lab-04-sprint-delivery
     A wiki page `/Training/P##/Monday Readout`: your five bullets, with links to the evidence (the table's last column) beneath.
 
     1. Open **Overview › Wiki** and find `Training`.
-    2. If `P##` doesn't exist yet (Lab 1's Round 7 creates it): hover over `Training`, open its **⋯** menu, choose **Add sub-page**, name it `P##` and save.
+    2. If `P##` doesn't exist yet (Lab 1's Round 6 creates it): hover over `Training`, open its **⋯** menu, choose **Add sub-page**, name it `P##` and save.
     3. Add `Monday Readout` beneath `P##` the same way.
 
     For a starting shape, see `/Templates/Executive Briefing (BLUF)`.
