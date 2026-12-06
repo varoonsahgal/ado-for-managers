@@ -215,26 +215,28 @@ Priority fields are opinions: any number of items can say Priority 1, but only o
 I've left you a present in your sandbox: a small pilot from the archive, **Travel Notice Pilot**. I roughed up its data the way real backlogs get roughed up. **Nine things are wrong.** Find them, fix them, and the numbers will tell you when you're done. I've been doing this to new delivery managers for thirty years. Most find seven.
 </div>
 
-Every number a manager quotes from Azure DevOps rests on five fields being right. Break one and a bar lies, a plan goes blank or a sprint comes up empty. This round you break nothing and fix everything.
+**The goal.** Ruth has broken nine things in a small practice backlog that only you can see. Find all nine and fix them. You won't have to guess when you're finished: the Epic's progress bar starts at **30% of 30 points** and reads **40% of 35 points** once every fault is fixed. Nothing here is real work, so click freely.
+
+**Why it matters.** Every number you will ever quote from Azure DevOps, a percent done, a point total, what's in a sprint, depends on five small fields being filled in correctly. Leave one blank or wrong and the number lies, and nobody notices. Ruth's nine faults are nine wrong fields.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Five fields under every number</b></p>
 <div class="hp-flow hp-flow--cards" markdown>
-<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-file-tree-outline: **Parent link** <small>which Feature, which Epic it counts toward</small></div>
-<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-account-group-outline: **Area Path** <small>whose backlog it appears on</small></div>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">:material-file-tree-outline: **Parent link** <small>which Feature and Epic it counts toward</small></div>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-account-group-outline: **Area Path** <small>whose backlog it shows up on</small></div>
 <div class="hp-node" style="--c:#c8962e" markdown="span">:material-calendar-month-outline: **Iteration Path** <small>which sprint, or which PI, will show it</small></div>
-<div class="hp-node" style="--c:#7a4e9e" markdown="span">:material-progress-check: **State** <small>whether rollup counts it as done</small></div>
-<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-counter: **Estimate** <small>how much it weighs in the bar</small></div>
+<div class="hp-node" style="--c:#7a4e9e" markdown="span">:material-progress-check: **State** <small>whether the bar counts it as done</small></div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-counter: **Estimate** <small>how much it adds to the total</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">Nine faults, five fields. Every one of them is a field somebody didn't set, and every one changes a number a manager would quote.</p>
+<p class="hp-diagram__cap" markdown="span">Every one of Ruth's nine faults is one of these five fields, set wrong or left blank. Fix the field and the number fixes itself.</p>
 </div>
 
 **Set up your view (2 minutes):**
 
 1. **Boards › Backlogs**, team **`P## Sandbox`**, level **Epics**.
-2. **View options**: **In Progress Items** On and **Completed Child Items** On. On the Features and Stories levels, also switch **Parents** On.
+2. **View options**: turn **In Progress Items** and **Completed Child Items** On. (On the Features and Stories levels, also turn **Parents** On.)
 3. **Column Options › + Add a column**: `State`, `Area Path`, `Iteration Path`, `Target Date`, `Priority`, `Business Value`, `Story Points`. Then **+ Add a rollup column › From quick list**: **Progress by Story Points** and **Sum of Story Points**. **OK**.
-4. Expand the Epic `P## - Travel Notice Pilot (training)` and everything under it.
+4. Expand the Epic `P## - Travel Notice Pilot (training)` and everything under it. This tree is where you'll hunt.
 
 <figure class="hp-shot" data-shot="lab01-sandbox-epic-before" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Epics (expanded, with rollup columns)</span></div>
@@ -244,6 +246,17 @@ Every number a manager quotes from Azure DevOps rests on five fields being right
 <figcaption markdown>Ruth's present, before you touch it: the Epic reads **30% of 30**, `Travel dates picker` sits beside the Features instead of under one, and the branch Feature carries an ⓘ: its Area Path belongs to another team.</figcaption>
 </figure>
 
+**How to hunt.** Don't open items one at a time. Read the tree top to bottom and look for four kinds of odd:
+
+| Look for | What it looks like on screen | The field behind it |
+|:--|:--|:--|
+| **Something in the wrong place** | A story sitting beside the Features instead of under one. A story at the very bottom under *Unparented*. A Feature with an ⓘ marker, or missing from your Features backlog | Parent link, Area Path |
+| **An empty cell** | A blank Target Date. A blank Story Points | Target Date, Estimate |
+| **A state that doesn't match the facts** | A Feature at 100% that's still Active. A story that has shipped but isn't Closed | State |
+| **An order or a date that doesn't fit** | A Priority 1 Feature ranked last. An Iteration Path that names a PI instead of a sprint | Rank, Iteration Path |
+
+Three of the nine are visible in the screenshot above before you click anything. The rest take one more look: a column, a Feature's stories, or an item's Discussion.
+
 <div class="hp-stats" markdown>
 <div class="hp-stat" style="--c:#d64545"><b>30% of 30</b><span>where the Epic starts</span></div>
 <div class="hp-stat" style="--c:#2e8b57"><b>40% of 35</b><span>where it ends, all nine fixed</span></div>
@@ -252,38 +265,42 @@ Every number a manager quotes from Azure DevOps rests on five fields being right
 </div>
 
 !!! predict "Make a call"
-    The Epic reads **30% of 30 points**. From this screen alone, how many of the nine faults can you name before you touch anything? Write the number down.
+    Look at your expanded tree. Without opening anything, how many of the nine faults can you already see? Write the number down. Ruth will ask for it at the end.
 
 !!! challenge "Challenge: Beat Ruth"
-    Each clue names a *kind* of fault. Find the item, type its name, then fix it in Azure DevOps. Watch the Epic's bar as you go: it ends at **40% of 35 points**, and `P## - Travel notice in the app` ends at **50% of 20**. Everything you touch is yours; nothing here is real work.
+    You have **twelve minutes**. Each clue below describes one kind of fault. For each one:
 
-    **Scoring: twelve minutes.** Ruth's average new delivery manager finds seven. Seven makes you a Bosun; all nine, a Harbor Pilot. Halfway through, check the Epic's total: if it still reads **30**, you haven't found the orphan yet.
+    1. Find the item in your tree and type its name in the box.
+    2. Fix it in Azure DevOps. If you're stuck, open **The fix**.
+    3. Glance at the Epic's bar. When all nine are fixed it reads **40% of 35**, and `P## - Travel notice in the app` reads **50% of 20**.
 
-    **When time is called**, stop hunting. Open *Which fix changed which number* below and make the fixes you missed with the room, so your Epic reads **40% of 35** before Round 4.
+    **Scoring.** Ruth's average new delivery manager finds seven. Seven makes you a Bosun; all nine, a Harbor Pilot. **Halfway check:** at six minutes, if the Epic's total still reads **30**, you haven't found the orphan yet.
+
+    **When time is called**, stop hunting. Open *Which fix changed which number* at the end of this round and make the fixes you missed with the room, so your Epic reads **40% of 35** before Round 4.
 
 <div class="hunt" data-title="Ruth's nine faults" data-minutes="12" data-timer-label="Twelve minutes" data-ranks="Deckhand|Bosun|Harbor Pilot" data-reveal-label="The fix" markdown>
 
 <div class="hunt-q" data-accept="picker|dates" data-answer="Travel dates picker" markdown>
-**Skipped a level.** A story is parented straight to the Epic instead of to its Feature, so no Feature's progress counts it. Which story?
+**Skipped a level.** One story is attached straight to the Epic, skipping its Feature. The Epic counts it, but no Feature does. Which story?
 
 <div class="hunt-where" markdown>
-`Travel dates picker` sits directly under the Epic, next to the Features. It's Closed, so the Stories backlog hides it: open it from this tree, and under **Related Work** change its **Parent** to `P## - Travel notice in the app`. The Epic's number doesn't move (it already counted the story as a descendant), but the Feature's does: 2 more finished points.
+`Travel dates picker` sits right under the Epic, beside the Features. Open it from the tree (it's Closed, so the Stories backlog hides it). Under **Related Work**, change its **Parent** to `P## - Travel notice in the app`. The Epic's number doesn't move, because it already counted the story. The Feature gains 2 finished points.
 </div>
 </div>
 
 <div class="hunt-q" data-accept="push|notification|expire" data-answer="Push notification when a travel notice expires" markdown>
-**Orphan.** A story serves no Feature and no Epic: no parent at all. Which story?
+**Orphan.** One story has no parent at all, so it counts toward nothing. Which story?
 
 <div class="hunt-where" markdown>
-`Push notification when a travel notice expires`. On the **Stories** backlog with **Parents** on it hangs at the bottom under no parent. Parent it to `P## - Travel notice in the app`. The Epic's total rises by 3 points: work it never knew it had.
+`Push notification when a travel notice expires`. On the **Stories** backlog with **Parents** on, it sits at the very bottom under *Unparented Stories*. Set its **Parent** to `P## - Travel notice in the app`. The Epic's total grows by 3 points: work it never knew it had.
 </div>
 </div>
 
 <div class="hunt-q" data-accept="branch|phone" data-answer="Travel notice at the branch and by phone (Area Path is HarborPoint\Training)" markdown>
-**Wrong area.** The Epic has three child Features, but your Features backlog shows two. Which is missing, and what field is wrong?
+**Wrong area.** The Epic has three Features, but your Features backlog shows only two. Which Feature is missing, and why?
 
 <div class="hunt-where" markdown>
-`P## - Travel notice at the branch and by phone` has its **Area Path** set to `HarborPoint\Training`, the parent node, so your team doesn't own it. In the Epic's tree, and on your Stories backlog with **Parents** on, it carries an ⓘ marker ("owned by another team"); on your Features backlog it isn't there at all. Open it and set **Area** to `HarborPoint\Training\P##`. It appears on your Features backlog at once. Same lesson as the real portfolio: a team sees only its own area.
+`P## - Travel notice at the branch and by phone` has its **Area Path** set to `HarborPoint\Training`, one level above yours, so your team doesn't own it. In the tree it carries an ⓘ marker ("owned by another team"); on your Features backlog it isn't there at all. Open it and set **Area** to `HarborPoint\Training\P##`. It appears on your Features backlog straight away. A team's backlog shows only its own area, here and in the real portfolio.
 
 <figure class="hp-shot" data-shot="lab01-sandbox-feature-b-greyed" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Stories (Parents on)</span></div>
@@ -296,18 +313,18 @@ Every number a manager quotes from Azure DevOps rests on five fields being right
 </div>
 
 <div class="hunt-q" data-accept="staff" data-answer="Branch staff can record a travel notice" markdown>
-**Scheduled to a PI, not a sprint.** One story's Iteration Path is the PI node, so no sprint will ever show it. Which story?
+**In a PI, not a sprint.** One story's Iteration Path names the whole PI instead of a sprint, so no sprint board will ever show it. Which story?
 
 <div class="hunt-where" markdown>
-`Branch staff can record a travel notice`: its **Iteration Path** column reads `HarborPoint\PI 4`. Set it to `HarborPoint\PI 4\Sprint 15`. Features live on PI nodes; stories live in sprints.
+`Branch staff can record a travel notice`: its **Iteration Path** reads `HarborPoint\PI 4`. Set it to `HarborPoint\PI 4\Sprint 15`. Features can sit on a PI; stories belong in a sprint.
 </div>
 </div>
 
 <div class="hunt-q" data-accept="saved|profile" data-answer="Travel notice saved to member profile" markdown>
-**Finished, but not done.** A story has shipped and been approved, yet the progress bar counts it as not done. Which story?
+**Finished, but not Closed.** One story has shipped and been approved, yet the bar counts it as not done. Which story?
 
 <div class="hunt-where" markdown>
-`Travel notice saved to member profile` is **Resolved**. Open it: the Discussion says it's deployed and approved. Set its **State** to **Closed** and watch `Travel notice in the app` jump. Rollup counts only **Closed**. Resolved is finished code, not finished work, and the bar is right to say so.
+`Travel notice saved to member profile` is **Resolved**. Open it: the Discussion says it's deployed and approved. Set its **State** to **Closed** and watch `Travel notice in the app` jump. Progress bars count only **Closed**. Resolved means the code is finished, not that the work is.
 
 <figure class="hp-shot" data-shot="lab01-sandbox-resolved-story" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Work item form › User Story › Travel notice saved to member profile</span></div>
@@ -320,34 +337,34 @@ Every number a manager quotes from Azure DevOps rests on five fields being right
 </div>
 
 <div class="hunt-q" data-accept="policy|limits" data-answer="Travel notice policy and limits" markdown>
-**Done in every way but one.** A Feature's stories are all Closed and its Target Date has passed, yet it's still open. Which Feature?
+**Done, but still open.** One Feature's stories are all Closed and its Target Date has passed, yet it's still Active. Which Feature?
 
 <div class="hunt-where" markdown>
-`P## - Travel notice policy and limits`: 100% of 4 points, Target Date at the end of Sprint 13, still **Active**. Set its **State** to **Closed**. The Epic's points don't change, and it still shows under the Epic (you turned on **Completed Child Items**), but it vanishes from your **Features** backlog: closed items hide at their own level. What changes is every list of "open Features" and every plan it was still sitting on.
+`P## - Travel notice policy and limits`: 100% of 4 points, due at the end of Sprint 13, still **Active**. Set its **State** to **Closed**. The Epic's points don't change, and the Feature still shows in the tree because you turned on **Completed Child Items**. But it leaves your **Features** backlog and every "open Features" list and plan it was still sitting on.
 </div>
 </div>
 
 <div class="hunt-q" data-accept="branch|phone" data-answer="Travel notice at the branch and by phone (no Target Date)" markdown>
-**No date.** A Feature has no Target Date, so no plan can place it and no "due soon" query can find it. Which Feature?
+**No date.** One Feature has no Target Date, so no plan can place it and no "due soon" query can find it. Which Feature?
 
 <div class="hunt-where" markdown>
-`P## - Travel notice at the branch and by phone` again: an empty **Target Date** cell. Set it to the **last day of Sprint 16** (**Boards › Sprints** shows the dates). Two faults on one Feature is normal: the item nobody can see is the item nobody maintains.
+`P## - Travel notice at the branch and by phone` again: its **Target Date** cell is empty. Set it to the **last day of Sprint 16** (**Boards › Sprints** shows the dates). Two faults on one Feature is normal. The item nobody can see is the item nobody maintains.
 </div>
 </div>
 
 <div class="hunt-q" data-accept="intheapp|app" data-answer="Travel notice in the app" markdown>
-**Ranked wrong.** One Feature's fields say "first" and its position says "last". Which Feature?
+**Ranked wrong.** One Feature's fields say "most important" and its position says "least". Which Feature?
 
 <div class="hunt-where" markdown>
-`P## - Travel notice in the app`: **Priority 1**, **Business Value 13**, due at the end of **Sprint 15**, ranked below a Priority 3 discovery Feature and a Priority 2 Feature due later. On your **Features** backlog, drag it to the top. The same disagreement you found in Round 2, only here you *are* the one who decides.
+`P## - Travel notice in the app`: **Priority 1**, **Business Value 13**, due at the end of **Sprint 15**, yet ranked below a Priority 3 discovery Feature and a Priority 2 Feature due later. On your **Features** backlog, drag it to the top. It's the same disagreement you found in Round 2, only here you're the one who decides.
 </div>
 </div>
 
 <div class="hunt-q" data-accept="edit|cancel" data-answer="Edit or cancel a travel notice" markdown>
-**A size nobody recorded.** A story's estimate is written where no rollup can read it. Which story?
+**An estimate nobody typed in.** One story's size is written in words, where no total can read it. Which story?
 
 <div class="hunt-where" markdown>
-`Edit or cancel a travel notice` has an empty **Story Points** cell. Its Description says *refinement estimate: 2 points*. Enter **2**. **Sum of Story Points** can't count what nobody typed, which is exactly why `Instant Card Controls` reads 105 points in the real portfolio with four stories unestimated.
+`Edit or cancel a travel notice` has an empty **Story Points** cell. Its Description says *refinement estimate: 2 points*. Type **2**. A total can only add up what someone typed, which is why `Instant Card Controls` in the real portfolio shows 105 points with four stories still unsized.
 </div>
 </div>
 
@@ -362,7 +379,7 @@ Every number a manager quotes from Azure DevOps rests on five fields being right
 | `P## - Travel notice at the branch and by phone` | not on your backlog, no date | 0% of 11, due end of Sprint 16 |
 | `P## - Travel notice policy and limits` | Active at 100% | **Closed**, gone from the Features backlog |
 
-If a rollup cell stays grey, refresh: it recalculates in the background.
+If a rollup cell stays grey, refresh the page: it recalculates in the background.
 
 <figure class="hp-shot" data-shot="lab01-sandbox-epic-after" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Epics (all nine faults fixed)</span></div>
@@ -371,9 +388,6 @@ If a rollup cell stays grey, refresh: it recalculates in the background.
 
 <figcaption markdown>All nine fixed: the Epic reads **40% of 35**, `Travel notice in the app` is **50% of 20** and on top, the branch Feature has a date, and the finished Feature has gone to Closed.</figcaption>
 </figure>
-
-!!! reef "Reef ahead: the Feature that got better without anyone writing code"
-    `Travel notice in the app` went from **23% to 50%** in ten minutes and the pilot didn't change at all. Nine data faults were hiding 7 points of finished work and 7 points of unseen scope. A progress bar measures **data discipline** as much as progress: before you quote one, ask what "done" means on that team's board, and whether the links underneath it are whole.
 
 ??? pilot "Harbor Pilot · Which fix changed which number"
     | Fix | Epic (points) | Feature A (points) | Anything else |
@@ -388,14 +402,16 @@ If a rollup cell stays grey, refresh: it recalculates in the background.
     | Re-rank | no change | | Your Features backlog now reads like the priority it claims |
     | Enter the estimate | +2 total | +2 total | |
 
-    Four of nine fixes didn't move the Epic's bar at all. The bar is one lens; a Feature with no date, in the wrong area, scheduled to no sprint, is invisible to three others.
+    Four of the nine fixes never moved the Epic's bar. The bar is one lens. A Feature with no date, in the wrong area, scheduled to no sprint, is invisible to three others.
 
-!!! insight "Lighthouse insight: data hygiene is a management lever"
-    The cheapest status improvement you will ever make is a link. Nobody worked harder, nothing shipped sooner, and `Travel notice in the app` went from 23% to 50% because its record finally matched its reality. The reverse is the trap: a team that closes work *to* move a bar. The difference is evidence. Ruth's Resolved story carried a Discussion saying it was deployed; that's what made closing it a correction and not a cosmetic. When your bars jump, ask which kind of change made them jump.
+!!! insight "Lighthouse insight: the Feature that got better without anyone writing code"
+    `Travel notice in the app` went from **23% to 50%** in ten minutes, and the pilot itself didn't change at all. Nine wrong fields were hiding 7 points of finished work and 7 points of work nobody had counted. A progress bar measures how well the data is kept as much as how much work is done.
+
+    There's a trap on the other side: a team that closes work *to* move a bar. The difference is evidence. Ruth's Resolved story had a Discussion saying it was deployed and approved, so closing it corrected the record. When a bar jumps, ask which kind of change made it jump.
 
 <div class="quiz quick" markdown>
 
-**You've closed the Resolved story and the Feature's bar jumped from 23% to 48%. What did you actually change about the pilot?**
+**You closed the Resolved story and the Feature's bar jumped from 23% to 48%. What did you actually change about the pilot?**
 
 - [ ] Nothing: the work was finished either way, you corrected the record
 - [ ] You accepted untested work as done
@@ -403,7 +419,7 @@ If a rollup cell stays grey, refresh: it recalculates in the background.
 - [x] Nothing about the pilot; you made the data say what the Discussion already said
 
 <div class="quiz-why" markdown>
-The story was deployed and approved: the work was done, the record wasn't. Closing it corrects the data. The trap is the reverse move: closing work *because* it would improve the bar, which the second option describes. The Discussion is your evidence that this was the first case, not the second.
+The story was deployed and approved: the work was done, the record wasn't. Closing it corrects the data. The trap is the reverse move, closing work *because* it would improve the bar, which the second option describes. The Discussion is your evidence that this was the first case, not the second.
 </div>
 
 </div>
