@@ -113,36 +113,41 @@ Which sprint is **current**, and which PI is it in?
 
 ## Round 2 — Spot the odd one out
 
-Does the portfolio's order match its stated priorities? The charter says what leaders want; the backlog order is what teams will do first.
+**The goal:** six Epics sit on the portfolio backlog in rank order. **One of them is in the wrong place**: its position in the list says one thing, and its own fields say another. Find it, and write one question for Priya about it. Six minutes; you change nothing.
+
+**How to read a ranked list.** On a backlog, the **row order is the rank**: row 1 is what teams do first, row 6 last. Nobody types that rank into a field; people drag rows to set it. The fields on each row are *claims* about how important the item is. On a healthy backlog the claims and the order agree. You're looking for the row where they don't.
 
 !!! predict "Make a call"
-    Before you look: which Epic do you expect ranked **first**, and which **last**? Write both down.
+    Before you look: which Epic do you expect in row 1, and which in row 6? Write both down.
+
+**Set up the view (1 minute):**
 
 1. **Boards › Backlogs**, team `HarborPoint Team`, level **Epics**.
 2. **Column Options › + Add a column**: `Priority`, `Target Date`, `Tags` and `Area Path`. Select **OK**.
-3. In a second tab, **Overview › Wiki › Program › Program Charter**: the FY2027 priorities.
 
-<figure class="hp-shot" data-shot="lab01-program-charter-priorities" markdown>
-<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Program › Program Charter › FY2027 portfolio priorities</span></div>
+**Then read, top to bottom (3 minutes).** For each row, check three things against its position:
 
-![The charter's own ranking. The bottom row is Mandatory, not optional, and the only date HarborPoint didn't pick: exam fieldwork begins in Sprint 18. Now compare it with row 6 of the Epics backlog.](../assets/shots/lab01-program-charter-priorities.png){ loading=lazy }
+| Signal | Question to ask | What would look odd |
+|:--|:--|:--|
+| **Priority** field | Does it match the row's place? | A Priority 1 ranked below Priority 2s |
+| **Target Date** | Is the deadline near, or fixed by someone outside HarborPoint? | An early, immovable date on a low-ranked row |
+| **Tags** | Does a tag say this isn't optional? | `mandatory` on a row near the bottom |
 
-<figcaption markdown>The charter's own ranking. The bottom row is **Mandatory**, not optional, and the only date HarborPoint didn't pick: *exam fieldwork begins in Sprint 18*. Now compare it with row 6 of the Epics backlog.</figcaption>
-</figure>
+One row fails all three. That's your odd one out.
 
-!!! challenge "Challenge: Read the last row"
-    Three minutes. One line each; fix nothing, this is reconnaissance.
+!!! challenge "Challenge: Name the odd one out"
+    One line each. Fix nothing, this is reconnaissance.
 
-    1. Which row's **position** disagrees with its own **fields**, and how?
-    2. Which fact on screen makes it more urgent than its rank suggests?
-    3. Which team owns it, and which *other* Epic does that team own?
+    1. **Which Epic** is ranked lower than its own fields say it should be?
+    2. **What on its row** makes it more urgent than its position suggests? Name the field and the value.
+    3. **Which team owns it** (its Area Path), and which *other* Epic does that same team own?
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Compare three signals on one row: position, the **Priority** field, the **Target Date**. Then compare the **Area Path** of rows 1 and 6.
+    Start at row 6 and read upward. Compare each row's **Priority** with the rows above it, then look at its **Tags**. Then compare the **Area Path** of row 6 with row 1.
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     | Order | Epic | Area (owner) | Priority | Runs | Tags |
-    |:-:|:--|:--|:-:|:--|:--|
+    |:-:|:--|:--|:--|:--|:--|
     | 1 | `Fraud Detection & Security` | Security | 1 | Sprint 9 → 20 | |
     | 2 | `Digital Banking Modernization` | Digital | 1 | Sprint 9 → 20 | |
     | 3 | `Customer Support Modernization` | Member Support | 2 | Sprint 9 → 19 | |
@@ -150,11 +155,11 @@ Does the portfolio's order match its stated priorities? The charter says what le
     | 5 | `Platform Foundations` | Core Platform | 2 | Sprint 9 → 16 | `enabler` |
     | 6 | `Compliance: Examination Readiness` | Security | **1** | Sprint 12 → **18** | `mandatory` |
 
-    1. **Row 6** is ranked last, carries **Priority 1** like the top two, and the charter calls it **mandatory**.
-    2. Its **Target Date**, the end of Sprint 18, is the only date HarborPoint didn't choose: regulatory exam fieldwork begins then.
-    3. **Security**, which also owns the number one Epic.
+    1. **`Compliance: Examination Readiness`, row 6.** It carries **Priority 1**, like the top two rows, yet sits below three Priority 2 Epics.
+    2. Its **Target Date** is the end of **Sprint 18**, the earliest deadline on the list after the enabler, and the only one HarborPoint didn't choose: regulatory exam fieldwork begins then. Its tag is `mandatory`.
+    3. **Security** owns it, and Security also owns row 1, `Fraud Detection & Security`.
 
-    **So what?** The Compliance Epic arrived in Sprint 12 and nobody re-ranked the portfolio. *If the team that owns priority number one also carries the mandatory exam work, which wins when they collide?* You'll answer that in [Lab 7](../day-2/lab-07-cross-team-bottleneck.md).
+    **So what?** The Compliance Epic was added in Sprint 12 and nobody re-ranked the portfolio. *If the team that owns priority number one also carries the mandatory exam work, which wins when they collide?* You'll answer that in [Lab 7](../day-2/lab-07-cross-team-bottleneck.md).
 
     <figure class="hp-shot" data-shot="lab01-epics-backlog" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Epics</span></div>
@@ -162,6 +167,17 @@ Does the portfolio's order match its stated priorities? The charter says what le
 ![Six Epics in portfolio order. Row 6 carries Priority 1 and the mandatory tag, and it's ranked last.](../assets/shots/lab01-epics-backlog.png){ loading=lazy }
 
 <figcaption markdown>Six Epics in portfolio order. Row 6 carries **Priority 1** and the `mandatory` tag, and it's ranked last.</figcaption>
+</figure>
+
+??? note "Want a second opinion? Read the charter"
+    The backlog is what teams will do; the **Program Charter** is what leaders said they wanted. Open **Overview › Wiki › Program › Program Charter** and find the FY2027 priorities. The row the charter marks **Mandatory** is the row the backlog ranks last.
+
+    <figure class="hp-shot" data-shot="lab01-program-charter-priorities" markdown>
+<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Program › Program Charter › FY2027 portfolio priorities</span></div>
+
+![The charter's own ranking. The bottom row is Mandatory, not optional, and the only date HarborPoint didn't pick: exam fieldwork begins in Sprint 18. Now compare it with row 6 of the Epics backlog.](../assets/shots/lab01-program-charter-priorities.png){ loading=lazy }
+
+<figcaption markdown>The charter's own ranking. The bottom row is **Mandatory**, not optional, and the only date HarborPoint didn't pick: *exam fieldwork begins in Sprint 18*. Now compare it with row 6 of the Epics backlog.</figcaption>
 </figure>
 
 <div class="quiz quick" markdown>
@@ -185,7 +201,8 @@ Priority fields are opinions: any number of items can say Priority 1, but only o
 **Fresh Eyes line 1:** *the mandatory Epic is ranked last; who should decide where it belongs?*
 
 !!! checkpoint "Checkpoint"
-    - [ ] I wrote down which Epic's rank is a question worth asking, and why
+    - [ ] I can name the odd one out, the field that gives it away, and the team that owns it
+    - [ ] I wrote one question for Priya about where it belongs
 
 !!! takeaway "Takeaway"
     Backlog order is the portfolio's real ranking: when it disagrees with reality, a decision is missing, so ask who should make it.
