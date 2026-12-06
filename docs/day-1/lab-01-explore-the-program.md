@@ -442,30 +442,36 @@ Seven is the average. Now look at the number you wrote down before you touched a
 
 ## Round 4 — Now for real: Priya's portfolio on one screen
 
-Same view, real stakes. Build the status view you'll use for two days: every Digital Feature, how far along, how big, who owns it, when it's due, without opening a work item.
+**The goal.** Build the view you'll come back to for the next two days: every Digital Feature on one screen, with how far along it is, how big it is, who owns it and when it's due, without opening a single work item. Then test what that screen tells you, with one sum.
+
+**Why it matters.** This is the screen a manager glances at before a meeting. Round 3 showed you how its numbers can be wrong. This round shows you what one of them leaves out.
 
 !!! predict "Make a call"
-    Will the Epic's overall percentage look **better or worse** than the Features on screen? Round 3 just showed you a Feature disappear. Decide before you build.
+    Once it's built, will the Epic's percent done look **better or worse** than the Features you can see under it? Round 3 just showed you a Closed Feature vanish from a backlog. Decide before you build.
+
+**Build the view (3 minutes):**
 
 1. **Boards › Backlogs**, team `Digital Portfolio`, level **Features**.
-2. **View options**: **Parents** On, **In Progress Items** On, **Completed Child Items** On.
-3. **Column Options › + Add a column**: `Area Path`, `Target Date`, `Business Value`, `Tags`. **+ Add a rollup column › From quick list**: **Progress by Story Points**, **Sum of Story Points**, **Progress by all Work Items**. **OK**.
+2. **View options**: turn **Parents**, **In Progress Items** and **Completed Child Items** On.
+3. **Column Options › + Add a column**: `Area Path`, `Target Date`, `Business Value`, `Tags`. Then **+ Add a rollup column › From quick list**: **Progress by Story Points**, **Sum of Story Points** and **Progress by all Work Items**. **OK**.
+
+**Then test it.** Read the Epic's two numbers, add up its Features, and find the gap.
 
 <div class="hunt" data-title="The missing points" data-ranks="Deckhand|Bosun|Harbor Pilot" markdown>
 
 <div class="hunt-q" data-accept="58+455" data-answer="58% of 455 points" markdown>
-What does the Epic **Digital Banking Modernization** read: percent done by Story Points, and total points?
+What does the Epic **Digital Banking Modernization** read? Give its percent done by Story Points and its total points.
 
 <div class="hunt-where" markdown>
-**58% of 455.** The Epic row, with **Parents** on. Keep both numbers: you're about to test them.
+**58% of 455.** It's the Epic row, which shows because **Parents** is on. Keep both numbers. You're about to test them.
 </div>
 </div>
 
 <div class="hunt-q" data-accept="348" data-answer="348 points" markdown>
-Add up **Sum of Story Points** for the Features you can see under it. What's the total?
+Now add up **Sum of Story Points** for the six Features you can see under it. What do you get?
 
 <div class="hunt-where" markdown>
-**348**: 93 + 51 + 0 + 105 + 56 + 43. The Epic says 455. Something is counted that you can't see.
+**348**: 93 + 51 + 0 + 105 + 56 + 43. The Epic says 455. So 107 points are being counted that you can't see.
 </div>
 </div>
 
@@ -473,7 +479,7 @@ Add up **Sum of Story Points** for the Features you can see under it. What's the
 Where are the other **107** points?
 
 <div class="hunt-where" markdown>
-In **two Closed Features**, `Mobile App Redesign` (55) and `Paperless Statements & Documents` (52). A backlog never shows closed items at its own level, exactly as your Feature C left the Features backlog in Round 3, but the Epic's rollup still counts them. Find them in the `Digital Portfolio` Features **board**, Closed column. So the Epic looks healthier than the Features you can see, which settles your call.
+In **two Closed Features**: `Mobile App Redesign` (55) and `Paperless Statements & Documents` (52). A backlog hides closed items at its own level, exactly the way your finished Feature vanished in Round 3. The Epic's bar still counts them. To see them, open the `Digital Portfolio` Features **board** and look in the Closed column. So the Epic looks healthier than the Features you can see, which settles your call.
 </div>
 </div>
 
@@ -487,7 +493,10 @@ In **two Closed Features**, `Mobile App Redesign` (55) and `Paperless Statements
 <figcaption markdown>The Epic reads **58% of 455 points**, but its six visible Features add up to only 348. Note `Spending Insights` at **88%** and `Real-Time Fraud Alerts` at **4%**.</figcaption>
 </figure>
 
-Two more things on this screen, for later: `Real-Time Fraud Alerts` is in a Mobile Banking area but its parent is *Fraud Detection & Security*, not your Epic (Round 6 picks that up), and `Instant Card Controls` reads 105 points with four of its twenty stories unestimated, Ruth's ninth fault in the wild.
+**Two more things to notice, for later:**
+
+- `Real-Time Fraud Alerts` sits in a Mobile Banking area, but its parent is *Fraud Detection & Security*, not this Epic. Round 6 comes back to it.
+- `Instant Card Controls` reads 105 points, and four of its twenty stories have no estimate. That's Ruth's ninth fault, out in the real world.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>Rollup climbs the tree, and only Closed work counts</b></p>
@@ -498,12 +507,12 @@ Two more things on this screen, for later: `Real-Time Fraud Alerts` is in a Mobi
 <div class="hp-arrow"></div>
 <div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-layers-triple-outline: **Epic** <em class="hp-big">58%</em> <small>of 455 points, closed Features included</small></div>
 </div>
-<p class="hp-diagram__cap" markdown="span">Each level adds up the level below it, including the closed work a backlog hides.</p>
+<p class="hp-diagram__cap" markdown="span">Each level adds up the level below it, closed work included, even when the backlog hides it.</p>
 </div>
 
 <div class="quiz quick" markdown>
 
-**`Spending Insights` is the most complete active Digital Feature at 88%. Its Business Value is 5; `Real-Time Fraud Alerts` (value 20) is at 4% and `Instant Card Controls` (value 20, the EVP's ask) hasn't started. What do you tell Priya?**
+**`Spending Insights` is the most complete active Digital Feature, at 88%. Its Business Value is 5. `Real-Time Fraud Alerts` (value 20) is at 4%, and `Instant Card Controls` (value 20, Dana's ask) hasn't started. What do you tell Priya?**
 
 - [ ] Good news: the most complete Feature is nearly there
 - [x] It's true, and it's the lowest-value active Feature; ask Digital Accounts why it went ahead of a value-20 leadership ask
@@ -511,7 +520,7 @@ Two more things on this screen, for later: `Real-Time Fraud Alerts` is in a Mobi
 - [ ] Move Digital Accounts onto Fraud Alerts
 
 <div class="quiz-why" markdown>
-Progress says how far along the work is, not whether it's the right work. Finishing `Spending Insights` is sensible (5 points left). The sharp question is why a value-5 Feature went ahead of `Instant Card Controls`, which the same team owns. There may be a good reason, such as a dependency, so ask before you judge. Don't ask why Digital Accounts didn't help Mobile: capacity doesn't pour between teams.
+Progress tells you how far along the work is, not whether it's the right work. Finishing `Spending Insights` makes sense: only 5 points are left. The sharp question is why a value-5 Feature went ahead of `Instant Card Controls`, which the same team owns. There may be a good reason, such as a dependency, so ask before you judge. And don't ask why Digital Accounts didn't help Mobile: capacity doesn't pour from one team into another.
 </div>
 
 </div>
@@ -525,11 +534,11 @@ Three things that look odd, each with the screen it came from and a number. The 
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] My `Digital Portfolio` Features backlog shows the three rollup columns (Lab 2 and Lab 4 use it)
-    - [ ] I can explain where the 107 points are
+    - [ ] My `Digital Portfolio` Features backlog shows the three rollup columns. Labs 2 and 4 use this view
+    - [ ] I can say where the 107 points are
 
 !!! takeaway "Takeaway"
-    A rollup column turns a Features backlog into a one-screen status report; it tells you how far along the work is, not whether it's the right work, and it counts closed work the backlog hides.
+    A rollup column turns a Features backlog into a one-screen status report. It tells you how far along the work is, not whether it's the right work, and it counts closed work the backlog hides.
 
 ## Round 5 — Four lenses on one Feature
 
