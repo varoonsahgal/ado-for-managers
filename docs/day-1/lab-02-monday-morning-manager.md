@@ -4,8 +4,9 @@ lab: 2
 day: 1
 module: "Module 2 · Understanding What Teams Are Working On"
 duration: 50
-class_minutes: 35
-class_parts: [1, 2, 3, 4]
+class_minutes: 22
+class_parts: [1, 2, 3]
+class_note: "Parts 1 and 3 hands-on, Part 2 as your instructor's demo"
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
 summary: "You're back from leave and mobile banking is behind. Build a Feature-level readout of what each team is doing, what shipped, and what needs you, before 10 a.m."
@@ -20,7 +21,9 @@ next_hook: "Your scratch queries answered Priya once, and only you can see them.
 
     Priya needs an answer by ten: a Feature-level picture she can repeat to Dana, not a story-by-story tour. Lab 1 gave you the portfolio's shape and a healthy distrust of unexamined bars; now put both to work. Every claim needs evidence you can open when Marcus asks "how do you know?"
 
-    **Done looks like:** five bottom-line-up-front (BLUF) bullets on a wiki page, each backed by a view or query you can open in ten seconds. Parts 1–4 answer Priya's four questions (what each team is on, what shipped, what's unfinished, what needs us); Part 5 turns them into bullets.
+    **Done looks like:** five bottom-line-up-front (BLUF) bullets, each backed by a view or query you can open in ten seconds. Parts 1–4 answer Priya's four questions (what each team is on, what shipped, what's unfinished, what needs us); Part 5 turns them into bullets.
+
+    **In class** you do Parts 1 and 3 yourself and watch Part 2 as a demo: one line per team, and a yes or no on `Mobile Check Deposit 2.0` with three pieces of evidence. You write the readout itself at the end of the day, in [Lab 4](lab-04-sprint-delivery-report.md) Part 5, once Lab 3 has given you the queries to back it.
 
 <div class="msg" data-initials="PR" data-tone="teal" markdown>
 <p class="msg-head"><strong>Priya Raman</strong><span>Director, Digital Banking · 7:41 AM</span></p>
@@ -42,22 +45,18 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
 - **You'll create:** scratch queries in **My Queries** (your private folder; the shared `P##` folder comes in Lab 3), and one wiki page, `/Training/P##/Monday Readout`.
 - **Shared queries are shared.** You'll add columns to queries in `Shared Queries/HarborPoint Reports`. Don't **Save** them; use **Save as** into **My Queries** to keep your version.
 - **Team context matters today.** Sprint views, Velocity and `@CurrentIteration` belong to one team. When a step names a team, check the team selector before you read a number.
-- **Time-box:** 35 minutes in class: Parts 1 to 4. In Part 4, build three of the six signals, including E. The 10:00 readout (Part 5) is an Extra knot; give your bottom line out loud in the session debrief instead.
+- **Time-box:** 22 minutes in class. Part 1 is a six-minute speed run, Part 2 a four-minute demo on your instructor's screen, Part 3 the investigation. Parts 4 and 5 are Extra knots: signal E, the one that matters most, comes back as a saved query in Lab 3 Part 5, and the readout is written in Lab 4 Part 5.
 
 ## Part 1 — Who's on what, right now
 
 **The question:** what is each team working on, at Feature level?
 
-!!! speedrun "Speed run · 8 minutes"
+!!! speedrun "Speed run · 6 minutes"
     For each delivery team, list the **Features** its Sprint 14 stories serve, and how much of the sprint serves **no Feature at all**. Ignore bugs. One line per team.
 
-<div class="timer" data-minutes="8" data-label="Speed run"></div>
+    You don't need six sprint boards. Open **Boards › Queries** › **All** › `Shared Queries/HarborPoint Reports/Program - Current sprint (all teams)`, then **Column options** and add `Parent` and `Node Name`. The stories are sorted by **Area Path**, so each team's rows sit together, and a blank **Parent** is a story serving no Feature. Don't **Save** over the shared query.
 
-??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    You don't need six sprint boards. A shared query already lists every team's current sprint; it just lacks the one column you need.
-
-??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    Open **Boards › Queries** › **All** › `Shared Queries/HarborPoint Reports/Program - Current sprint (all teams)`. **Column options**: add `Parent` and `Node Name`. It lists user stories sorted by **Area Path**, so each team's rows sit together. Don't **Save** over the shared query.
+<div class="timer" data-minutes="6" data-label="Speed run"></div>
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
     | Team | Features this sprint (stories, points) | Serving no Feature |
@@ -109,6 +108,12 @@ You can't call a problem Mobile's alone until you've seen the other five teams. 
 
 **The question:** what did each team deliver last sprint, against its plan? "Fallen behind" is a claim about the past, so start with Sprint 13.
 
+!!! note "In class: watch, then make the call"
+    Your instructor runs this Part on screen in four minutes. Make the call below before the numbers appear, and build the views yourself after class: the steps are all here.
+
+!!! predict "Make a call"
+    Mobile Banking completed **44** points in Sprint 13 and Digital Accounts **26**. **Which team delivered more?** Commit to an answer.
+
 **Features delivered.** Open `Shared Queries/HarborPoint Reports/Portfolio - Features by target date` and add `Closed Date` and `Node Name` columns (don't save). Only **`Paperless Statements & Documents`** (Digital Accounts) closed in Sprint 13. Mobile Banking last delivered a Feature, `Mobile App Redesign`, at the end of Sprint 11.
 
 **Planned against completed.**
@@ -134,6 +139,9 @@ You can't call a problem Mobile's alone until you've seen the other five teams. 
 
 Mobile's 18-point gap is six stories that didn't finish. They moved into Sprint 14 on its first day, so the chart doesn't show them as **Incomplete**: carry-over shows only as the gap between the **Planned** and **Completed** bars. Read the gap, not the green.
 
+!!! reef "Reef ahead: “Mobile delivered 44, Digital Accounts only 26”"
+    If you answered "Mobile Banking", you treated two teams' Story Points as one currency. Each team sizes its own work, so 44 Mobile points and 26 Digital Accounts points compare no better than 44 euros and 26 dollars. The fair comparison is each team **against its own plan**: Digital Accounts did everything it promised; Mobile missed by almost a third, and its completion rate has fallen five sprints running (87%, 84%, 82%, 80%, 71%).
+
 **One carried story.** Open `Auto-capture check edges with on-device ML` › **History**. Its **Iteration Path** moved from Sprint 12 to 13, then 13 to 14: "nearly done" for three sprints.
 
 ??? note "Why not just query for carry-over?"
@@ -156,7 +164,7 @@ Carry-over shows only as the gap: Mobile planned 62 and completed 44. Another te
 
 !!! checkpoint "Checkpoint"
     - [ ] I can name the Feature that closed in Sprint 13
-    - [ ] I have both teams' Sprint 13 planned and completed points
+    - [ ] I have both teams' Sprint 13 planned and completed points, and I judged each against its own plan
     - [ ] I found the story that carried over twice, and the History that proves it
 
 !!! takeaway "Takeaway"
@@ -181,7 +189,9 @@ Carry-over shows only as the gap: Mobile planned 62 and completed 44. Another te
 `Mobile Check Deposit 2.0` is due in a few working days, so start there.
 
 !!! challenge "Challenge: Will Mobile Check Deposit 2.0 make it?"
-    Give a yes or no, and three pieces of evidence that would convince Marcus. Answer at Feature level; open stories only as evidence.
+    Give a yes or no, and three pieces of evidence that would convince Marcus. Answer at Feature level; open stories only as evidence. Ten minutes, in pairs; the hints are there if you stall.
+
+<div class="timer" data-minutes="10" data-label="Investigation"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     61% says nothing about time. Where are the remaining 36 points: which sprint, what state, and who has them?
@@ -248,13 +258,13 @@ The bar shows how much is done; it says nothing about time. `Mobile Check Deposi
 
 ## Part 4 — What needs you
 
-**The question:** what won't fix itself unless a manager steps in? You've already tripped over an unowned P1, stale stories and a test queue; six signals find them on purpose.
+**The question:** what won't fix itself unless a manager steps in? You've already tripped over an unowned P1, stale stories and a test queue; six signals find them on purpose. After class, build them all: they take about fifteen minutes once you've done Lab 3, and signal E is Lab 3's `06b` query.
 
 !!! predict "Make a call"
     Mobile closed 44 points in Sprint 13, close to its best ever. **What share of those 44 points moved a Feature?** Write down a number. Signal E checks it.
 
 !!! challenge "Challenge: The signals hunt"
-    For **Mobile Banking**, build each signal as a quick query in **My Queries**, named `Scratch - <signal>`. In class, build three, including **E**; do the rest after. Write one line per signal: the count, the item or person that matters, and the Feature at risk. Naming the Feature says why the count matters, and shows when several signals point at the same place.
+    For **Mobile Banking**, build each signal as a quick query in **My Queries**, named `Scratch - <signal>`. Write one line per signal: the count, the item or person that matters, and the Feature at risk. Naming the Feature says why the count matters, and shows when several signals point at the same place.
 
     | # | Signal | What you're looking for |
     |:-:|:--|:--|
@@ -355,18 +365,6 @@ The bar shows how much is done; it says nothing about time. `Mobile Check Deposi
 !!! reef "Reef ahead: “Their velocity is near its highest ever, so they're fine”"
     Sprint 13's 44 points were second only to Sprint 12. Yet signal E says only **21 of them moved any Feature**, and just 11 moved `Mobile Check Deposit 2.0`, the Feature due this sprint. How close was your call?
 
-<div class="hp-diagram" markdown>
-<p class="hp-diagram__title">Picture to remember<b>Velocity counts points, not what they moved</b></p>
-<div class="hp-flow" markdown>
-<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-speedometer: **Velocity** <em class="hp-big">44 pts</em> <small>Mobile Banking, Sprint 13</small></div>
-<div class="hp-op">=</div>
-<div class="hp-node hp-node--key" style="--c:#2e8b57" markdown="span">:material-flag-outline: **Moved a Feature** <em class="hp-big">21 pts</em> <small>only 11 on Check Deposit 2.0</small></div>
-<div class="hp-op">+</div>
-<div class="hp-node" style="--c:#d64545" markdown="span">:material-link-variant-off: **Served no Feature** <em class="hp-big">23 pts</em> <small>orphan work: 52% of the points</small></div>
-</div>
-<p class="hp-diagram__cap" markdown="span">**Feature progress is the truth serum for velocity.** A busy team and a delivering team look the same on a Velocity chart until you ask which Features the points moved.</p>
-</div>
-
 <div class="quiz quick" markdown>
 
 **Signal E shows that half of a team's points last sprint served no Feature. What's your most useful next step?**
@@ -383,7 +381,7 @@ An orphan count is a question, not a verdict. Some orphan work, like Mobile's tw
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] I have at least three scratch queries in **My Queries**, including E, each with a count and the Feature at risk
+    - [ ] I have six scratch queries in **My Queries**, each with a count and the Feature at risk
     - [ ] I can explain why high velocity and a Feature that's behind aren't a contradiction
 
 !!! takeaway "Takeaway"
@@ -394,6 +392,8 @@ Your signal lines already tell one story. Part 5 writes it down.
 ## Part 5 — The 10:00 readout
 
 **The question:** what do you tell Priya? It's 9:40 and you have every number you need. The readout is Parts 1–4, cut to five bullets.
+
+In class, you write this at the end of the day as [Lab 4](lab-04-sprint-delivery-report.md) Part 5, with a status color on bullet 1 and the Lab 3 queries as evidence. Doing the full lab later? Write it here.
 
 !!! challenge "Challenge: The 10:00 readout"
     Write **exactly five** bullets for Priya, bottom line first, each drawing on work you've done:

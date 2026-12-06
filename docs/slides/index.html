@@ -619,7 +619,7 @@
     </div>
     <div class="callout insight mt-l"><b class="t">Keep this in mind all week</b>Every number in Azure DevOps is built from fields people fill in: estimates, states, links. When those are wrong, so is the number.</div>
   </div>
-  <aside class="notes"><p>Definitions only. Lab 2 shows what velocity can and can't tell you, Lab 6 compares the metrics, and Lab 9 turns capacity into a forecast.</p><p>Running long? Skip this slide: each number is taught again in the lab that uses it.</p></aside>
+  <aside class="notes"><p>Definitions only. Lab 2 shows what velocity can and can't tell you, Lab 6 compares the metrics, and Lab 9 turns capacity into a forecast.</p><p>Not shown in class: each number is taught again in the lab that uses it. The six-minute basics block is three slides: Everything is a work item, Area Path and Iteration Path, and States: what counts as done.</p></aside>
 </section>
 
 <section class="slide night" data-title="Your turn: find it in HarborPoint" data-part="Azure DevOps basics" data-section="Azure DevOps basics · Your turn">
@@ -653,6 +653,21 @@
   <aside class="notes"><p>Today you learn the shape of the program, answer Priya's "why are we behind?", build a reusable query toolkit and write a one-page status report.</p></aside>
 </section>
 
+<section class="slide night d1" data-title="The question of the day" data-part="Day 1 · Charting the Waters" data-section="Day 1 · The question of the day">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>One question, four labs</div>
+    <h2>Why has mobile banking fallen behind?</h2>
+    <div class="msg tone-teal mt"><div class="av">DW</div><div><div class="who"><b>Dana Whitfield</b>EVP, Member Experience · last night</div><p class="say">Priya, why has mobile banking fallen behind? I'd like an answer at my staff meeting. Are we going to make it, and what do you need from me?</p></div></div>
+    <div class="grid4 mt-l">
+      <div class="card accent" style="--c:var(--teal)"><span class="tag">Lab 1</span><h3>Map it</h3><p>The portfolio, and the five fields under every number.</p></div>
+      <div class="card accent" style="--c:var(--navy)"><span class="tag">Lab 2</span><h3>Investigate it</h3><p>Will Check Deposit make its date? Yes or no, three pieces of evidence.</p></div>
+      <div class="card accent" style="--c:var(--brass)"><span class="tag" style="color:var(--brass)">Lab 3</span><h3>Save it</h3><p>Queries that answer it again next Monday.</p></div>
+      <div class="card accent" style="--c:var(--coral)"><span class="tag" style="color:var(--coral)">Lab 4</span><h3>Answer it</h3><p>Five bullets and a color, read aloud at 11:30.</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>Put this up at the end of the welcome and come back to it after every lab: "what do we know about Dana's question now?" By the debrief, the room answers it in five bullets, out loud, and plays Marcus to each other.</p></aside>
+</section>
+
 <!-- ---------- Lab 1 ---------- -->
 <section class="slide night d1" data-title="Lab 1 · Explore the Program" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
   <div class="lab-open content">
@@ -660,7 +675,7 @@
       <div class="eyebrow">Lab 1 · Module 1 · A manager's view of Azure DevOps</div>
       <h2>Explore HarborPoint's Transformation Program</h2>
       <div class="msg tone-teal"><div class="av">PR</div><div><div class="who"><b>Priya Raman</b>Director, Digital Banking · 8:12 AM</div><p class="say">Before you meet the teams, learn the portfolio. I've got ten minutes at 11:30. Don't bring me a status report; bring me <b>three things that look odd</b>. Everyone who's been here six months has stopped seeing them.</p></div></div>
-      <div class="lab-meta"><span class="chip">30 min in class · 4 rounds</span><span class="chip"><span class="sea" data-s="2"><i></i><i></i><i></i><i></i></span>Choppy</span><span class="chip">In pairs: one drives, one navigates</span></div>
+      <div class="lab-meta"><span class="chip">34 min in class · 4 rounds</span><span class="chip"><span class="sea" data-s="2"><i></i><i></i><i></i><i></i></span>Choppy</span><span class="chip">In pairs: one drives, one navigates</span></div>
     </div>
     <div class="lab-art"><figure class="win"><div class="bar"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Epics</span></div><img src="../assets/shots/lab01-epics-backlog.png" alt=""></figure><div class="lab-num">01</div></div>
   </div>
@@ -669,17 +684,17 @@
 
 <section class="slide chart-paper d1" data-title="How Lab 1 plays" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Four rounds, thirty minutes, keep score</div>
+    <div class="eyebrow"><span class="pip"></span>Four rounds, keep score, beat Ruth</div>
     <h2>You type the answers. The page checks them.</h2>
     <div class="grid4 mt-l">
-      <div class="card accent" style="--c:var(--plum)"><span class="tag" style="color:var(--plum)">Round 1 · 7 min</span><h3>Treasure hunt</h3><p>Eight clues about a portfolio you've never seen. Any view you like.</p></div>
-      <div class="card accent" style="--c:var(--navy)"><span class="tag">Round 2 · 5 min</span><h3>Spot the odd one out</h3><p>Six Epics in rank order. One row's position disagrees with its own fields.</p></div>
-      <div class="card accent" style="--c:var(--coral)"><span class="tag" style="color:var(--coral)">Round 3 · 13 min</span><h3>Ruth's nine faults</h3><p>Your own sandbox backlog, nine planted faults. Fix them until the Epic reads <b>40% of 35</b>.</p></div>
-      <div class="card accent" style="--c:var(--teal)"><span class="tag">Round 4 · 5 min</span><h3>Now for real</h3><p>Priya's portfolio on one screen, and the 107 points it hides.</p></div>
+      <div class="card accent" style="--c:var(--plum)"><span class="tag" style="color:var(--plum)">Round 1 · 6 min</span><h3>Treasure hunt</h3><p>Five clues about a portfolio you've never seen. Any view you like.</p></div>
+      <div class="card accent" style="--c:var(--navy)"><span class="tag">Round 2 · 6 min</span><h3>Spot the odd one out</h3><p>Six Epics in rank order. One row's position disagrees with its own fields.</p></div>
+      <div class="card accent" style="--c:var(--coral)"><span class="tag" style="color:var(--coral)">Round 3 · 16 min</span><h3>Beat Ruth</h3><p>Nine planted faults in your own sandbox. Ruth's average is seven. Fix them until the Epic reads <b>40% of 35</b>.</p></div>
+      <div class="card accent" style="--c:var(--teal)"><span class="tag">Round 4 · 6 min</span><h3>Now for real</h3><p>Priya's portfolio on one screen, and the 107 points it hides.</p></div>
     </div>
     <div class="callout key mt-l" style="font-size:26px"><b class="t">Rules</b>Rounds 1, 2 and 4 are read-only on the six real teams. Round 3 is your sandbox: change anything. Two misses on a clue and a <b>Show me</b> button appears; a revealed answer scores nothing.</div>
   </div>
-  <aside class="notes"><p>Start the Round 1 timer on your screen as well as theirs. Ranks: Deckhand, Bosun, Harbor Pilot. Every round ends with one "Fresh Eyes" line for Priya; Round 7, after class, turns the lines into a wiki page.</p></aside>
+  <aside class="notes"><p>Start the Round 1 timer on your screen as well as theirs; it doubles as the sign-in check. Ranks: Deckhand, Bosun, Harbor Pilot. Round 3 is a 12-minute pairs race against Ruth's average of seven; at the bell, finish the missed fixes together. Every round ends with one "Fresh Eyes" line for Priya; Round 7, after class, turns the lines into a wiki page.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="The order is the decision" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
@@ -719,7 +734,7 @@
       </div>
     </div>
   </div>
-  <aside class="notes"><p>Don't name the items; the clues on the lab page name the kind of fault, and they find the item. Walk the room and watch the Epic rows: 30% of 30 at the start, 40% of 35 when done, Travel notice in the app at 50% of 20 and on top. Ruth's line: most new delivery managers find seven. The two most missed are the wrong area (the Feature isn't on the backlog, so nobody looks for it) and the Feature left Active at 100%.</p></aside>
+  <aside class="notes"><p>Twelve minutes, in pairs. At six minutes call out: "If your Epic still says 30, you haven't found the orphan." Don't name the items; the clues on the lab page name the kind of fault, and they find the item. Walk the room and watch the Epic rows: 30% of 30 at the start, 40% of 35 when done, Travel notice in the app at 50% of 20 and on top. Ruth's line: most new delivery managers find seven. The two most missed are the wrong area (the Feature isn't on the backlog, so nobody looks for it) and the Feature left Active at 100%.</p></aside>
 </section>
 
 <section class="slide reefy d1" data-title="Reef: the Feature that got better without code" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 1 · Explore the Program">
@@ -844,16 +859,16 @@
       <div class="eyebrow">Lab 2 · Module 2 · What teams are working on</div>
       <h2>The Monday Morning Manager Challenge</h2>
       <div class="msg tone-teal"><div class="av">PR</div><div><div class="who"><b>Priya Raman</b>Director, Digital Banking · 7:41 AM</div><p class="say">Dana stopped me last night: "Why has mobile banking fallen behind?" I need a readout from you at <b>10:00</b>. Feature level please. Five bullets.</p></div></div>
-      <div class="lab-meta"><span class="chip">35 min in class</span><span class="chip"><span class="sea" data-s="2"><i></i><i></i><i></i><i></i></span>Choppy</span><span class="chip">140 unread messages</span></div>
+      <div class="lab-meta"><span class="chip">22 min in class</span><span class="chip"><span class="sea" data-s="2"><i></i><i></i><i></i><i></i></span>Choppy</span><span class="chip">140 unread messages</span></div>
     </div>
     <div class="lab-art"><figure class="win"><div class="bar"><i></i><i></i><i></i><span>Boards › Backlogs › Mobile Banking › Analytics › Velocity</span></div><img src="../assets/shots/lab02-mobile-velocity.png" alt=""></figure><div class="lab-num">02</div></div>
   </div>
-  <aside class="notes"><p>Four questions in order: who's on what, what shipped last sprint, what's unfinished Feature by Feature, what needs you. Then a five-bullet readout.</p></aside>
+  <aside class="notes"><p>Four questions in order: who's on what, what shipped last sprint, what's unfinished Feature by Feature, what needs you. In class: Part 1 as a 6-minute speed run, Part 2 as your 4-minute demo (poll the room with the next slide first, then show both Velocity reports), Part 3 as a 10-minute investigation in pairs. The six signals and the readout are after class; the readout is written at the end of the day in Lab 4.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="Mobile's own plan, not its velocity" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 2 · Monday Morning Manager">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>What shipped in Sprint 13</div>
+    <div class="eyebrow"><span class="pip"></span>What shipped in Sprint 13 · Make a call first: Mobile completed 44 points, Digital Accounts 26. Who delivered more?</div>
     <h2>Velocity near record. Reliability at its lowest.</h2>
     <div class="split wide-l mt fill" style="align-items:stretch">
       <div style="display:flex; flex-direction:column">
@@ -867,7 +882,7 @@
       </div>
     </div>
   </div>
-  <aside class="notes"><p>Never compare velocity across teams. Compare each team with its own plan. Mobile's 44 looks great until you see it planned 62.</p></aside>
+  <aside class="notes"><p>Your demo slide. Take the vote first: most rooms say Mobile. Then open both Velocity reports (Analytics tab, Sum of Story Points) and hover Sprint 13. Never compare velocity across teams: Story Points are each team's private currency. Compare each team with its own plan. Mobile's 44 looks great until you see it planned 62, and its completion rate has fallen five sprints running.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="Will Mobile Check Deposit 2.0 make it?" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 2 · Monday Morning Manager">
@@ -903,7 +918,7 @@
       <div class="card"><svg class="icon" style="--c:#ff9c86"><use href="#i-bars"/></svg><h3>Quality debt</h3><p>Open bugs: <b>9 → 42</b>.</p><p class="tofeat">→ Check Deposit, and every Feature after it</p></div>
     </div>
   </div>
-  <aside class="notes"><p>In class, everyone builds three signals, including E (unaligned effort). Detail: the P1 bug is on Check Deposit; Ethan's six items split between Check Deposit and orphan work; the stale stories are both Check Deposit's; the unplanned work arrived on days 3 and 4; open bugs went from 9 to 42 in five sprints. Five of the six land on Check Deposit or on no-Feature work. That's one problem, and it's the bottom line of the readout.</p></aside>
+  <aside class="notes"><p>After class. In the session, this slide is a one-minute preview before the break: six signals, five of them landing on Check Deposit or on no-Feature work. Signal E comes back as query 06b in Lab 3. Detail: the P1 bug is on Check Deposit; Ethan's six items split between Check Deposit and orphan work; the stale stories are both Check Deposit's; the unplanned work arrived on days 3 and 4; open bugs went from 9 to 42 in five sprints. Five of the six land on Check Deposit or on no-Feature work. That's one problem, and it's the bottom line of the readout.</p></aside>
 </section>
 
 <section class="slide night d1" data-title="Make a call: what did the points buy?" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 2 · Monday Morning Manager">
@@ -923,7 +938,7 @@
       </div>
     </div>
   </div>
-  <aside class="notes"><p>Take a show of hands before revealing. Most rooms guess B. Check Deposit got 11 points, Biometric Login 10, and 23 went to stories with no parent.</p></aside>
+  <aside class="notes"><p>Use this slide in Lab 3 Part 5, just before the room builds 06b. Take a show of hands before revealing. Most rooms guess B. Check Deposit got 11 points, Biometric Login 10, and 23 went to stories with no parent.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="Feature progress is the truth serum" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 2 · Monday Morning Manager">
@@ -956,7 +971,7 @@
       <li style="font-size:24px"><b>Asks:</b> assign the P1 today; decide Check Deposit's date; 30 minutes with Aisha.</li>
     </ol>
   </div>
-  <aside class="notes"><p>Point at the structure, not the words: bottom line first, every number one click from its evidence, and each ask has a name on it.</p><p>The full model, from Lab 2: (1) Check Deposit will miss its end-of-Sprint-14 date: 36 points left, 14 already in Sprint 15. Re-forecast it today, not at sprint review. (2) Paperless Statements closed (Digital Accounts, 26 of 26). Mobile completed 44 of 62 (71%) and carried six stories; 52% of its completed points served no Feature. (3) Biometric Login is roughly on track if testing keeps pace. Fraud Alerts is blocked on a Security API that lands after its Sprint 16 date. (4) Also: 11 points waiting on the one tester, 5 points added mid-sprint, open bugs up from 9. (5) Diego and Hannah assign the P1 and freeze mid-sprint intake; Priya agrees to move or split Check Deposit; 30 minutes with Aisha Karimi on the Fraud Alerts dependency.</p></aside>
+  <aside class="notes"><p>Show this in Lab 4 Part 5 as the shape of the deliverable, with a color added to bullet 1. Point at the structure, not the words: bottom line first, every number one click from its evidence, and each ask has a name on it.</p><p>The full model, from Lab 2: (1) Check Deposit will miss its end-of-Sprint-14 date: 36 points left, 14 already in Sprint 15. Re-forecast it today, not at sprint review. (2) Paperless Statements closed (Digital Accounts, 26 of 26). Mobile completed 44 of 62 (71%) and carried six stories; 52% of its completed points served no Feature. (3) Biometric Login is roughly on track if testing keeps pace. Fraud Alerts is blocked on a Security API that lands after its Sprint 16 date. (4) Also: 11 points waiting on the one tester, 5 points added mid-sprint, open bugs up from 9. (5) Diego and Hannah assign the P1 and freeze mid-sprint intake; Priya agrees to move or split Check Deposit; 30 minutes with Aisha Karimi on the Fraud Alerts dependency.</p></aside>
 </section>
 
 <section class="slide sandy d1" data-title="Lab 2 · Key takeaways" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 2 · Monday Morning Manager">
@@ -986,11 +1001,11 @@
       <div class="eyebrow">Lab 3 · Module 3 · Powerful management queries</div>
       <h2>Build Your Manager's Query Toolkit</h2>
       <div class="msg tone-teal"><div class="av">RE</div><div><div class="who"><b>Ruth Ellison</b>Program Manager, METP · 8:15 AM</div><p class="say">Thirty years, and every Monday somebody asks me the same five questions. Build them once, and <b>name them like the question they answer</b>. And when one says "eight Features at risk", don't forward it. Read it.</p></div></div>
-      <div class="lab-meta"><span class="chip">40 min in class</span><span class="chip"><span class="sea" data-s="2"><i></i><i></i><i></i><i></i></span>Choppy</span><span class="chip">Shared Queries/Training/P##</span></div>
+      <div class="lab-meta"><span class="chip">38 min in class · queries 01, 04, 06, 06b</span><span class="chip"><span class="sea" data-s="2"><i></i><i></i><i></i><i></i></span>Choppy</span><span class="chip">Shared Queries/Training/P##</span></div>
     </div>
     <div class="lab-art"><figure class="win"><div class="bar"><i></i><i></i><i></i><span>Boards › Queries › All › Shared Queries › Training › P##</span></div><img src="../assets/shots/lab03-toolkit-folder.png" alt=""></figure><div class="lab-num">03</div></div>
   </div>
-  <aside class="notes"><p>What's my team working on? What's high priority and incomplete? What got done last sprint? Which Features are at risk? How did the last PI land?</p></aside>
+  <aside class="notes"><p>Ruth's five questions: what's my team working on? What's high priority and incomplete? What got done last sprint? Which Features are at risk? How did the last PI land? In class the room builds three of the toolkit's queries plus a twist: 01 (the tree), 04 (at risk, then the triage) and 06 (orphans), then 06b, which points 06 at last sprint's closed work and explains Mobile's velocity. This is the block that runs long: if you're ten minutes behind, build 06b on your screen.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="Pick the query type for the question" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
@@ -1004,7 +1019,7 @@
     </div>
     <div class="callout key mt-l" style="font-size:28px"><b class="t">Busy is not bought</b>A flat count shows how busy a team was. A tree by Feature shows what the work bought.</div>
   </div>
-  <aside class="notes"><p>In the toolkit, 02, 04, 05 and 08 are flat lists; 01 and 03 are trees; 06 (orphan work) and 07 (empty Features) use direct links, with "Only return items that do not have matching links".</p></aside>
+  <aside class="notes"><p>In the toolkit, 02, 04, 05 and 08 are flat lists; 01 and 03 are trees; 06, 06b (orphan work) and 07 (empty Features) use direct links, with "Only return items that do not have matching links".</p></aside>
 </section>
 
 <section class="slide reefy d1" data-title="Reef: @CurrentIteration picks a sprint" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
@@ -1060,7 +1075,7 @@
       </div>
     </div>
   </div>
-  <aside class="notes"><p>The trick question: Features with no Target Date. Answer: none. Test the zero by flipping the operator from = (blank) to &lt;&gt; (blank): you should get all 24 Features.</p></aside>
+  <aside class="notes"><p>In class: 06 (5 stories, 12 points this sprint), then Save as 06b with @CurrentIteration - 1 and State = Closed: 6 stories, 23 points, 52% of Sprint 13's velocity. Show the "what did the points buy?" poll slide before they build it. After class: empty Features (Member-to-Member Transfers) and the trick question, Features with no Target Date. Answer: none. Test the zero by flipping the operator from = (blank) to &lt;&gt; (blank): you should get all 24 Features.</p></aside>
 </section>
 
 <section class="slide sandy d1" data-title="Lab 3 · Key takeaways" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
@@ -1091,11 +1106,11 @@
       <div class="eyebrow">Lab 4 · Module 4 · From query results to information</div>
       <h2>The Sprint Delivery Report</h2>
       <div class="msg tone-teal"><div class="av">PR</div><div><div class="who"><b>Priya Raman</b>Director, Digital Banking · 1:10 PM</div><p class="say"><b>One page.</b> Marcus will be in the room, so every number needs to survive "how do you know?" And please don't hand me a green status unless it's actually green.</p></div></div>
-      <div class="lab-meta"><span class="chip">30 min in class</span><span class="chip"><span class="sea" data-s="2"><i></i><i></i><i></i><i></i></span>Choppy</span><span class="chip">Deliverable: one-page status</span></div>
+      <div class="lab-meta"><span class="chip">30 min in class · lie detector, then the readout</span><span class="chip"><span class="sea" data-s="2"><i></i><i></i><i></i><i></i></span>Choppy</span><span class="chip">Deliverable: five bullets and a color</span></div>
     </div>
     <div class="lab-art"><figure class="win"><div class="bar"><i></i><i></i><i></i><span>Boards › Queries › Shared Queries › Training › P## › 11 Digital stories this sprint (chart) › Charts</span></div><img src="../assets/shots/lab04-sprint-pivot.png" alt=""></figure><div class="lab-num">04</div></div>
   </div>
-  <aside class="notes"><p>Charts work only on saved flat queries. Save them in the shared Training folder, so colleagues and dashboards can use them. Plan your evidence around what Azure DevOps can draw. In class: Part 2 (12 minutes) and Part 5, the report (18).</p></aside>
+  <aside class="notes"><p>In class: Part 4, the lie detector (10 minutes: 4 to build a pie on query 04, then two headlines on your screen), and Part 5, the readout (20). Charts work only on saved flat queries, in the shared Training folder. Parts 1 to 3 are after class: this slide's velocity reef is your Lab 2 Part 2 demo, and the bug trend is one of the two headlines in Part 4.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="Reef: Mobile delivered 44, DA only 26" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 4 · Sprint Delivery Report">
@@ -1119,7 +1134,7 @@
       </div>
     </div>
   </div>
-  <aside class="notes"><p>The headline comparison is the most common misleading metric in status decks.</p></aside>
+  <aside class="notes"><p>Headline 2 of the lie detector: "Mobile delivers 70% more than Digital Accounts." Show the two Velocity reports' Sprint 13 Completed bars, and let pairs name the lie. The headline comparison is the most common misleading metric in status decks.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="Bugs are unfinished work" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 4 · Sprint Delivery Report">
@@ -1138,7 +1153,7 @@
     </div>
     <div class="callout reef mt-s"><b class="t">The tell</b>A team that files bugs faster than it fixes them is moving work off the sprint, not finishing it.</div>
   </div>
-  <aside class="notes"><p>About 45% of Mobile bugs created since Sprint 11 are tagged escaped-defect: members found them in production.</p></aside>
+  <aside class="notes"><p>Headline 1 of the lie detector: "The bug situation is under control." First show only the last two bars of the Mobile bug Burndown widget on the Program Overview dashboard (42, then 42), then this slide. About 45% of Mobile bugs created since Sprint 11 are tagged escaped-defect: members found them in production.</p></aside>
 </section>
 
 <section class="slide night d1" data-title="Make the chart lie" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 4 · Sprint Delivery Report">
@@ -1153,7 +1168,7 @@
     </div>
     <div class="callout mt-l" style="--c:var(--brass-bright); background:rgba(255,255,255,.08); color:#fff; font-size:30px"><b class="t">The honest version</b>Report <b>what's left against the time left</b>, over a window that fits the question.</div>
   </div>
-  <aside class="notes"><p>The examples, all real HarborPoint data: a pie of Mobile's five Features by State gives each the same slice, however much work is left; the last week of the bug trend (42, then 42) hides 9 → 42 over five sprints; 44 against 26 compares two teams' private currencies; and Check Deposit's 61% is due this sprint with 36 points left. Part 4 is an Extra knot, so in class this slide is a one-minute warning. Building a misleading chart, then fixing it, is the fastest way to learn to spot one in someone else's deck: suggest it for after class.</p></aside>
+  <aside class="notes"><p>Close Part 4 with this slide. The room has just built one lie (a pie of query 04 by team: eight equal slices, matches counted as risks) and caught two (the last week of the bug trend, 42 then 42, hiding 9 → 42 over five sprints; and 44 against 26, two teams' private currencies). The fourth, Check Deposit's 61% due this sprint with 36 points left, is the one their readout's Feature table must avoid.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="A status report is a request for decisions" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 4 · Sprint Delivery Report">
@@ -1172,7 +1187,7 @@
       </div>
     </div>
   </div>
-  <aside class="notes"><p>Session 1 debrief: two people read their report aloud, and the room names one unsupported claim in each.</p></aside>
+  <aside class="notes"><p>The deliverable: five bullets, a color on the first with the sentence that earns it, a three-row Feature table with points left and target sprint, asks with names. Call time at ten minutes left: bullets 1 and 5 first. Debrief is the Marcus round: three or four people read their bullets aloud; after each, the room asks one "how do you know?" and the presenter has ten seconds to open the view.</p></aside>
 </section>
 
 <section class="slide sandy d1" data-title="Lab 4 · Key takeaways" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 4 · Sprint Delivery Report">

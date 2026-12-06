@@ -5,7 +5,7 @@ day: 1
 module: "Module 4 · Turning Query Results into Useful Information"
 duration: 50
 class_minutes: 30
-class_parts: [2, 5]
+class_parts: [4, 5]
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
 summary: "Turn queries into charts leadership can read, catch the ones that mislead, and write a one-page Digital Banking status report."
@@ -25,13 +25,15 @@ next_hook: "Priya liked the report, but she doesn't want to ask for one every Mo
     1. The Digital portfolio charted, and your report's scope decided
     2. Each Digital team read against its own plan, and this sprint charted by team and state
     3. The bug trend read over five sprints, not one week
-    4. Two charts that lie with real data, each paired with the honest view
-    5. The wiki page `/Training/P##/Sprint Delivery Report`: a RAG status you can defend, a Feature table, risks and asks
+    4. One chart you built that lies with real data, two more you caught, each paired with the honest view
+    5. The wiki page `/Training/P##/Sprint Delivery Report`: five bullets, a status color you can defend on the first one, and asks with names
+
+    **In class** you do Parts 4 and 5: ten minutes of lie detection, then the readout the whole day has been building toward. Parts 1 to 3 are Extra knots; their lessons are in the hints you'll use.
 
 <div class="msg" data-initials="PR" data-tone="teal" markdown>
 <p class="msg-head"><strong>Priya Raman</strong><span>Director, Digital Banking · 1:10 PM</span></p>
 
-Dana wants a Digital Banking update for her staff meeting: what we delivered last sprint, where this sprint stands, what's outstanding and what's at risk. **One page.** Charts if they help, not if they decorate. Marcus will be in the room, so every number needs to survive "how do you know?" And don't hand me a green status unless it's actually green.
+Dana wants her answer on mobile banking at her staff meeting: what we delivered last sprint, where this sprint stands, what's outstanding and what's at risk. **Five bullets, one page, a color on the first line.** Charts if they help, not if they decorate. Marcus will be in the room, so every number needs to survive "how do you know?" And don't hand me a green status unless it's actually green.
 </div>
 
 ## What you'll walk away with
@@ -48,7 +50,7 @@ Dana wants a Digital Banking update for her staff meeting: what we delivered las
 - **Charts work only on saved flat queries**, not tree or direct-link ones. Save every chart query in `Shared Queries/Training/P##` (from [Lab 3](lab-03-query-toolkit.md); create it now if you skipped it). Charts on **My Queries** are visible only to you and can't go on a dashboard.
 - **Names for today:** `10 Digital Features (chart)`, `11 Digital stories this sprint (chart)`, `12 Open Digital bugs (chart)`.
 - **Team views you'll read:** `Mobile Banking` and `Digital Accounts` (Velocity), and `Digital Portfolio` (Features backlog). Report settings and column options are per user, so adjust freely.
-- **Time-box:** 30 minutes in class: Part 2 (12 minutes) and Part 5 (18). The report is the deliverable; the charts serve it. Parts 1, 3 and 4 are Extra knots for after class.
+- **Time-box:** 30 minutes in class: Part 4 (10 minutes) and Part 5 (20). The readout is the deliverable; the charts serve it. Parts 1 to 3 are Extra knots for after class, about 30 minutes.
 
 ## Part 1 — What does Digital Banking's portfolio look like?
 
@@ -285,60 +287,67 @@ Open **Overview › Dashboards** › `HarborPoint Program Overview` and scroll t
 !!! takeaway "Takeaway"
     Open bugs are unfinished work: a team that files them faster than it fixes them is moving work off the sprint, not finishing it.
 
-## Part 4 — Make the chart lie
+## Part 4 — The lie detector
 
-True data tells false stories easily. You'll spot a misleading chart faster once you've built one.
+True data tells false stories easily, and you'll spot a misleading chart faster once you've built one. Ten minutes: build one chart that lies, then catch two more on your instructor's screen.
 
-!!! challenge "Challenge: Make the chart lie, then make it honest"
-    Pick **two** headlines and build a chart (or report view) that genuinely seems to support each, using only real HarborPoint data:
+!!! challenge "Challenge: Build the chart that lies · 4 minutes"
+    Open `04 Features at risk` from [Lab 3](lab-03-query-toolkit.md), then the **Charts** tab › **New chart**. Pick **Pie**, **Group by** `Node Name`, **Aggregation** **Count** of work items, name it `Features at risk by team` and **Save chart**. (If **New chart** is greyed out, open **Results** once so the query runs.)
 
-    1. **"Mobile Banking is on track."**
-    2. **"The bug situation is under control."**
-    3. **"Mobile Banking delivers 70% more than Digital Accounts."**
+    Now write the headline a hurried executive would read off that pie, and the lie in it.
 
-    For each, write down: **what makes it misleading**, and **what you'd show instead**.
+<div class="timer" data-minutes="4" data-label="Build the lie"></div>
 
-??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Chart lies come from three places: **what you count** (items or size), **when you look** (the window), and **what you compare** (different scales).
+??? pilot "Harbor Pilot · The lie in your own chart"
+    **The headline:** *"Eight Features at risk, spread across all six teams. This is a program problem, and Mobile Banking and Member Support are equally exposed."*
 
-??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    1. Open `10 Digital Features (chart)`, **Save as** a copy with the area narrowed to Mobile Banking, and look at its pie.
-    2. On the Program Overview's Mobile bug widget, cover everything except the last two bars.
-    3. Open both teams' Velocity reports side by side and read only the Sprint 13 Completed bars.
+    **The lie:** the pie counts **matches**, not risks, and weighs each the same. You triaged these eight in Lab 3: three are nearly done, Member Support's two are a data problem and an unknown, and the three real delivery risks include *both* of Mobile's. The honest view is your triage table: three rows, each with what's left against the time left. Day 2's [Lab 5](../day-2/lab-05-command-center.md) puts this same query on a dashboard tile, where it says **8** in red, and you'll fix it there.
 
-??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
+!!! challenge "Challenge: Catch two more · 5 minutes"
+    Your instructor shows two real HarborPoint views, each with a headline. For each, write **what makes it misleading** and **what you'd show instead**. Pairs; two lines each.
+
+    1. **"The bug situation is under control."** The last two bars of Mobile Banking's bug Burndown widget at the bottom of **Overview › Dashboards › HarborPoint Program Overview**.
+    2. **"Mobile Banking delivers 70% more than Digital Accounts."** The Sprint 13 **Completed** bars on the two teams' Velocity reports.
+
+??? pilot "Harbor Pilot · Bring it into port (full solution)"
     | Headline | The lie | The trap | Show this instead |
     |---|---|---|---|
-    | "Mobile is on track" | Pie of Mobile's 5 Features by State: 1 Closed, 3 Active, 1 New. "Four out of five done or under way" | **Counting items, not size.** Equal slices hide that `Mobile Check Deposit 2.0` is due *this sprint* with 36 points left, and `Real-Time Fraud Alerts` is at 4% | A Feature table with progress by points, remaining points and Target Date |
-    | "Bugs are under control" | The last week of the bug trend: 42, then 42. "Bugs have stabilized" | **A cherry-picked window.** Over five sprints it's 9 → 42 | The full window since Sprint 9, plus opened versus closed per sprint (Sprint 13: 13 opened, 2 closed) |
-    | "Mobile delivers 70% more" | Sprint 13 Completed: 44 vs 26 | **Mismatched scales.** Points are team-specific (the Part 2 reef), and Mobile's are inflating while its story count stays flat | Each team against its own plan: 71% vs 100%, with the five-sprint trend |
+    | "Eight at risk, every team exposed" | A pie of `04` by team: 8 equal slices | **Counting matches, not risks.** A nearly-done Feature and a 4% priority-one Feature weigh the same | The triaged list: 3 real risks, each with remaining points and Target Date |
+    | "Bugs are under control" | The last week of the bug trend: 42, then 42. "Bugs have stabilized" | **A cherry-picked window.** Over five sprints it's 9 → 42, and in Sprint 13 Mobile opened 13 bugs and closed 2 | The full window since Sprint 9, plus opened versus closed per sprint |
+    | "Mobile delivers 70% more" | Sprint 13 Completed: 44 vs 26 | **Mismatched scales.** Points are each team's private currency, and Mobile's are inflating while its story count stays flat | Each team against its own plan: 71% vs 100%, with the five-sprint trend |
 
     **So what?** The tell is always the same: the chart answers a narrower question than its headline claims. Before you forward any chart, including your own, ask what its headline would need to be true.
 
+    **After class, build the fourth:** **Save as** a copy of `10 Digital Features (chart)` (Part 1) narrowed to Mobile Banking, and read its pie by State: *"four of five Features done or under way."* Equal slices hide that `Mobile Check Deposit 2.0` is due this sprint with 36 points left.
+
 !!! reef "Reef ahead: “61% done”"
-    The fourth trap hides in Feature tables: **a percentage without a deadline.** `Mobile Check Deposit 2.0` at 61% sounds like solid progress, but it's due at the **end of this sprint** with **36 points** left and a few working days to go: more than a full sprint of Mobile's work on it, as you proved in [Lab 2](lab-02-monday-morning-manager.md). A percentage without a deadline is a mood, not a status. Report **what's left against the time left**.
+    The fourth trap hides in Feature tables: **a percentage without a deadline.** `Mobile Check Deposit 2.0` at 61% sounds like solid progress, but it's due at the **end of this sprint** with **36 points** left and a few working days to go: more than a full sprint of Mobile's work on it, as you proved in [Lab 2](lab-02-monday-morning-manager.md). A percentage without a deadline is a mood, not a status. Report **what's left against the time left**. Your readout's Feature table does exactly that.
 
 !!! checkpoint "Checkpoint"
-    - [ ] I built at least two misleading views from real data
-    - [ ] For each one, I wrote what makes it misleading and what I'd show instead
+    - [ ] `04 Features at risk` has a pie chart, and I can say in one sentence why it misleads
+    - [ ] For the two headlines on screen, I wrote what makes each misleading and what I'd show instead
 
 !!! takeaway "Takeaway"
     A true chart can lie through what it counts, when it looks and what it compares: check all three, and report what's left against the time left.
 
-## Part 5 — Write the one-page report
+## Part 5 — The readout: five bullets and a color
 
-Now answer what Dana asked: what's true, what it means, and what you need from her. She has two minutes.
+Now answer what Dana asked: what's true, what it means, and what you need from her. She has two minutes, and everything you need is already open: your Lab 1 rollup view, Lab 2's verdict on Check Deposit, and Lab 3's queries.
 
-!!! challenge "Challenge: Digital Banking Status, Sprint 13 and Sprint 14 to date"
-    Write one page with:
+!!! challenge "Challenge: Digital Banking readout, Sprint 14 week 2 · 20 minutes"
+    Write **exactly five** bullets, bottom line first. Every number comes from a view or query you can open in ten seconds.
 
-    1. **Overall status** (Red, Amber or Green) and a **one-sentence justification**
-    2. **Delivered** in Sprint 13
-    3. **Feature progress**: a table of Digital Banking's Features with state, progress, Target sprint and a status for each
-    4. **Top risks** (three at most), each with its evidence
-    5. **Asks and decisions**: what you need, from whom, by when
+    | Bullet | What it says | Your evidence |
+    |:--|:--|:--|
+    | 1 · Bottom line | A **color** (Red, Amber or Green) for Digital Banking, and the one sentence that earns it: Dana's answer | The pattern across the day |
+    | 2 · Shipped | Sprint 13, each team against its own plan | Lab 2 Part 2: the Velocity reports, `Portfolio - Features by target date` |
+    | 3 · Unfinished | A **three-row table** of Mobile's Features in flight: progress, **points left**, **Target sprint**, and a status word for each | Lab 1's rollup view, Lab 2 Part 3, the Program Plan's red badge |
+    | 4 · Needs us | What won't fix itself | Lab 2 Part 3's evidence, `06b Last sprint's orphan points` |
+    | 5 · Asks | Who must decide what, by when | Whoever can change bullets 3 and 4 |
 
-    State your scope (the Epic's 8 Features, plus `Real-Time Fraud Alerts` because Mobile Banking owns it) and the as-of point (Sprint 14, week 2).
+    Open with one line of **scope** (the Epic's 8 Features, plus `Real-Time Fraud Alerts` because Mobile Banking owns it) and the **as-of** point (Sprint 14, week 2). No adjectives you can't back with a view.
+
+<div class="timer" data-minutes="20" data-label="The readout"></div>
 
 !!! why "Why state your scope and as-of point"
     Your numbers depend on both. Count Digital's Features by the teams that build them and you get 9; count them by the Epic they serve and you get 8, because `Real-Time Fraud Alerts` serves the fraud Epic. And every number moves as the sprint goes on. Say both up front, and Marcus checks your numbers instead of arguing about them.
@@ -346,62 +355,47 @@ Now answer what Dana asked: what's true, what it means, and what you need from h
 !!! deliverable "Deliverable"
     A wiki page `/Training/P##/Sprint Delivery Report`.
 
-    1. **Overview › Wiki** › open `/Templates/Status Report`, select **Edit**, copy its Markdown, then close without saving.
-    2. Hover over your `/Training/P##` page, open its **⋯** menu › **Add sub-page**, name it `Sprint Delivery Report`, and paste the template. (No `P##` page yet? Add it under `Training` the same way.) Keep the template's **Sources** heading: it's where "how do you know?" gets answered.
-    3. **Live data:** to embed a query's results as a live table, copy the query's ID from its URL (the long code after `/query/`) and type these two lines, with your own ID:
+    1. **Overview › Wiki**, find `Training`. If `P##` doesn't exist yet, hover over `Training`, open its **⋯** menu, **Add sub-page**, name it `P##` and save.
+    2. Add `Sprint Delivery Report` beneath `P##` the same way. For a starting shape, `/Templates/Executive Briefing (BLUF)` is the five-bullet one; copy its Markdown from **Edit** and close without saving.
+    3. **Two minutes left?** Embed a live table of `04 Features at risk`: copy the query's ID from its URL (the long code after `/query/`) and type these two lines, with your own ID:
 
         ```text
         :::query-table 851900e9-bdd6-4099-8b23-3e0ff3827cd8
         :::
         ```
 
-        Try it with `04 Features at risk`: the page shows *Showing 8 results* and the rows, refreshed every time someone opens it.
-    4. **Charts:** the wiki can't embed a live query chart. Paste a screenshot labeled with the as-of sprint.
-
-??? note "How the template's headings map to the five parts"
-    **Summary** (1), **Delivered this period** and **Delivery health** (2), **Feature status** (3), **Risks and issues** and **Dependencies** (4), **Asks** (5).
+        The page then shows the live rows every time someone opens it. The wiki can't embed a query chart: paste a screenshot labeled with the as-of sprint.
 
 ??? tip "Wiki tip: `#` plus a number is a link"
     In the wiki (and work item Discussion), `#1365` becomes a live link to work item 1365, with its title and state: link the Feature, don't just name it. The trap: "priority #1" links to whatever work item is number 1. Write "priority one".
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Bottom line first, then the evidence. For progress, use the **Digital Portfolio** Features backlog with its **Progress by Story Points** rollup (Lab 1). Your Lab 3 queries already hold the risks.
+    BLUF means Dana can stop after any bullet and still have the most important thing. What will she repeat in one breath? That's bullet 1, and its color can't average a green team and a red team into a mood.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    Rate each **team and Feature** before you rate the whole. Digital Accounts is green on every measure you looked at; Mobile Banking is not, and an honest overall rating can't average that away. Your strongest risks each have two independent pieces of evidence.
+    Mobile isn't behind for lack of work: its points are high. Its effort is spread across orphan work, interrupted mid-sprint, and stuck waiting on one tester and one dependency. Say that, then say what you need to change it. Rate each Feature before you rate the whole.
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
-    A model one-pager. Yours can differ on judgment calls, but not on facts.
+    A model readout. Yours can differ on judgment calls, but not on facts.
 
-    **Overall: Amber, trending Red.** Digital Accounts is delivering exactly to plan. Mobile Banking will miss a committed Feature this sprint, and another team is blocking the priority-one Feature it owns.
+    > **Digital Banking · Sprint 14, week 2.** Scope: the Digital Banking Modernization Epic's 8 Features, plus `Real-Time Fraud Alerts`, which Mobile Banking owns.
+    >
+    > 1. **Amber, trending Red.** Digital Accounts is delivering exactly to plan; Mobile Banking will miss a committed Feature this sprint, and the priority-one Feature it owns is blocked by another team. Mobile isn't short of effort, it's short of *focus*.
+    > 2. **Shipped.** Sprint 13 delivered `Paperless Statements & Documents` (Digital Accounts, 26 of 26 points). Mobile completed 44 of 62 planned points (71%, down five sprints running) and carried six stories; **23 of those 44 points served no Feature**.
+    > 3. **Unfinished.**
+    >
+    >     | Feature | Progress | Left | Target | Status |
+    >     |---|---|---|---|---|
+    >     | `Mobile Check Deposit 2.0` | 61% | 36 pts, 14 already in Sprint 15 | Sprint 14 | **Red**: will miss |
+    >     | `Biometric Login` | 53% | 24 pts, 8 waiting on QA | Sprint 16 | Amber |
+    >     | `Real-Time Fraud Alerts` *(serves Fraud Detection & Security)* | 4% | 49 pts, blocked on Security's API | Sprint 16 | **Red** |
+    >
+    > 4. **Needs us.** A Priority 1 escaped defect on Check Deposit with **no owner**; two of its stories untouched for over a week; **11 points** of finished work waiting on our one tester; **42** open bugs, up from 9 five sprints ago.
+    > 5. **Asks.** (a) **Diego and Hannah, today:** assign the P1, freeze mid-sprint intake, swarm on testing. (b) **Priya, this week:** agree a new date or a reduced scope for Check Deposit before Dana hears it elsewhere. (c) **Simone Laurent:** a decision on the Fraud Alerts dependency; options to follow on Day 2.
+    >
+    > *Evidence: `Shared Queries/Training/P##` queries 01, 04, 06 and 06b; the Mobile Banking and Digital Accounts Velocity reports; the Digital Portfolio Features backlog.*
 
-    **Delivered in Sprint 13:** `Paperless Statements & Documents` closed. Digital Accounts completed 26 of 26 planned points, advancing Online Account Opening and Spending Insights. Mobile Banking completed 44 of 62 (71%), advancing Mobile Check Deposit 2.0 and Biometric Login, but 23 of those 44 points were orphan work.
-
-    | Feature | Team | State | Progress (pts) | Target | Status |
-    |---|---|---|---|---|---|
-    | Mobile Check Deposit 2.0 | Mobile Banking | Active | 61%, 36 pts left | Sprint 14 | **Red**: will miss |
-    | Biometric Login | Mobile Banking | Active | 53% | Sprint 16 | Amber: 24 pts left, work waiting on QA |
-    | Real-Time Fraud Alerts *(serves Fraud Detection & Security)* | Mobile Banking | Active | 4% | Sprint 16 | **Red**: blocked on Security's risk-score API |
-    | Online Account Opening | Digital Accounts | Active | 59% | Sprint 16 | Green |
-    | Spending Insights | Digital Accounts | Active | 88% | Sprint 15 | Green |
-    | Instant Card Controls | Digital Accounts | New | 0% | Sprint 17 | Amber: not started, 105 pts plus 4 unestimated stories |
-    | Member-to-Member Transfers | Mobile Banking | New | no stories yet | Sprint 20 | Amber: needs decomposing before PI 5 planning |
-    | Paperless Statements & Documents | Digital Accounts | Closed | 100% | Sprint 13 | Delivered |
-    | Mobile App Redesign | Mobile Banking | Closed | 100% | Sprint 11 | Delivered |
-
-    **Top risks**
-
-    1. **Check Deposit misses Sprint 14.** 36 points remain, one story has carried over twice, and a Priority 1 bug on the Feature has no owner.
-    2. **Fraud Alerts (priority one) will slip.** Its dependency on `Fraud Scoring Engine v2` is red on the Delivery Plan, and Mobile's confirm/deny story is already blocked on Security.
-    3. **Mobile Banking's quality debt.** 42 open bugs, up from 9 five sprints ago, 3 Critical. 11 points wait on a single tester, and plan completion has fallen to 71%.
-
-    **Asks**
-
-    - **Priya and Hannah Cole, this week:** agree a new date or a reduced scope for Check Deposit before the sprint ends, not after.
-    - **Simone Laurent:** a decision on the Fraud Alerts dependency. Options to follow (Lab 7).
-    - **Priya:** support for protecting Mobile's capacity: no mid-sprint intake, time reserved for bugs, and help with testing.
-
-    *Evidence: `Shared Queries/Training/P##` queries 03, 04, 06, 10 to 12, and the Mobile Banking and Digital Accounts Velocity reports.*
+    **So what?** The model never says "the team needs to work harder." Every ask changes the system (focus, intake, testing, a dependency), because the evidence says effort isn't the problem. And the color has a sentence: nobody can read "Amber" off this page and wonder why.
 
 <figure class="hp-shot" data-shot="lab04-status-report" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Training › P## › Sprint Delivery Report</span></div>
@@ -442,9 +436,9 @@ A report that asks for nothing hands all the risk back to you. The model report 
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] `/Training/P##/Sprint Delivery Report` exists, with an overall RAG and a one-sentence justification
-    - [ ] My Feature table includes remaining work and Target sprint, not only a percentage
-    - [ ] Each of my risks has evidence, and each ask names a person
+    - [ ] `/Training/P##/Sprint Delivery Report` exists, with exactly five bullets and a color on the first
+    - [ ] Bullet 1 answers Dana's question in one sentence, and my Feature table shows points left and Target sprint, not only a percentage
+    - [ ] Every number names the view or query it came from, and each ask names a person
 
 !!! takeaway "Takeaway"
     A status color is only as good as the sentence next to it, and every risk on the page should end in an ask with a name on it.

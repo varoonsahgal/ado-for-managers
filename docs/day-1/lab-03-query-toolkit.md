@@ -4,8 +4,8 @@ lab: 3
 day: 1
 module: "Module 3 · Building Powerful Management Queries"
 duration: 60
-class_minutes: 40
-class_parts: [1, 2, 3, 4]
+class_minutes: 38
+class_parts: [1, 3, 5]
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
 summary: "Five questions every manager gets asked, answered with reusable shared queries at Feature altitude, plus the queries nobody thinks to write."
@@ -22,11 +22,14 @@ next_hook: "Dana wants a one-page Digital Banking update for her staff meeting, 
 
     The clicking is easy; the definitions are the real work. What does "at risk" mean? Who is "my team"? Everyone who reuses a saved query inherits its definition, so it has to be right.
 
-    **Done looks like:** eight queries in `Shared Queries/Training/P##`, each with a one-line judgment of its result:
+    **Done looks like:** nine queries in `Shared Queries/Training/P##`, each with a one-line judgment of its result:
 
     - **01–05**, the five questions: my team now (Part 1), high priority and done last sprint (Part 2), at risk (Part 3), last PI (Part 4)
-    - **06–08**, the gaps: orphan work, empty Features, missing dates (Part 5)
-    - each named so a VP could pick the right one without asking you, and shared where people will find it (Part 6)
+    - **06 and 06b**, the orphans: this sprint's work serving no Feature, and how much of last sprint's velocity did the same (Part 5)
+    - **07–08**, the other gaps: empty Features and missing dates (Part 6)
+    - each named so a VP could pick the right one without asking you, and shared where people will find it (Part 7)
+
+    **In class** you build `01`, `04`, `06` and `06b`: the tree, the definition everyone inherits, and the two queries nobody thinks to write. Day 2's dashboards use `04` and `06`.
 
 <div class="msg" data-initials="RE" data-tone="teal" markdown>
 <p class="msg-head"><strong>Ruth Ellison</strong><span>Program Manager, METP · 8:15 AM</span></p>
@@ -50,7 +53,7 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 - **Read-only:** queries are views, so nothing you build changes anyone's work. Never bulk-edit from results in this lab.
 - **The sandbox fence:** dozens of participant sandboxes under `HarborPoint\Training` hold copies of real Features. Every project-wide Feature query needs `Area Path` `Not Under` `HarborPoint\Training`, or your classmates' homework fills your portfolio.
 - **Names are questions, minus the question mark.** Query names can't contain `?`, `/`, `\`, `:` or `*`. The number prefix keeps the folder in reading order.
-- **Time-box:** 40 minutes in class: Parts 1 to 4, which build queries `01` to `05`, the five questions Ruth gets every Monday. Labs 5 and 8 use `04`, so save it. Parts 5 and 6 are Extra knots for after class; Lab 5 has a fallback for `06`.
+- **Time-box:** 38 minutes in class: Part 1 (query `01`, 10 minutes), Part 3 (`04` and its triage, 14) and Part 5 (`06` and `06b`, 14). Labs 5 and 8 use `04` and `06`, so save both. Parts 2, 4, 6 and 7 are Extra knots: about 25 minutes after class.
 
 **Pick the query type by the shape of the question.** Every toolkit query uses one of three types, set in the editor's **Query type** box:
 
@@ -58,7 +61,7 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 |---|---|---|
 | **Flat list of work items** | "Which items match?" Lists, counts, sorting; the only chartable type | 02, 04, 05, 08 |
 | **Tree of work items** | "What does this work serve?" Features with their stories nested underneath | 01, 03 |
-| **Work items and direct links** | "What is linked to what, or *missing* a link?" | 06, 07 |
+| **Work items and direct links** | "What is linked to what, or *missing* a link?" | 06, 06b, 07 |
 
 ## Part 1 — What is my team working on, by Feature?
 
@@ -409,7 +412,7 @@ It's the `Agent Knowledge Base` pattern: delivered, never closed. Fix the record
 
 ## Part 5 — The queries nobody thinks to write
 
-**The question:** what is missing from the picture? These three queries look for gaps: work with no Feature, Features with no work, and Features with no date.
+**The question:** what is missing from the picture? Every progress report shows work that is linked to a Feature. This Part queries for the work that isn't, twice: this sprint's, and last sprint's, where it explains a velocity number.
 
 !!! challenge "Challenge: Find the orphans"
     Save `06 Orphan work`: every **User Story** in **Mobile Banking**'s **current sprint** with **no parent Feature**. You'll need the query type you haven't used yet. How many stories, and how many points?
@@ -452,6 +455,60 @@ It's the `Agent Knowledge Base` pattern: delivered, never closed. Fix the record
 </figure>
 
 **Judgment:** not all orphan work is bad; SDK upgrades are real hygiene. The problem is that it's **invisible**: it moves no Feature, so it reads as "the team is slow" when the team is busy with work nobody prioritized. The fix isn't a ban but a home: give tech debt its own Feature, and make mid-sprint requests an explicit trade-off.
+
+!!! predict "Make a call"
+    Mobile Banking completed **44 points** in Sprint 13, close to its best ever (Lab 2). **What share of those 44 points moved a Feature?** Write down a number before you build the next query.
+
+!!! challenge "Challenge: What did last sprint's points buy?"
+    Point `06` at **last sprint's finished work** instead: **Save as** `06b Last sprint's orphan points`, then change two things so it returns Mobile Banking's **Closed** stories from **Sprint 13** that have no parent Feature. How many stories, how many points, and what share of the 44?
+
+??? pilot "Harbor Pilot · Hint 1: Take a bearing"
+    One macro offset moves the sprint back by one. One extra clause keeps only the finished work. Everything else, including the "no matching links" option and the **Parent** tick, stays.
+
+??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
+    In the top-level grid, change `Iteration Path` to `=` `@CurrentIteration - 1` (team `Mobile Banking`) and add `State` `=` `Closed`. Keep `Story Points` as a column, run, and save as `06b Last sprint's orphan points`.
+
+    **Expected: 6 stories, 23 points.** Mobile closed 12 stories and 44 points in Sprint 13; **23 of those 44 points, 52%, served no Feature.** Only 21 points moved any Feature, and 11 of them moved `Mobile Check Deposit 2.0`, the Feature due this sprint. How close was your call?
+
+    **So what?** Sprint 13's velocity was second only to Sprint 12, and Dana still asked why mobile is behind. Both are true. A Velocity chart can't tell busy from delivering; this query can, every sprint, in one click.
+
+<div class="hp-diagram" markdown>
+<p class="hp-diagram__title">Picture to remember<b>Velocity counts points, not what they moved</b></p>
+<div class="hp-flow" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-speedometer: **Velocity** <em class="hp-big">44 pts</em> <small>Mobile Banking, Sprint 13</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#2e8b57" markdown="span">:material-flag-outline: **Moved a Feature** <em class="hp-big">21 pts</em> <small>only 11 on Check Deposit 2.0</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#d64545" markdown="span">:material-link-variant-off: **Served no Feature** <em class="hp-big">23 pts</em> <small>orphan work: 52% of the points</small></div>
+</div>
+<p class="hp-diagram__cap" markdown="span">**Feature progress is the truth serum for velocity.** A busy team and a delivering team look the same on a Velocity chart until you ask which Features the points moved.</p>
+</div>
+
+<div class="quiz quick" markdown>
+
+**`06b` shows that half of a team's points last sprint served no Feature. What's your most useful next step?**
+
+- [ ] Ban any work that has no parent Feature
+- [x] Ask the team lead what that work was
+- [ ] Link each orphan story to the closest Feature
+- [ ] Nothing: its velocity was high, so all is well
+
+<div class="quiz-why" markdown>
+An orphan count is a question, not a verdict. Some orphan work, like Mobile's two `tech-debt` upgrades this sprint, is worth doing. Find out what the work was before you ban it or link it to a Feature.
+</div>
+
+</div>
+
+!!! checkpoint "Checkpoint"
+    - [ ] `06 Orphan work` returns 5 stories (12 points) for Mobile Banking's current sprint
+    - [ ] `06b Last sprint's orphan points` returns 6 stories (23 points), and I can say what share of Sprint 13's velocity that is
+
+!!! takeaway "Takeaway"
+    Progress reports show only work linked to a Feature, so query for what's missing, and when velocity looks fine but the Features aren't moving, believe the Features.
+
+## Part 6 — Features with no work, and the trick question
+
+**The question:** the other two gaps. Features with no children can't be sized or forecast, and Features with no date can't be planned or found by a due-soon query.
 
 !!! challenge "Challenge: Find the empty Feature"
     Save `07 Empty Features`: Features (outside the sandboxes, not Removed) with **no child work items at all**. What did you find, and is it a problem *yet*?
@@ -496,14 +553,13 @@ It's the `Agent Knowledge Base` pattern: delivered, never closed. Fix the record
     **So what?** **A zero you haven't tested is just a hope.** Save it as `08 Features with no Target Date` anyway: an empty query today is a smoke alarm for the day someone adds an undated Feature.
 
 !!! checkpoint "Checkpoint"
-    - [ ] `06 Orphan work` returns 5 stories (12 points) for Mobile Banking's current sprint
     - [ ] `07 Empty Features` returns `Member-to-Member Transfers`
     - [ ] I proved my zero-result query by flipping its operator and getting 24
 
 !!! takeaway "Takeaway"
-    Progress reports show only work linked to a Feature, so query for what's missing, and test every zero before you trust it.
+    A Feature with no stories is a planning risk and a Feature with no date is invisible to plans, so query for both, and test every zero before you trust it.
 
-## Part 6 — Make the toolkit travel
+## Part 7 — Make the toolkit travel
 
 **The question:** how will anyone else find and use it? A toolkit nobody opens is a hobby.
 

@@ -9,14 +9,14 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 
 | Clock | Block | Minutes |
 |:-:|---|:-:|
-| 0:00 | Welcome aboard: set your participant ID, meet HarborPoint | 10 |
-| 0:10 | [Azure DevOps basics](../start/basics.md): work items, Epics and Features, areas and iterations, states. Ends with your sign-in check | 10 |
-| 0:20 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) · Rounds 1–4 | 30 |
-| 0:50 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) · Parts 1–4 | 35 |
-| 1:25 | Break | 10 |
-| 1:35 | **Lab 3** · [Build Your Manager's Query Toolkit](lab-03-query-toolkit.md) · Parts 1–4 | 40 |
-| 2:15 | **Lab 4** · [The Sprint Delivery Report](lab-04-sprint-delivery-report.md) · Parts 2, 5 | 30 |
-| 2:45 | Debrief: Monday readouts and reports, out loud. Then your field card | 15 |
+| 0:00 | Welcome aboard: set your participant ID, find your pair, hear Dana's question | 8 |
+| 0:08 | [Azure DevOps basics](../start/basics.md) in three slides: work items and their tree, the two paths, what counts as done | 6 |
+| 0:14 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) · Rounds 1–4. Round 1 is your sign-in check | 34 |
+| 0:48 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) · Parts 1 and 3, with Part 2 as a demo | 22 |
+| 1:10 | Break | 10 |
+| 1:20 | **Lab 3** · [Build Your Manager's Query Toolkit](lab-03-query-toolkit.md) · Parts 1, 3 and 5 | 38 |
+| 1:58 | **Lab 4** · [The Sprint Delivery Report](lab-04-sprint-delivery-report.md) · Parts 4 and 5 | 30 |
+| 2:28 | Debrief: readouts out loud, and the room plays Marcus. Then your field card | 22 |
 
 ## How today's labs connect
 
@@ -34,12 +34,12 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 <p class="hp-diagram__cap" markdown="span">Each lab hands the next one its evidence. **Day 2 builds dashboards from your Lab 3 queries.**</p>
 </div>
 
-You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman.
+You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman. One question runs through the whole day: Dana, the EVP, wants to know **why mobile banking has fallen behind**. Every block answers part of it.
 
-1. **Lab 1** is a game with a point: a treasure hunt through the portfolio, the Epic whose rank and facts disagree, then nine faults Ruth planted in your own sandbox backlog, fixed until the Epic's numbers say you're done. You leave with a Feature status view built on rollup columns, and a feel for the five fields under every number.
-2. **Lab 2** puts that view to work. Dana wants to know why mobile banking has fallen behind; you answer at Feature level by ten, and find that Mobile's points are high but more than half of last sprint's moved no Feature.
-3. **Lab 3** turns those one-off answers into a shared query toolkit, including the at-risk list and the orphan-work query, so nobody has to ask twice.
-4. **Lab 4** turns the toolkit into charts and a one-page status report for Dana, with a color you can defend and asks with names on them.
+1. **Lab 1** is a game with a point: a five-clue treasure hunt through the portfolio, the Epic whose rank and facts disagree, then nine faults Ruth planted in your own sandbox backlog, fixed in a race against Ruth's average until the Epic's numbers say you're done. You leave with a Feature status view built on rollup columns, and a feel for the five fields under every number.
+2. **Lab 2** puts that view to work: every team's sprint by Feature, then the investigation. Will `Mobile Check Deposit 2.0` make its date? A yes or no, with three pieces of evidence Marcus would accept.
+3. **Lab 3** turns the questions into a shared query toolkit: your team by Feature, an at-risk definition everyone inherits, and the orphan-work query that shows more than half of Mobile's record velocity moved no Feature.
+4. **Lab 4** builds a chart that lies, catches two more, then writes Dana's answer: five bullets, a color you can defend on the first, and asks with names on them.
 
 ## Today's takeaways
 
@@ -47,6 +47,9 @@ You start today as the new **Delivery Manager for Digital Banking**, reporting t
 - [Lab 2](lab-02-monday-morning-manager.md): velocity shows how busy a team was, not what it delivered. Ask which Features the points moved.
 - [Lab 3](lab-03-query-toolkit.md): a saved query is a definition everyone inherits. Name it like its question, and read the result before you forward it.
 - [Lab 4](lab-04-sprint-delivery-report.md): a status color is only as good as its sentence. Report what's left against the time left, and end with a decision.
+
+!!! insight "After class: the Extra knots"
+    Each lab has Parts marked **Extra knot**. Today's best three, about an hour in all: Lab 1 Round 5 (four lenses on one Feature), Lab 2 Part 4 (the six signals, now that you can write queries) and Lab 3 Part 2 (what last sprint completed, as a tree).
 
 ## You'll leave able to
 
@@ -59,7 +62,7 @@ You start today as the new **Delivery Manager for Digital Banking**, reporting t
 
 - **Save your participant ID** on the [Welcome page](../start/index.md) or with the **Crew** chip. Every `P##` on this site fills in with it.
 - **Check your access.** You need **Basic**: a saved query must show a **Charts** tab.
-- **New to Azure DevOps, or rusty?** Read [Azure DevOps basics](../start/basics.md) (15 minutes). The session opens with a 10-minute version.
+- **New to Azure DevOps, or rusty?** Read [Azure DevOps basics](../start/basics.md) (15 minutes) **before the session**. In class it gets six minutes.
 - **Use two windows**, these labs on one side and Azure DevOps on the other. Skim the [environment map](../start/environment.md) if you haven't.
 
 !!! harbor "At the end of the day"

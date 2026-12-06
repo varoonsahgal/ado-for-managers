@@ -4,7 +4,7 @@ lab: 1
 day: 1
 module: "Module 1 · Azure DevOps from a Manager's Perspective"
 duration: 60
-class_minutes: 30
+class_minutes: 34
 class_parts: [1, 2, 3, 4]
 class_unit: Round
 sea_state: choppy
@@ -19,11 +19,11 @@ next_hook: "Back from a week's leave, you find 140 unread messages and one that 
 !!! briefing "Mission briefing"
     You've just been appointed **Delivery Manager, Digital Banking** at HarborPoint Financial, reporting to Priya Raman. You inherit a slice of the **Member Experience Transformation Program**, the multi-year program everyone calls *Project Lighthouse*: six teams, six Epics, twenty-four Features, none of which you've seen.
 
-    You know Azure DevOps. You don't know *this* portfolio, and Priya wants fresh eyes on it before lunch. Four rounds, thirty minutes, and you keep score.
+    You know Azure DevOps. You don't know *this* portfolio, and Priya wants fresh eyes on it before lunch. Four rounds, about thirty-five minutes, and you keep score.
 
     **Done looks like:**
 
-    - **Round 1:** eight portfolio facts found against the clock
+    - **Round 1:** five portfolio facts found against the clock
     - **Round 2:** the one Epic whose rank and facts disagree
     - **Round 3:** nine planted faults found and fixed in your own backlog, until the Epic reads **40% of 35 points**
     - **Round 4:** Priya's portfolio on one screen, and the 107 points it hides
@@ -31,7 +31,7 @@ next_hook: "Back from a week's leave, you find 140 unread messages and one that 
 <div class="msg" data-initials="PR" data-tone="teal" markdown>
 <p class="msg-head"><strong>Priya Raman</strong><span>Director, Digital Banking · 8:12 AM</span></p>
 
-Welcome aboard. Before you meet the teams, learn the portfolio. I've got ten minutes at 11:30. Don't bring me a status report; bring me **three things that look odd**. Everyone who's been here six months has stopped seeing them.
+Welcome aboard. Before you meet the teams, learn the portfolio. I've got ten minutes at 11:30. Don't bring me a status report; bring me **three things that look odd**. Everyone who's been here six months has stopped seeing them. And learn Mobile Banking first: Dana is already asking why mobile has fallen behind, and tomorrow that question lands on you.
 </div>
 
 ## What you'll walk away with
@@ -47,14 +47,14 @@ Welcome aboard. Before you meet the teams, learn the portfolio. I've got ten min
 - **Pair up.** One drives Azure DevOps, the other reads the clues and types the answers. Swap after Round 2.
 - **Type your answers into the boxes.** They check themselves. Two misses and a **Show me** button appears; a revealed answer scores nothing.
 - **Rounds 1, 2 and 4 are read-only** on the six real teams. **Round 3 is in your sandbox**, where anything goes.
-- **Keep a Fresh Eyes list.** Each round ends with one line for Priya. Round 7 turns them into a page.
+- **Keep a Fresh Eyes list.** Each round ends with one line for Priya. After class, Round 7 turns them into a page.
 - **Access:** Basic. Teams you'll use: `HarborPoint Team`, `Digital Portfolio`, `Mobile Banking` and your own `P## Sandbox` ([environment map](../start/environment.md)). Column and view options are saved per user: change them freely.
 
 ## Round 1 — Treasure hunt
 
-Eight clues, seven minutes, any view you like. The answer scores the point; knowing *where* it lives is the prize.
+Five clues, six minutes, any view you like. The answer scores the point; knowing *where* it lives is the prize. This is also your sign-in check: if you can't open HarborPoint, raise your hand now.
 
-<div class="hunt" data-title="Treasure hunt" data-minutes="7" data-timer-label="Seven minutes" data-ranks="Deckhand|Bosun|Harbor Pilot" markdown>
+<div class="hunt" data-title="Treasure hunt" data-minutes="6" data-timer-label="Six minutes" data-ranks="Deckhand|Bosun|Harbor Pilot" markdown>
 
 <div class="hunt-q" data-accept="8|eight" data-answer="8 Features" markdown>
 How many Features does **Digital Banking Modernization** have, counting the closed ones?
@@ -72,14 +72,6 @@ How many Features does **Digital Banking Modernization** have, counting the clos
 </div>
 </div>
 
-<div class="hunt-q" data-accept="mobile" data-answer="Mobile Banking" markdown>
-Which team owns **Mobile Check Deposit 2.0**?
-
-<div class="hunt-where" markdown>
-**Mobile Banking.** Its **Area Path**, on any Features backlog or on the form: `HarborPoint\Digital\Mobile Banking`. Owning isn't building: Round 6 finds a Feature where the two split.
-</div>
-</div>
-
 <div class="hunt-q" data-accept="detection|frauddetection|fraudsecurity" data-answer="Fraud Detection &amp; Security" markdown>
 Which Epic sits at the **top** of the portfolio?
 
@@ -88,27 +80,11 @@ Which Epic sits at the **top** of the portfolio?
 </div>
 </div>
 
-<div class="hunt-q" data-accept="spending|insights" data-answer="Spending Insights, 88%" markdown>
-Which **active** Digital Banking Feature is the most complete by Story Points, and how complete?
-
-<div class="hunt-where" markdown>
-**Spending Insights, 88%.** The `Digital Portfolio` Features backlog with a **Progress by Story Points** rollup column (**Column Options › Add a rollup column**). If you didn't have one, you will after Round 4.
-</div>
-</div>
-
 <div class="hunt-q" data-accept="transfer|membertomember|m2m|member2member" data-answer="Member-to-Member Transfers" markdown>
 Which Digital Banking Feature has **no child work at all**?
 
 <div class="hunt-where" markdown>
 **Member-to-Member Transfers.** Same backlog: no expand arrow, an empty progress cell. Planned for PI 5 and not yet broken down. Fine in Sprint 14, not in Sprint 16.
-</div>
-</div>
-
-<div class="hunt-q" data-accept="alert|realtime" data-answer="Real-Time Fraud Alerts" markdown>
-Which Feature has stories in **three** different teams' areas?
-
-<div class="hunt-where" markdown>
-**Real-Time Fraud Alerts.** `HarborPoint Team` Features backlog: expand a Feature tagged `cross-team` and add the **Node Name** column. Mobile Banking, Security and Core Platform all build it.
 </div>
 </div>
 
@@ -131,7 +107,7 @@ Which sprint is **current**, and which PI is it in?
 </div>
 
 !!! checkpoint "Checkpoint"
-    - [ ] I scored at least 6 of 8, and I can say which view each answer came from
+    - [ ] I scored at least 4 of 5, and I can say which view each answer came from
 
 !!! takeaway "Takeaway"
     The view and the team context decide what you're shown, so check where a number came from before you repeat it.
@@ -262,10 +238,14 @@ Every number a manager quotes from Azure DevOps rests on five fields being right
 !!! predict "Make a call"
     The Epic reads **30% of 30 points**. From this screen alone, how many of the nine faults can you name before you touch anything? Write the number down.
 
-!!! challenge "Challenge: Find and fix all nine"
+!!! challenge "Challenge: Beat Ruth"
     Each clue names a *kind* of fault. Find the item, type its name, then fix it in Azure DevOps. Watch the Epic's bar as you go: it ends at **40% of 35 points**, and `P## - Travel notice in the app` ends at **50% of 20**. Everything you touch is yours; nothing here is real work.
 
-<div class="hunt" data-title="Ruth's nine faults" data-minutes="11" data-timer-label="Eleven minutes" data-ranks="Deckhand|Bosun|Harbor Pilot" data-reveal-label="The fix" markdown>
+    **Scoring, in pairs, twelve minutes.** Ruth's average new delivery manager finds seven. Seven makes you a Bosun; all nine, a Harbor Pilot. Halfway through, check the Epic's total: if it still reads **30**, you haven't found the orphan yet.
+
+    **When time is called**, stop hunting. Open *Which fix changed which number* below and make the fixes you missed with the room, so your Epic reads **40% of 35** before Round 4.
+
+<div class="hunt" data-title="Ruth's nine faults" data-minutes="12" data-timer-label="Twelve minutes" data-ranks="Deckhand|Bosun|Harbor Pilot" data-reveal-label="The fix" markdown>
 
 <div class="hunt-q" data-accept="picker|dates" data-answer="Travel dates picker" markdown>
 **Skipped a level.** A story is parented straight to the Epic instead of to its Feature, so no Feature's progress counts it. Which story?
@@ -647,7 +627,7 @@ The area tree is HarborPoint's org chart for work. A delivery team sees only its
     3. Whose progress report will it show up in, and whose will it be missing from?
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    You named it in Round 1, clue 6. To see all its children, you need a team whose area covers *every* builder.
+    It's tagged `cross-team`. To see all its children, you need a team whose area covers *every* builder.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
     **Boards › Backlogs**, team `HarborPoint Team`, level **Features**, **Parents** On and **Completed Child Items** On. Add **Node Name** and **Story Points**. Expand the Feature under *Fraud Detection & Security*. Leave the bugs out of your count.
