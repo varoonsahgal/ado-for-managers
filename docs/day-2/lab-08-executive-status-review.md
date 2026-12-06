@@ -377,7 +377,7 @@ Only the first answers both "are we going to make it?" and "what do you need?". 
 
 ## Part 4 — Survive Dana's questions
 
-**Will your briefing hold up when Dana pushes?** Brief out loud against a three-minute timer, then draw two of the cards below at random (the quiz shuffles them for you if you reload) and answer each in under 30 seconds. In the session, two volunteers brief the room and your instructor plays Dana.
+**Will your briefing hold up when Dana pushes?** Brief out loud against a three-minute timer, then pick two of the cards below at random and answer each in under 30 seconds. In the session, two volunteers brief the room and your instructor plays Dana.
 
 !!! challenge "Challenge: Dana's question cards"
     Dana picks any two. Answer each in under 30 seconds, using your dashboard or one click from it.
