@@ -10,12 +10,13 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 | Clock | Block | Minutes |
 |:-:|---|:-:|
 | 0:00 | Kickoff: Ruth's handover, form capstone crews of 4 | 5 |
-| 0:05 | **Lab 9** · [Can HarborPoint Meet the Deadline?](lab-09-meet-the-deadline.md) · Parts 2, 3, 6 | 30 |
-| 0:35 | **Lab 10** · [One Service, Different Customer Needs](lab-10-personas.md) · Parts 2–4 | 30 |
-| 1:05 | **Lab 11** · [Why Is the Dashboard Wrong?](lab-11-dashboard-wrong.md) · Parts 1, 2, 6 | 30 |
-| 1:35 | Break. Crew hosts create the crew's wiki page (capstone host setup, step 4) | 10 |
-| 1:45 | **Lab 12** · [Capstone sprint](lab-12-capstone.md): investigate, plan, prioritize, recommend | 50 |
-| 2:35 | The Executive Committee: each crew briefs for 3 minutes, plus 1 question | 20 |
+| 0:05 | **Lab 9** · [Can HarborPoint Meet the Deadline?](lab-09-meet-the-deadline.md) · Parts 1–3 | 30 |
+| 0:35 | **Lab 10** · [One Service, Different Customer Needs](lab-10-personas.md) · Parts 1–3 | 30 |
+| 1:05 | **Lab 11** · [Why Is the Dashboard Wrong?](lab-11-dashboard-wrong.md) · your instructor demos Parts 1 and 2 | 10 |
+| 1:15 | Break. Crew hosts create the crew's wiki page (capstone host setup) | 10 |
+| 1:25 | **Lab 12** · [Capstone sprint](lab-12-capstone.md): investigate, plan, prioritize, recommend | 50 |
+| 2:15 | Catch-up: finish your briefing page and pick a presenter | 10 |
+| 2:25 | The Executive Committee: each crew briefs for 3 minutes, plus 1 question | 30 |
 | 2:55 | Close: your field card and one move for Monday | 5 |
 
 Today moves fastest. The capstone runs on timers, so it ends on time. Five crews of four brief the Executive Committee, one after another.
@@ -36,7 +37,7 @@ Today moves fastest. The capstone runs on timers, so it ends on time. Five crews
 <p class="hp-diagram__cap" markdown="span">Three instruments, one lab each. **Then your crew uses all of them in the capstone.**</p>
 </div>
 
-Yesterday you briefed Dana. Today you take Ruth Ellison's chair: she retires at the end of PI 4, and you act as **Program Manager for METP** while she hands over. You tell Dana how much of Instant Card Controls can land by Sprint 17, and why the "fastest" team isn't the answer. You turn Hector and Priya's branch-versus-digital argument into three members and a scoring table. Then you prove that Member Support's dashboard, not the team, has collapsed. In the last hour your crew uses all of it, plus everything from Days 1 and 2, to give the Executive Committee a realistic outlook for PI 5 and the decisions it must make.
+Yesterday you briefed Dana. Today you take Ruth Ellison's chair: she retires at the end of PI 4, and you act as **Program Manager for METP** while she hands over. You tell Dana how much of Instant Card Controls can land by Sprint 17, and why the "fastest" team isn't the answer. You turn Hector and Priya's branch-versus-digital argument into three members and a scoring table. Then your instructor proves that Member Support's dashboard, not the team, has collapsed. In the last hour your crew uses all of it, plus everything from Days 1 and 2, to give the Executive Committee a realistic outlook for PI 5 and the decisions it must make.
 
 ## Today's takeaways
 

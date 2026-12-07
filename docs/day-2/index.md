@@ -10,11 +10,12 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 | Clock | Block | Minutes |
 |:-:|---|:-:|
 | 0:00 | Recap: what Priya heard yesterday | 5 |
-| 0:05 | **Lab 5** · [Build HarborPoint's Management Command Center](lab-05-command-center.md) · Parts 1–4 | 45 |
-| 0:50 | **Lab 6** · [Which Team Needs Help?](lab-06-which-team-needs-help.md) · all Parts | 35 |
-| 1:25 | Break | 10 |
-| 1:35 | **Lab 7** · [The Cross-Team Bottleneck](lab-07-cross-team-bottleneck.md) · Parts 1, 2, 4, 6 | 40 |
-| 2:15 | **Lab 8** · [The Executive Status Review](lab-08-executive-status-review.md) · Parts 1–3 | 30 |
+| 0:05 | **Lab 5** · [Build HarborPoint's Management Command Center](lab-05-command-center.md) · Parts 1–3, with Part 4 as a demo | 30 |
+| 0:35 | **Lab 6** · [Which Team Needs Help?](lab-06-which-team-needs-help.md) · all Parts | 35 |
+| 1:10 | Break | 10 |
+| 1:20 | **Lab 7** · [The Cross-Team Bottleneck](lab-07-cross-team-bottleneck.md) · Parts 1–4 | 40 |
+| 2:00 | **Lab 8** · [The Executive Status Review](lab-08-executive-status-review.md) · Parts 1–3 | 30 |
+| 2:30 | Catch-up: finish your Lab 8 briefing | 15 |
 | 2:45 | Briefing round (Lab 8 Part 4): two volunteers brief the room and face Dana's question cards | 15 |
 
 ## How today's labs connect

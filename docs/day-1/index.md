@@ -12,11 +12,12 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 | 0:00 | Welcome aboard: introductions, set your participant ID, hear Dana's question | 15 |
 | 0:15 | [Azure DevOps basics](../start/basics.md) in three slides: work items and their tree, the two paths, what counts as done | 6 |
 | 0:21 | **Lab 1** · [Explore HarborPoint's Transformation Program](lab-01-explore-the-program.md) · Rounds 1 and 2. Round 1 is your sign-in check | 22 |
-| 0:43 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) · Parts 1 and 3, with Part 2 as a demo | 22 |
-| 1:05 | Break | 10 |
-| 1:15 | **Lab 3** · [Build Your Manager's Query Toolkit](lab-03-query-toolkit.md) · Parts 1, 3 and 5 | 38 |
-| 1:53 | **Lab 4** · [The Sprint Delivery Report](lab-04-sprint-delivery-report.md) · Parts 4 and 5 | 30 |
-| 2:23 | Debrief: readouts out loud, and the room plays Marcus. Then your field card | 22 |
+| 0:43 | **Lab 2** · [The Monday Morning Manager Challenge](lab-02-monday-morning-manager.md) · your instructor demos Parts 1–3; follow along on the page | 10 |
+| 0:53 | Break | 10 |
+| 1:03 | **Lab 3** · [Build Your Manager's Query Toolkit](lab-03-query-toolkit.md) · Parts 1, 3 and 5 | 38 |
+| 1:41 | Catch-up: finish Lab 3, or try Lab 2 yourself | 12 |
+| 1:53 | **Lab 4** · [The Sprint Delivery Report](lab-04-sprint-delivery-report.md) · Part 5, with Part 4 as a demo | 25 |
+| 2:18 | Debrief: readouts out loud, and the room plays Marcus. Then your field card | 22 |
 
 ## How today's labs connect
 

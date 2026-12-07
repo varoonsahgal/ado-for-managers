@@ -52,7 +52,7 @@ Do each lab's in-class Parts as a student would, with the lab open in the privat
 
 - [ ] **Azure DevOps basics · "Find four things".** As the test student: `HarborPoint Team` › Epics shows six Epics; `Mobile Check Deposit 2.0` on `Mobile Banking`'s Features backlog is **Active**, in `HarborPoint\Digital\Mobile Banking` and `HarborPoint\PI 4`, with parent `Digital Banking Modernization`; **Boards › Sprints** for `Mobile Banking` marks **Sprint 14** as Current.
 - [ ] **Lab 1 · Rounds 1 and 2.** Team `P41 Sandbox` has an **Epics** level, and its Epic `P41 - Travel Notice Pilot (training)` reads **30% of 30** with rollup columns on. Fix all nine faults as the lab describes (change parents, area, iteration, state, Target Date, order and an estimate): the Epic ends at **40% of 35** and `P41 - Travel notice in the app` at **50% of 20**. Capture the three Lab 1 sandbox screenshots before and after (see the rebuild page). Rollup columns can be added on `Digital Portfolio`'s Features backlog.
-- [ ] **Lab 2 · Parts 1–3.** `Program - Current sprint (all teams)` takes `Parent` and `Node Name` columns and shows Mobile's five parentless stories. Velocity set to **Sum of Story Points** shows Sprints 9–13 for Mobile Banking (your Part 2 demo). Expanding `Mobile Check Deposit 2.0` on Mobile's Features backlog shows 14 points in Sprint 15. The stale stories (`Changed Date < @Today - 7`, an Extra knot) depend on the date, so check them Monday and Tuesday.
+- [ ] **Lab 2 · your demo, Parts 1–3.** `Program - Current sprint (all teams)` takes `Parent` and `Node Name` columns and shows Mobile's five parentless stories. Velocity set to **Sum of Story Points** shows Sprints 9–13 for Mobile Banking (your Part 2 demo). Expanding `Mobile Check Deposit 2.0` on Mobile's Features backlog shows 14 points in Sprint 15. The stale stories (`Changed Date < @Today - 7`, an Extra knot) depend on the date, so check them Monday and Tuesday.
 - [ ] **Lab 3 · Parts 1, 3 and 5.** Queries `01`, `04`, `06` and `06b` save into `Shared Queries/Training/P41`. `04 Features at risk` returns the 8 Features the lab lists; `06 Orphan work` returns 5 stories and 12 points; `06b Last sprint's orphan points` (`@CurrentIteration - 1`, `State = Closed`) returns 6 stories and 23 points.
 - [ ] **Lab 4 · Parts 4 and 5.** A pie chart grouped by `Node Name` saves on `04 Features at risk`. The Program Overview dashboard's Mobile bug Burndown widget shows the climb to 42 (your Part 4 demo). The wiki sub-page `Sprint Delivery Report` saves under `/Training/P41`.
 
@@ -64,9 +64,9 @@ Do each lab's in-class Parts as a student would, with the lab open in the privat
 
 <div class="hp-checklist" markdown>
 
-- [ ] **Lab 5 · Parts 1–4.** On a new project dashboard: a Query Tile pointing at your `04` query, plus Velocity, Cumulative Flow and Cycle Time widgets for Mobile Banking, all showing data.
+- [ ] **Lab 5 · Parts 1–3, and your Part 4 demo.** On a new project dashboard: a Query Tile pointing at your `04` query, plus Velocity, Cumulative Flow and Cycle Time widgets for Mobile Banking, all showing data.
 - [ ] **Lab 6 · all Parts.** Velocity by count and by points, Cycle Time and the CFD tell the story the lab describes for both teams. The help-plan wiki page saves.
-- [ ] **Lab 7 · Parts 1, 2, 4, 6.** `P41 - Fraud Alerts Plan` with three teams and two markers. `Real-Time Fraud Alerts` shows a **red** dependency badge. The links query finds the dependencies.
+- [ ] **Lab 7 · Parts 1–4.** `P41 - Fraud Alerts Plan` with three teams and two markers. `Real-Time Fraud Alerts` shows a **red** dependency badge. The links query finds the dependencies.
 - [ ] **Lab 8 · Parts 1–3.** A copied or new dashboard `P41 - METP Executive Status`. The **Executive Briefing** wiki page saves.
 
 </div>
@@ -77,9 +77,9 @@ Do each lab's in-class Parts as a student would, with the lab open in the privat
 
 <div class="hp-checklist" markdown>
 
-- [ ] **Lab 9 · Parts 2, 3, 6.** The `Digital Accounts` **Capacity** tab opens (read-only). In `P41 Sandbox`, Forecasting at 15 draws sprint lines from Sprint 15, and the planning copy can be reordered.
-- [ ] **Lab 10 · Parts 2–4.** As `student41`, create the Feature `P41 - Member Onboarding Redesign` and three stories in `HarborPoint\Training\P41`, with **new** tags `persona-dee`, `persona-jordan` and `persona-amara`. New tags are the risky part: they need the Create tag permission.
-- [ ] **Lab 11 · Parts 1, 2, 6.** The **Member Support - Delivery Health** dashboard shows the problems Part 1 lists. The **Waiting for sign-off** tile shows a permissions error **on purpose**: it points at a query only the build account can see. The burndown widget points at Sprint 13.
+- [ ] **Lab 9 · Parts 1–3.** The `Digital Accounts` **Capacity** tab opens (read-only). In `P41 Sandbox`, Forecasting at 15 draws sprint lines from Sprint 15, and the planning copy can be reordered.
+- [ ] **Lab 10 · Parts 1–3.** As `student41`, create the Feature `P41 - Member Onboarding Redesign` and three stories in `HarborPoint\Training\P41`, with **new** tags `persona-dee`, `persona-jordan` and `persona-amara`. New tags are the risky part: they need the Create tag permission.
+- [ ] **Lab 11 · your demo, Parts 1 and 2.** The **Member Support - Delivery Health** dashboard shows the problems Part 1 lists. The **Waiting for sign-off** tile shows a permissions error **on purpose**: it points at a query only the build account can see. The burndown widget points at Sprint 13.
 - [ ] **Lab 12 · capstone sprint.** The host creates `/Training/P41/PI 5 Outlook` from the **Executive Briefing (BLUF)** template. If you can, check that a second account (`student42`) can edit that page.
 
 </div>

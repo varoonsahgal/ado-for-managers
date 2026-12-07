@@ -126,17 +126,16 @@ field_card: true
 <p class="hp-fc__label">Key takeaways</p>
 
 - **Questions first, widgets second.** Write the questions before you open the widget catalog, and take off any widget that answers none of them.
-- **Say whose page it is.** Put the owner, the last review and the color meanings on the page, or readers will guess.
 - **Check the scope, show the list.** A reused query brings its own scope: check it against the page title, and put the list beside every count.
 - **Team first, title second.** An Analytics widget reads one team and looks plausible whichever it is, so set Team, then name that team in the title.
 - **Executives need decisions.** Keep only what leads to an executive decision, and say in words what the numbers mean.
-- **Upkeep is part of the build.** A stale dashboard is worse than none, so name an owner, show the last review, and delete what you stop maintaining.
+- **Upkeep is part of the build.** Put the owner, the last review and the color meanings on the page: a stale dashboard is worse than none.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Write the questions onto the page.** Create a **project dashboard** of your own (Contributors can) and put a **Markdown** widget across the top: the owner, the five questions it answers, a review date and a color legend. Anyone who can see the dashboard sees it, so write it for them.
-2. **Check every widget's scope.** On a dashboard you rely on, open the query behind each Query Tile and the **Team** setting of each Analytics widget, and compare them with the scope the page title promises. Fix the ones you own, put the team name in every team-scoped title, and send the owner a list of the rest.
-3. **Pair your risk count with its list.** Save a shared, flat-list query of your at-risk Features, scoped with `Area Path` `Under` your own area. Give it a **Query Tile** with written color rules and a **Query Results** widget beside it, so the count always comes with the names.
+1. **Write the questions onto the page.** Add a **Markdown** header with the owner, the questions the page answers, a review date and a color legend.
+2. **Check every widget's scope.** Compare each query's and each Analytics widget's **Team** with the scope the page title promises.
+3. **Pair your risk count with its list:** a **Query Tile** with written color rules, and a **Query Results** widget beside it.
 
 </div>
 
@@ -150,18 +149,17 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Commit before you look.** A gut call written down first shows which number fooled you: distrust it next time.
-- **Three families, one verdict.** Never judge a team on one chart: act when output, flow and outcomes agree, and ask the team when they don't.
-- **Velocity measures estimates.** Rising points over a flat story count is inflation, not speed, and a team that finishes less but delivers its plan has a capacity fact, not a problem.
+- **Three families, one verdict.** Act when output, flow and outcomes agree; when they don't, ask the team.
+- **Velocity measures estimates.** Rising points over a flat story count is inflation, not speed.
 - **Find where work waits.** The CFD shows where the queue forms, cycle time shows what it costs, and more work in progress makes everything slower.
-- **Output is worth what it serves.** Points that leave bugs behind or serve no Feature don't move the portfolio, however good the velocity looks.
-- **Change the system, not the number.** Help means owned actions on causes (testing, WIP, intake, quality), each with a metric to watch, and never a velocity target.
+- **Output is worth what it serves.** Points that leave bugs behind or serve no Feature don't move the portfolio.
+- **Change the system, not the number.** Owned actions on causes, each with a metric to watch, and never a velocity target.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Read one team's velocity two ways.** On a team's backlog, open **Analytics** › **Velocity** › **View full report** and toggle **Velocity by** between **Sum of Story Points** and **Count of Work Items**. If points climb while the count stays flat, ask the team what changed in its estimates. Report settings are per user, so nobody else's view changes.
-2. **Find where work waits.** Open the same team's **Cumulative Flow Diagram** with a **Custom rolling period** that covers the last five sprints, and look for a band that thickens. Then check its cycle time, and take what you find to the team as a question, not a verdict.
-3. **Measure the work that serves no Feature.** In the Velocity report, select last sprint's **Completed** bar, add the `Parent` and `Story Points` columns to the query that opens, and add up the points with no parent. Do the same for a sprint five back, and see which way the share is moving.
+1. **Read one team's velocity two ways.** Toggle the **Velocity** report between **Sum of Story Points** and **Count of Work Items**. Points climbing over a flat count means ask about estimates.
+2. **Find where work waits.** Look for a band that thickens in the team's **Cumulative Flow Diagram** over five sprints, and take it to the team as a question.
+3. **Measure work that serves no Feature.** Select last sprint's **Completed** bar, add `Parent` and `Story Points` to the query, and total the points with no parent.
 
 </div>
 
@@ -175,18 +173,17 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **One calendar first.** Put every contributing team on one plan, with the dates that matter marked, before anyone argues about who is late.
-- **A red line is a question.** It only says two end dates disagree; finding out why, by how much and what to do is your job.
-- **Read at two altitudes.** The Feature line finds the problem and the story links size it; the narrower the real handoff, the more options you have.
-- **No line is not no risk.** Plans draw only Predecessor/Successor links between dated items on the plan, so pair every plan with a direct-links query.
-- **Bottlenecks are unmade decisions.** When the portfolio doesn't rank mandatory work, the busiest team ranks it for you, and priority number one pays.
+- **One calendar first.** Put every contributing team on one plan before anyone argues about who is late.
+- **A red line is a question.** It only says two end dates disagree; why, by how much and what to do is your job.
+- **No line is not no risk.** Plans draw only links between dated items on the plan, so pair every plan with a direct-links query.
+- **Bottlenecks are unmade decisions.** When the portfolio doesn't rank mandatory work, the busiest team ranks it for you.
 - **Bring options, not alarms.** Give each one its effect on the date, its risk, who pays and a named decider.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Put your cross-team initiative on one plan.** **Boards › Delivery Plans** › **+ New plan**, add each contributing team at the **Features** level, and add a marker for the date that matters, then use **Show and hide dependencies** to draw every line. Look, don't drag: moving a card changes the real work item for everyone.
-2. **Save a dependency query beside it.** Build a **Work items and direct links** query with `Parent` `=` your most important Feature's ID, **Only return items that have matching links**, and only **Predecessor** and **Successor** ticked. Add `Node Name` and `Iteration Path`, then look for any linked item with no sprint or from a team that isn't on your plan.
-3. **Ask who decided.** Pick one red line, open the predecessor's **History** and filter **Fields** to `Target Date` to see who moved it and why. Then ask whose priority gave way, and whether that person was the one who chose.
+1. **Put your cross-team initiative on one plan,** each team at **Features** level, with the date that matters marked. Look, don't drag.
+2. **Save a direct-links query beside it** with `Node Name` and `Iteration Path`, and look for linked items with no sprint or from a team not on the plan.
+3. **Ask who decided.** Filter one red line's predecessor **History** to `Target Date`, then ask whose priority gave way, and whether they chose.
 
 </div>
 
@@ -200,18 +197,17 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Choose the argument first.** Escalate a risk only when a priority is at stake, the evidence holds up and someone senior must decide, and check how the loudest chart is made first.
-- **Every widget points at a decision.** Keep the executive view small, tie each widget to a question, and give every number a threshold or a baseline.
-- **Answer first, in members' words.** Lead with the bottom line and the ask: "members are finding defects in production" moves an Executive Committee, and "42 open bugs" doesn't.
-- **One decision, one name.** Every ask names one person who can say yes or no to it.
-- **Answer questions the same way.** Under pressure, give the answer first, then the evidence one click away, then the decision.
-- **Someone owns the picture.** A dashboard decays unless an owner refreshes it in a recurring review that moves dependent dates when one date moves.
+- **Choose the argument first.** Escalate a risk only when a priority is at stake, the evidence holds up and someone senior must decide.
+- **Every widget points at a decision.** Keep the executive view small, and give every number a threshold or a baseline.
+- **Answer first, in members' words.** "Members are finding defects in production" moves an Executive Committee; "42 open bugs" doesn't.
+- **One decision, one name.** Every ask names one person who can say yes or no.
+- **Someone owns the picture.** A dashboard decays unless a weekly review refreshes it and moves dependent dates when one date moves.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Put the bottom line on the page.** On the dashboard your sponsor opens, add a **Markdown** widget across the top with an "Updated:" date, a two-sentence bottom line, the decisions needed (each with one named decider) and your thresholds. Everyone who can see the dashboard reads it, so refresh it every week.
-2. **Make bad news the default color.** On a Query Tile that tracks a problem, such as open P1 bugs, set **Default background color** to red and add one **+ Add rule** that turns it green at 0. When several rules match, the last one wins, so list them from mild to severe.
-3. **Check how your loudest chart is made.** Pick the chart that gets the most attention in leadership meetings. If it counts completed work, open one recent sprint and look for items that are finished but not **Closed**, or have no Story Points, before anyone acts on the trend.
+1. **Put the bottom line on the page.** Add a dated **Markdown** panel to the dashboard your sponsor opens: bottom line, decisions needed, thresholds. Refresh it weekly.
+2. **Make bad news the default color** on a Query Tile that tracks a problem, with one rule that turns it green at 0.
+3. **Check how your loudest chart is made.** Look in a recent sprint for finished items not **Closed**, or with no Story Points.
 
 </div>
 
@@ -229,18 +225,17 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Start from steady history.** A team's finished work is your rate. A steady 25 beats a hopeful 35.
-- **Capacity, not velocity.** Velocity assumes a normal sprint. Subtract absences, committed work and support, and forecast with what's left.
-- **The tool believes what you type.** It knows only one velocity, backlog order and Story Points, so type in your worked-out capacity, not the team's average.
-- **Order is scope.** Moving one "should" below the MVP turned a miss into a fit without changing an estimate. An unestimated story is never as free as it looks.
-- **Know the blind spots.** The tool skips the current sprint and ignores in-progress work, sprint assignments, absences and unsized items. Run naively, it shows a sponsor what she hoped for.
-- **Answer with a range and options.** A range with conditions is information a sponsor can act on. Don't move work to the "fastest" team: velocity isn't comparable, and that team is usually the busiest.
+- **Capacity, not velocity.** A steady velocity is the rate for a normal sprint. Subtract absences, committed work and support, and forecast with what's left.
+- **The tool believes what you type.** It knows one velocity, backlog order and Story Points, so type your worked-out capacity, not the team's average.
+- **Order is scope.** Moving one "should" below the MVP turned a miss into a fit, and an unestimated story is never as free as it looks.
+- **Know the blind spots.** The tool skips the current sprint and ignores in-progress work, sprint assignments, absences and unsized items.
+- **Answer with a range and options.** A range with conditions is something a sponsor can act on. Don't move work to the "fastest" team: velocity isn't comparable, and that team is usually the busiest.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Turn a velocity into a capacity.** For one team, read the average from **Analytics** › **Velocity** on its backlog, then open **Boards › Sprints** › **Capacity** for the next sprint. Subtract team days off, known absences, committed work and about 10% for bugs and support. Nothing changes unless you select **Save**.
-2. **Run the forecast at two velocities.** On that team's **Stories** backlog, clear any filter, turn on **Forecasting** in **View options**, and run it once at the team's average and once at the capacity you just worked out. The gap between the two lines is your range. View options are yours alone; just don't drag anything.
-3. **Count the blanks before you quote a date.** In the Feature you're most likely to be asked about, count the stories with no Story Points: the forecast treats each as free. Take that count and your range to the next "can we?" conversation, and ask who will size them this week.
+1. **Turn a velocity into a capacity.** Take one team's average velocity, then subtract team days off, known absences, committed work and about 10% for bugs and support.
+2. **Run the forecast at two velocities**, the average and your capacity. The gap between the lines is your range. Don't drag anything.
+3. **Count the blanks before you quote a date.** Count the stories with no Story Points in the Feature you're most likely to be asked about, and ask who will size them this week.
 
 </div>
 
@@ -254,17 +249,17 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **The journey has no owner.** The breaks hide at the handoffs between channels, and those handoffs often fall between two teams' Features.
-- **Personas run on evidence.** A persona is behaviors, goals and breaks backed by evidence. Mark everything else as an assumption.
-- **Acceptance criteria are where personas bite.** A persona changes what gets built only when it reaches the acceptance criteria. One generic story usually serves one persona and fails the rest.
+- **Personas run on evidence.** Tie every break to a number and mark everything else as an assumption.
+- **Acceptance criteria are where personas bite.** One generic story usually serves one persona and fails the rest.
 - **Make priority arguable.** A visible scoring model turns "branch vs digital" into "which input is wrong?"
-- **Check what the model counts.** Counting heads through the door and counting relationship value give different orders, and choosing between them is a leadership decision.
+- **Check what the model counts.** Heads through the door and relationship value give different orders, and choosing between them is a leadership decision.
+- **The journey has no owner.** The breaks hide at handoffs between channels, which often fall between two teams' Features.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Find a journey nobody owns.** Pick one service your customers use across two of your teams. On the Features backlog, open the **Links** tab of each team's Feature for it. If there's no **Predecessor/Successor** link between them, the handoff has no owner: write down who should own it.
-2. **Draft one persona page.** Under your own page in **Overview › Wiki**, use **Add sub-page** to start one persona with a **Quote**, **Goals**, **Frustrations**, **Needs from this service** and one journey break backed by a number you already have. Mark everything else *(assumption)*. Anyone on the project can read and improve it.
-3. **Rewrite one generic story with its Product Owner.** Find a story written for "the user" and, together, add Given/When/Then acceptance criteria for the person it would fail. Link it to your persona page from its **Links** tab (**Add link** › **Existing item** › **Wiki page**), and if you add a persona tag, agree the spelling first: tags can't be renamed or deleted in the web UI.
+1. **Find a journey nobody owns.** Open the **Links** tab of each team's Feature for one cross-team service. No link between them means the handoff has no owner.
+2. **Draft one persona page** with a quote, goals, frustrations and one break backed by a number you already have. Mark everything else *(assumption)*.
+3. **Rewrite one generic story with its Product Owner,** adding Given/When/Then criteria for the person it would fail.
 
 </div>
 
@@ -278,18 +273,17 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Open what's behind the tile.** A dashboard breaks in its data, queries, widgets or permissions, while the chart itself is usually the one part that's right.
+- **Open what's behind the tile.** A dashboard breaks in its data, queries, widgets or permissions; the chart is usually the one part that's right.
 - **Suspect the record before the team.** Delivery rarely collapses in one sprint, but record-keeping often does: falling velocity with flat Planned is the tell.
-- **Fix data at the source.** Change the item, say why in its Discussion, and leave another team's record for that team to fix.
-- **Make queries honest, not clever.** Use macros for time, explicit state lists for "open" and one tag vocabulary, and never compensate for bad data.
+- **Fix data at the source.** Change the item, say why in its Discussion, and never write a query that compensates for bad data.
 - **Watch for zero.** A few team-level queries whose healthy answer is zero, reviewed weekly, catch bad data before it reaches an executive.
 - **Pick the cheapest lever that works.** Team agreements are cheap and local, process rules land on every project at once, and per-person hygiene scores get gamed.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Audit one tile before your next report.** Open the dashboard your leadership reads most, pick one tile, and read its query's **Editor** tab. Look for a sprint typed in by hand instead of `@CurrentIteration`, and "open" written as `State` `<>` `Closed`.
-2. **Build three queries whose healthy answer is zero.** Create a `Watchlist` folder under **Shared Queries** (not **My Queries**, whose tiles show everyone else an error) and save: Active work with `Changed Date` `<` `@Today - 14`, stories in Resolved for more than 5 days, and anything filed at the project's root area.
-3. **Look at the counts with the team, not about the team.** Spend 15 minutes with one team lead and Product Owner going through the watchlist. Anything above zero gets fixed on the spot or gets a named owner, and the counts stay team-level, never per person.
+1. **Audit one tile before your next report.** Read its query's **Editor**: look for a sprint typed in by hand, and "open" written as `State` `<>` `Closed`.
+2. **Build three queries whose healthy answer is zero** in a shared `Watchlist` folder: stale active work, stories long in Resolved, and anything at the root area.
+3. **Look at the counts with the team, not about the team,** for 15 minutes with one team lead and Product Owner. Keep them team-level, never per person.
 
 </div>
 
@@ -303,17 +297,16 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Evidence before opinion.** A concern becomes a finding only when it names a Feature, a number and that number's source, and the risk that hurts most is often the one nobody named.
-- **Choose your instruments first.** Decide which numbers you'll forecast from, because inflated points, data defects and unsized Features flow straight into executive commitments.
-- **One dashboard, one argument.** Write the executive's questions at the top, and take off any widget that doesn't answer one of them.
+- **Evidence before opinion.** A concern becomes a finding only when it names a Feature, a number and its source, and the risk that hurts most is often the one nobody named.
+- **Choose your instruments first.** Inflated points, data defects and unsized Features flow straight into executive commitments.
 - **Capacity is what's left.** Take holidays, mandatory work, bugs and spill out of gross throughput and give a range: a plan built that way absorbs a curveball.
 - **Decisions, not rankings.** Value, member research and personas make a trade-off arguable, but the deliverable is a decision with a cost and a named owner.
 - **An outlook is bets with odds.** Commit what's sized and staffed, tie the rest to named decisions, and say plainly what can't be committed yet.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Choose your instruments.** For each team you report on, open **Velocity** in its **Backlogs › Analytics** and compare **Sum of Story Points** with **Count of Work Items**. Write one line per team: the throughput measure you'd forecast from, and the number you refuse to. Report settings are per user.
-2. **Find the Feature with nothing inside.** On your Features backlog, add **Sum of Story Points** and **Progress by Story Points** from **+ Add a rollup column**, plus **Business Value** and **Effort** with **Column Options**. Any high-value Feature with no child stories or no Effort can't be forecast yet: note who should decompose it, and by when.
-3. **Sort next quarter into three bands.** Put each Feature your leadership expects next in **Committed**, **Likely** or **Not committed**, and beside every Likely item write the decision or condition it depends on. That list is the first draft of your next outlook.
+1. **Choose your instruments.** For each team you report on, compare **Velocity** by points and by count, and write the measure you'd forecast from and the number you refuse to.
+2. **Find the Feature with nothing inside.** Add rollup columns and **Effort** to your Features backlog. A high-value Feature with no children can't be forecast yet: note who should decompose it, by when.
+3. **Sort next quarter into three bands,** Committed, Likely and Not committed, with the decision beside every Likely item. That's the first draft of your next outlook.
 
 </div>

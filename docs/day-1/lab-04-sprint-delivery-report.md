@@ -4,7 +4,8 @@ lab: 4
 day: 1
 module: "Module 4 · Turning Query Results into Useful Information"
 duration: 50
-class_minutes: 30
+class_minutes: 25
+class_note: "Part 4 as your instructor's demo, then Part 5 hands-on"
 class_parts: [4, 5]
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
@@ -28,7 +29,7 @@ next_hook: "Priya liked the report, but she doesn't want to ask for one every Mo
     4. One chart you built that lies with real data, two more you caught, each paired with the honest view
     5. The wiki page `/Training/P##/Sprint Delivery Report`: five bullets, a status color you can defend on the first one, and asks with names
 
-    **In class** you do Parts 4 and 5: ten minutes of lie detection, then the readout the whole day has been building toward. Parts 1 to 3 are Extra knots; their lessons are in the hints you'll use.
+    **In class** your instructor demos Part 4, five minutes of lie detection, then you write Part 5: the readout the whole day has been building toward. Parts 1 to 3 are Extra knots; their lessons are in the hints you'll use.
 
 <div class="msg" data-initials="PR" data-tone="teal" markdown>
 <p class="msg-head"><strong>Priya Raman</strong><span>Director, Digital Banking · 1:10 PM</span></p>
@@ -50,7 +51,7 @@ Dana wants her answer on mobile banking at her staff meeting: what we delivered 
 - **Charts work only on saved flat queries**, not tree or direct-link ones. Save every chart query in `Shared Queries/Training/P##` (from [Lab 3](lab-03-query-toolkit.md); create it now if you skipped it). Charts on **My Queries** are visible only to you and can't go on a dashboard.
 - **Names for today:** `10 Digital Features (chart)`, `11 Digital stories this sprint (chart)`, `12 Open Digital bugs (chart)`.
 - **Team views you'll read:** `Mobile Banking` and `Digital Accounts` (Velocity), and `Digital Portfolio` (Features backlog). Report settings and column options are per user, so adjust freely.
-- **Time-box:** 30 minutes in class: Part 4 (10 minutes) and Part 5 (20). The readout is the deliverable; the charts serve it. Parts 1 to 3 are Extra knots for after class, about 30 minutes.
+- **Time-box:** 25 minutes in class: your instructor's Part 4 demo (5 minutes), then Part 5 (20). The readout is the deliverable; the charts serve it. Parts 1 to 3 are Extra knots for after class, about 30 minutes.
 
 ## Part 1 — What does Digital Banking's portfolio look like?
 
@@ -289,7 +290,7 @@ Open **Overview › Dashboards** › `HarborPoint Program Overview` and scroll t
 
 ## Part 4 — The lie detector
 
-True data tells false stories easily, and you'll spot a misleading chart faster once you've built one. Ten minutes: build one chart that lies, then catch two more on your instructor's screen.
+True data tells false stories easily, and you'll spot a misleading chart faster once you've built one. In class, your instructor builds one chart that lies and shows two more, in five minutes. Build the first one yourself after class.
 
 !!! challenge "Challenge: Build the chart that lies · 4 minutes"
     Open `04 Features at risk` from [Lab 3](lab-03-query-toolkit.md), then the **Charts** tab › **New chart**. Pick **Pie**, **Group by** `Node Name`, **Aggregation** **Count** of work items, name it `Features at risk by team` and **Save chart**. (If **New chart** is greyed out, open **Results** once so the query runs.)
