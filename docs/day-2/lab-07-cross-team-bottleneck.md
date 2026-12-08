@@ -113,7 +113,9 @@ A Delivery Plan is a live editing surface, not a copy. "Your plan" only means yo
 </figure>
 
 3. At your **exam marker**, notice both Security Compliance Features end *after* fieldwork begins: Security can't "just pause compliance for a sprint".
-4. **Make a prediction:** from the red line alone, how late is Fraud Alerts?
+
+!!! predict "Make a call"
+    From the red line alone, **how late will Fraud Alerts be?** Write your guess down: Part 4 checks it.
 
 <div class="quiz quick" markdown>
 
@@ -191,7 +193,7 @@ A conflict compares two Target Dates and nothing else. How much is needed, why t
 - [ ] Security's part of Biometric Login is on schedule
 
 <div class="quiz-why" markdown>
-A plan draws only the links someone created, between items it can show. No line means no data, not no risk: ask Hannah and Aisha, and link it if it's real.
+A plan draws only the links someone created, between items it can show. No line means no data, not no risk: ask Hannah and Aisha, and link it if it's real. **Try it:** open `Biometric Login` › **Links**. You'll find its parent and its child stories, Security's among them, but no Predecessor or Successor.
 </div>
 
 </div>
@@ -210,6 +212,7 @@ A plan draws only the links someone created, between items it can show. No line 
     - **Why it moved.** On day 2 of this sprint, Aisha Karimi moved `Fraud Scoring Engine v2` from Sprint 15 to 17 (PI 4 to PI 5) to protect exam work. Nothing downstream moved: Fraud Alerts still targets Sprint 16, marked `PI4-Committed`.
     - **Security is over-committed.** 58% of its Sprint 14 points go to `compliance`. Its plans grew from 24 to 36 points while it kept completing 20 to 22.
     - **Nobody ranked the trade.** The mandatory Compliance Epic ranks last of six, and Simone owns it *and* the number one Epic.
+    - **So how late?** Check your Part 2 guess. "One sprint" is the best case: the API sits in Sprint 16, which already holds 28 points against Security's usual 21 and loses two days to a holiday. Then Mobile still has to integrate it and get it past [Lab 6](lab-06-which-team-needs-help.md)'s one tester.
 
 The real handoffs, from the item waited on (left) to the item waiting (right): red is a conflict, amber fragile, green fine, dashed on no plan.
 
@@ -249,6 +252,9 @@ flowchart LR
     linkStyle 4 stroke:#d4881c,stroke-width:2px
 ```
 
+!!! why "Pressure creates carry-over, not capacity"
+    "Ask Security to stretch" has been tried for five sprints: its plans grew by half while it kept completing 20 to 22 points, and its carry-over grew with them. Leave it off your matrix.
+
 !!! challenge "Challenge: The options matrix"
     Build a matrix with **at least five options** plus a **do-nothing baseline**. Every option takes time or scope from someone: name who pays, or each option looks free.
 
@@ -263,7 +269,6 @@ flowchart LR
     - **Non-mandatory Security work** in Sprints 14 and 15: three 5-point Adaptive MFA and scoring stories. Adaptive MFA shares Fraud Alerts' Epic, so that trade is Simone's.
     - **Core Platform has room:** 12 points planned in Sprint 15 and 5 in Sprint 16, against a velocity of about 20.
     - **The confirm/deny UI is built**, so an agreed API contract lets Mobile keep moving.
-    - **Not an option: "Security stretches".** Its output has been flat for five sprints while its plans grew by half. Pressure creates carry-over, not capacity.
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     A model matrix. Yours can differ, as long as every row has a named decider and an honest cost.
@@ -386,8 +391,6 @@ The Feature line says Fraud Alerts waits on all 65 points of Fraud Scoring Engin
     | 3 | Six `compliance` stories: **21 of 36 points, 58%**. **Zero** for Fraud Alerts. |
     | 4 | **Over-committed.** Planned 24 → 36 while Completed stayed at 20 to 22. Sprint 16 holds 28 points, *including the API*, and loses two holiday days. |
     | 5 | The mandatory Compliance Epic ranks **last of six**; Simone owns it *and* the number one Epic. PI 4 Objectives lists Fraud Alerts as **committed**. |
-
-    **And your Part 2 gut answer?** "One sprint late" is the best case: the API lands in Security's fullest sprint, then Mobile still has to integrate and test it with [Lab 6](lab-06-which-team-needs-help.md)'s one tester.
 
 <figure class="hp-shot" data-shot="lab07-f10-history" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Work item › Fraud Scoring Engine v2 › History, filtered by Fields: Target Date</span></div>

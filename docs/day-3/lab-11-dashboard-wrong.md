@@ -56,7 +56,7 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
 <div class="timer" data-minutes="4" data-label="Speed run"></div>
 
 ??? pilot "Harbor Pilot · Bring it into port (full solution)"
-    Roughly: (1) velocity has collapsed from about 18 to 8; (2) the team completed little in the "current" sprint; (3) open work keeps growing; (4) quality is fine, with zero open P1 bugs; (5) omnichannel progress is modest. **Most of it is false**, and the most dangerous claim is the reassuring one: zero P1 bugs.
+    Roughly: (1) velocity has collapsed from about 18 to 8; (2) the team completed little in the "current" sprint; (3) open work keeps growing; (4) quality is fine, with zero open P1 bugs; (5) omnichannel progress is modest. **Most of it is false.**
 
 <figure class="hp-shot" data-shot="lab11-ms-dashboard" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › Member Support - Delivery Health (team dashboard)</span></div>
@@ -65,6 +65,9 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
 
 <figcaption markdown>Velocity collapsing to **13** and **8**, a green **0** P1 bugs, and a "current sprint" burndown dated **10/26 to 11/6**: last sprint. Every number is real. Most are wrong.</figcaption>
 </figure>
+
+!!! why "A green zero gets nobody looking"
+    A velocity cliff had people calling Carmen within days. Zero open P1 bugs has nobody checking, so if it's wrong, it stays wrong. Test the reassuring numbers as hard as the alarming ones.
 
 !!! predict "Make a call"
     Leo's dashboard has **twelve** planted defects. How many live in the **data** (the items), rather than in his queries, widgets and permissions? And how many points did Member Support **truly finish in Sprint 13**? The chart shows 8.

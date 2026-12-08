@@ -77,7 +77,7 @@ next_hook: "Day 3 opens with a promotion: Ruth retires at the end of PI 4, and y
 - [ ] Nothing at all: it's Carmen's problem, not the program's
 
 <div class="quiz-why" markdown>
-The loudest chart in the room. Velocity counts only **Closed** stories, and Member Support left finished work in **Resolved**, so real delivery has held at about 18 points. A line still helps, because Dana may have seen the chart. Before you escalate a trend, ask how the number is made.
+The loudest chart in the room. Velocity counts only **Closed** stories, and Member Support left finished work in **Resolved**, so real delivery has held at about 18 points. A line still helps, because Dana may have seen the chart. Before you escalate a trend, ask how the number is made. **Try it:** open **Boards › Sprints**, team `Member Support`, `Sprint 13`. Three finished stories still sit in **Resolved**.
 </div>
 
 </div>
@@ -211,7 +211,7 @@ Features close near their Target Dates, and only Check Deposit is due now. A num
 !!! deliverable "Deliverable"
     Copy the wiki template `Templates` › `Executive Briefing (BLUF)` to `/Training/P##/Executive Briefing` and fill in one page:
 
-    1. **Bottom line** in two sentences: are we going to make it, and what do you need?
+    1. **Bottom line** in two sentences: are we going to make it, and what do you need? Write it last, then move it to the top.
     2. **Decisions needed**, each with one decider and a yes-or-no choice. "Support for Mobile" is not one; "No mid-sprint intake for Mobile for two sprints" is.
     3. **The two risks**, each with three lines of evidence and its member impact, and **options** (link your Lab 6 and Lab 7 pages)
     4. **What I'll watch next week**
@@ -219,8 +219,6 @@ Features close near their Target Dates, and only Check Deposit is due now. A num
     Then put the bottom line, decisions and thresholds in the dashboard's **Markdown** panel, dated "Updated: Sprint 14, week 2".
 
 ??? pilot "Harbor Pilot · Bring it into port (model briefing)"
-    Write the bottom line last, then move it to the top.
-
     > **Bottom line.** PI 4 will not deliver Real-Time Fraud Alerts, our number one priority, unless Simone makes one trade this week. Mobile Banking, which owns it, is overloaded and losing ground on quality, and I need Dana's backing for two sprints of stabilization.
     >
     > **Decisions needed.**
@@ -292,20 +290,6 @@ Only the Fraud Alerts opening answers both questions. The bug count leaves Dana 
 
 **Will your briefing hold up when Dana pushes?** Brief out loud in three minutes, then answer two cards in under 30 seconds each. In the session, two volunteers brief the room and your instructor plays Dana.
 
-<div class="quiz quick" markdown>
-
-**Dana opens with "Are we going to make it?" Which answer holds up?**
-
-- [ ] "It's complicated: there are several moving parts across Security and Mobile."
-- [x] "Not as planned. It makes PI 4 only if the API moves into Sprint 15, and that's Simone's call this week."
-- [ ] "The teams are working hard on it, and they're confident."
-
-<div class="quiz-why" markdown>
-Answer, condition, decider: the same shape as your page. "It's complicated" makes Dana dig, and "working hard" is an opinion she can't check.
-</div>
-
-</div>
-
 !!! challenge "Challenge: Dana's question cards"
     Dana picks any two. Answer each from your dashboard or one click from it.
 
@@ -325,6 +309,20 @@ Answer, condition, decider: the same shape as your page. "It's complicated" make
     6. "No. Their delivery is steady at about 18 points a sprint; the drop is finished work left in Resolved. I wouldn't act on that chart yet."
 
     **So what?** If an answer needed more than a click to support, put that evidence on the dashboard.
+
+<div class="quiz quick" markdown>
+
+**Dana asks something your page can't answer: "What would a one-PI slip on Fraud Alerts cost us in fraud losses?" Which reply keeps her trust?**
+
+- [ ] "Not much: a sprint or two of exposure, at most."
+- [x] "I don't have that number yet. I'll bring it, with its source, before Thursday's committee."
+- [ ] "That's really a question for Simone's team."
+
+<div class="quiz-why" markdown>
+A confident guess is the fastest way to lose an executive: once one of your numbers turns out wrong, she discounts all the others. Say what you know, what you don't, and when you'll have it. Passing the question on leaves Dana with nothing to take to the committee.
+</div>
+
+</div>
 
 !!! checkpoint "Checkpoint"
     - [ ] I briefed in three minutes or less, answered two cards from the dashboard, and changed at least one line because of a question

@@ -37,7 +37,7 @@ Someone at steering saw 44 against 26 and asked if Grace's team needs support. D
 ## Before you set sail
 
 - **Read, never change** the two teams' work. Report settings such as **Velocity by** are per user, so change them freely.
-- **Time-box:** 35 minutes: gut call 2, evidence 25, verdict 8. Fill every row for Mobile; for Digital Accounts, only rows 1, 3, 4 and 7.
+- **Time-box:** 35 minutes: gut call 2, evidence 25, verdict 8.
 
 ## Part 1 — Gut call, then the case file
 
@@ -52,7 +52,7 @@ Someone at steering saw 44 against 26 and asked if Grace's team needs support. D
 !!! predict "Make a call"
     In **Overview › Wiki**, create `/Training/P##/Mobile Banking Help Plan` under your `P##` page (rename it later if your verdict changes). At the top, write your **gut call** (Mobile Banking, Digital Accounts, or neither), your **confidence** from 1 to 5, and **the one number that drove it**. Don't edit it afterwards: next to your verdict, it shows which number fooled you.
 
-Now copy this evidence table below your gut call. Parts 2, 3 and 4 each fill one family, for **both** teams: the team you don't suspect is your baseline.
+Now copy this evidence table below your gut call. Parts 2, 3 and 4 each fill one family. Fill every row for Mobile Banking. Digital Accounts, the team you don't suspect, is your **baseline**: in class, rows 1, 3, 4 and 7 are enough.
 
 | # | Family | Signal | Mobile Banking | Digital Accounts | What it means |
 |:-:|:--|:--|:--|:--|:--|
@@ -93,7 +93,7 @@ A two-to-one vote is still an anecdote. When the families disagree, something is
 **The question:** is Mobile Banking really faster? Start with output, the family the steering slide showed.
 
 !!! challenge "Challenge: Is Mobile really faster?"
-    Fill rows 1 to 3 for both teams, Sprints 9 to 13; row 3 is Completed ÷ Planned per sprint. Then answer in one sentence: *is Mobile's rising velocity good news?*
+    Fill rows 1 to 3, Sprints 9 to 13; row 3 is Completed ÷ Planned per sprint. Then answer in one sentence: *is Mobile's rising velocity good news?*
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     One report answers all three rows. **Boards › Backlogs**, team `Mobile Banking`, **Stories**, **Analytics** › **Velocity** › **View full report**. Toggle **Velocity by** between **Sum of Story Points** and **Count of Work Items**, and hover over a bar for its numbers. Repeat for `Digital Accounts`. (These teams never put bugs in a sprint, so the count is a count of stories.)
@@ -108,7 +108,7 @@ A two-to-one vote is still an anecdote. When the families disagree, something is
     | **Digital Accounts** stories completed | 9 | 10 | 10 | 9 | 10 |
     | **Digital Accounts** reliability | 92% | 100% | 100% | 89% | 100% |
 
-    Mobile's points rose by a third while its story count stayed flat: each story got bigger on paper, which is **point inflation**. It also plans more every sprint and delivers a smaller share. Digital Accounts finishes fewer stories but delivers what it plans: a **capacity fact** to plan around, not a health problem.
+    Mobile's points rose by a third while its story count stayed flat: each story got bigger on paper, which is **point inflation**. It also plans more every sprint and delivers a smaller share. Digital Accounts finishes fewer stories but delivers what it plans.
 
     **So what?** *No. Mobile's velocity rose because its estimates grew, not its output.*
 
@@ -134,6 +134,9 @@ A two-to-one vote is still an anecdote. When the families disagree, something is
 
 </div>
 
+!!! why "Predictable isn't slow"
+    Digital Accounts plans about 26 points and delivers about 25, sprint after sprint. That isn't a team that needs its numbers up: it's a team whose plan you can bank on. A low, steady velocity is a capacity fact to plan around, and [Lab 9](../day-3/lab-09-meet-the-deadline.md) plans around it.
+
 !!! checkpoint "Checkpoint"
     - [ ] Rows 1 to 3 are filled, and I can explain point inflation with Mobile's numbers
 
@@ -148,7 +151,7 @@ A two-to-one vote is still an anecdote. When the families disagree, something is
     In Sprint 9, a Mobile Banking story took about **3.5 days** from Active to Closed. How long by Sprint 13?
 
 !!! challenge "Challenge: Find the bottleneck"
-    Fill rows 4 and 5 for both teams. Then name **where** Mobile's work waits, **why**, and **what's waiting there now**.
+    Fill rows 4 and 5. Then name **where** Mobile's work waits, **why**, and **what's waiting there now**.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     - **CFD:** team `Mobile Banking`, **Stories**, **Analytics** › **Cumulative Flow Diagram** › **View full report**, with a **Custom rolling period** of `80` days (back to the start of Sprint 9). Each band is a board column; a band that **thickens** is a queue.
@@ -164,6 +167,14 @@ A two-to-one vote is still an anecdote. When the families disagree, something is
 
     **So what?** *Mobile has a testing bottleneck.* Four engineers produce work faster than one tester can verify it, so stories wait in Resolved, cycle time stretches, and work misses the sprint end: Exhibit A's carry-over.
 
+<figure class="hp-shot" data-shot="lab06-cfd-mobile" markdown>
+<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Mobile Banking › Analytics › Cumulative Flow Diagram (80 days)</span></div>
+
+![Mobile Banking's cumulative flow over 80 days. The mid-blue Resolved band grows from a sliver to six items thick.](../assets/shots/lab06-cfd-mobile.png){ loading=lazy }
+
+<figcaption markdown>**Resolved** (finished code waiting for a tester): a sliver in September, six items by November.</figcaption>
+</figure>
+
 <div class="quiz quick" markdown>
 
 **Diego says, "We finish more than our velocity shows." Where do you look to check his claim?**
@@ -177,14 +188,6 @@ Velocity credits only Closed work, and 3 stories worth 11 points sit in Resolved
 </div>
 
 </div>
-
-<figure class="hp-shot" data-shot="lab06-cfd-mobile" markdown>
-<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Mobile Banking › Analytics › Cumulative Flow Diagram (80 days)</span></div>
-
-![Mobile Banking's cumulative flow over 80 days. The mid-blue Resolved band grows from a sliver to six items thick.](../assets/shots/lab06-cfd-mobile.png){ loading=lazy }
-
-<figcaption markdown>**Resolved** (finished code waiting for a tester): a sliver in September, six items by November.</figcaption>
-</figure>
 
 <figure class="hp-shot" data-shot="lab06-cycle-time-pair" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - Digital Command Center › Cycle Time · two teams</span></div>
@@ -219,7 +222,7 @@ Little's Law: **time in progress ≈ work in progress ÷ finishing rate**. Mobil
 **The question:** what is the output worth? Finished work that creates rework or serves no Feature doesn't move the portfolio.
 
 !!! challenge "Challenge: What is the output worth?"
-    Fill rows 6 to 8 for both teams. For row 7, compare Sprint 9 with Sprint 13. For row 8, stay at Feature altitude: which Features moved, and which are due?
+    Fill rows 6 to 8. For row 7, compare Sprint 9 with Sprint 13. For row 8, stay at Feature altitude: which Features moved, and which are due?
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     - **Bugs:** **Overview › Dashboards** › `HarborPoint Program Overview`, the two **Open bugs since Sprint 9** widgets: first and last bars.

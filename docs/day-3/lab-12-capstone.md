@@ -53,7 +53,7 @@ Give me a **realistic outlook for PI 5** and the **decisions you need from us**.
 
 ## The voyage plan
 
-A **50-minute sprint** on timers. Split the work: crews that lose this lab lose it in Phase 1 by investigating everything.
+A **50-minute sprint** on timers.
 
 | Phase | Minutes | Clock | You produce |
 |---|:-:|:-:|---|
@@ -64,6 +64,9 @@ A **50-minute sprint** on timers. Split the work: crews that lose this lab lose 
 | Present | **3 + 1** per crew | after | Three minutes to brief, one exec question card |
 
 Phases 5 (Analyze: the `PI 5 candidates` query and throughput choices) and 6 (Visualize: a crew dashboard) are Extra knots.
+
+!!! why "Crews lose this lab in Phase 1"
+    Six concerns, fifteen minutes, four people. A crew that investigates everything together ends Phase 1 with a perfect evidence board and no time left for the outlook. Split the six concerns between you before the timer starts.
 
 ## Phase 1 — Investigate
 

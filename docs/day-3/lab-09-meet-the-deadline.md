@@ -121,7 +121,7 @@ But 25 assumes all five engineers are present, and these three sprints have a ho
 - [ ] It should use 26, the team's best recent sprint
 
 <div class="quiz-why" markdown>
-Sprint 16 loses 15 engineer-days, which leaves about 17.5 points for all of the team's work. Steady history tells you the rate for a *normal* sprint, and the Capacity tab shows only what someone typed in.
+Sprint 16 loses 15 engineer-days, which leaves about 17.5 points for all of the team's work. Steady history tells you the rate for a *normal* sprint. **Try it:** look for Olivia Grant's five days on Sprint 16's **Capacity** tab. They aren't there: the tab holds only what someone typed in.
 </div>
 
 </div>
@@ -197,7 +197,7 @@ Fifteen comes from your worksheet. Twenty splits the difference between a hope a
 
 ## Part 3 — Answer Dana
 
-**The question:** what do you tell Dana? Here's everything the lab finds, including the two Extra knots:
+**The question:** what do you tell Dana? Here's everything the lab finds. Parts 4 and 5 are Extra knots, so their results are here for you to use now:
 
 | | What you found |
 |---|---|

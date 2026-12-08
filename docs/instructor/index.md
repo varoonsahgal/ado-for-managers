@@ -72,6 +72,7 @@ Tick items as you go. Your ticks are saved in this browser.
 - [ ] Choose how students sign in: training accounts or guest invites ([how to choose](students.md#1-choose-how-students-sign-in))
 - [ ] Email the client's IT contact the site list and the sign-in question ([note to send](students.md#a-note-for-the-clients-it-team))
 - [ ] Ask the client for both class lists, with names and which cohort each person is in
+- [ ] Turn off security defaults so students skip the Authenticator setup ([how](students.md#two-step-sign-in-security-defaults))
 - [ ] Create your own test account, `student41` ([how](students.md#3-create-the-accounts))
 - [ ] Ask one student to try signing in from a work laptop by Monday
 </div>
@@ -115,7 +116,7 @@ Tick items as you go. Your ticks are saved in this browser.
 <div class="hp-timeline__when"><b>Friday, Dec 11, after 4 PM</b><span>Wrap up</span></div>
 
 - [ ] Remove students, or switch them to Stakeholder, to stop the charges ([how](students.md#7-cost-and-clean-up))
-- [ ] Block the training accounts so no one can sign in
+- [ ] Block the training accounts so no one can sign in, and turn security defaults back on ([how](students.md#two-step-sign-in-security-defaults))
 - [ ] In two weeks, delete the `HarborPoint-Nov` project
 </div>
 

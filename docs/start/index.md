@@ -29,7 +29,7 @@ Queries go in `Shared Queries/Training/P##/`, wiki pages under `/Training/P##/`,
 ## Before Session 1
 
 !!! checkpoint "Pre-flight checklist"
-    - [ ] I signed in **before the first session** with the account my instructor sent, and set up two-step sign-in (Microsoft Authenticator) if asked
+    - [ ] I signed in **before the first session** with the account my instructor sent, and chose a new password
     - [ ] I can open the **HarborPoint** project at the URL my instructor shared, in a private browser window if my work account gets in the way
     - [ ] I have **Basic** access. **Boards › Queries** shows a **Charts** tab on a saved query (Stakeholder access can't do that)
     - [ ] I know my participant ID and saved it on this page

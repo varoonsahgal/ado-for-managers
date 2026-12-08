@@ -21,7 +21,7 @@ Students need a Microsoft account that your Azure DevOps organization accepts. T
     | Good | Watch for |
     |---|---|
     | No invite emails to get lost in spam | Company laptops may block sign-in to an outside directory |
-    | Guest access stays off | Each student sets up Microsoft Authenticator at first sign-in, because your directory requires two-step sign-in |
+    | Guest access stays off | Turn off **security defaults** for the week, or every student has to set up Microsoft Authenticator at first sign-in ([how](#two-step-sign-in-security-defaults)) |
     | You can reset a password in seconds | Students juggle a second account. A private browser window keeps it separate |
     | You don't need anyone's email address | |
 
@@ -34,7 +34,6 @@ Students need a Microsoft account that your Azure DevOps organization accepts. T
     | No new password to remember | Their employer can block guest access to outside directories |
     | Works if company laptops block outside accounts | Invites come from `AzureDevOps@microsoft.com` and can land in spam |
     | | You must turn on **External guest access** for the organization |
-    | | They still set up two-step sign-in for your directory |
     | | You need 40 correct email addresses |
 
 !!! tip "One real test settles it"
@@ -65,9 +64,12 @@ Keep the roster (ID, name, cohort, account, signed in yet?) in a private spreads
         - **Initial password:** a temporary password. Use a different one for each student.
         - **Block sign in:** `No`
     3. Upload the file and wait until **Bulk operation results** says it's done. 42 accounts take about a minute.
-    4. Copy the passwords into your private roster. At first sign-in, each student picks a new password and sets up Microsoft Authenticator.
+    4. Copy the passwords into your private roster. At first sign-in, each student picks a new password.
 
     Accounts in your directory are free. Only Azure DevOps access costs money (step 7).
+
+    !!! tip "Azure CLI does the same thing"
+        If the bulk-upload form gives you trouble, `az rest` against `https://graph.microsoft.com/v1.0/users` creates one account per call, with the same fields. That's how the December accounts were made.
 
 === "Guest invites"
 
@@ -127,8 +129,7 @@ Your password:        sent in a separate message
 Please do this by Tuesday 5 PM (10 minutes):
 1. Open a private browser window and go to
    https://dev.azure.com/<your-org>/HarborPoint
-2. Sign in. Choose a new password and set up the Microsoft
-   Authenticator app on your phone when asked.
+2. Sign in with the temporary password. Choose a new one when asked.
 3. Open the course site: https://varoonsahgal.github.io/ado-for-managers/
    Select "Crew" at the top and enter your ID, then tick the
    checklist on the "Start Here" page.
@@ -136,7 +137,7 @@ Please do this by Tuesday 5 PM (10 minutes):
    under Start Here (15 minutes).
 5. Reply "done", or tell me what went wrong.
 
-Bring a laptop and your phone. Two screens help but aren't required.
+Bring a laptop. Two screens help but aren't required.
 ```
 
 For guest invites, replace the account and password lines with: *"You'll get an invitation from AzureDevOps@microsoft.com. Select Join now and sign in with your work account."*
@@ -162,7 +163,19 @@ With 41 accounts (40 students and `student41`), 36 are paid: about **$216 a mont
 <ol class="hp-steps" markdown>
 <li markdown>**Organization settings › Users**: select all students › **Remove from organization**. To let them keep reading the project for free, choose **Change access level › Stakeholder** instead. Either way, charges stop that day.</li>
 <li markdown>In the Entra admin center, select the training accounts › **Edit** › **Block sign in: Yes**. Delete them a week later.</li>
+<li markdown>Turn **security defaults** back on: Entra › **Properties** › **Manage security defaults** › **Enabled** ([why](#two-step-sign-in-security-defaults)).</li>
 </ol>
+
+## Two-step sign-in (security defaults)
+
+The training directory is **Entra ID Free** with **security defaults**, Microsoft's all-or-nothing baseline. While it's on, every user must register Microsoft Authenticator (or another code app) within 14 days of first sign-in, and the Free tier has no per-user exception. For a one-week course with throwaway accounts, that's 42 phone setups for nothing.
+
+**Before students sign in:** Entra admin center › **Overview** › **Properties** › **Manage security defaults** › **Disabled**, pick a reason, **Save**, **Disable**. Students then sign in with a password only. *(Done Dec 5 for the December cohorts.)*
+
+**After the last session:** the same page › **Enabled**. Do it the same day you block the accounts.
+
+!!! reef "What's exposed while it's off"
+    The training accounts and your admin account are protected by passwords alone. Keep the temporary passwords unique and long, and block the accounts on Friday. Your own sign-ins to the Entra and Azure portals still get Microsoft's mandatory MFA; that's separate and stays on.
 
 ## When sign-in fails
 
@@ -173,7 +186,7 @@ With 41 accounts (40 students and `student41`), 36 are paid: about **$216 a mont
 | No **Charts** tab on a saved query | Stakeholder access | **Users** › the student › **Change access level › Basic**, then refresh |
 | The page never loads | The site is blocked by a web filter | Send IT the list below |
 | Invite never arrived | Spam filter | Check junk mail, then **Resend invite** from the Users page |
-| Two-step sign-in stuck | No phone, or the app isn't installed | Help them at the break. As a last resort, reset their two-step sign-in in Entra (Users › student › Authentication methods) |
+| Asked to set up Microsoft Authenticator | Security defaults are back on | Entra › **Properties** › **Manage security defaults** › **Disabled** ([why](#two-step-sign-in-security-defaults)). Until then they can select **Skip for now** |
 
 ### A note for the client's IT team
 

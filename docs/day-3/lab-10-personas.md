@@ -136,7 +136,7 @@ Unmarked, a guess reads like a finding, and someone will build on it; marked, it
 1. **Boards › Backlogs**, team `P## Sandbox`, **Features**. Create the Feature `P## - Member Onboarding Redesign`, with **Area Path** `HarborPoint\Training\P##`, **Iteration Path** `HarborPoint`, and **Business Value**, **Time Criticality** and **Effort** on the portfolio's scales (both real onboarding Features are 13 and 8). Leave **Parent** empty.
 2. Add each story with the **+** on your Feature's row › **User Story**, so it gets the Parent link. For each, set:
     - **Title** in the member's voice, prefixed `P## - `
-    - **Tags**: exactly one of `persona-dee`, `persona-jordan` or `persona-amara`. Copy the spelling: tags can't be renamed or deleted in the web UI, and `persona_amara` would be a fourth persona.
+    - **Tags**: exactly one of `persona-dee`, `persona-jordan` or `persona-amara`. Copy the spelling exactly.
     - **Acceptance Criteria**: 2 or 3 Given/When/Then statements specific to that persona
     - **Story Points**: a rough estimate (`ID document capture with auto-crop` is a 5), and **Iteration Path** `HarborPoint`
 3. Link each story to its persona page, so anyone picking it up can open the journey behind it: **Links** tab › **Add link** › **Existing item**, **Link type** **Wiki page**, **Find page**, and pick *your* copy.
@@ -148,6 +148,9 @@ Unmarked, a guess reads like a finding, and someone will build on it; marked, it
 
 <figcaption markdown>One `persona-jordan` tag, a Parent link to your Feature, and a **Wiki page** link to Jordan's persona.</figcaption>
 </figure>
+
+!!! why "One spelling, or you have four personas"
+    Tags can't be renamed or deleted in the web UI, so a stray `persona_amara` lives on as a fourth persona in every count and chart. In [Lab 11](lab-11-dashboard-wrong.md), three spellings of `omnichannel` make a dashboard tile miss five of eleven stories.
 
 !!! challenge "Challenge: One capability, three personas"
     Write **ID verification** as **three stories**, one per persona, each with its own acceptance criteria:

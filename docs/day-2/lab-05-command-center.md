@@ -48,7 +48,7 @@ Your queries yesterday were exactly right. Now I'd like to stop asking for them.
     Write the **five questions** your Command Center must answer for Priya, in her words, each with **who acts on the answer** and **how often** they'd look. Make at least one about **Features** and one about what could go wrong **next** sprint.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Turn the course outline's five topics into questions: *current work, completed items, outstanding bugs, delivery progress, potential risks*. Give each a scope, a time window and an action. "How many bugs are there?" has no action. "Are there urgent bugs nobody is fixing?" does.
+    Turn these five topics into questions: *current work, completed items, outstanding bugs, delivery progress, potential risks*. Give each a scope, a time window and an action. "How many bugs are there?" has no action. "Are there urgent bugs nobody is fixing?" does.
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (a model list)"
     | # | Question | Who acts | How often |
@@ -137,7 +137,10 @@ Only the header carries the legend, the owner and the last review. Auto-refresh 
 
 **The question:** which numbers should turn red, and which items sit behind them?
 
-Each widget below is tagged with the Part 1 question it answers; a widget that fits no question doesn't get built. Query widgets need a **shared** query, and charts need a **flat list**.
+Each widget below is tagged with the Part 1 question it answers; a widget that fits no question doesn't get built. Charts need a **flat list** query.
+
+!!! why "A public page can't read a private query"
+    Everyone can open your dashboard, but only you can open **My Queries**. A widget bound to a private query works for you and shows an error to everyone else, so every query here lives in `Shared Queries/Training/P##/`. You'll see exactly this defect on a real dashboard in [Lab 11](../day-3/lab-11-dashboard-wrong.md).
 
 ### 3a. Q5 · The risk tile, and a trap
 
@@ -169,7 +172,7 @@ Each widget below is tagged with the Part 1 question it answers; a widget that f
 - [x] You can't tell from the tile: it counts whatever its query covers
 
 <div class="quiz-why" markdown>
-The right query on the wrong page. The Lab 3 query covers the **whole program**, so Priya would read "eight Digital Features at risk" when there are three. Nothing on a tile shows its scope: every widget inherits its query's or team's scope, and that scope must match the page title.
+The right query on the wrong page. The Lab 3 query covers the **whole program**, so Priya would read "eight Digital Features at risk" when there are three. Nothing on a tile shows its scope: every widget inherits its query's or team's scope, and that scope must match the page title. **Try it:** open `04 Features at risk`. Its only area clause is `Not Under` `HarborPoint\Training`, which leaves all six teams in.
 </div>
 
 </div>
@@ -394,7 +397,8 @@ A manager's dashboard is a cockpit: dense, diagnostic, read daily. An executive'
     | Q4 Feature progress | 5 Active, 2 New, 2 Closed; Mobile Check Deposit 2.0 due now at 61% |
     | Q5 Risk and alignment | 3 Features flagged; 1 blocked story on Fraud Alerts; 6 orphan stories this sprint |
 
-A stale dashboard is **worse than none**: no dashboard makes people ask, and a stale one answers them wrongly. You'll meet one in [Lab 11](../day-3/lab-11-dashboard-wrong.md).
+!!! why "A stale dashboard is worse than none"
+    With no dashboard, people ask you. A stale one answers them for you, wrongly, in your name. You'll see one in [Lab 11](../day-3/lab-11-dashboard-wrong.md).
 
 !!! checkpoint "Checkpoint"
     - [ ] My header names an owner and a review cadence, and I fixed one thing the 30-second test caught
