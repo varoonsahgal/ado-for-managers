@@ -7,6 +7,7 @@ duration: 60
 class_minutes: 30
 class_note: "Parts 1 to 3 hands-on, then Part 4 as your instructor's demo"
 class_parts: [1, 2, 3, 4]
+class_demo: [4]
 sea_state: calm
 role: "Delivery Manager, Digital Banking"
 summary: "Build a Digital Banking dashboard that answers five management questions at a glance, then cut it down to an executive view a VP can read in thirty seconds."
@@ -137,7 +138,7 @@ Only the header carries the legend, the owner and the last review. Auto-refresh 
 
 **The question:** which numbers should turn red, and which items sit behind them?
 
-Each widget below is tagged with the Part 1 question it answers; a widget that fits no question doesn't get built. Charts need a **flat list** query.
+Each widget below is tagged with the question it answers, numbered Q1 to Q5 as in Part 1's model list; a widget that fits no question doesn't get built. Charts need a **flat list** query.
 
 !!! why "A public page can't read a private query"
     Everyone can open your dashboard, but only you can open **My Queries**. A widget bound to a private query works for you and shows an error to everyone else, so every query here lives in `Shared Queries/Training/P##/`. You'll see exactly this defect on a real dashboard in [Lab 11](../day-3/lab-11-dashboard-wrong.md).

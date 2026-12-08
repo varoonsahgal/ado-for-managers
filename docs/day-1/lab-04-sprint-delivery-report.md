@@ -7,6 +7,7 @@ duration: 50
 class_minutes: 25
 class_note: "Part 4 as your instructor's demo, then Part 5 hands-on"
 class_parts: [4, 5]
+class_demo: [4]
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
 summary: "Turn queries into charts leadership can read, catch the ones that mislead, and write a one-page Digital Banking status report."
@@ -21,13 +22,7 @@ next_hook: "Priya liked the report, but she doesn't want to ask for one every Mo
 
     Charts are the obvious tool and the most dangerous: a chart persuades before anyone checks it. So build the charts, learn how they mislead, then write a report that survives the CIO asking "how do you know?"
 
-    **Done looks like**, one line per Part:
-
-    1. The Digital portfolio charted, and your report's scope decided
-    2. Each Digital team read against its own plan, and this sprint charted by team and state
-    3. The bug trend read over five sprints, not one week
-    4. One chart you built that lies with real data, two more you caught, each paired with the honest view
-    5. The wiki page `/Training/P##/Sprint Delivery Report`: five bullets, a status color you can defend on the first one, and asks with names
+    **Done looks like:** the wiki page `/Training/P##/Sprint Delivery Report`: five bullets, a status color you can defend on the first one, and asks with names on them.
 
     **In class** your instructor demos Part 4, five minutes of lie detection, then you write Part 5: the readout the whole day has been building toward. Parts 1 to 3 are Extra knots; their lessons are in the hints you'll use.
 
@@ -116,7 +111,7 @@ The first question in any status meeting: did each team deliver what it said it 
 
 ### Read the Velocity reports
 
-You opened these in [Lab 2](lab-02-monday-morning-manager.md). For each Digital team:
+You opened these in [Lab 2](lab-02-monday-morning-manager.md), and saw why you never compare one team's points with another's. Now record each team against its own plan, and its trend. For each Digital team:
 
 1. **Boards › Backlogs**, the team, level **Stories**, **Analytics** tab.
 2. **View full report** on the **Velocity** card, with **Velocity by** set to **Sum of Story Points**.
@@ -137,10 +132,7 @@ Fill in Sprint 13:
 <figcaption markdown>Completed points climb from 33 to 45, then dip to **44** against **62** planned in Sprint 13. Planned grows faster than Completed every sprint.</figcaption>
 </figure>
 
-!!! predict "Make a call"
-    **Which team delivered more last sprint?** Commit to an answer before you open the hint.
-
-??? pilot "Harbor Pilot · Hint: the numbers"
+??? pilot "Harbor Pilot · Check your numbers"
     | Team | Planned | Completed | Completed ÷ Planned |
     |---|---|---|---|
     | Mobile Banking | 62 | 44 | **71%** |
@@ -150,12 +142,9 @@ Fill in Sprint 13:
 
     **Rising points, flat count.** Switch **Velocity by** to **Count of Work Items**: Mobile's bars flatten to roughly a dozen stories a sprint while its points climbed from 33 to 45. [Lab 6](../day-2/lab-06-which-team-needs-help.md) takes that apart.
 
-!!! reef "Reef ahead: “Mobile delivered 44, Digital Accounts only 26”"
-    If you answered "Mobile Banking", you treated two teams' Story Points as one currency. Each team sizes its own work, so 44 Mobile points and 26 Digital Accounts points compare no better than 44 euros and 26 dollars. The fair comparison is each team **against its own plan**: **Completed ÷ Planned**. Digital Accounts did everything it promised; Mobile missed by almost a third.
-
 ??? note "Three more things the Velocity chart won't tell you"
     - **Planned is a day-one snapshot.** The 5 unplanned points Mobile added mid-sprint (Lab 2's signal D) never appear as planned work.
-    - **Resolved isn't Completed.** Mobile's 11 points in Resolved, waiting for its one tester, count as not done ([Lab 1's reef](lab-01-explore-the-program.md)).
+    - **Resolved isn't Completed.** Mobile's 11 points in Resolved, waiting for its one tester, count as not done ([Lab 1](lab-01-explore-the-program.md), Round 4).
     - **Bugs with no sprint are invisible.** Velocity counts only work planned into a sprint, and Mobile's bugs sit on the backlog with none, so fixes never show up here.
 
 <div class="hp-diagram" markdown>
@@ -224,7 +213,6 @@ Fill in Sprint 13:
 - [ ] Another team's percentage for the same sprint
 - [x] The same team's percentage over recent sprints
 - [ ] The number of points it completed
-- [ ] The number of stories it completed
 
 <div class="quiz-why" markdown>
 One sprint is a point, not a direction. Mobile's 80% looked fine on its own, but it was one step in a steady fall: 87%, 84%, 82%, 80%, then 71%.
@@ -426,7 +414,6 @@ Now answer what Dana asked: what's true, what it means, and what you need from h
 **A risk in your report reads: "Fraud Alerts will slip; its dependency is red." What turns it into something Dana can act on?**
 
 - [ ] A chart showing the red dependency
-- [ ] A status color beside the risk
 - [ ] A note that the team is on it
 - [x] An ask: who must decide what, by when
 

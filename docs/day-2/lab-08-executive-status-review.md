@@ -5,7 +5,8 @@ day: 2
 module: "Module 8 · Using Dashboards to Drive Decisions"
 duration: 45
 class_minutes: 30
-class_parts: [1, 2, 3]
+class_parts: [1, 2, 3, 4]
+class_note: "Parts 1 to 3 hands-on, then Part 4 as the briefing round at the end of the session"
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
 summary: "Leadership is worried. Sharpen your dashboard to the indicators that matter, name the two biggest risks, and brief bottom line up front."
@@ -34,8 +35,8 @@ next_hook: "Day 3 opens with a promotion: Ruth retires at the end of PI 4, and y
 
 ## Before you set sail
 
-- **From earlier labs** (each has a fallback in the hints): your `P## - Digital Banking Exec View` ([Lab 5](lab-05-command-center.md)), `04 Features at risk` ([Lab 3](../day-1/lab-03-query-toolkit.md)), `/Training/P##/Mobile Banking Help Plan` ([Lab 6](lab-06-which-team-needs-help.md)), and `/Training/P##/Fraud Alerts Options` and the `Fraud Alerts dependencies` query ([Lab 7](lab-07-cross-team-bottleneck.md)).
-- **Time-box:** 30 minutes: Part 1 (8 minutes), Part 2 (10), Part 3 (12). Part 4 is the briefing round at the end of the session; Part 5 is an Extra knot.
+- **From earlier labs** (each has a fallback in the hints): your `P## - Digital Banking Exec View` ([Lab 5](lab-05-command-center.md)), `04 Features at risk` ([Lab 3](../day-1/lab-03-query-toolkit.md)), `/Training/P##/Team Help Plan` ([Lab 6](lab-06-which-team-needs-help.md)), and `/Training/P##/Fraud Alerts Options` and the `Fraud Alerts dependencies` query ([Lab 7](lab-07-cross-team-bottleneck.md)).
+- **Time-box:** 30 minutes: Part 1 (8 minutes), Part 2 (12), Part 3 (10), with the catch-up after it to finish your page. Part 4 is the briefing round at the end of the session; Part 5 is an Extra knot.
 
 ## Part 1 — Choose your two risks
 
@@ -230,7 +231,7 @@ Features close near their Target Dates, and only Check Deposit is due now. A num
     >
     > **Risk 2: Mobile Banking's delivery health.** Check Deposit misses its date at 61%. Mobile delivered 71% of plan, down from 87%; open bugs rose from 9 to 42; finished stories wait for the only tester. *Member impact:* defects reach members, and every Mobile date is about 30% optimistic.
     >
-    > **Options** and **I'll watch next week:** see *Fraud Alerts Options* and *Mobile Banking Help Plan*; the API's sprint, confirm/deny's `blocked` tag, Mobile's Critical bugs and Resolved queue.
+    > **Options** and **I'll watch next week:** see *Fraud Alerts Options* and *Team Help Plan*; the API's sprint, confirm/deny's `blocked` tag, Mobile's Critical bugs and Resolved queue.
 
 ??? pilot "Harbor Pilot · Bring it into port (Markdown panel)"
     Most people read only the panel, so it carries the answer and the asks. The widget renders CommonMark only, so no HTML.

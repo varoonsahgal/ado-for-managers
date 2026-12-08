@@ -561,38 +561,163 @@
   }
 
 
-  /* ---------- in-class route: label each Part (or Phase) heading ---------- */
+  /* ---------- in-class route: label each Part (or Round) heading, fold the after-class ones ---------- */
+  const EXTRAS_KEY = "hp.extras";            // "show" keeps every after-class Part open
+  const openExtras = new Set();              // Parts opened one at a time on this page
+
   function initClassRoute() {
     const head = document.querySelector(".hp-mission[data-class-parts]");
-    if (!head) return;
+    if (!head || head.dataset.routeReady) return;
+    head.dataset.routeReady = "1";
     const unit = head.getAttribute("data-class-unit") || "Part";
-    const keep = new Set(head.getAttribute("data-class-parts").split(",").map((s) => s.trim()));
+    const split = (v) => new Set(String(v || "").split(",").map((s) => s.trim()).filter(Boolean));
+    const keep = split(head.getAttribute("data-class-parts"));
+    const demo = split(head.getAttribute("data-class-demo"));
     const re = new RegExp("^\\s*" + unit + "\\s+(\\d+)\\b");
+    const route = [];
+    openExtras.clear();
     document.querySelectorAll(".md-content h2[id]").forEach((h) => {
       const m = re.exec(h.textContent);
       if (!m || h.querySelector(".hp-part-pill")) return;
-      const inClass = keep.has(m[1]);
+      const n = m[1];
+      const inClass = keep.has(n);
+      const isDemo = inClass && demo.has(n);
+      const title = h.textContent.replace(/¶/g, "").replace(re, "").replace(/^\s*[—–-]\s*/, "").trim();
       h.classList.add(inClass ? "hp-part--class" : "hp-part--extra");
+      if (isDemo) h.classList.add("hp-part--demo");
       const pill = document.createElement("span");
-      pill.className = "hp-part-pill" + (inClass ? "" : " hp-part-pill--extra");
-      pill.textContent = inClass ? "In class" : "Extra knot";
-      pill.title = inClass ? "Do this Part during the session" : "Skip this in class. Finish it later if you like";
-      const link = h.querySelector(".headerlink");
-      h.insertBefore(pill, link);
-      if (!inClass) {
+      pill.className = "hp-part-pill" + (isDemo ? " hp-part-pill--demo" : inClass ? "" : " hp-part-pill--extra");
+      pill.textContent = isDemo ? "Demo" : inClass ? "In class" : "Extra knot";
+      pill.title = isDemo ? "Your instructor shows this on screen. Follow along, then try it yourself after class."
+        : inClass ? "Do this " + unit + " during the session" : "Skip this in class. Finish it later if you like";
+      h.insertBefore(pill, h.querySelector(".headerlink"));
+      if (inClass) route.push({ n, id: h.id, title, demo: isDemo });
+      else {
+        foldPart(h, unit, n);
         document.querySelectorAll('.md-nav--secondary a[href$="#' + h.id + '"]').forEach((a) => a.classList.add("hp-toc--extra"));
       }
     });
+    buildRoute(head, route, unit);
+    applyExtras();
+    revealTarget(location.hash);
+  }
+
+  /* Move everything between an after-class heading and the next h2 into a box that starts closed. */
+  function foldPart(h, unit, n) {
+    const body = document.createElement("div");
+    body.className = "hp-extra-body";
+    body.id = "hp-extra-" + h.id;
+    let node = h.nextSibling;
+    while (node && !(node.nodeType === 1 && node.tagName === "H2")) {
+      const next = node.nextSibling;
+      body.appendChild(node);
+      node = next;
+    }
+    const bar = document.createElement("div");
+    bar.className = "hp-extra-bar";
+    bar.innerHTML = '<span class="hp-extra-bar__text"><b>After class.</b> Not part of today\'s session: skip it now, come back later.</span>' +
+      '<button type="button" class="hp-extra-bar__btn" aria-controls="' + body.id + '" aria-expanded="false"></button>';
+    bar.querySelector("button").dataset.label = unit + " " + n;
+    bar.querySelector("button").addEventListener("click", () => {
+      if (openExtras.has(body.id)) openExtras.delete(body.id); else openExtras.add(body.id);
+      applyExtras();
+    });
+    // Find in page (Ctrl+F) opens a closed Part where the browser supports it.
+    body.addEventListener("beforematch", () => { openExtras.add(body.id); applyExtras(); });
+    h.after(bar, body);
+  }
+
+  function applyExtras() {
+    const all = store.get(EXTRAS_KEY, "hide") === "show";
+    document.querySelectorAll(".md-content .hp-extra-body").forEach((body) => {
+      const open = all || openExtras.has(body.id);
+      if (open) body.removeAttribute("hidden"); else body.setAttribute("hidden", "until-found");
+      const btn = document.querySelector('.hp-extra-bar__btn[aria-controls="' + body.id + '"]');
+      if (btn) {
+        btn.setAttribute("aria-expanded", String(open));
+        btn.textContent = (open ? "Hide " : "Show ") + btn.dataset.label;
+        btn.closest(".hp-extra-bar").classList.toggle("is-open", open);
+      }
+    });
+    const sw = document.querySelector(".hp-route__switch");
+    if (sw) sw.setAttribute("aria-checked", String(all));
+  }
+
+  /* Open the folded Part that holds a link target, so links, the TOC and search results land. */
+  function revealTarget(hash) {
+    if (!hash || hash.length < 2) return;
+    let el = null;
+    try { el = document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) { return; }
+    const body = el && el.closest(".hp-extra-body");
+    if (!body || !body.hasAttribute("hidden")) return;
+    openExtras.add(body.id);
+    applyExtras();
+    requestAnimationFrame(() => el.scrollIntoView());
+  }
+
+  function buildRoute(head, route, unit) {
+    const box = head.querySelector(".hp-route");
+    if (!box || !route.length) return;
+    const nav = document.createElement("nav");
+    nav.className = "hp-route__parts";
+    nav.setAttribute("aria-label", "In-class " + unit + "s");
+    route.forEach((r) => {
+      const a = document.createElement("a");
+      a.className = "hp-route__chip" + (r.demo ? " hp-route__chip--demo" : "");
+      a.href = "#" + r.id;
+      a.title = r.title;
+      a.innerHTML = '<b></b><span></span>' + (r.demo ? "<em>Demo</em>" : "");
+      a.querySelector("b").textContent = unit + " " + r.n;
+      a.querySelector("span").textContent = r.title;
+      nav.appendChild(a);
+    });
+    box.appendChild(nav);
+    if (!document.querySelector(".md-content .hp-extra-body")) return;
+    const sw = document.createElement("button");
+    sw.type = "button";
+    sw.className = "hp-route__switch";
+    sw.setAttribute("role", "switch");
+    sw.innerHTML = '<span class="hp-route__knob" aria-hidden="true"></span>Show after-class ' + unit + "s too";
+    sw.addEventListener("click", () => {
+      const all = store.get(EXTRAS_KEY, "hide") === "show";
+      store.set(EXTRAS_KEY, all ? "hide" : "show");
+      if (all) openExtras.clear();
+      applyExtras();
+    });
+    box.appendChild(sw);
+  }
+
+  let routeLinksBound = false;
+  function bindRouteLinks() {
+    if (routeLinksBound) return;
+    routeLinksBound = true;
+    // Capture phase: open the Part before the browser scrolls to the anchor.
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest && e.target.closest('a[href*="#"]');
+      if (!a) return;
+      const url = new URL(a.href, location.href);
+      if (url.pathname === location.pathname && url.hash) revealTarget(url.hash);
+    }, true);
+    window.addEventListener("hashchange", () => revealTarget(location.hash));
   }
 
   /* ---------- boot ---------- */
   /* ---------- key takeaways as cards ---------- */
   function initKeyTakeaways() {
-    const h = document.querySelector(".md-content h2#key-takeaways");
-    if (!h) return;
-    let n = h.nextElementSibling;
-    while (n && n.tagName !== "UL" && n.tagName !== "H2") n = n.nextElementSibling;
-    if (n && n.tagName === "UL") n.classList.add("hp-keys");
+    ["key-takeaways", "todays-takeaways"].forEach((id) => {
+      const h = document.querySelector(".md-content h2#" + id);
+      if (!h) return;
+      let n = h.nextElementSibling;
+      while (n && n.tagName !== "UL" && n.tagName !== "H2") n = n.nextElementSibling;
+      if (!n || n.tagName !== "UL") return;
+      n.classList.add("hp-keys");
+      // On a day page, number the cards by lab: Day 2's start at 05.
+      const day = document.querySelector(".hp-dayhead[data-day]");
+      if (id === "todays-takeaways" && day) {
+        n.classList.add("hp-keys--day");
+        n.style.counterReset = "hpkey " + ((parseInt(day.dataset.day, 10) - 1) * 4);
+      }
+    });
   }
 
   function init() {
@@ -610,6 +735,7 @@
     initReset();
     initHome();
     initClassRoute();
+    bindRouteLinks();
     initKeyTakeaways();
   }
 

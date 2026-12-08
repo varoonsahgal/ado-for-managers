@@ -22,14 +22,7 @@ next_hook: "Dana wants a one-page Digital Banking update for her staff meeting, 
 
     The clicking is easy; the definitions are the real work. What does "at risk" mean? Who is "my team"? Everyone who reuses a saved query inherits its definition, so it has to be right.
 
-    **Done looks like:** nine queries in `Shared Queries/Training/P##`, each with a one-line judgment of its result:
-
-    - **01–05**, the five questions: my team now (Part 1), high priority and done last sprint (Part 2), at risk (Part 3), last PI (Part 4)
-    - **06 and 06b**, the orphans: this sprint's work serving no Feature, and how much of last sprint's velocity did the same (Part 5)
-    - **07–08**, the other gaps: empty Features and missing dates (Part 6)
-    - each named so a VP could pick the right one without asking you, and shared where people will find it (Part 7)
-
-    **In class** you build `01`, `04`, `06` and `06b`: the tree, the definition everyone inherits, and the two queries nobody thinks to write. Day 2's dashboards use `04` and `06`.
+    **Done looks like:** numbered queries in `Shared Queries/Training/P##`, each named like the question it answers, each with a one-line judgment of its result. **In class** you build four: `01` (the tree), `04` (the definition everyone inherits), and `06` and `06b` (the two queries nobody thinks to write). Day 2's dashboards use `04` and `06`.
 
 <div class="msg" data-initials="RE" data-tone="teal" markdown>
 <p class="msg-head"><strong>Ruth Ellison</strong><span>Program Manager, METP · 8:15 AM</span></p>
@@ -49,7 +42,6 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 ## Before you set sail
 
 - **Access:** Basic. You have Contribute on `Shared Queries/Training`, and nowhere else in **Shared Queries**.
-- **Find (or create) your folder (2 minutes):** **Boards › Queries**, **All** tab, expand `Shared Queries/Training`. Your instructor may have pre-created `P##` (holding a `Lab 11 - Inherited queries` sub-folder for Day 3). If not, select **New folder** in the toolbar, enter the **Name** `P##`, and pick `Shared Queries/Training` as its location. Every query in this lab goes there: your Day 2 dashboards and the Day 3 capstone reuse them.
 - **Read-only:** queries are views, so nothing you build changes anyone's work. Never bulk-edit from results in this lab.
 - **The sandbox fence:** dozens of participant sandboxes under `HarborPoint\Training` hold copies of real Features. Every project-wide Feature query needs `Area Path` `Not Under` `HarborPoint\Training`, or your classmates' homework fills your portfolio.
 - **Names are questions, minus the question mark.** Query names can't contain `?`, `/`, `\`, `:` or `*`. The number prefix keeps the folder in reading order.
@@ -66,6 +58,8 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 ## Part 1 — What is my team working on, by Feature?
 
 **The question:** which Features is my team's sprint serving? You answered it by eye in Lab 2; now make it a query anyone can rerun next sprint.
+
+**First, your folder (2 minutes).** **Boards › Queries**, **All** tab, expand `Shared Queries/Training`. Your instructor may have made `P##` already (it holds a `Lab 11 - Inherited queries` sub-folder for Day 3). If not, select **New folder** in the toolbar, enter the **Name** `P##`, and pick `Shared Queries/Training` as its location. Every query in this lab goes there: your Day 2 dashboards and the Day 3 capstone reuse them.
 
 !!! speedrun "Speed run · 6 minutes"
     Build and save `01 What is my team working on (by Feature)`: the **Features** that `Mobile Banking`'s **current sprint** stories serve, with those stories indented underneath. It must stay correct next sprint without editing.
@@ -151,7 +145,6 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 
 - [ ] The same three Features: the team parameter still filters to Mobile
 - [x] Features for all six teams' Sprint 14 stories
-- [ ] Nothing: a tree query needs an Area Path clause
 - [ ] Mobile Banking's stories from next sprint
 
 <div class="quiz-why" markdown>
@@ -228,10 +221,9 @@ Add columns `Node Name` (the last segment of the Area Path: here, the owning tea
 
 **Priya wants two things from last sprint: a count of closed stories she can chart, and the Features that work moved. Which query types do you use?**
 
+- [x] A flat list for the count, a tree for the Features
 - [ ] A tree for both, since it shows counts and Features
 - [ ] A tree for the count, a flat list for the Features
-- [x] A flat list for the count, a tree for the Features
-- [ ] Direct links for both, since they show every link
 
 <div class="quiz-why" markdown>
 Only a flat list can be charted; a tree nests each story under the Feature it serves. In `03`, the flat count (22) shows how busy Digital was, and the tree (15 under Features) shows what that work bought.
@@ -347,7 +339,6 @@ Now check your sentence against how far along each Feature is: **Boards › Back
 
 **A week from now, `04 Features at risk` returns more Features, though nobody has edited any Feature or the query. Why?**
 
-- [ ] Azure DevOps flagged more Features as at risk
 - [ ] Teams added stories under some of the Features
 - [ ] Some Features' progress fell during the week
 - [x] `@Today` moved, so the 21-day window reaches further
@@ -394,7 +385,6 @@ Columns: `Work Item Type`, `Title`, `State`, `Node Name`, `Iteration Path`. Sort
 
 - [x] Confirm it's done with its owner, and get it closed
 - [ ] Count it as missed, because the record says Active
-- [ ] Leave it out of the report so nobody is confused
 - [ ] Count it as delivered, and leave the record as is
 
 <div class="quiz-why" markdown>
@@ -491,7 +481,6 @@ It's the `Agent Knowledge Base` pattern: delivered, never closed. Fix the record
 - [ ] Ban any work that has no parent Feature
 - [x] Ask the team lead what that work was
 - [ ] Link each orphan story to the closest Feature
-- [ ] Nothing: its velocity was high, so all is well
 
 <div class="quiz-why" markdown>
 An orphan count is a question, not a verdict. Some orphan work, like Mobile's two `tech-debt` upgrades this sprint, is worth doing. Find out what the work was before you ban it or link it to a Feature.

@@ -19,7 +19,7 @@ next_hook: "Real-Time Fraud Alerts, priority number one, is 4% done, and the Chi
 !!! briefing "Mission briefing"
     A steering slide just compared velocity across teams: **Mobile Banking** 44 points, up a third in five sprints; **Digital Accounts** 26, as always. Someone asked if Digital Accounts "needs help getting its numbers up". Mobile's engineering manager, Diego Ramirez, says his team is flat out.
 
-    **Done looks like:** a gut call on record, evidence in three families (**output**, **flow**, **outcomes**) for both teams, and a verdict with a help plan at `/Training/P##/Mobile Banking Help Plan`.
+    **Done looks like:** a gut call on record, evidence in three families (**output**, **flow**, **outcomes**) for both teams, and a verdict with a help plan at `/Training/P##/Team Help Plan`.
 
 <div class="msg" data-initials="PR" data-tone="teal" markdown>
 <p class="msg-head"><strong>Priya Raman</strong><span>Director, Digital Banking · 9:12 AM</span></p>
@@ -50,9 +50,9 @@ Someone at steering saw 44 against 26 and asked if Grace's team needs support. D
 | Velocity, Sprint 9 → Sprint 13 | 33 → 44 | 24 → 26 |
 
 !!! predict "Make a call"
-    In **Overview › Wiki**, create `/Training/P##/Mobile Banking Help Plan` under your `P##` page (rename it later if your verdict changes). At the top, write your **gut call** (Mobile Banking, Digital Accounts, or neither), your **confidence** from 1 to 5, and **the one number that drove it**. Don't edit it afterwards: next to your verdict, it shows which number fooled you.
+    In **Overview › Wiki**, create `/Training/P##/Team Help Plan` under your `P##` page. At the top, write your **gut call** (Mobile Banking, Digital Accounts, or neither), your **confidence** from 1 to 5, and **the one number that drove it**. Don't edit it afterwards: next to your verdict, it shows which number fooled you.
 
-Now copy this evidence table below your gut call. Parts 2, 3 and 4 each fill one family. Fill every row for Mobile Banking. Digital Accounts, the team you don't suspect, is your **baseline**: in class, rows 1, 3, 4 and 7 are enough.
+Now copy this evidence table below your gut call. Parts 2, 3 and 4 each fill one family. Fill every row for Mobile Banking. Digital Accounts is your **baseline**: in class, rows 1, 3, 4 and 7 are enough.
 
 | # | Family | Signal | Mobile Banking | Digital Accounts | What it means |
 |:-:|:--|:--|:--|:--|:--|
@@ -271,7 +271,7 @@ Velocity counts what finished, not what it was worth. Tripled bugs are debt paid
 **The question:** which team needs help, and what help fixes the cause? Count how many families point at each team, then look back at your gut call.
 
 !!! challenge "Challenge: The help plan"
-    Below your evidence table on `/Training/P##/Mobile Banking Help Plan`, a line or two each:
+    Below your evidence table on `/Training/P##/Team Help Plan`, a line or two each:
 
     1. **Verdict** in two sentences, citing a signal from each family.
     2. **Three actions**, each with **what changes**, **who owns it** (a real HarborPoint name) and **the metric you'll watch**, with the direction you expect.

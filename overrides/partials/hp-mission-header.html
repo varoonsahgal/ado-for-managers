@@ -2,7 +2,7 @@
 {%- set m = page.meta -%}
 {%- set d = config.extra.days[m.day - 1] -%}
 {%- set s = config.extra.sea_states[m.sea_state] if m.sea_state in config.extra.sea_states else config.extra.sea_states["calm"] -%}
-<header class="hp-mission" data-lab="{{ m.lab }}" data-day="{{ m.day }}"{% if m.class_parts %} data-class-parts="{{ m.class_parts | join(',') }}" data-class-unit="{{ m.class_unit or 'Part' }}"{% endif %}>
+<header class="hp-mission" data-lab="{{ m.lab }}" data-day="{{ m.day }}"{% if m.class_parts %} data-class-parts="{{ m.class_parts | join(',') }}" data-class-unit="{{ m.class_unit or 'Part' }}"{% if m.class_demo %} data-class-demo="{{ m.class_demo | join(',') }}"{% endif %}{% endif %}>
   <div class="hp-mission__eyebrow">
     <span class="hp-chip hp-chip--glass">Day {{ m.day }} · {{ d.name }}</span>
     <span class="hp-chip hp-chip--glass">Lab {{ m.lab }} of 12</span>

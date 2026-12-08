@@ -676,7 +676,7 @@ A usable line is a question, with the view it came from and one fact anyone can 
     A wiki page `/Training/P##/Fresh Eyes` with **three questions** for Priya, each with the view it came from and one number.
 
     1. **Overview › Wiki**, find `Training`, hover it, open its **⋯** menu, **Add sub-page**, name it `P##`, save.
-    2. Add `Fresh Eyes` beneath `P##` the same way. Lab 2 adds its readout next to it.
+    2. Add `Fresh Eyes` beneath `P##` the same way. Lab 4 adds your status report next to it.
 
 ??? pilot "Harbor Pilot · A model page"
     > 1. **The mandatory Epic is ranked last.** *Compliance: Examination Readiness* carries Priority 1 and a regulator's date in Sprint 18, and sits at row 6 of the Epics backlog. Who decides where it belongs, and when do we tell Security which of its two Epics wins? *(HarborPoint Team › Epics backlog)*

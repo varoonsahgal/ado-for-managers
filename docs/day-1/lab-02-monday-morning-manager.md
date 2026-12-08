@@ -6,6 +6,7 @@ module: "Module 2 · Understanding What Teams Are Working On"
 duration: 50
 class_minutes: 10
 class_parts: [1, 2, 3]
+class_demo: [1, 2, 3]
 class_note: "Parts 1 to 3 as your instructor's demo: follow along on the page"
 sea_state: choppy
 role: "Delivery Manager, Digital Banking"
@@ -38,12 +39,11 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
 - Judge a sprint against the team's own plan, and find the carry-over the chart doesn't label
 - Forecast a Feature from where its remaining work sits, not from its progress bar
 - Hunt six signals for what needs a manager, and test velocity against Feature progress
-- Write a five-bullet readout that leads with the bottom line and ends with a named ask
 
 ## Before you set sail
 
 - **You'll read:** `Mobile Banking` and `Digital Accounts` closely, the other four teams briefly. All read-only.
-- **You'll create:** scratch queries in **My Queries** (your private folder; the shared `P##` folder comes in Lab 3), and one wiki page, `/Training/P##/Monday Readout`.
+- **You'll create:** scratch queries in **My Queries**, your private folder. The shared `P##` folder comes in Lab 3.
 - **Shared queries are shared.** You'll add columns to queries in `Shared Queries/HarborPoint Reports`. Don't **Save** them; use **Save as** into **My Queries** to keep your version.
 - **Team context matters today.** Sprint views, Velocity and `@CurrentIteration` belong to one team. When a step names a team, check the team selector before you read a number.
 - **Time-box:** 10 minutes in class, all of it your instructor's demo of Parts 1 to 3. Doing them yourself takes about 20 minutes; Parts 4 and 5 are Extra knots.
@@ -61,7 +61,7 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
 
 <div class="timer" data-minutes="6" data-label="Speed run"></div>
 
-??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
+??? pilot "Harbor Pilot · Bring it into port (full solution)"
     | Team | Features this sprint (stories, points) | Serving no Feature |
     |:--|:--|:--|
     | Mobile Banking | Mobile Check Deposit 2.0 (8, 29) · Biometric Login (3, 11) · Real-Time Fraud Alerts (3, 13) | **5 stories, 12 points** |
@@ -260,9 +260,6 @@ Note it and move on: Day 2's [Lab 7](../day-2/lab-07-cross-team-bottleneck.md) t
 
 **The question:** what won't fix itself unless a manager steps in? You've already tripped over an unowned P1, stale stories and a test queue; six signals find them on purpose. After class, build them all: they take about fifteen minutes once you've done Lab 3, and signal E is Lab 3's `06b` query.
 
-!!! predict "Make a call"
-    Mobile closed 44 points in Sprint 13, close to its best ever. **What share of those 44 points moved a Feature?** Write down a number. Signal E checks it.
-
 !!! challenge "Challenge: The signals hunt"
     For **Mobile Banking**, build each signal as a quick query in **My Queries**, named `Scratch - <signal>`. Write one line per signal: the count, the item or person that matters, and the Feature at risk. Naming the Feature says why the count matters, and shows when several signals point at the same place.
 
@@ -363,18 +360,18 @@ Note it and move on: Day 2's [Lab 7](../day-2/lab-07-cross-team-bottleneck.md) t
 </figure>
 
 !!! reef "Reef ahead: “Their velocity is near its highest ever, so they're fine”"
-    Sprint 13's 44 points were second only to Sprint 12. Yet signal E says only **21 of them moved any Feature**, and just 11 moved `Mobile Check Deposit 2.0`, the Feature due this sprint. How close was your call?
+    Sprint 13's 44 points were second only to Sprint 12. Yet signal E says only **21 of them moved any Feature**, and just 11 moved `Mobile Check Deposit 2.0`, the Feature due this sprint.
 
 <div class="quiz quick" markdown>
 
-**Signal E shows that half of a team's points last sprint served no Feature. What's your most useful next step?**
+**Signals B and C both point at Ethan Brooks: six Active items, including the two stories nobody has touched in over a week. What's the most useful first move?**
 
-- [ ] Ban any work that has no parent Feature
-- [x] Ask the team lead what that work was
-- [ ] Link each orphan story to the closest Feature
+- [ ] Reassign his two stale stories to whoever has room
+- [x] Ask which items he can finish this week, and route new requests away from him until he does
+- [ ] Nothing yet: six active items show he's carrying the team
 
 <div class="quiz-why" markdown>
-An orphan count is a question, not a verdict. Some orphan work, like Mobile's two `tech-debt` upgrades this sprint, is worth doing. Find out what the work was before you ban it or link it to a Feature.
+Six things in progress means each one waits while he works on the others, and both stale stories sit on the Feature due this week. Reassigning two of them treats the symptom: new requests keep landing on him, like the `unplanned` promo banner added on day 3. Finish first, and send the next request somewhere else.
 </div>
 
 </div>
@@ -386,13 +383,11 @@ An orphan count is a question, not a verdict. Some orphan work, like Mobile's tw
 !!! takeaway "Takeaway"
     Six quick signals find what won't fix itself, each tied to a Feature, and when velocity looks fine but the Features aren't moving, believe the Features.
 
-Your signal lines already tell one story. Part 5 writes it down.
+Your signal lines already tell one story. [Lab 4](lab-04-sprint-delivery-report.md) Part 5 writes it down.
 
 ## Part 5 — The 10:00 readout
 
-**The question:** what do you tell Priya? It's 9:40 and you have every number you need. The readout is Parts 1–4, cut to five bullets.
-
-In class, you write this at the end of the day as [Lab 4](lab-04-sprint-delivery-report.md) Part 5, with a status color on bullet 1 and the Lab 3 queries as evidence. Doing the full lab later? Write it here.
+**The question:** what do you tell Priya? The readout is Parts 1–4 cut to five bullets, bottom line first. You write it once, in [Lab 4](lab-04-sprint-delivery-report.md) Part 5, with a status color on bullet 1 and your Lab 3 queries as evidence. Here, just pick the opening line.
 
 <div class="quiz quick" markdown>
 
@@ -407,51 +402,6 @@ A bottom line names the thing, the verdict and the number that proves it. "Some 
 </div>
 
 </div>
-
-!!! challenge "Challenge: The 10:00 readout"
-    Write **exactly five** bullets for Priya, bottom line first, each drawing on work you've done:
-
-    | Bullet | What it says | Your evidence |
-    |:--|:--|:--|
-    | 1 · Bottom line | Dana's answer, in one sentence | The pattern across Parts 1–4 |
-    | 2 · Shipped | Sprint 13, against plan | Part 2: Velocity report, `Portfolio - Features by target date` |
-    | 3 · Unfinished | Which Features will miss, and why | Part 3: Mobile Banking Features backlog, `HarborPoint Program Plan` |
-    | 4 · Needs us | What won't fix itself | Part 4: your six scratch queries |
-    | 5 · Asks | Something specific, from a named person | Whoever can fix bullets 3 and 4 |
-
-    Every claim in bullets 2–4 carries a number. No story titles unless one is the evidence, and no adjectives you can't back with a view.
-
-!!! deliverable "Deliverable"
-    A wiki page `/Training/P##/Monday Readout`: your five bullets, with links to the evidence (the table's last column) beneath.
-
-    1. Open **Overview › Wiki** and find `Training`.
-    2. If `P##` doesn't exist yet (Lab 1's Round 6 creates it): hover over `Training`, open its **⋯** menu, choose **Add sub-page**, name it `P##` and save.
-    3. Add `Monday Readout` beneath `P##` the same way.
-
-    For a starting shape, see `/Templates/Executive Briefing (BLUF)`.
-
-??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    BLUF means the reader can stop after any bullet and still have the most important thing. What will Priya repeat to Dana in one breath? That's bullet 1.
-
-??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    Mobile isn't behind for lack of work: its points are high. Its effort is spread across orphan work, interrupted mid-sprint, and stuck waiting on one tester and one dependency. Say that, then say what you need to change it.
-
-??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
-    A model readout. Yours can differ, but keep it this short and specific.
-
-    > 1. **Bottom line:** Mobile Banking isn't short of effort, it's short of *focus*. `Mobile Check Deposit 2.0` will miss its end-of-Sprint-14 date (61% done, 36 points left, 14 already scheduled for Sprint 15); we should re-forecast it today, not at sprint review.
-    > 2. **Shipped:** Sprint 13 delivered `Paperless Statements & Documents` (Digital Accounts, 26 of 26 points). Mobile completed 44 of 62 planned points (71%) and carried six stories; **52% of its completed points served no Feature**.
-    > 3. **Unfinished:** `Biometric Login` is roughly on track for Sprint 16 if testing keeps pace. `Real-Time Fraud Alerts`, priority number one, is 4% done and blocked on a Security API that now lands after its Sprint 16 date: a cross-team decision, not more effort from Mobile.
-    > 4. **Needs us:** a Priority 1 escaped defect on Check Deposit with **no owner**; Ethan Brooks holding **6** active items, two stale for over a week; **11 points** of finished work waiting on our one tester; **5 points** of unplanned work added mid-sprint; **42** open bugs, up from 9 five sprints ago.
-    > 5. **Asks:** (a) Diego and Hannah assign the P1 today, freeze mid-sprint intake, and swarm on testing; (b) your agreement to move or split Check Deposit before Dana hears it elsewhere; (c) 30 minutes with Aisha Karimi this week on the Fraud Alerts dependency.
-
-    **So what?** The model never says "the team needs to work harder." Every ask changes the system (focus, intake, testing, a dependency), because the evidence says effort isn't the problem.
-
-!!! checkpoint "Checkpoint"
-    - [ ] `/Training/P##/Monday Readout` exists with exactly five bullets
-    - [ ] Bullet 1 answers Dana's question in one sentence
-    - [ ] Every number on the page links to, or names, the view or query it came from
-    - [ ] Bullet 5 asks a named person for something specific
 
 !!! takeaway "Takeaway"
     A readout is a request for decisions: lead with the bottom line, keep every number a click from its evidence, and end with a named ask.
@@ -510,7 +460,6 @@ Changed Date moves on **every** save, including a "still working on it" comment,
     2. Which of the six signals would light up first in your teams right now? Which would you not have thought to look for?
     3. What share of your teams' effort last sprint served no Feature or Epic? How would you find out?
     4. When a Feature is going to miss, who knows first, and how long until the portfolio knows?
-    5. Reread your five bullets. Which would Marcus challenge with "how do you know?", and can you open the evidence in ten seconds?
 
 !!! bonus "Extra knots"
     1. **The last PI scorecard.** Open `Portfolio - Features by target date`, add `Closed Date` and `Iteration Path`, and list what PI 3 delivered. Two Features closed. A third finished all its work in PI 3 but was never closed. Which, and how would it distort a "PI 3 delivered" slide?
@@ -530,4 +479,4 @@ Changed Date moves on **every** save, including a "still working on it" comment,
 - **Read the gap, not the green.** Judge each team against its own plan, never another team's velocity: carry-over hides in the gap between the Planned bar and the green Completed bar.
 - **A progress bar isn't a forecast.** Whether a Feature makes its date depends on where its remaining work is scheduled, what state it's in and who has it.
 - **Ask which Features the points moved.** Six quick signals find what won't fix itself, and when velocity looks fine but the Features aren't moving, believe the Features.
-- **Bottom line first, named ask last.** Write five bullets, keep every number a click from its evidence, and ask a named person for something specific.
+- **Bottom line first, named ask last.** Open with the thing, the verdict and the number that proves it; end by asking a named person for something specific.

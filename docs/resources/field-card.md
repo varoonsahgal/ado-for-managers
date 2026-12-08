@@ -52,7 +52,7 @@ field_card: true
 - **Read the gap, not the green.** Judge each team against its own plan, never another team's velocity: carry-over hides in the gap between the Planned bar and the green Completed bar.
 - **A progress bar isn't a forecast.** Whether a Feature makes its date depends on where its remaining work is scheduled, what state it's in and who has it.
 - **Ask which Features the points moved.** Six quick signals find what won't fix itself, and when velocity looks fine but the Features aren't moving, believe the Features.
-- **Bottom line first, named ask last.** Write five bullets, keep every number a click from its evidence, and ask a named person for something specific.
+- **Bottom line first, named ask last.** Open with the thing, the verdict and the number that proves it; end by asking a named person for something specific.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 

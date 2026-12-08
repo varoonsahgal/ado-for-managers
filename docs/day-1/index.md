@@ -35,19 +35,14 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 <p class="hp-diagram__cap" markdown="span">Each lab hands the next one its evidence. **Day 2 builds dashboards from your Lab 3 queries.**</p>
 </div>
 
-You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman. One question runs through the whole day: Dana, the EVP, wants to know **why mobile banking has fallen behind**. Every block answers part of it.
-
-1. **Lab 1** is a game with a point: nine faults Ruth planted in your own sandbox backlog, fixed in a race against Ruth's average until the Epic's numbers say you're done. Then you build Priya's portfolio on one screen and find the 107 points it hides. You leave with a Feature status view built on rollup columns, and a feel for the five fields under every number.
-2. **Lab 2** puts that view to work: every team's sprint by Feature, then the investigation. Will `Mobile Check Deposit 2.0` make its date? A yes or no, with three pieces of evidence Marcus would accept.
-3. **Lab 3** turns the questions into a shared query toolkit: your team by Feature, an at-risk definition everyone inherits, and the orphan-work query that shows more than half of Mobile's record velocity moved no Feature.
-4. **Lab 4** builds a chart that lies, catches two more, then writes Dana's answer: five bullets, a color you can defend on the first, and asks with names on them.
+You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman. One question runs through the whole day: Dana, the EVP, wants to know **why mobile banking has fallen behind**. Every block answers part of it, and Lab 4 puts the answer on one page.
 
 ## Today's takeaways
 
-- [Lab 1](lab-01-explore-the-program.md): five fields carry every number you'll quote. When a bar surprises you, check the fields before you believe the bar.
-- [Lab 2](lab-02-monday-morning-manager.md): velocity shows how busy a team was, not what it delivered. Ask which Features the points moved.
-- [Lab 3](lab-03-query-toolkit.md): a saved query is a definition everyone inherits. Name it like its question, and read the result before you forward it.
-- [Lab 4](lab-04-sprint-delivery-report.md): a status color is only as good as its sentence. Report what's left against the time left, and end with a decision.
+- **Check the fields before you believe the bar.** Five fields carry every number you'll quote: parent, area, iteration, state and estimate. [Lab 1 →](lab-01-explore-the-program.md)
+- **Ask which Features the points moved.** Velocity shows how busy a team was, not what it delivered. [Lab 2 →](lab-02-monday-morning-manager.md)
+- **Name a query like its question, and read it before you forward it.** A saved query is a definition everyone inherits. [Lab 3 →](lab-03-query-toolkit.md)
+- **A color is only as good as its sentence.** Report what's left against the time left, and end with a decision. [Lab 4 →](lab-04-sprint-delivery-report.md)
 
 !!! insight "After class: the Extra knots"
     Each lab has Parts marked **Extra knot**. Today's best three, about an hour in all: Lab 1 Round 3 (the Epic whose rank and facts disagree), Lab 2 Part 4 (the six signals, now that you can write queries) and Lab 3 Part 2 (what last sprint completed, as a tree).
