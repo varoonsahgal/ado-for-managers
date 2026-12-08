@@ -35,9 +35,18 @@ jobs:
           mkdocs build --strict 2>&1 | sed -E 's#solutions/[^/ ]+#solutions/<hidden>#g'
         env:
           NO_MKDOCS_2_WARNING: "1"
-      - uses: actions/upload-pages-artifact@v5
+      # What actions/upload-pages-artifact@v5 does, minus tar's -v: its file list would
+      # print the unlisted guide's address in this public log
+      - name: Archive site quietly
+        run: |
+          tar --dereference --hard-dereference --directory site -cf "$RUNNER_TEMP/artifact.tar" \
+            --exclude=.git --exclude=.github --exclude='.[^/]*' .
+      - uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
         with:
-          path: site
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
 
   deploy:
     needs: build
