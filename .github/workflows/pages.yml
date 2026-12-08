@@ -26,7 +26,13 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python tools/build_field_card.py --check
       - run: python tools/build_slides.py --check
-      - run: mkdocs build --strict
+      - run: python tools/solutions.py unseal
+        env:
+          SOLUTIONS_KEY: ${{ secrets.SOLUTIONS_KEY }}
+      # The log is public: mask the unlisted guide's address in anything MkDocs prints
+      - run: |
+          set -o pipefail
+          mkdocs build --strict 2>&1 | sed -E 's#solutions/[^/ ]+#solutions/<hidden>#g'
         env:
           NO_MKDOCS_2_WARNING: "1"
       - uses: actions/upload-pages-artifact@v5

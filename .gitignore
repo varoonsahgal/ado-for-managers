@@ -8,3 +8,5 @@ environment/**/state*.json
 # Private: client outline and facilitator answer key / internal references stay local
 outline.md
 facilitator/
+# Unsealed solution guide (tools/solutions.py): only the encrypted tools/solutions.enc is committed
+docs/solutions/

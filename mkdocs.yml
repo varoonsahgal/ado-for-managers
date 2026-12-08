@@ -152,6 +152,10 @@ markdown_extensions:
       custom_checkbox: true
       clickable_checkbox: true
 
+# Unlisted pages: kept out of the build log's "not in nav" list, which is public in CI
+not_in_nav: |
+  /solutions/
+
 nav:
   - Home: index.md
   - Start Here:

@@ -5,6 +5,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&display=swap">
   <meta name="theme-color" content="#0b1d33">
+  {% if page and page.meta and page.meta.hidden %}<meta name="robots" content="noindex, nofollow">{% endif %}
   {% if page and page.meta and page.meta.summary %}<meta property="og:description" content="{{ page.meta.summary }}">{% endif %}
 {% endblock %}
 
