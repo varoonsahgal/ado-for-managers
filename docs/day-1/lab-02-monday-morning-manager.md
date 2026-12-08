@@ -317,9 +317,9 @@ Note it and move on: Day 2's [Lab 7](../day-2/lab-07-cross-team-bottleneck.md) t
     | And | Changed Date | < | `@Today - 7` |
     | And | Work Item Type | In | `User Story,Bug` |
 
-    **2** stories, both on `Mobile Check Deposit 2.0`, both Ethan's: `Auto-capture check edges with on-device ML` (last changed 9 days ago) and `Retry flow for failed check uploads` (10 days).
+    **2** stories, both on `Mobile Check Deposit 2.0`, both Ethan's, both untouched for well over a week: `Auto-capture check edges with on-device ML` and `Retry flow for failed check uploads`.
 
-    Without the last clause you also get **two Features**, `Mobile Check Deposit 2.0` and `Biometric Login`. That's not neglect: nobody edits a Feature while its stories move, so judge a Feature by its children and rollup, not its own **Changed Date**.
+    Without the last clause you also get **three Features**: `Mobile Check Deposit 2.0`, `Biometric Login` and `Real-Time Fraud Alerts`. That's not neglect: nobody edits a Feature while its stories move, so judge a Feature by its children and rollup, not its own **Changed Date**.
 
     **D · Work that arrived after planning**
 

@@ -268,9 +268,9 @@ Start at the top of the table: a working agreement is cheap, local and owned by 
 
 **The question:** you've proven the record is wrong. Can you make it true? Your sandbox holds a miniature of Member Support's mess, `P## - Omnichannel Service Requests (sandbox)`, with defects 1 to 8 planted in it.
 
-Two things to know first. Two of your sandbox bugs were filed in the shared parent area `HarborPoint\Training`: touch only the ones with **your** prefix. And queries on `HarborPoint\Training\P##` also pick up your Lab 9 and Lab 10 stories: add the **Parent** column and ignore those rows.
+Two things to know first. Two of your sandbox bugs were filed in the shared parent area `HarborPoint\Training`: touch only the ones with **your** prefix. And queries on `HarborPoint\Training\P##` also pick up your Lab 1, Lab 9 and Lab 10 stories: add the **Parent** column to tell them apart.
 
-1. **Record "before" numbers.** Run each query in `Shared Queries/Training/P##/Lab 11 - Inherited queries/`. Expect `Current sprint work` **4**, `Completed this sprint` **2**, `Open P1 bugs` **0**, `Open work` **14** Lab 11 rows, `Omnichannel stories` **3**.
+1. **Record "before" numbers.** Run each query in `Shared Queries/Training/P##/Lab 11 - Inherited queries/`. Expect `Current sprint work` **6** and `Completed this sprint` **4** (two of each are Lab 1's), `Open P1 bugs` **0**, `Open work` **14** Lab 11 rows, `Omnichannel stories` **3**.
 2. **Open the full set** with a scratch flat query: `Area Path` `Under` `HarborPoint\Training\P##`, **Or** a grouped (`Area Path` `=` `HarborPoint\Training` **And** `Title` `Contains` `P##`).
 
 !!! challenge "Challenge: Repair the record"
@@ -321,13 +321,13 @@ Each fix restores the truth, not a better-looking number. With Kyle's name on th
     Two defects are about **time** (use `@CurrentIteration` and `@CurrentIteration - 1`, with team `Member Support` in the box underneath), one about **meaning** (`State` `Not In` `Closed,Removed`), one about **vocabulary** (a grouped **Or** across the three tag spellings). One query was never wrong.
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
-    All flat, keeping `Area Path` `Under` `HarborPoint\Training\P##`.
+    All flat, keeping `Area Path` `Under` `HarborPoint\Training\P##`. Counts include Lab 1's stories: four in Sprint 14, two in Sprint 13.
 
     | Saved as | Change | Expected, after Part 4 |
     |---|---|---|
-    | `Fixed - Current sprint work` | `@CurrentIteration` (team Member Support), `State` `<>` `Removed` | **4** stories |
-    | `Fixed - Completed this sprint` | The same, plus `State` `=` `Closed` | **1** |
-    | `Fixed - Completed last sprint` | `@CurrentIteration - 1`, plus `State` `=` `Closed` | **4** stories, **13** points (was 2 and 5) |
+    | `Fixed - Current sprint work` | `@CurrentIteration` (team Member Support), `State` `<>` `Removed` | **8** stories |
+    | `Fixed - Completed this sprint` | The same, plus `State` `=` `Closed` | **4**, or **3** if Lab 1's Resolved story is still open |
+    | `Fixed - Completed last sprint` | `@CurrentIteration - 1`, plus `State` `=` `Closed` | **6** stories, **17** points (was 4 and 9) |
     | `Fixed - Open P1 bugs` | None: the data was wrong, not the query | **2** |
     | `Fixed - Open work` | `State` `Not In` `Closed,Removed`; `Work Item Type` `In` `User Story,Bug` | **10** Lab 11 rows |
     | `Fixed - Omnichannel stories` | `State` `<>` `Removed`, plus a grouped **Or** of the three tag spellings | **5** |
@@ -339,9 +339,9 @@ Each fix restores the truth, not a better-looking number. With Kyle's name on th
 <figure class="hp-shot" data-shot="lab11-sandbox-health" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - Sandbox Health</span></div>
 
-![Before and after: Open P1 bugs turns red at 2, Completed last sprint says 4 (13 points) where Leo's said 2, and the burndown is on Sprint 14. Open work reads 36 because it also counts your Lab 9 and Lab 10 stories.](../assets/shots/lab11-sandbox-health.png){ loading=lazy }
+![Before and after, in a reference sandbox without Lab 1's stories: Open P1 bugs turns red at 2, Completed last sprint says 4 (13 points), and the burndown is on Sprint 14. Open work reads 36 because it also counts Lab 9 and Lab 10 stories.](../assets/shots/lab11-sandbox-health.png){ loading=lazy }
 
-<figcaption markdown>**Open P1 bugs** turns red at 2, and **Completed last sprint** says 4 (13 points) where Leo's said 2. **Open work** also counts your Lab 9 and Lab 10 stories.</figcaption>
+<figcaption markdown>**Open P1 bugs** turns red at 2. This reference sandbox had no Lab 1 stories, so yours reads higher: **Completed last sprint** says 6 (17 points), not 4, and **Open work** also counts your other labs' stories.</figcaption>
 </figure>
 
 <div class="quiz quick" markdown>
@@ -374,7 +374,7 @@ Across 30 sandboxes it returns up to 60 bugs; on the real dashboard, `Under Harb
     | Name | Clauses | Today |
     |---|---|:-:|
     | `Stale active work` | `Work Item Type` `In` `User Story,Bug`; `State` `=` `Active`; `Changed Date` `<` `@Today - 14` | **3** |
-    | `Resolved but not closed` | `Work Item Type` `=` `User Story`; `State` `=` `Resolved`; `Resolved Date` `<` `@Today - 5` | **5** |
+    | `Resolved but not closed` | `Work Item Type` `=` `User Story`; `State` `=` `Resolved`; `Resolved Date` `<` `@Today - 5` | **6** |
     | `Unestimated stories` | `Work Item Type` `=` `User Story`; `Story Points` `=` *(blank)*; `State` `<>` `Removed` | **4** |
     | `Active in a past sprint` | `State` `=` `Active`; grouped **Or**: `@CurrentIteration - 1`, `- 2`, `- 3`, team Member Support | **3** |
     | `Assigned to a leaver` | `Assigned To` `Contains` `Kyle Morgan`; `State` `Not In` `Closed,Removed` | **4** |
