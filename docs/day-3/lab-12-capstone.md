@@ -46,8 +46,8 @@ Give me a **realistic outlook for PI 5** and the **decisions you need from us**.
 
 ## Before you set sail
 
-- **Form a crew of 4** and pick a **host**. The crew's pages live under the host's ID: wherever this page says `P##`, crewmates use **the host's ID**, not their own.
-- **Host setup (in the break):** create the wiki page `/Training/P##/PI 5 Outlook` from `/Templates/Executive Briefing (BLUF)`. Any Contributor can edit it, so the whole crew writes there.
+- **Form a crew of 4** and pick a **host**. The crew's pages live under the host's ID, so wherever this page shows your ID, crewmates type **the host's** instead.
+- **Host setup (in the break):** create the wiki page `/Training/P##/PI 5 Outlook` from `/Templates/Executive Briefing (BLUF)`. Any Contributor can edit it, so the whole crew writes there, one at a time: the wiki doesn't merge two people's edits.
 - **Roles:** one person keeps the evidence board honest, one owns capacity and the worksheet, one owns the briefing and presents. Everyone investigates in Phase 1.
 - **The rules haven't changed.** Real teams' data is read-only. Do any what-if in your sandbox, where your Lab 9 planning copy is still waiting.
 
@@ -89,7 +89,7 @@ Phases 5 (Analyze: the `PI 5 candidates` query and throughput choices) and 6 (Vi
 <div class="timer" data-minutes="15" data-label="Investigate"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Your Lab 2 readout, Lab 6 case file and Lab 7 options page already answer four of the six concerns: check nothing has changed. Then:
+    Your `Sprint Delivery Report` (Lab 4), `Team Help Plan` (Lab 6) and `Fraud Alerts Options` (Lab 7) pages already answer four of the six concerns: check nothing has changed. Then:
 
     - **Portfolio:** team `HarborPoint Team`, **Epics**, then **Features** with rollup columns, against `/Program/Program Charter`.
     - **Commitments and carry-over:** each team's **Velocity** report.
@@ -210,7 +210,7 @@ When points climb but the story count stays flat, the estimates grew, not the ou
 
 !!! challenge "Challenge: Rank the candidates and build the decision table"
     1. **Rank the seven candidates** with a value model whose arithmetic you can show, such as (Business Value + Time Criticality) ÷ Effort. Adjust it, in writing, for the **Member Pulse Survey** and **two of your Lab 10 personas**.
-    2. **Decide Hector's request** for one Digital Accounts engineer on In-Branch Digital Onboarding: yes, no or "yes, but", with its cost.
+    2. **Decide Hector's request** (in the wiki's `Research` › `Member Pulse Survey Q3`) for one Digital Accounts engineer on In-Branch Digital Onboarding: yes, no or "yes, but", with its cost.
     3. **Build a decision table** of 3 to 5 decisions the Executive Committee must make:
 
     | Decision needed | Options | We recommend | Evidence | Who decides | Needed by |
@@ -242,7 +242,7 @@ When points climb but the story count stays flat, the estimates grew, not the ou
 
 <div class="quiz quick" markdown>
 
-**Your Captain is filling in the decision table. Which line belongs there?**
+**Your crew is filling in the decision table. Which line belongs there?**
 
 - [ ] "Real-Time Fraud Alerts tops our value model, at 0.78."
 - [x] "Teller Workstation Refresh moves out if anything slips. Hector decides."

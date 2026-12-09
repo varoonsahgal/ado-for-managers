@@ -120,7 +120,7 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 <figcaption markdown>Three Features hold 14 stories; **five more hang loose at the bottom** with no Feature above them: 12 points serving no part of the portfolio.</figcaption>
 </figure>
 
-**Now count.** Mobile Banking's Sprint 14 holds **19** stories; three Features hold 14. The other **five hang loose** at the bottom with no Feature above them: Lab 2's 12 orphan points. A Feature rollup never counts them. Part 5 hunts them down.
+**Now count.** Mobile Banking's Sprint 14 holds **19** stories; three Features hold 14. The other **five hang loose** at the bottom with no Feature above them (**Match linked work items first** returns every story that fits, Feature or not): Lab 2's 12 orphan points. A Feature's rollup, the progress it adds up from its linked children, never counts them. Part 5 hunts them down.
 
 !!! reef "Reef ahead: `@CurrentIteration` picks a sprint, not a team"
     HarborPoint's teams share one set of sprints, so the team parameter only says *whose calendar* to read to find the current sprint. It doesn't filter to that team's work: drop the `Area Path` clause and you get all six teams' Sprint 14.
@@ -128,15 +128,17 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
     The quieter mistake: a team whose calendar doesn't include today's sprint makes Azure DevOps use its **next** sprint, with believable results. After every **Save as**, check the team parameter: copies keep the original team.
 
 <div class="hp-diagram" markdown>
-<p class="hp-diagram__title">Picture to remember<b>The macro picks the sprint, the area picks the team</b></p>
-<div class="hp-flow" markdown>
-<div class="hp-node" style="--c:#2f6fb0" markdown="span">:material-calendar-today: **`@CurrentIteration`** <em class="hp-big">Which sprint</em> <small>read from one team's calendar</small></div>
-<div class="hp-op">+</div>
-<div class="hp-node" style="--c:#c8962e" markdown="span">:material-sitemap-outline: **Area Path** <em class="hp-big">Whose work</em> <small>Under the team's area</small></div>
-<div class="hp-op">=</div>
-<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">:material-target: **Result** <em class="hp-big">Mobile's Sprint 14</em> <small>rolls to Sprint 15 by itself</small></div>
-</div>
-<p class="hp-diagram__cap" markdown="span">Two clauses, two jobs. You need both.</p>
+<p class="hp-diagram__title">Picture to remember<b>The macro picks a column, the area picks a row</b></p>
+<table class="hp-matrix">
+<thead><tr><th></th><th>Sprint 13</th><th class="is-col"><code>@CurrentIteration</code><br>Sprint 14</th><th>Sprint 15</th></tr></thead>
+<tbody>
+<tr><th class="is-row"><code>Area Path</code><br>Mobile Banking</th><td class="is-row"></td><td class="is-hit">Your query</td><td class="is-row"></td></tr>
+<tr><th>Digital Accounts</th><td></td><td class="is-col"></td><td></td></tr>
+<tr><th>Security</th><td></td><td class="is-col"></td><td></td></tr>
+<tr><th>Three more teams</th><td></td><td class="is-col"></td><td></td></tr>
+</tbody>
+</table>
+<p class="hp-diagram__cap" markdown="span">Together the two clauses pick one cell, and it moves to Sprint 15 by itself. **Delete the Area Path clause and you get the whole blue column:** every team's Sprint 14.</p>
 </div>
 
 <div class="quiz quick" markdown>
@@ -252,10 +254,10 @@ Only a flat list can be charted; a tree nests each story under the Feature it se
     Sort by Target Date. Then, **before reading further**, write the one sentence you'd tell Priya about the result.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Three alternatives, one requirement: an **Or** inside a group, joined to the rest by **And**. Without the group, the Or clauses leak and finished Features flood in.
+    Three alternatives, one requirement: an **Or** inside a group, joined to the rest by **And**. Without the group, Azure DevOps applies every **And** first, so Risk or the tag alone would let in any item: a story, a closed Feature, a sandbox copy.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
-    Tick the three alternative clauses, select **Group selected clauses**, and set the *first* grouped clause's **And/Or** to **And** (it applies to the whole group). Use `@Today + 21` for the date. Don't forget the sandbox fence.
+    Tick the three alternative clauses, select **Group selected clauses**, and set the *first* grouped clause's **And/Or** to **And** (it applies to the whole group): three alternatives, two **Or**s. **Type** `@Today + 21` into **Value**; the list offers only `@StartOf…` macros. `Not In` takes a comma-separated list: `Closed,Removed`. Don't forget the sandbox fence, `Not Under` `HarborPoint\Training`, which keeps classmates' sandbox copies out.
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (full solution)"
     **Flat list of work items**:
@@ -269,7 +271,7 @@ Only a flat list can be charted; a tree nests each story under the Feature it se
     | │ | Or | Risk | = | `1 - High` |
     | └ | Or | Tags | Contains | `at-risk` |
 
-    Columns: `Title`, `State`, `Node Name`, `Target Date`, `Risk`, `Tags`. **Column options** › **Sorting**: `Target Date` ascending. Save as `04 Features at risk`.
+    Columns: `Title`, `State`, `Node Name`, `Target Date`, `Risk`, `Tags` (a clause filters but doesn't display, so add each field you want to see). **Column options** › **Sorting**: `Target Date` ascending. Save as `04 Features at risk`.
 
     **Expected result: 8 Features.** `Agent Knowledge Base`, `Mobile Check Deposit 2.0`, then `Spending Insights`, `Omnichannel Service Requests`, `Lobby Check-In & Queue Management` and `Unified Notification Service` (all due at the end of Sprint 15), then `Real-Time Fraud Alerts` and `Audit Evidence Automation`, there because of their Risk.
 
@@ -293,9 +295,9 @@ Only a flat list can be charted; a tree nests each story under the Feature it se
 <figure class="hp-shot" data-shot="lab03-q4-editor" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Queries › Shared Queries › Training › P## › 04 Features at risk › Editor</span></div>
 
-![The bracket beside Target Date marks a group: three Or alternatives joined to the rest by one And. Without it, the Or clauses leak and closed Features flood the list.](../assets/shots/lab03-q4-editor.png){ loading=lazy }
+![The group icon and grey bar on the left of the last three rows mark a group: three alternatives, one And and two Ors, joined to the rest as one requirement.](../assets/shots/lab03-q4-editor.png){ loading=lazy }
 
-<figcaption markdown>The bracket beside **Target Date** marks a group: three **Or** alternatives joined to the rest by one **And**. Without it, the Or clauses leak and closed Features flood the list.</figcaption>
+<figcaption markdown>The group icon and grey bar on the left mark the group: three alternatives, so one **And** and two **Or**s. Same 8 without it? Today, yes: only three open Features carry the Risk or the tag. The first tagged story would slip in.</figcaption>
 </figure>
 
 <figure class="hp-shot" data-shot="lab03-q4-results" markdown>
@@ -307,9 +309,9 @@ Only a flat list can be charted; a tree nests each story under the Feature it se
 </figure>
 
 ??? note "Why +21 and not +30?"
-    `@Today` moves daily, so a date window is a moving target. In week 2 of Sprint 14, 21 days reaches into Sprint 16 but stops short of its last day, when five Features are due. A 30-day window crosses that line partway through this course, and the list jumps from 8 to 12 without a single Feature changing. Pick the window on purpose.
+    `@Today` moves daily, so a date window is a moving target. In week 2 of Sprint 14, 21 days reaches into Sprint 16 but stops short of its last day, when five Features are due. A 30-day window already reaches it in class, so the list jumps from 8 to 12 without a single Feature changing. Pick the window on purpose.
 
-Now check your sentence against how far along each Feature is: **Boards › Backlogs**, team `HarborPoint Team`, **Features** level, with a **Progress by Story Points** rollup column. A Feature at 88% and one at 4% can sit on the same list, and they are not the same news.
+Now check your sentence against how far along each Feature is: **Boards › Backlogs**, team `HarborPoint Team`, **Features** level, with a **Progress by Story Points** rollup column. (Why not add progress to the query? Query results can't show rollups; backlogs can.) A Feature at 88% and one at 4% can sit on the same list, and they are not the same news.
 
 !!! reef "Reef ahead: “Eight Features at risk, escalate them all”"
     If your sentence was "we have eight Features at risk", you just forwarded a query. Look at what the eight are:
@@ -318,7 +320,7 @@ Now check your sentence against how far along each Feature is: **Boards › Back
     |---|---|---|
     | Due soon, but nearly done | `Spending Insights` (88%), `Lobby Check-In & Queue Management` (85%), `Unified Notification Service` (82%) | Probably fine: confirm and move on |
     | Past its target, every child Closed | `Agent Knowledge Base` (100%, target was Sprint 12) | **A data problem**: delivered, never closed. Its team returns in Lab 11 |
-    | Due soon, data you can't trust | `Omnichannel Service Requests` | Its team's states and estimates are unreliable: unknown, not "at risk" |
+    | Due soon, data you can't trust | `Omnichannel Service Requests` | Member Support leaves finished stories open and skips estimates (Lab 11): unknown, not "at risk" |
     | **Real delivery risk** | `Mobile Check Deposit 2.0` (61%, due this sprint), `Real-Time Fraud Alerts` (4%, priority one), `Audit Evidence Automation` (51%, mandatory exam work) | **These three are your message** |
 
     And only `Mobile Check Deposit 2.0` carries the `at-risk` tag. `Real-Time Fraud Alerts`, 4% done and the portfolio's top priority, made the list only because someone set its Risk field. **Tags depend on humans:** a query finds what people remembered to record. It isn't a sensor.
@@ -337,7 +339,7 @@ Now check your sentence against how far along each Feature is: **Boards › Back
 
 <div class="quiz quick" markdown>
 
-**A week from now, `04 Features at risk` returns more Features, though nobody has edited any Feature or the query. Why?**
+**Ten days from now, `04 Features at risk` returns more Features, though nobody has edited any Feature or the query. Why?**
 
 - [ ] Teams added stories under some of the Features
 - [ ] Some Features' progress fell during the week
@@ -426,7 +428,7 @@ It's the `Agent Knowledge Base` pattern: delivered, never closed. Fix the record
 
     **Filters for linked work items**: `Work Item Type` `=` `Feature`.
 
-    **Filter options** (below the clause grids): **Only return items that do not have matching links**. **Types of links**: **Return selected link types**, ticking only **Parent** in the link-type checkboxes.
+    **Filter options** (below the clause grids): **Only return items that do not have matching links**. **Types of links**: **Return selected link types**, ticking only **Parent** in the link-type checkboxes (links are named from the top-level item: a story's link up to its Feature is its **Parent**).
 
     Columns: `Title`, `State`, `Assigned To`, `Story Points`, `Tags`. Save as `06 Orphan work`.
 
@@ -444,7 +446,7 @@ It's the `Agent Knowledge Base` pattern: delivered, never closed. Fix the record
 <figcaption markdown>The one query type that can ask *what's missing*: **Only return items that do not have matching links**, with only **Parent** ticked. Five stories, 12 points: two `unplanned` asks and two `tech-debt` upgrades.</figcaption>
 </figure>
 
-**Judgment:** not all orphan work is bad; SDK upgrades are real hygiene. The problem is that it's **invisible**: it moves no Feature, so it reads as "the team is slow" when the team is busy with work nobody prioritized. The fix isn't a ban but a home: give tech debt its own Feature, and make mid-sprint requests an explicit trade-off.
+**Judgment:** not all orphan work is bad. A story added straight to a sprint or board, rather than under a Feature, has no parent until someone links one. Here that's two mid-sprint asks, two SDK upgrades (updating toolkits the app is built on: real hygiene no Feature owns) and polish left over from a Feature already closed. The problem is that it's **invisible**: it moves no Feature, so it reads as "the team is slow" when the team is busy with work nobody prioritized. The fix isn't a ban but a home: give tech debt its own Feature, and make mid-sprint requests an explicit trade-off.
 
 !!! predict "Make a call"
     Mobile Banking completed **44 points** in Sprint 13, close to its best ever (Lab 2). **What share of those 44 points moved a Feature?** Write down a number before you build the next query.

@@ -35,7 +35,7 @@ next_hook: "Day 3 opens with a promotion: Ruth retires at the end of PI 4, and y
 
 ## Before you set sail
 
-- **From earlier labs** (each has a fallback in the hints): your `P## - Digital Banking Exec View` ([Lab 5](lab-05-command-center.md)), `04 Features at risk` ([Lab 3](../day-1/lab-03-query-toolkit.md)), `/Training/P##/Team Help Plan` ([Lab 6](lab-06-which-team-needs-help.md)), and `/Training/P##/Fraud Alerts Options` and the `Fraud Alerts dependencies` query ([Lab 7](lab-07-cross-team-bottleneck.md)).
+- **From earlier labs** (each has a fallback in the hints): `04 Features at risk` ([Lab 3](../day-1/lab-03-query-toolkit.md)), `/Training/P##/Team Help Plan` ([Lab 6](lab-06-which-team-needs-help.md)), and `/Training/P##/Fraud Alerts Options` and the `Fraud Alerts dependencies` query ([Lab 7](lab-07-cross-team-bottleneck.md)).
 - **Time-box:** 30 minutes: Part 1 (8 minutes), Part 2 (12), Part 3 (10), with the catch-up after it to finish your page. Part 4 is the briefing round at the end of the session; Part 5 is an Extra knot.
 
 ## Part 1 — Choose your two risks
@@ -59,13 +59,13 @@ next_hook: "Day 3 opens with a promotion: Ruth retires at the end of PI 4, and y
     Group symptoms of one cause first. Fraud Scoring Engine v2's slip *is* Lab 7's Fraud Alerts problem; Check Deposit and the bug count live in Mobile Banking, which also owns Fraud Alerts. For In-Branch Onboarding, compare what's left with Branch Experience's velocity. Before you believe a velocity cliff, ask what Azure DevOps counts as "completed".
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
-    **Risk 1: Real-Time Fraud Alerts will miss PI 4.** Your [Lab 7](lab-07-cross-team-bottleneck.md) finding. Priority number one, 4% done, due at the end of Sprint 16, with Mobile's confirm/deny story `blocked` on an API Security moved to Sprint 16. Fraud Scoring Engine v2's slip is the cause. The decision is Simone's.
+    **Risk 1: Real-Time Fraud Alerts will miss PI 4.** Your [Lab 7](lab-07-cross-team-bottleneck.md) finding. Priority number one, 4% done, due at the end of Sprint 16, with Mobile's confirm/deny story `blocked` on a Security API not due until Sprint 16. Fraud Scoring Engine v2's slip is the cause. The decision is Simone's.
 
     **Risk 2: Mobile Banking's delivery health.** Your [Lab 6](lab-06-which-team-needs-help.md) verdict. It threatens priority number two and Fraud Alerts, which Mobile owns. Check Deposit misses at 61%; Mobile delivered 71% of plan, down from 87%; open bugs rose from 9 to 42. Those are symptoms; the team's health is the risk.
 
     **Why not the others?**
 
-    - **Audit Evidence Automation** is real but protected: Security spends 58% of its sprint on it. Its cost shows up in Risk 1.
+    - **Audit Evidence Automation** is real but protected: Security spends 58% of its sprint on exam work. Its cost shows up in Risk 1.
     - **In-Branch Digital Onboarding** has 28 points left until Sprint 17, and its team delivers 16 to 18 a sprint. It's early, not late.
     - **Member Support's cliff** is a data problem: finished stories were left in **Resolved**, and one has no Story Points. You'll prove it in [Lab 11](../day-3/lab-11-dashboard-wrong.md).
 
@@ -112,7 +112,7 @@ The loudest chart in the room. Velocity counts only **Closed** stories, and Memb
 <div class="timer" data-minutes="12" data-label="Speed run"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Start empty and bring over Lab 5 widgets with **⋯** › **Copy to Dashboard** (not **+ Copy Dashboard**, which duplicates every query). You need flat queries for Mobile's open bugs (with and without `Priority = 1`) and for Features tagged `PI4-Committed` (with and without `State = Closed`). On a Query Tile, make the **Default background color** the bad news and **+ Add rule** for the good case.
+    Start empty and bring over Lab 5 widgets with **⋯** › **Copy to Dashboard** (not **+ Copy Dashboard**, which duplicates every query). You need flat queries for Mobile's open bugs (with and without `Priority = 1`) and for Features tagged `PI4-Committed` (with and without `State = Closed`). Point the at-risk tile at `04 Features at risk` (the whole program), not Lab 5's Digital-only tile. On a Query Tile, make the **Default background color** the bad news and **+ Add rule** for the good case.
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     **The queries** (flat lists, in `Shared Queries/Training/P##/`):
@@ -131,14 +131,14 @@ The loudest chart in the room. Velocity counts only **Closed** stories, and Memb
     | │ | Or | Risk | = | `1 - High` |
     | └ | Or | Tags | Contains | `at-risk` |
 
-    **No Lab 7 query?** A flat list with `Parent` = the ID of `Real-Time Fraud Alerts` returns its 11 stories, without the predecessor rows.
+    **No Lab 7 query?** A flat list with `Parent` = the ID of `Real-Time Fraud Alerts` and `Work Item Type` = `User Story` returns its 11 stories, without the predecessor rows.
 
     **The widgets** (**+ New Dashboard**, **Project Dashboard**, **Edit**):
 
     | Widget | Configuration |
     |---|---|
     | **Markdown** | Width 6 or wider, placeholder text |
-    | **Query Tile** `Features at risk` | Default amber. Rule: `<=` `3`, green |
+    | **Query Tile** `Features at risk` | Query `04 Features at risk`. Default amber. Rule: `<=` `3`, green |
     | **Query Tile** `Mobile open P1 bugs` | Default red. Rule: `<=` `0`, green |
     | **Query Tile** `PI 4 Features closed` | Default neutral grey, no rule |
     | **Chart for Work Items** | `Exec - PI 4 committed Features`, **Stacked bar**, **Y-axis** `Node Name`, **Group by** `State` |
@@ -210,7 +210,7 @@ Features close near their Target Dates, and only Check Deposit is due now. A num
 </div>
 
 !!! deliverable "Deliverable"
-    Copy the wiki template `Templates` › `Executive Briefing (BLUF)` to `/Training/P##/Executive Briefing` and fill in one page:
+    Copy the wiki template `Templates` › `Executive Briefing (BLUF)` to `/Training/P##/Executive Briefing` (open it, **Edit**, copy the Markdown, close without saving, paste into your new page) and fill in one page:
 
     1. **Bottom line** in two sentences: are we going to make it, and what do you need? Write it last, then move it to the top.
     2. **Decisions needed**, each with one decider and a yes-or-no choice. "Support for Mobile" is not one; "No mid-sprint intake for Mobile for two sprints" is.
@@ -227,7 +227,7 @@ Features close near their Target Dates, and only Check Deposit is due now. A num
     > 2. **Dana:** approve two sprints of Mobile stabilization: no mid-sprint intake, and temporary test capacity.
     > 3. **Simone, with the Executive Committee:** rank the Compliance Epic where reality has it.
     >
-    > **Risk 1: Fraud Alerts will miss PI 4.** 4% done, due at the System Demo. Security moved the risk-score API to Sprint 16 to protect exam work; Mobile's confirm/deny screen is built but `blocked`. The Compliance Epic ranks last of six. *Member impact:* members learn about fraud from their statement, not their phone.
+    > **Risk 1: Fraud Alerts will miss PI 4.** 4% done, due at the System Demo. To protect exam work, Security's risk-score API lands in Sprint 16; Mobile's confirm/deny screen is built but `blocked`. The Compliance Epic ranks last of six. *Member impact:* members learn about fraud from their statement, not their phone.
     >
     > **Risk 2: Mobile Banking's delivery health.** Check Deposit misses its date at 61%. Mobile delivered 71% of plan, down from 87%; open bugs rose from 9 to 42; finished stories wait for the only tester. *Member impact:* defects reach members, and every Mobile date is about 30% optimistic.
     >

@@ -133,7 +133,7 @@ Unmarked, a guess reads like a finding, and someone will build on it; marked, it
 
 **The question:** how does a persona change what the team actually builds? On a story, a persona can appear in the **title** (who it's for), a **tag** (so you can count and chart it) or the **acceptance criteria**: the *Given/When/Then* conditions the team builds and tests against. Only the last one changes the product. Work in your sandbox only.
 
-1. **Boards › Backlogs**, team `P## Sandbox`, **Features**. Create the Feature `P## - Member Onboarding Redesign`, with **Area Path** `HarborPoint\Training\P##`, **Iteration Path** `HarborPoint`, and **Business Value**, **Time Criticality** and **Effort** on the portfolio's scales (both real onboarding Features are 13 and 8). Leave **Parent** empty.
+1. **Boards › Backlogs**, team `P## Sandbox`, **Features**. Create the Feature `P## - Member Onboarding Redesign`, with **Area Path** `HarborPoint\Training\P##`, **Iteration Path** `HarborPoint`, **Business Value** `13` and **Time Criticality** `8` (as on both real onboarding Features), and an **Effort** on the same scale. Leave **Parent** empty.
 2. Add each story with the **+** on your Feature's row › **User Story**, so it gets the Parent link. For each, set:
     - **Title** in the member's voice, prefixed `P## - `
     - **Tags**: exactly one of `persona-dee`, `persona-jordan` or `persona-amara`. Copy the spelling exactly.
@@ -236,7 +236,7 @@ If a named staff member and a receipt aren't in the criteria, Dee doesn't get th
         **Score = Reach × Impact × Confidence ÷ Effort.** **Reach** is how many members the break touches; **Impact** is how much fixing it changes what happens to them. **Confidence** is 1.0 when a research number supports your inputs, 0.8 when it partly does, 0.5 for an assumption. Cite the number behind every input.
 
     2. Drag your sandbox stories into score order under your Feature (**Stories** level, **Parents** on, no filter).
-    3. Write a **three-sentence recommendation** to Priya and Hector: your top 3 and why, which real Feature should own each, and the one decision you need from them.
+    3. Write a **three-sentence recommendation** to Priya and Hector: your top 3 and why, which real Feature should own each (`Online Account Opening` or `In-Branch Digital Onboarding`), and the one decision you need from them.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     **Reach:** online starters are 58% of new members, so Jordan-type breaks score high; Amara-type members are an unmeasured slice of that 58%, so lower your confidence, not your guess. **Impact:** losing 41% at one step is maximum funnel impact; re-entering data 83% of the time is high friction, not always a lost member. **Effort:** a cheap fix with medium reach can beat an expensive one.

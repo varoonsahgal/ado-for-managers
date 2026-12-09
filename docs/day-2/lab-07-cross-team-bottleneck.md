@@ -16,7 +16,7 @@ next_hook: "The Executive Committee has heard 'delays' from three directions, an
 ---
 
 !!! briefing "Mission briefing"
-    **Real-Time Fraud Alerts** lets members confirm or deny a suspicious transaction from the app within seconds. It sits under the number one Epic, Mobile Banking owns it, Security and Core Platform build parts of it, and it's due at the PI 4 System Demo, the end of Sprint 16. It is 4% done.
+    **Real-Time Fraud Alerts** lets members confirm or deny a suspicious transaction from the app within seconds. It sits under the number one Epic, Mobile Banking owns it, Security and Core Platform build parts of it, and it's due at the PI 4 System Demo (where every team shows leadership what the PI delivered), the end of Sprint 16. It is 4% done.
 
     You've seen it twice: a red line in Lab 2 and the one **Blocked** story on your Command Center. Today you pull that thread. The work it waits on sits in a team you don't manage, so your job is to make the problem visible and give the priority's owner options.
 
@@ -37,6 +37,7 @@ Fraud Alerts is our number one priority and a committed PI 4 objective. I heard,
 
 ## Before you set sail
 
+- **Stands alone:** no earlier lab needed. Labs 2 and 5 only set up the story.
 - **Read, never change** the teams' work. You build your own plan instead of touching the official **HarborPoint Program Plan**.
 - **Time-box:** 40 minutes, Parts 1 to 4. Protect 12 minutes for Part 4: the options are the point.
 
@@ -46,6 +47,8 @@ Fraud Alerts is our number one priority and a committed PI 4 objective. I heard,
 ## Part 1 — Put three teams on one calendar
 
 **The question:** which teams build Fraud Alerts, and when does each part land?
+
+A **Delivery Plan** lays several teams' backlogs on one sprint calendar and draws the dependency links between their cards. Those links already exist in HarborPoint: you build the view, not the dependencies. The briefing names the teams to add.
 
 !!! speedrun "Speed run · 8 minutes"
     Build a Delivery Plan named `P## - Fraud Alerts Plan` with:
@@ -57,7 +60,7 @@ Fraud Alerts is our number one priority and a committed PI 4 objective. I heard,
 <div class="timer" data-minutes="8" data-label="Speed run"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Plans live under **Boards › Delivery Plans**. Create the plan first: its sprint cells show the dates you need. Then, in the plan's **Settings**, use **Markers** and **Fields**.
+    Plans live under **Boards › Delivery Plans**: the entry below **Queries** in the left menu's Boards section, not a tab on the board page. Create the plan first: its sprint cells show the dates you need. Then, in the plan's **Settings**, use **Markers** and **Fields**.
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     1. **Boards › Delivery Plans** › **+ New plan**. **Name** `P## - Fraud Alerts Plan`.
@@ -93,14 +96,16 @@ A Delivery Plan is a live editing surface, not a copy. "Your plan" only means yo
 
 **The question:** a Security Feature runs past the System Demo. Does that matter to Fraud Alerts?
 
-1. Select the chain-link badge on `Real-Time Fraud Alerts` (red means a conflict). The **Dependencies** dialog lists each predecessor:
+1. Select the chain-link badge on `Real-Time Fraud Alerts` (red means a conflict). The **Dependencies** dialog lists seven pairs: Feature rows (trophy icon) and the story rows inside them (book icon). In each row the arrow points at the **predecessor**, the item that must land first; red means it ends after the item waiting on it.
 
-    | Predecessor | Team | Ends | Verdict |
-    |---|---|---|---|
-    | `Fraud Scoring Engine v2` | Security | Sprint 17 | **Red:** ends a sprint *after* Fraud Alerts is due |
-    | `Unified Notification Service` | Core Platform | Sprint 15 | Fine |
+    | Waiting | Predecessor (must land first) | Verdict |
+    |---|---|---|
+    | `Real-Time Fraud Alerts` (Sprint 16) | `Fraud Scoring Engine v2`, Security (Sprint 17) | **Red:** ends a sprint *after* Fraud Alerts is due |
+    | Two Fraud Alerts stories (Sprints 14 and 15) | `Real-time fraud risk score API` (Sprint 16) | **Red:** both wait on one later story |
+    | `Real-Time Fraud Alerts` | `Unified Notification Service`, Core Platform (Sprint 15) | Fine |
+    | Three more story pairs | | Fine |
 
-    Red or green compares **Target Dates** only; ignore the dialog's **Iteration End Date**.
+    Feature rows compare **Target Dates** (ignore their **Iteration End Date**: Features sit on a whole PI). Story rows compare the end dates of their sprints.
 
 2. **Close** it and select **Show and hide dependencies** to draw every line. Black is fine; red with a ⊗ is a conflict.
 
@@ -126,7 +131,7 @@ A Delivery Plan is a live editing surface, not a copy. "Your plan" only means yo
 - [x] The item being waited on ends after the one waiting
 
 <div class="quiz-why" markdown>
-A conflict compares two Target Dates and nothing else. How much is needed, why the date moved and how late it lands come from the story links, History and sprint data.
+A conflict compares two end dates and nothing else. How much is needed, why the date moved and how late it lands come from the story links, History and sprint data.
 </div>
 
 </div>
@@ -153,7 +158,7 @@ A conflict compares two Target Dates and nothing else. How much is needed, why t
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     1. Open `Real-Time Fraud Alerts` from the plan and note its **ID**.
     2. **Boards › Queries** › **New** › **New query**. **Query type**: **Work items and direct links**.
-    3. **Filters for top level work items**: `Parent` `=` *the ID*, for example `1372`. Leave **Filters for linked work items** at the default.
+    3. **Filters for top level work items**: `Parent` `=` *the ID*, here `2123`. Leave **Filters for linked work items** at the default.
     4. **Filter options**: **Only return items that have matching links**. **Types of links**: **Return selected link types**, ticking only **Predecessor** and **Successor**.
     5. **Column options**: `Work Item Type`, `Title`, `State`, `Node Name`, `Iteration Path`, `Assigned To`, `Tags`.
     6. **Run query**, **Expand all**, and **Save** as `Fraud Alerts dependencies` in `Shared Queries/Training/P##`.
@@ -168,7 +173,7 @@ A conflict compares two Target Dates and nothing else. How much is needed, why t
 <figcaption markdown>One partner belongs to a **fourth team** and has no sprint (`HarborPoint`), so it can never turn red on a plan.</figcaption>
 </figure>
 
-**So what? Fraud Alerts depends on four teams, not three,** and the fourth's story has no sprint, so no plan will ever draw it (more in [Lab 9](../day-3/lab-09-meet-the-deadline.md)). The query also sizes the Security dependency: two Mobile stories wait on **one 8-point story**, the risk-score API in Sprint 16, not on all of Fraud Scoring Engine v2.
+**So what? Fraud Alerts depends on four teams, not three,** and the fourth's story has no sprint, so it can never turn red: the dialog files it under "fine" and no plan draws its line (more in [Lab 9](../day-3/lab-09-meet-the-deadline.md)). The query also sizes the Security dependency: two Mobile stories wait on **one 8-point story**, the risk-score API in Sprint 16, not on all of Fraud Scoring Engine v2.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>A plan draws a line only when all three are true</b></p>
@@ -266,7 +271,7 @@ flowchart LR
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Change the **sequence**, the **scope**, the **capacity**, the **date** or the **dependency**, or fix the **system** that caused it. Whoever's priority gives way decides. Real levers:
 
-    - **Non-mandatory Security work** in Sprints 14 and 15: three 5-point Adaptive MFA and scoring stories. Adaptive MFA shares Fraud Alerts' Epic, so that trade is Simone's.
+    - **Non-mandatory Security work** in Sprints 14 and 15: three 5-point Adaptive MFA and scoring stories not yet started. Adaptive MFA shares Fraud Alerts' Epic, so that trade is Simone's.
     - **Core Platform has room:** 12 points planned in Sprint 15 and 5 in Sprint 16, against a velocity of about 20.
     - **The confirm/deny UI is built**, so an agreed API contract lets Mobile keep moving.
 
@@ -288,7 +293,7 @@ flowchart LR
 
     **A model recommendation:**
 
-    > As planned, Fraud Alerts misses PI 4: Security moved the risk-score API to Sprint 16 to protect mandatory exam work, and Mobile is already blocked on it. I recommend a smaller MVP in Sprint 16 (alerts plus confirm/deny), auto-lock in PI 5, and Mobile building against an agreed API contract this week. That works only if the API lands in Sprint 15, by deferring 8 to 10 points of Adaptive MFA or borrowing Core Platform; exam work stays protected. Simone, both sides of that trade are yours, so the call is yours; if you'd rather keep Adaptive MFA whole, we move Fraud Alerts to Sprint 17 with Dana now, not at the System Demo. Either way, let's rank the Compliance Epic where it really sits, so leaders make this trade, not one team.
+    > As planned, Fraud Alerts misses PI 4: to protect mandatory exam work, Security pushed Fraud Scoring Engine v2 to Sprint 17, and the risk-score API Mobile is already blocked on lands in Sprint 16. I recommend a smaller MVP in Sprint 16 (alerts plus confirm/deny), auto-lock in PI 5, and Mobile building against an agreed API contract this week. That works only if the API lands in Sprint 15, by deferring 8 to 10 points of Adaptive MFA or borrowing Core Platform; exam work stays protected. Simone, both sides of that trade are yours, so the call is yours; if you'd rather keep Adaptive MFA whole, we move Fraud Alerts to Sprint 17 with Dana now, not at the System Demo. Either way, let's rank the Compliance Epic where it really sits, so leaders make this trade, not one team.
 
 <div class="quiz quick" markdown>
 
@@ -321,7 +326,7 @@ Whoever's priority gives way decides. Simone can trade Adaptive MFA for Fraud Al
 2. Expand all rows, zoom in on Sprints 14 to 16, **Filter** on **Parent Work Item** = `Real-Time Fraud Alerts`, and show dependencies.
 
 !!! challenge "Challenge: Map the chain"
-    Map each of the four links: predecessor and successor (team, sprint), and **red, fine or fragile**. One isn't red but should worry you. Then read the **Discussion** on the story in progress.
+    Map each of the four links: predecessor and successor (team, sprint), and **red, fine or fragile**. One isn't red but should worry you. Then read the **Discussion** on the `blocked` story.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Start with Security's Stories row in Sprint 16. Equal end dates never count as a conflict: does "not red" mean "safe"?
@@ -368,7 +373,7 @@ The Feature line says Fraud Alerts waits on all 65 points of Fraud Scoring Engin
 !!! speedrun "Speed run · 10 minutes"
     Write one line of evidence for each question, and where you found it.
 
-    1. **Who moved the API, when, and what reason did they record?**
+    1. **Who moved Fraud Scoring Engine v2, when, and what reason did they record?**
     2. **When it moved, what else moved?**
     3. **Where is Security's capacity going this sprint?** In points and as a share.
     4. **Is Security over-committed, or just unlucky?**
@@ -386,7 +391,7 @@ The Feature line says Fraud Alerts waits on all 65 points of Fraud Scoring Engin
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     | # | Evidence |
     |:-:|:--|
-    | 1 | **Aisha Karimi**, day 2 of this sprint: Sprint 15 → 17 and PI 4 → 5. *"Re-planned: exam-readiness work takes priority until exam fieldwork in Sprint 18. The risk-score API for Fraud Alerts moves to Sprint 16."* |
+    | 1 | **Aisha Karimi**, day 2 of this sprint: Sprint 15 → 17 and PI 4 → 5. *"Re-planned: exam-readiness work (Audit Evidence Automation and Access Review Automation) takes priority until exam fieldwork in Sprint 18. The risk-score API for Fraud Alerts moves to Sprint 16."* |
     | 2 | **Nothing.** Fraud Alerts still targets Sprint 16 with `PI4-Committed` and no `at-risk` tag. |
     | 3 | Six `compliance` stories: **21 of 36 points, 58%**. **Zero** for Fraud Alerts. |
     | 4 | **Over-committed.** Planned 24 → 36 while Completed stayed at 20 to 22. Sprint 16 holds 28 points, *including the API*, and loses two holiday days. |

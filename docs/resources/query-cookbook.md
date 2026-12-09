@@ -927,7 +927,7 @@ Save it in **My Queries**. These macros show each person their own items, so a s
 | Macro | Use with | Example | Watch out |
 |:--|:--|:--|:--|
 | `@Me` | Identity fields (Assigned To, Created By…) | `Assigned To = @Me` | Means the person **viewing**. A shared dashboard shows each viewer their own items |
-| `@Today ± n` | Date fields | `Target Date <= @Today + 14` | Days. Midnight today; results can shift by time zone |
+| `@Today ± n` | Date fields | `Target Date <= @Today + 14` | Days. Type it: the Value list offers only `@StartOf…` macros. Results can shift by time zone |
 | `@StartOfDay ± n` | Date fields | `Closed Date >= @StartOfDay - 7` | Days |
 | `@StartOfWeek ± n` | Date fields | `Changed Date >= @StartOfWeek - 2` | Weeks. Which day starts the week depends on settings |
 | `@StartOfMonth ± n` | Date fields | `Created Date >= @StartOfMonth - 3` | Months. Good for calendar-month reporting |

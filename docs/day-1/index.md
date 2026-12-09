@@ -35,7 +35,7 @@ Times count from the start of your session. Each lab lists the Parts to do **in 
 <p class="hp-diagram__cap" markdown="span">Each lab hands the next one its evidence. **Day 2 builds dashboards from your Lab 3 queries.**</p>
 </div>
 
-You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman. One question runs through the whole day: Dana, the EVP, wants to know **why mobile banking has fallen behind**. Every block answers part of it, and Lab 4 puts the answer on one page.
+You start today as the new **Delivery Manager for Digital Banking**, reporting to Priya Raman. One question runs through the whole day: Dana, the EVP, wants to know **why mobile banking has fallen behind**. Every block answers part of it, and Lab 4 puts the answer on one page. You'll stay at **Feature** level, where managers live, and drop to stories only to check what a Feature's numbers claim.
 
 ## Today's takeaways
 

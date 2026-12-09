@@ -115,9 +115,9 @@ A two-to-one vote is still an anecdote. When the families disagree, something is
 <figure class="hp-shot" data-shot="lab06-velocity-points-vs-count" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Mobile Banking › Analytics › Velocity (points, then count)</span></div>
 
-![Mobile Banking's Velocity report twice: by Sum of Story Points, completed climbs 33 to 45; by Count of Work Items, it stays at 12 or 13 stories.](../assets/shots/lab06-velocity-points-vs-count.png){ loading=lazy }
+![Mobile Banking's Velocity report twice: by Sum of Story Points, completed climbs 33 to 44; by Count of Work Items, it stays at 12 or 13 stories.](../assets/shots/lab06-velocity-points-vs-count.png){ loading=lazy }
 
-<figcaption markdown>By points, 33 → 45. By count, 12 or 13 stories a sprint. The yardstick grew, not the team.</figcaption>
+<figcaption markdown>By points, 33 → 44. By count, 12 or 13 stories a sprint. The yardstick grew, not the team.</figcaption>
 </figure>
 
 <div class="quiz quick" markdown>
@@ -155,15 +155,15 @@ A two-to-one vote is still an anecdote. When the families disagree, something is
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     - **CFD:** team `Mobile Banking`, **Stories**, **Analytics** › **Cumulative Flow Diagram** › **View full report**, with a **Custom rolling period** of `80` days (back to the start of Sprint 9). Each band is a board column; a band that **thickens** is a queue.
-    - **Cycle time:** `Cycle time · Mobile Banking` on your Command Center, plus a second **Cycle Time** widget for `Digital Accounts` with the same settings.
-    - **Right now:** **Boards › Sprints**, `Mobile Banking`, `Sprint 14`. What's in **Resolved**, and whose is it?
+    - **Cycle time:** add two **Cycle Time** widgets to your Command Center with Lab 5 Part 4's settings, one per team, team in each title.
+    - **Right now:** **Boards › Sprints**, `Mobile Banking`, `Sprint 14`, with a `State Change Date` column. What's in **Resolved**, since when, and who must test it? The wiki's `Program` › `Team Directory` lists the testers.
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     | Signal | Mobile Banking | Digital Accounts |
     |:--|:--|:--|
-    | **CFD** | The **Resolved** band thickens from one or two items in September to six now | Thin, parallel bands: work leaves as fast as it arrives |
-    | **Cycle time** | Up from about **3.5 days** (Sprint 9) to about **9** (Sprint 13), with a widening spread | Steady at **4 to 5 days** |
-    | **Right now** | 3 stories, 11 points, wait for **Ava Patel, the only tester**: 6, 5 and 2 days | Nothing queued |
+    | **CFD** | The **Resolved** band thickens from one or two items in September to six now (3 stories, 3 bugs) | Thin, parallel bands: work leaves as fast as it arrives |
+    | **Cycle time** | Up from about **3.5 days** (Sprint 9) to about **9** (Sprint 13), none under 7 | Steady at **4 to 5 days** |
+    | **Right now** | 3 stories, 11 points, wait for **Ava Patel, the only tester**: 6, 5 and 3 working days | Nothing queued |
 
     **So what?** *Mobile has a testing bottleneck.* Four engineers produce work faster than one tester can verify it, so stories wait in Resolved, cycle time stretches, and work misses the sprint end: Exhibit A's carry-over.
 
@@ -172,7 +172,7 @@ A two-to-one vote is still an anecdote. When the families disagree, something is
 
 ![Mobile Banking's cumulative flow over 80 days. The mid-blue Resolved band grows from a sliver to six items thick.](../assets/shots/lab06-cfd-mobile.png){ loading=lazy }
 
-<figcaption markdown>**Resolved** (finished code waiting for a tester): a sliver in September, six items by November.</figcaption>
+<figcaption markdown>**Resolved** (finished code waiting for a tester): a sliver in September, six items now.</figcaption>
 </figure>
 
 <div class="quiz quick" markdown>
@@ -206,7 +206,7 @@ Velocity credits only Closed work, and 3 stories worth 11 points sit in Resolved
 - [ ] About the same: their finishing rates are close
 
 <div class="quiz-why" markdown>
-Little's Law: **time in progress ≈ work in progress ÷ finishing rate**. Mobile's 10 ÷ 12 is most of a sprint per story; Digital Accounts' 3 ÷ 10 is a few days. Starting more work makes every item wait longer, and Ethan Brooks alone has six active.
+Little's Law: **time in progress ≈ work in progress ÷ finishing rate**. Mobile's 10 ÷ 12 is most of a sprint per story; Digital Accounts' 3 ÷ 10 is a few days. Starting more work makes every item wait longer, and Ethan Brooks alone has six active: four stories, two bugs.
 </div>
 
 </div>
@@ -226,7 +226,7 @@ Little's Law: **time in progress ≈ work in progress ÷ finishing rate**. Mobil
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     - **Bugs:** **Overview › Dashboards** › `HarborPoint Program Overview`, the two **Open bugs since Sprint 9** widgets: first and last bars.
-    - **Orphans:** in the Velocity report (by points), select the Sprint 13 **Completed** bar. In the query that opens, add `Parent` and `Story Points` and total the points with no parent. Repeat for Sprint 9, and for Digital Accounts.
+    - **Orphans:** Mobile's Sprint 13 is your Lab 3 `06b` (23 of 44 points). For the rest, select a sprint's **Completed** bar in the Velocity report (by points), add `Parent` and `Story Points` to the query that opens, and total the points with no parent.
     - **Features:** team `Digital Portfolio`, **Features** backlog, with **Target Date** and **Progress by Story Points**.
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
@@ -236,7 +236,7 @@ Little's Law: **time in progress ≈ work in progress ÷ finishing rate**. Mobil
     | **Orphan share of completed points** | 27% in Sprint 9, rising to **52%** in Sprint 13 (23 of 44 points) | 21% in Sprint 9, about a tenth or less since (2 of 26 in Sprint 13) |
     | **Feature progress** | `Mobile Check Deposit 2.0` due **this sprint** at 61%: it will miss. `Real-Time Fraud Alerts` 4%. `Biometric Login` 53%, due Sprint 16 | `Paperless Statements & Documents` **closed** last sprint. `Spending Insights` 88%. `Online Account Opening` 59%, due Sprint 16 |
 
-    **So what?** *Mobile's output is worth less than its velocity says.* Over half of last sprint's "record" points served no Feature while its most urgent Feature slipped. Digital Accounts' smaller output lands almost entirely on Features, and they're closing.
+    **So what?** *Mobile's output is worth less than its velocity says.* Over half of last sprint's near-record points served no Feature while its most urgent Feature slipped. Digital Accounts' smaller output lands almost entirely on Features, and they're closing.
 
 <figure class="hp-shot" data-shot="lab06-bug-trend" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › Burndown widget · Mobile Banking · Bugs · weekly since Sprint 9</span></div>

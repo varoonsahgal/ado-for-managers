@@ -33,6 +33,12 @@ Board
 Bug
 :   A work item for something that doesn't work as it should. At HarborPoint, bugs sit on the Stories backlog next to the stories and are normally not estimated. *Example:* `Check deposit fails for images larger than 5 MB`.
 
+Burndown
+:   Work remaining in a sprint, day by day, against an ideal line. When the **Total Scope** line rises, work was added mid-sprint ([Lab 5](../day-2/lab-05-command-center.md)).
+
+Cumulative Flow Diagram (CFD)
+:   One colored band per board column, over time. A band that **thickens** is a queue: work arrives there faster than it leaves ([Lab 6](../day-2/lab-06-which-team-needs-help.md)).
+
 Dashboard
 :   A page of widgets (**Overview › Dashboards**) built from saved queries and team reports. Everyone in the project can see project dashboards ([Lab 5](../day-2/lab-05-command-center.md)).
 
@@ -40,7 +46,7 @@ Delivery Plan
 :   A calendar view (**Boards › Delivery Plans**) of up to 20 team backlogs side by side, by sprint, with rollup progress, markers for key dates and dependency lines. It's a live editing surface: dragging a card changes the real work item. *Example:* **HarborPoint Program Plan** ([Lab 7](../day-2/lab-07-cross-team-bottleneck.md)).
 
 Dependency (predecessor and successor)
-:   A **Predecessor/Successor** link says one item must finish before another. A Delivery Plan draws the line red when the predecessor's end date falls after the successor's; equal end dates never count as a conflict. Plans draw only links between dated items on the plan, so pair every plan with a direct-links query ([Lab 7](../day-2/lab-07-cross-team-bottleneck.md), [cookbook D3](query-cookbook.md#d3)).
+:   A **Predecessor/Successor** link says one item must finish before another. A Delivery Plan draws the line red when the predecessor's end date falls after the successor's; equal end dates never count as a conflict. In a plan's **Dependencies** dialog, each arrow points at the predecessor, the item being waited on; an undated predecessor shows green because it can't conflict. Plans draw only links between dated items on the plan, so pair every plan with a direct-links query ([Lab 7](../day-2/lab-07-cross-team-bottleneck.md), [cookbook D3](query-cookbook.md#d3)).
 
 Epic
 :   The largest work item: a strategic outcome that takes months and several teams, delivered through its Features. *Example:* `Digital Banking Modernization`.
@@ -63,6 +69,9 @@ Links (Parent/Child and others)
 Macro
 :   A query placeholder that resolves when the query runs, such as `@Me`, `@Today - 14` or `@CurrentIteration`. Macros keep saved queries correct as time moves on. `@CurrentIteration` picks a sprint, not a team: pair it with an area clause ([Lab 3](../day-1/lab-03-query-toolkit.md), [macro cheat sheet](query-cookbook.md#macro-cheat-sheet)).
 
+Node Name
+:   The last segment of an Area or Iteration Path. For an area, that's the team: `HarborPoint\Digital\Mobile Banking` → `Mobile Banking`.
+
 Portfolio backlog
 :   The Features and Epics backlogs: ordered lists of the big work. *Example:* the **HarborPoint Team** Epics backlog is the portfolio's ranked priority list.
 
@@ -76,13 +85,13 @@ Query types
 :   **Flat list of work items** for lists and charts (the only type you can chart), **Work items and direct links** for "what's missing?" (dependencies, orphans, empty Features) and **Tree of work items** for "what does this work serve?" ([Lab 3](../day-1/lab-03-query-toolkit.md)).
 
 Rollup
-:   A backlog column on a parent's row that summarizes its descendants, through Parent/Child links: a progress bar or a total. Progress counts only **Closed** descendants, and a Feature with no children shows nothing. *Example:* **Progress by Story Points** on the Features backlog ([Lab 1](../day-1/lab-01-explore-the-program.md)).
+:   A backlog column on a parent's row that summarizes its descendants, through Parent/Child links: a progress bar or a total. Progress counts only **Closed** descendants, and a Feature with no children shows nothing. Query results can't show rollups; backlogs and plan cards can. *Example:* **Progress by Story Points** on the Features backlog ([Lab 1](../day-1/lab-01-explore-the-program.md)).
 
 Sprint
 :   A fixed time box, two weeks at HarborPoint, in which a team plans and finishes stories. Sprints are iterations, and four make a PI. *Example:* `HarborPoint\PI 4\Sprint 14`, the current sprint.
 
 State
-:   Where a work item is in its life. In the Agile process: **New**, **Active**, **Resolved**, **Closed**, plus **Removed** for cancelled stories, Features and Epics. See *State category* for what counts as done.
+:   Where a work item is in its life. In the Agile process: **New**, **Active**, **Resolved**, **Closed**, plus **Removed** for cancelled stories, Features and Epics. A parent never changes state by itself: a Feature stays New until someone sets it Active. See *State category* for what counts as done.
 
 State category
 :   The bucket each state belongs to: **Proposed**, **In Progress**, **Resolved**, **Completed** or **Removed**. Charts and rollups read the category, not the state name, and only **Completed** (Closed) counts as done. A story in Resolved is not done ([Lab 1](../day-1/lab-01-explore-the-program.md)).
@@ -103,7 +112,7 @@ Team days off
 :   Days the whole team isn't working, such as a company holiday, set on the sprint's **Capacity** tab. Burndown ideal lines and capacity respect them; the Forecasting tool does not ([Lab 9](../day-3/lab-09-meet-the-deadline.md)).
 
 User Story
-:   One slice of a Feature, written from the user's point of view, small enough to finish in one sprint and estimated in Story Points. *Example:* `Deposit limit check before submission`.
+:   One slice of a Feature, written from the user's point of view, small enough to finish in one sprint and estimated in Story Points. The Scrum process calls it a **Product Backlog Item (PBI)**. *Example:* `Deposit limit check before submission`.
 
 Velocity
 :   Work a team completed per sprint, as a sum of Story Points or a count of items, from the **Velocity** report or widget. It measures estimates, so it tells you how busy a team was, not what it delivered. Useful for a team's own planning; meaningless for comparing teams ([Lab 2](../day-1/lab-02-monday-morning-manager.md), [Metrics Field Guide](metrics-field-guide.md#velocity)).
@@ -162,7 +171,7 @@ Options matrix
 :   A table of ways forward (re-sequence, reduce scope, move capacity, move the date, change the dependency) against a do-nothing baseline, each with its effect on the date, its risk, who pays and a named decider ([Lab 7](../day-2/lab-07-cross-team-bottleneck.md), [template](templates.md#options-matrix)).
 
 Orphan work
-:   Stories or bugs with no parent Feature. Some is healthy (small fixes, tech debt); a growing share means effort that serves no portfolio priority. The backlog's **Parents** view groups them under **Unparented Stories** ([Lab 3](../day-1/lab-03-query-toolkit.md), [cookbook F4](query-cookbook.md#f4)).
+:   Stories or bugs with no parent Feature, usually added straight to a sprint or board instead of under a Feature. Some is healthy (small fixes, tech debt); a growing share means effort that serves no portfolio priority. The backlog's **Parents** view groups them under **Unparented Stories** ([Lab 3](../day-1/lab-03-query-toolkit.md), [cookbook F4](query-cookbook.md#f4)).
 
 PI (Program Increment)
 :   A fixed planning interval of several sprints. At HarborPoint, four two-week sprints. *Example:* PI 4 = Sprints 13 to 16.
@@ -187,6 +196,9 @@ Spill
 
 Stale work
 :   Items **Active** but untouched for a week or more (Lab 2 uses 7 days; the Lab 11 watchlist and cookbook F1 use 14): stuck, abandoned or quietly done. Count stories and bugs only: nobody edits a Feature while its stories move ([Lab 2](../day-1/lab-02-monday-morning-manager.md), [cookbook F1](query-cookbook.md#f1)).
+
+System Demo
+:   The end-of-PI showcase where every team shows leadership what the PI delivered. PI 4's is the last day of Sprint 16 ([Lab 7](../day-2/lab-07-cross-team-bottleneck.md)).
 
 Throughput
 :   The **count** of items finished per period. Harder to inflate than velocity, and a strong forecasting input.

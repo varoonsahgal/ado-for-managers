@@ -46,7 +46,7 @@ HarborPoint uses the **Agile** process, which has five work item types. They nes
 !!! insight "A quick test: who notices when it's done?"
     An **Epic**: the Executive Committee. A **Feature**: members, or a business owner. A **story**: the Product Owner at the sprint review. A **Task**: only the person who did it.
 
-??? note "Other processes, other names"
+??? note "PBI or Issue? Other processes, other names"
     The Scrum process calls the story level a **Product Backlog Item**, and the Basic process calls it an **Issue**. The shape is the same. HarborPoint's bugs sit on the Stories backlog next to the stories, and are normally not estimated.
 
 ## Parent and child: how work adds up
@@ -67,7 +67,7 @@ Work items connect with **links**. The one that matters most is **Parent/Child**
 
 Links are what make the numbers add up. A story with no parent still gets done, but it moves no Feature and serves no priority. Lab 2 shows how much of a sprint that can be.
 
-Two other link types appear later in the course: **Predecessor/Successor** ("this must finish before that", the dependencies you'll trace on Day 2) and **Related** (context only).
+Two other link types appear later in the course: **Predecessor/Successor** ("this must finish before that", the dependencies you'll trace on Day 2) and **Related** (context only). Every link exists only because someone added it on an item's **Links** tab; plans and queries just show what's there.
 
 ## Two addresses: Area Path and Iteration Path
 
@@ -122,11 +122,11 @@ Stories, bugs, Features and Epics all move through the same four states.
 <p class="hp-diagram__cap" markdown="span">Stories, Features and Epics have a fifth state, **Removed**: cancelled, and out of every count.</p>
 </div>
 
-Progress bars, Velocity and burndowns credit **only Closed** work. A story waiting in Resolved feels finished to the team, and counts as unfinished on every chart. Board columns can have their own names, such as "Ready for QA", but each column maps to one of these states, and the charts read the state.
+A parent doesn't change state by itself: a Feature stays **New** until someone sets it Active, whatever its stories are doing. Progress bars, Velocity and burndowns credit **only Closed** work. A story waiting in Resolved feels finished to the team, and counts as unfinished on every chart. Board columns can have their own names, such as "Ready for QA", but each column maps to one of these states, and the charts read the state.
 
 ## Where to look
 
-The same work items, six views. Each lives in a menu on the left of Azure DevOps.
+The same work items, six views, each in the menu on the left. **Boards** names both a section of that menu and one page inside it, so **Boards › Queries** means the Boards section, then Queries. If the menu shows only icons, hover the green Boards icon.
 
 | View | Where | Use it to see |
 |:--|:--|:--|

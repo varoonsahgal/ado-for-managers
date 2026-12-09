@@ -92,9 +92,9 @@ The five questions are your **removal test**. A widget that answers none of them
 <div class="timer" data-minutes="6" data-label="Speed run"></div>
 
 ??? pilot "Harbor Pilot · Bring it into port (full solution)"
-    1. **Overview › Dashboards** › **+ New Dashboard**. **Name** `P## - Digital Command Center`, **Dashboard Type** **Project Dashboard**, tick **Automatically refresh the dashboard every 5 minutes**, then **Create**.
+    1. **Overview › Dashboards** › **+ New Dashboard**. **Name** `P## - Digital Command Center`, **Dashboard Type** **Project Dashboard** (not tied to one team, so it can cover both), tick **Automatically refresh the dashboard every 5 minutes**, then **Create**.
     2. **Edit** › **Add Widget**, search `Markdown`, **Add**.
-    3. Hover the widget, **⋯** › **Configure**: **Width** as wide as fits (try `6`), **Height** `2`, **Custom markdown**. Paste the block below with URLs from your address bar. **Save**, then **Done Editing**.
+    3. Hover the widget, **⋯** › **Configure**: **Width** as wide as fits (try `6`), **Height** `2`, **Custom markdown**. Paste the block below, replacing each `<paste…>` with an address copied from your browser (the Charter is **Overview › Wiki** › `Program` › `Program Charter`). **Save**, then **Done Editing**.
 
     ```markdown
     ## Digital Command Center
@@ -162,7 +162,7 @@ Each widget below is tagged with the question it answers, numbered Q1 to Q5 as i
     **`06 Orphan work`** (Work items and direct links). Top level: `Work Item Type` `=` `User Story`, `Area Path` `Under` `HarborPoint\Digital\Mobile Banking`, `Iteration Path` `=` `@CurrentIteration` (team `Mobile Banking`). Linked items: `Work Item Type` `=` `Feature`. **Only return items that do not have matching links**, link type **Parent** only. **Expected:** 5 stories.
 
 1. **Edit** › **Add Widget** › `Query Tile`. **Title** `Features at risk`, **Query** `Shared Queries/Training/P##/04 Features at risk`.
-2. **Conditional formatting** › **+ Add rule**: amber **If number of work items** `>=` `1`, then red `>=` `3`. **Save**.
+2. **Conditional formatting** › **+ Add rule**: amber **If number of work items** `>=` `1`, then red `>=` `3`, in that order: when both match, the later rule wins. **Save**.
 
 <div class="quiz quick" markdown>
 
@@ -199,7 +199,7 @@ A count says *how many*; Priya's next question is *which ones*.
 
 4. **Add Widget** › `Query Results`: **Title** `Digital Features at risk`, **Query** `CC - Digital Features at risk`, **Width** `4`. **Display Columns**: `Title`, `State`, `Target Date`, `NodeName`, `Risk`, `Tags`; drop `ID`. (Column missing? Add it in the query's **Column options** and **Save** first.)
 
-**You should see** three different conversations: `Spending Insights` is 88% done, `Mobile Check Deposit 2.0` is due this sprint at 61%, and `Real-Time Fraud Alerts` is at 4%.
+**You should see** three different conversations (the percentages come from the Features backlog: a query can't show rollups): `Spending Insights` is 88% done, `Mobile Check Deposit 2.0` is due this sprint at 61%, and `Real-Time Fraud Alerts` is at 4%.
 
 ### 3c. Q3, Q5 · Urgent bugs and blocked work
 
@@ -259,7 +259,7 @@ A count says *how many*; Priya's next question is *which ones*.
 | **Velocity** | `Velocity · Mobile Banking` | **Backlog** `Stories` · **Sum** of `Story Points` · `6` iterations · tick **Display planned work for iterations** |
 | **Velocity** | `Velocity · Digital Accounts` | The same |
 | **Sprint Burndown** | `Sprint 14 burndown · Mobile Banking` | `Stories` · **Sum** of `Story Points` · `@CurrentIteration` · tick **Show total scope** |
-| **Cumulative Flow Diagram** | `Flow · Mobile Banking` | **Backlog** `Stories` · **Rolling period (days)** `80` |
+| **Cumulative Flow Diagram** | `Flow · Mobile Banking` | **Backlog** `Stories` · **Rolling period (days)** `80` (back to the start of Sprint 9) |
 | **Cycle Time** | `Cycle time · Mobile Banking` | **Work item type** `User Story` · **Rolling period (days)** `80` |
 
 <figure class="hp-shot" data-shot="lab05-velocity-config" markdown>
@@ -270,7 +270,7 @@ A count says *how many*; Priya's next question is *which ones*.
 <figcaption markdown>**Team** is the setting that matters most, and the widget never shows it unless you put it in the title.</figcaption>
 </figure>
 
-**You should see** Mobile completing 33 → 44 while planning 38 → 62; Digital Accounts completing about 25 of 26 every sprint; and 5 points added to Mobile's sprint. Lab 6 reads the CFD and Cycle Time.
+**You should see** Mobile completing 33 → 44 while planning 38 → 62 (the last bar is Sprint 14, still running: read up to Sprint 13); Digital Accounts completing about 25 of 26 every sprint; and 5 points added to Mobile's sprint. Lab 6 reads the CFD and Cycle Time.
 
 Side by side, 44 and 26 invite the comparison [Lab 4](../day-1/lab-04-sprint-delivery-report.md) ruled out, so add to your legend: *Velocity is per team; never compare across teams.*
 
@@ -411,7 +411,7 @@ A manager's dashboard is a cockpit: dense, diagnostic, read daily. An executive'
 
 <div class="quiz" markdown>
 
-**A Velocity widget on a colleague's project dashboard shows about 150 points a sprint, far more than any single HarborPoint team. What do you check first?**
+**A Velocity widget on a colleague's project dashboard shows about 140 points a sprint, far more than any single HarborPoint team. What do you check first?**
 
 - [ ] Whether the teams have started inflating their estimates
 - [ ] Whether the widget counts bugs

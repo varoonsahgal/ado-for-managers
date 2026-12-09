@@ -332,7 +332,7 @@ Now answer what Dana asked: what's true, what it means, and what you need from h
     | 2 · Shipped | Sprint 13, each team against its own plan | Lab 2 Part 2: the Velocity reports, `Portfolio - Features by target date` |
     | 3 · Unfinished | A **three-row table** of Mobile's Features in flight: progress, **points left**, **Target sprint**, and a status word for each | Lab 1's rollup view, Lab 2 Part 3, the Program Plan's red badge |
     | 4 · Needs us | What won't fix itself | Lab 2 Part 3's evidence, `06b Last sprint's orphan points` |
-    | 5 · Asks | Who must decide what, by when | Whoever can change bullets 3 and 4 |
+    | 5 · Asks | Who must decide what, by when | Whoever can change bullets 3 and 4 ([the cast](../start/harborpoint.md#the-cast)) |
 
     Open with one line of **scope** (the Epic's 8 Features, plus `Real-Time Fraud Alerts` because Mobile Banking owns it) and the **as-of** point (Sprint 14, week 2). No adjectives you can't back with a view.
 
@@ -345,7 +345,7 @@ Now answer what Dana asked: what's true, what it means, and what you need from h
     A wiki page `/Training/P##/Sprint Delivery Report`.
 
     1. **Overview › Wiki**, find `Training`. If `P##` doesn't exist yet, hover over `Training`, open its **⋯** menu, **Add sub-page**, name it `P##` and save.
-    2. Add `Sprint Delivery Report` beneath `P##` the same way. For a starting shape, `/Templates/Executive Briefing (BLUF)` is the five-bullet one; copy its Markdown from **Edit** and close without saving.
+    2. Add `Sprint Delivery Report` beneath `P##` the same way. For a starting shape, `/Templates/Executive Briefing (BLUF)` puts the bottom line first, as yours will; copy its Markdown from **Edit** and close without saving.
     3. **Two minutes left?** Embed a live table of `04 Features at risk`: copy the query's ID from its URL (the long code after `/query/`) and type these two lines, with your own ID:
 
         ```text

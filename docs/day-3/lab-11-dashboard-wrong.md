@@ -61,9 +61,9 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
 <figure class="hp-shot" data-shot="lab11-ms-dashboard" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › Member Support - Delivery Health (team dashboard)</span></div>
 
-![Leo's page, as Carmen sees it. Velocity collapsing to 13 and 8, a green 0 P1 bugs, and a "current sprint" burndown whose dates say 10/26 to 11/6: last sprint. Every number here is real. Most of them are wrong.](../assets/shots/lab11-ms-dashboard.png){ loading=lazy }
+![Leo's page, as Carmen sees it. Velocity collapsing to 13 and 8, a green 0 P1 bugs, and a "current sprint" burndown whose dates end before today: last sprint. Every number here is real. Most of them are wrong.](../assets/shots/lab11-ms-dashboard.png){ loading=lazy }
 
-<figcaption markdown>Velocity collapsing to **13** and **8**, a green **0** P1 bugs, and a "current sprint" burndown dated **10/26 to 11/6**: last sprint. Every number is real. Most are wrong.</figcaption>
+<figcaption markdown>Velocity collapsing to **13** and **8**, a green **0** P1 bugs, and a "current sprint" burndown whose dates end **before today**: last sprint. Every number is real. Most are wrong. Shown from its author's account, so one tile may look different on yours: a clue.</figcaption>
 </figure>
 
 !!! why "A green zero gets nobody looking"
@@ -88,7 +88,7 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
     | Done but not closed | `Work Item Type` `=` `User Story`, `State` `=` `Resolved` |
     | Missing estimates | `Work Item Type` `=` `User Story`, `Story Points` `=` *(blank)*, `State` `<>` `Removed` |
     | A departed owner | `Assigned To` `Contains` `Kyle Morgan` |
-    | Zombies | `Work Item Type` `=` `User Story`, `State` `=` `Active`, `Changed Date` `<` `@Today - 14` |
+    | Zombies (Active, untouched for two weeks) | `Work Item Type` `=` `User Story`, `State` `=` `Active`, `Changed Date` `<` `@Today - 14` |
     | Misfiled work (**drop the area clause**) | `Area Path` `=` `HarborPoint` |
     | Tag drift | `Tags` `Contains` `omnichannel`, then `omni-channel`, then `omnichanel` |
     | Duplicates | sort by **Title** |
@@ -107,7 +107,7 @@ That's my dashboard, sorry. I set it up for the Sprint 13 review and I've been o
     | 7 | **Feature states** | Data | **Secure Messaging & Chat** is New with Closed children; **Agent Knowledge Base** is Active at 100% | Finished work looks in flight |
     | 8 | **Duplicate** | Data | `Service request status tracker` twice | Scope double-counted |
     | 9 | **Hard-coded sprint** | Query | Two queries use `Iteration Path` `=` `...\Sprint 13` | "Current" is last sprint |
-    | 10 | **"Open" means `<> Closed`** | Query | `MS - Open work` | Counts Removed and Resolved: **10** too many |
+    | 10 | **"Open" means `<> Closed`** | Query | `MS - Open work` | Counts 4 Removed stories, plus 6 done ones left in Resolved (#1): **10** too many |
     | 11 | **Burndown on the wrong sprint** | Widget | Set to Sprint 13, not `@CurrentIteration` | A finished sprint, presented as now |
     | 12 | **Private query on a shared dashboard** | Permission | A tile bound to its author's **My Queries** | Everyone but Leo sees an error |
 

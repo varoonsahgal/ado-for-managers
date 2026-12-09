@@ -1278,6 +1278,17 @@
 @media screen and (max-width: 44.9375em) { .md-typeset .hp-flow--cards:has(> :nth-child(4):last-child), .md-typeset .hp-flow--cards:has(> :nth-child(6):last-child) { grid-template-columns: repeat(2, 1fr); } }
 .md-typeset .hp-diagram__cap { margin: .9rem auto 0; max-width: 40rem; text-align: center; font-size: .7rem; line-height: 1.5; color: var(--hp-muted); }
 .md-typeset .hp-diagram__cap strong { color: var(--hp-heading); }
+/* Team × sprint grid: the rows and columns a query's clauses select */
+.md-typeset .hp-matrix { width: 100%; margin: 0; border-collapse: separate; border-spacing: .25rem; table-layout: fixed; font-size: .68rem; display: table; }
+.md-typeset .hp-matrix th, .md-typeset .hp-matrix td { border: 0; padding: .5rem .45rem; border-radius: 6px; text-align: center; vertical-align: middle; line-height: 1.3;
+  background: color-mix(in srgb, var(--hp-border) 40%, transparent); color: var(--hp-muted); }
+.md-typeset .hp-matrix thead th, .md-typeset .hp-matrix tbody th { background: none; font-weight: 650; color: var(--hp-heading); }
+.md-typeset .hp-matrix tbody th { text-align: left; }
+.md-typeset .hp-matrix code { font-size: .62rem; }
+.md-typeset .hp-matrix .is-col { background: color-mix(in srgb, #2f6fb0 18%, transparent); }
+.md-typeset .hp-matrix .is-row { background: color-mix(in srgb, #c8962e 20%, transparent); }
+.md-typeset .hp-matrix thead th.is-col, .md-typeset .hp-matrix tbody th.is-row { background: none; }
+.md-typeset .hp-matrix .is-hit { background: #12355b; color: #fff; font-weight: 700; box-shadow: 0 0 0 2px #c8962e; }
 @media screen and (max-width: 44.9375em) {
   .md-typeset .hp-flow:not(.hp-flow--cards) { flex-direction: column; }
   .md-typeset .hp-flow:not(.hp-flow--cards) .hp-arrow { flex-basis: 1rem; width: 2px; height: auto; }

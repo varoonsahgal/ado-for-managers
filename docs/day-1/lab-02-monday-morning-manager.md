@@ -20,7 +20,7 @@ next_hook: "Your scratch queries answered Priya once, and only you can see them.
 !!! briefing "Mission briefing"
     You took a week of leave you'd booked before accepting the job. Now it's Sprint 14, week 2, and one of your 140 unread messages matters: Dana, the EVP, asked Priya why mobile banking has fallen behind.
 
-    Priya needs an answer by ten: a Feature-level picture she can repeat to Dana, not a story-by-story tour. Lab 1 gave you the portfolio's shape and a healthy distrust of unexamined bars; now put both to work. Every claim needs evidence you can open when Marcus asks "how do you know?"
+    Priya needs an answer by ten: a Feature-level picture she can repeat to Dana, not a story-by-story tour. Lab 1 gave you the portfolio's shape and a healthy distrust of unexamined bars; now put both to work. Every claim needs evidence you can open when Marcus Reed, the CIO, asks "how do you know?"
 
     **Done looks like:**
 
@@ -56,7 +56,7 @@ Welcome back. Bad timing, sorry. Dana stopped me last night: "Why has mobile ban
     For each delivery team, list the **Features** its Sprint 14 stories serve, and how much of the sprint serves **no Feature at all**. Ignore bugs. One line per team.
 
     1. Open **Boards › Queries** › **All** › `Shared Queries/HarborPoint Reports/Program - Current sprint (all teams)`. One query covers all six teams, so you don't need six sprint boards.
-    2. **Column options**: add `Parent` and `Node Name`. Don't **Save** over the shared query.
+    2. **Column options**: add `Parent` and `Node Name` (the Area Path's last segment: the team). Don't **Save** over the shared query.
     3. Read down. Rows are sorted by **Area Path**, so each team's stories sit together. A blank **Parent** is a story that serves no Feature.
 
 <div class="timer" data-minutes="6" data-label="Speed run"></div>
@@ -140,7 +140,7 @@ Velocity adds up every story a team closes, linked or not. A progress bar counts
 !!! reef "Reef ahead: “Mobile delivered 44, Digital Accounts only 26”"
     If you answered "Mobile Banking", you treated two teams' Story Points as one currency. Each team sizes its own work, so 44 Mobile points and 26 Digital Accounts points compare no better than 44 euros and 26 dollars. The fair comparison is each team **against its own plan**: Digital Accounts did everything it promised; Mobile missed by almost a third, and its completion rate has fallen five sprints running (87%, 84%, 82%, 80%, 71%).
 
-**Where the missing 18 points went.** Mobile's gap is six stories that didn't finish. They moved into Sprint 14 on its first day, so the chart never shows them as **Incomplete**: carry-over shows only as the gap between the **Planned** and **Completed** bars. Read the gap, not the green.
+**Where the missing 18 points went.** Mobile's gap is six stories that didn't finish. They moved into Sprint 14 as Sprint 13 closed, so the chart never shows them as **Incomplete**: carry-over shows only as the gap between the **Planned** and **Completed** bars. Read the gap, not the green.
 
 To see one, open `Auto-capture check edges with on-device ML` › **History**. Its **Iteration Path** moved from Sprint 12 to 13, then 13 to 14: "nearly done" for three sprints.
 
@@ -176,9 +176,9 @@ Unfinished stories move into the next sprint on its first day, so the chart rare
 **The question:** which Features are unfinished, and will they make their dates? This is what Dana actually asked.
 
 1. **Boards › Backlogs**, team `Mobile Banking`, level **Features**. **View options**: **In Progress Items** On, **Completed Child Items** On.
-2. **Column Options**: add `Target Date`, `Tags`, **Progress by Story Points** and **Sum of Story Points** if they're missing. (Columns are saved per backlog, not carried over from Lab 1.)
+2. **Column Options**: add `Target Date` and `Tags`, then **+ Add a rollup column** for **Progress by Story Points** and **Sum of Story Points** if they're missing. (Columns are saved per backlog, not carried over from Lab 1.)
 
-**You should see** three Features in flight and one not started:
+**You should see** three Features in flight and one not started (**Left** is the points not yet Closed):
 
 | Feature | Due | Progress (points) | Left | Tags |
 |:--|:--|:-:|:-:|:--|
@@ -235,8 +235,8 @@ The bar shows how much is done; it says nothing about time. `Mobile Check Deposi
 
 **`Real-Time Fraud Alerts` should worry you most.** It serves priority number one, and it's 4% done. To see why:
 
-1. Open **Boards › Delivery Plans** › `HarborPoint Program Plan` and find its card in the Mobile Banking row. Its chain-link badge is **red**.
-2. Select the badge. Its predecessor, `Fraud Scoring Engine v2` (Security), now ends in Sprint 17, a sprint after Fraud Alerts is due.
+1. Open **Boards › Delivery Plans** › `HarborPoint Program Plan` (all six teams' Features on one calendar) and find its card in the Mobile Banking row. Its chain-link badge is **red**.
+2. Select the badge. Its **predecessor**, the item it waits on, `Fraud Scoring Engine v2` (Security), now ends in Sprint 17, a sprint after Fraud Alerts is due.
 3. In Mobile's sprint, `Member confirms or denies a flagged transaction` is tagged `blocked`. Its Discussion says *"UI done; can't integrate until Security's risk-score API exists."*
 
 Note it and move on: Day 2's [Lab 7](../day-2/lab-07-cross-team-bottleneck.md) takes it apart.
@@ -244,9 +244,9 @@ Note it and move on: Day 2's [Lab 7](../day-2/lab-07-cross-team-bottleneck.md) t
 <figure class="hp-shot" data-shot="lab02-program-plan-f9-badge" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Delivery Plans › HarborPoint Program Plan › Dependencies (red badge on Real-Time Fraud Alerts)</span></div>
 
-![The predecessor, Fraud Scoring Engine v2, now targets 1/1/2027, the end of Sprint 17. That's two weeks after Fraud Alerts is due, so the row is flagged red.](../assets/shots/lab02-program-plan-f9-badge.png){ loading=lazy }
+![The predecessor, Fraud Scoring Engine v2, now targets the end of Sprint 17. That's two weeks after Fraud Alerts is due, so the row is flagged red.](../assets/shots/lab02-program-plan-f9-badge.png){ loading=lazy }
 
-<figcaption markdown>The predecessor, `Fraud Scoring Engine v2`, now targets **1/1/2027**, the end of Sprint 17. That's two weeks after Fraud Alerts is due, so the row is flagged red.</figcaption>
+<figcaption markdown>The predecessor, `Fraud Scoring Engine v2`, now targets the end of **Sprint 17**. That's two weeks after Fraud Alerts is due, so the row is flagged red.</figcaption>
 </figure>
 
 !!! checkpoint "Checkpoint"
@@ -425,7 +425,7 @@ Velocity sums the estimates of everything closed, aligned or not, and 23 of Mobi
 
 <div class="quiz" markdown>
 
-**Three of Mobile's stories have sat in Resolved for two to six days, all waiting for the only tester. What's the most useful first move?**
+**Three of Mobile's stories have sat in Resolved for two days to a week, all waiting for the only tester. What's the most useful first move?**
 
 - [ ] Ask the developers to close the stories so progress reflects reality
 - [ ] Ask the developers to pick up new stories while they wait

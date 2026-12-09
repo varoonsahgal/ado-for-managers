@@ -56,6 +56,8 @@ I've left you a present in your sandbox: a small pilot from the archive, **Trave
 
 **The goal.** Ruth has broken nine things in a small practice backlog that only you can see. Find all nine and fix them. You won't have to guess when you're finished: the Epic's progress bar starts at **30% of 30 points** and reads **40% of 35 points** once every fault is fixed. Nothing here is real work, so click freely. This is also your sign-in check: if you can't open your sandbox, raise your hand now.
 
+Every item in your sandbox starts with `P## - `; the clues below leave the prefix off.
+
 **Why it matters.** Every number you will ever quote from Azure DevOps, whether a percent done, a point total or what's in a sprint, depends on five small fields being filled in correctly. Leave one blank or wrong and the number lies, and nobody notices. Ruth's nine faults are nine wrong fields.
 
 <div class="hp-diagram" markdown>
@@ -175,9 +177,9 @@ Some faults show in the tree before you click anything. Others take one more loo
 <figure class="hp-shot" data-shot="lab01-sandbox-resolved-story" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Work item form › User Story › Travel notice saved to member profile</span></div>
 
-![The evidence. State Resolved, and Ruth's comment: deployed, and approved by Compliance. That's what makes Closing it a correction rather than a cosmetic.](../assets/shots/lab01-sandbox-resolved-story.png){ loading=lazy }
+![The evidence. State Resolved, and the comment: deployed, and approved by Compliance. That's what makes Closing it a correction rather than a cosmetic.](../assets/shots/lab01-sandbox-resolved-story.png){ loading=lazy }
 
-<figcaption markdown>The evidence. State **Resolved**, and Ruth's comment: deployed, and approved by Compliance. That's what makes Closing it a correction rather than a cosmetic.</figcaption>
+<figcaption markdown>The evidence. State **Resolved**, and the comment: deployed, and approved by Compliance. That's what makes Closing it a correction rather than a cosmetic.</figcaption>
 </figure>
 </div>
 </div>
@@ -221,7 +223,7 @@ Some faults show in the tree before you click anything. Others take one more loo
 | Item | Before | After |
 |:--|:--|:--|
 | `P## - Travel Notice Pilot (training)` (Epic) | 30% of **30** points | **40% of 35** points |
-| `P## - Travel notice in the app` | 23% of 13, ranked **last** | **50% of 20**, ranked **first** |
+| `P## - Travel notice in the app` | 23% of 13, ranked **last** of the three | **50% of 20**, ranked **first** |
 | `P## - Travel notice at the branch and by phone` | not on your backlog, no date | 0% of 11, due end of Sprint 16 |
 | `P## - Travel notice policy and limits` | Active at 100% | **Closed**, gone from the Features backlog |
 
@@ -298,9 +300,9 @@ Seven is the average. Now look at the number you wrote down before you touched a
 <figure class="hp-shot" data-shot="lab01-digital-features-rollup" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Digital Portfolio › Features (Parents on, three rollup columns)</span></div>
 
-![The Digital Portfolio Features backlog with Parents on: the Digital Banking Modernization Epic row on top, six active Features under it, and three rollup columns on the right.](../assets/shots/lab01-digital-features-rollup.png){ loading=lazy }
+![The Digital Portfolio Features backlog with Parents on: the Digital Banking Modernization Epic row on top, six open Features under it, and three rollup columns on the right.](../assets/shots/lab01-digital-features-rollup.png){ loading=lazy }
 
-<figcaption markdown>Check your view against this: the Epic row on top (that's **Parents**), six active Features under it, and three rollup columns on the right.</figcaption>
+<figcaption markdown>Check your view against this: the Epic row on top (that's **Parents**), six open Features under it, and three rollup columns on the right.</figcaption>
 </figure>
 
 **Then test it.** Read the Epic's two numbers, add up its Features, and find the gap.
@@ -316,7 +318,7 @@ What does the Epic **Digital Banking Modernization** read? Give its percent done
 </div>
 
 <div class="hunt-q" data-accept="348" data-answer="348 points" markdown>
-Now add up **Sum of Story Points** for the six Features you can see under it. What do you get?
+Now add up **Sum of Story Points** for the six Features you can see under it (`Real-Time Fraud Alerts` sits under another Epic's row: leave it out). What do you get?
 
 <div class="hunt-where" markdown>
 **348**: 93 + 51 + 0 + 105 + 56 + 43. The Epic says 455. So 107 points are being counted that you can't see.
@@ -327,14 +329,14 @@ Now add up **Sum of Story Points** for the six Features you can see under it. Wh
 Where are the other **107** points?
 
 <div class="hunt-where" markdown>
-In **two Closed Features**: `Mobile App Redesign` (55) and `Paperless Statements & Documents` (52). A backlog hides closed items at its own level, exactly the way your finished Feature vanished in Round 1. The Epic's bar still counts them. To see them, open the `Digital Portfolio` Features **board** and look in the Closed column. So the Epic looks healthier than the Features you can see, which settles your call.
+In **two Closed Features**: `Mobile App Redesign` (55) and `Paperless Statements & Documents` (52). A backlog hides closed items at its own level, whatever you toggle (**Completed Child Items** shows closed items only *below* it), exactly the way your finished Feature vanished in Round 1. The Epic's bar still counts them. To see them, open the `Digital Portfolio` Features **board** and look in the Closed column. So the Epic looks healthier than the Features you can see, which settles your call.
 
 <figure class="hp-shot" data-shot="lab01-digital-features-board-closed" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Boards › Digital Portfolio › Features</span></div>
 
-![The board's Closed column holds the two Features the backlog hides: Paperless Statements & Documents (20 of 20 stories) and Mobile App Redesign (19 of 19). Eight Features, not six.](../assets/shots/lab01-digital-features-board-closed.png){ loading=lazy }
+![The board's Closed column holds the two Features the backlog hides: Paperless Statements & Documents (20 of 20 stories) and Mobile App Redesign (19 of 19). The Epic has eight Features, not six.](../assets/shots/lab01-digital-features-board-closed.png){ loading=lazy }
 
-<figcaption markdown>The board's **Closed** column holds the two Features the backlog hides: `Paperless Statements & Documents` (20 of 20 stories) and `Mobile App Redesign` (19 of 19). Eight Features, not six.</figcaption>
+<figcaption markdown>The board's **Closed** column holds the two Features the backlog hides: `Paperless Statements & Documents` (20 of 20 stories) and `Mobile App Redesign` (19 of 19). The Epic has eight Features, not six.</figcaption>
 </figure>
 </div>
 </div>
@@ -497,14 +499,14 @@ Priority fields are claims: any number of items can say Priority 1, but only one
 "Has anyone already flagged it? What's its Risk, and which tag says so?"
 
 <div class="hunt-where" markdown>
-**Risk `1 - High`**, tagged `at-risk`. **Lens 2, the work item form.** Select the title. **History** shows every change, by whom and when; the Discussion holds the comment that came with the tag. One item at a time, but the only lens with a memory.
+**Risk `1 - High`**, tagged `at-risk`. **Lens 2, the work item form.** Select the title. **History** shows every change, by whom and when, including who added the tag; the Discussion says why. One item at a time, but the only lens with a memory.
 
 <figure class="hp-shot" data-shot="lab01-f2-work-item-form" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Work item form › Feature › Mobile Check Deposit 2.0</span></div>
 
-![Lens 2, the form: Risk 1 - High, the at-risk tag, and a Target Date at the end of this sprint. The Discussion shows who raised the flag, and when.](../assets/shots/lab01-f2-work-item-form.png){ loading=lazy }
+![Lens 2, the form: Risk 1 - High, the at-risk tag, and a Target Date at the end of this sprint. History shows who raised the flag and when; the Discussion says why.](../assets/shots/lab01-f2-work-item-form.png){ loading=lazy }
 
-<figcaption markdown>Lens 2, the form: **Risk 1 - High**, the `at-risk` tag, and a **Target Date** at the end of *this* sprint. The Discussion shows who raised the flag, and when.</figcaption>
+<figcaption markdown>Lens 2, the form: **Risk 1 - High**, the `at-risk` tag, and a **Target Date** at the end of *this* sprint. History shows who raised the flag and when; the Discussion says why.</figcaption>
 </figure>
 </div>
 </div>
@@ -619,7 +621,7 @@ The area tree is HarborPoint's org chart for work. A delivery team sees only its
     | Mobile Banking | 7 | 30 |
     | Security | 2 | 13 |
     | Core Platform | 2 | 8 |
-    | **Total** | **11** | **51** (2 done, 4%) |
+    | **Total** | **11** | **51** (2 points done, 4%) |
 
     It counts toward Simone Laurent's Epic and is missing from Priya's, even though a Digital team owns it and does most of the building. **So what?** Report Digital's progress Epic by Epic, and the Digital Feature most likely to hurt the program is invisible. Put it on your Fresh Eyes list.
 

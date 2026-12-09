@@ -47,7 +47,7 @@ Welcome to the hot seat. Members need Instant Card Controls before holiday trave
 
 **The question:** how much will Card Controls actually get in Sprints 15 to 17?
 
-Start from history. Digital Accounts' **Velocity** report (**Backlogs** › **Analytics**) shows **24, 26, 25, 24, 26** points completed in Sprints 9 to 13, against plans of 25 to 27: a steady **25** a sprint, for *all* its work. Dana's request needs **35** a sprint for Card Controls alone. A team that varies by two points a sprint is predictable, not slow.
+Start from history. Digital Accounts' **Velocity** report (**Backlogs** › **Analytics**, by **Sum of Story Points**) shows **24, 26, 25, 24, 26** points completed in Sprints 9 to 13, against plans of 25 to 27: a steady **25** a sprint, for *all* its work. Dana's request needs **35** a sprint for Card Controls alone (105 points over Sprints 15 to 17; Sprint 14 is already under way). A team that varies by two points a sprint is predictable, not slow.
 
 <figure class="hp-shot" data-shot="lab09-da-velocity" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › Digital Accounts › Analytics › Velocity (Sum of Story Points)</span></div>
@@ -63,7 +63,7 @@ But 25 assumes all five engineers are present, and these three sprints have a ho
     Guess **how many points Card Controls will get** across Sprints 15 to 17, and whether Dana's request is **late, tight or out of reach**.
 
 1. Open **Overview › Wiki** › `Teams` › `Digital Accounts Availability`: who is out, when, and who joins.
-2. Open **Boards › Sprints**, `Digital Accounts`, `Sprint 16`, **Capacity** tab. Look, but don't **Save**.
+2. Open **Boards › Sprints**, `Digital Accounts`, `Sprint 16`, **Capacity** tab. Look, but don't **Save**. (The backlog's forecast never reads this tab: you type its velocity yourself.)
 
 <figure class="hp-shot" data-shot="lab09-capacity-s16" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Sprints › Digital Accounts › Sprint 16 › Capacity</span></div>
@@ -144,7 +144,7 @@ Sprint 16 loses 15 engineer-days, which leaves about 17.5 points for all of the 
 A blue line appears under the last story that fits in each sprint, starting with **Sprint 15**: the tool starts at the sprint *after* the current one.
 
 !!! challenge "Challenge: Three velocities, three answers"
-    Run the forecast at **25**, **20** and **15**. For each, record the points that land by Sprint 17 and whether the whole MVP lands. The MVP is eight stories, #1 to #4 and #6 to #9 (44 points); #5 is a "should". Which would you show Dana?
+    Run the forecast at **25**, **20** and **15**. For each, record the points that land by Sprint 17 and whether the whole MVP lands. The MVP (minimum viable product: the must-haves) is eight stories, #1 to #4 and #6 to #9 (44 points); #5 is a "should". Which would you show Dana?
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Three sprints at one velocity make one budget: 75, 60 or 45 points. Keep a running total down the Story Points column. Which velocity matches Part 1?
