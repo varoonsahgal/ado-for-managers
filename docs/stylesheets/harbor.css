@@ -1472,6 +1472,108 @@
 .md-typeset .hp-ho-week__lab { margin-top: auto; padding-top: .4rem; font-size: .58rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--hp-muted); }
 .md-typeset .hp-ho-foot { margin: 1.4rem 0 0; padding-top: 1rem; border-top: 1px dashed var(--hp-border-strong); font-size: .74rem; color: var(--hp-muted); }
 
+/* 2 · Five fields: the hierarchy ladder, then one card per field */
+.md-typeset .hp-ho-tree { display: grid; grid-template-columns: repeat(4, 1fr); gap: .3rem; }
+.md-typeset .hp-ho-tier {
+  position: relative; display: flex; flex-direction: column; gap: .15rem; min-width: 0; padding: .7rem 1.4rem .75rem 1.5rem;
+  background: color-mix(in srgb, var(--c) 11%, var(--hp-surface)); border-top: 3px solid var(--c);
+  clip-path: polygon(0 0, calc(100% - .9rem) 0, 100% 50%, calc(100% - .9rem) 100%, 0 100%, .9rem 50%);
+}
+.md-typeset .hp-ho-tier:first-child { padding-left: 1rem; border-radius: 12px 0 0 12px; clip-path: polygon(0 0, calc(100% - .9rem) 0, 100% 50%, calc(100% - .9rem) 100%, 0 100%); }
+.md-typeset .hp-ho-tier b { font-family: var(--hp-display); font-size: .95rem; font-weight: 700; color: color-mix(in srgb, var(--c) 70%, var(--hp-heading)); }
+.md-typeset .hp-ho-tier span { font-size: .66rem; line-height: 1.4; color: var(--hp-text); }
+.md-typeset .hp-ho-tier i { margin-top: auto; padding-top: .2rem; font-size: .6rem; color: var(--hp-muted); }
+.md-typeset .hp-ho-tier--key { background: color-mix(in srgb, var(--c) 22%, var(--hp-surface)); }
+.md-typeset .hp-ho-tier--key b::after { content: "Your altitude"; margin-left: .45rem; padding: .05rem .4rem; border-radius: 999px; vertical-align: .15em; font-family: var(--hp-body, inherit); font-size: .5rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--c); }
+.md-typeset .hp-ho-tier--dim { opacity: .7; }
+[data-md-color-scheme="slate"] .md-typeset .hp-ho-tier b { color: color-mix(in srgb, var(--c) 45%, #fff); }
+@media screen and (max-width: 44.99em) {
+  .md-typeset .hp-ho-tree { grid-template-columns: 1fr; }
+  .md-typeset .hp-ho-tier, .md-typeset .hp-ho-tier:first-child { padding: .6rem .9rem .65rem; border-radius: 10px; clip-path: none; border-top: 0; border-left: 4px solid var(--c); }
+  .md-typeset .hp-ho-tier + .hp-ho-tier { margin-left: calc(var(--i, 0) * 1rem); }
+  .md-typeset .hp-ho-tier:nth-child(2) { --i: 1; } .md-typeset .hp-ho-tier:nth-child(3) { --i: 2; } .md-typeset .hp-ho-tier:nth-child(4) { --i: 3; }
+}
+.md-typeset .hp-ho-fields { display: grid; gap: .8rem; grid-template-columns: 1fr; margin-top: 1.2rem; }
+@media screen and (min-width: 45em) { .md-typeset .hp-ho-fields { grid-template-columns: repeat(2, 1fr); } }
+@media screen and (min-width: 76em) { .md-typeset .hp-ho-fields { grid-template-columns: repeat(5, 1fr); } }
+.md-typeset .hp-ho-field { display: flex; flex-direction: column; gap: .45rem; padding: .9rem .95rem 1rem; border-radius: var(--hp-radius); background: var(--hp-surface); border: 1px solid var(--hp-border); border-top: 4px solid var(--c); box-shadow: var(--hp-shadow); }
+.md-typeset .hp-ho-field p { margin: 0; }
+.md-typeset .hp-ho-field__name { display: inline-flex; align-items: center; gap: .35rem; font-size: .62rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: color-mix(in srgb, var(--c) 75%, var(--hp-heading)); }
+[data-md-color-scheme="slate"] .md-typeset .hp-ho-field__name { color: color-mix(in srgb, var(--c) 45%, #fff); }
+.md-typeset .hp-ho-field__name .twemoji svg { fill: currentColor; }
+.md-typeset .hp-ho-field__q { font-family: var(--hp-display); font-size: 1rem; font-weight: 640; line-height: 1.25; color: var(--hp-heading); }
+.md-typeset .hp-ho-field__drives, .md-typeset .hp-ho-field__wrong { font-size: .68rem; line-height: 1.5; color: var(--hp-text); }
+.md-typeset .hp-ho-field__drives::before, .md-typeset .hp-ho-field__wrong::before { display: block; margin-bottom: .1rem; font-size: .52rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.md-typeset .hp-ho-field__drives::before { content: "Drives"; color: var(--hp-teal-deep); }
+.md-typeset .hp-ho-field__wrong { margin-top: auto; padding: .5rem .6rem; border-radius: 8px; background: color-mix(in srgb, var(--hp-coral) 9%, transparent); }
+.md-typeset .hp-ho-field__wrong::before { content: "When it's wrong"; color: var(--hp-coral); }
+[data-md-color-scheme="slate"] .md-typeset .hp-ho-field__drives::before { color: var(--hp-glass); }
+
+/* 4 · Traps: what it sounds like, then what's true */
+.md-typeset .hp-ho-traps { display: grid; gap: .8rem; grid-template-columns: 1fr; }
+@media screen and (min-width: 45em) { .md-typeset .hp-ho-traps { grid-template-columns: repeat(2, 1fr); } }
+@media screen and (min-width: 76em) { .md-typeset .hp-ho-traps { grid-template-columns: repeat(3, 1fr); } }
+.md-typeset .hp-ho-trap { position: relative; display: flex; flex-direction: column; overflow: hidden; border-radius: var(--hp-radius); background: var(--hp-surface); border: 1px solid var(--hp-border); box-shadow: var(--hp-shadow); }
+.md-typeset .hp-ho-trap p { margin: 0; }
+.md-typeset .hp-ho-trap__says { position: relative; padding: .8rem 1rem .75rem 2.5rem; font-family: var(--hp-display); font-size: .9rem; font-weight: 620; line-height: 1.3; color: var(--hp-heading);
+  background: color-mix(in srgb, var(--hp-coral) 10%, var(--hp-surface)); border-bottom: 1px solid color-mix(in srgb, var(--hp-coral) 25%, var(--hp-border)); }
+.md-typeset .hp-ho-trap__says::before { content: "✕"; position: absolute; left: .85rem; top: .8rem; width: 1.15rem; height: 1.15rem; border-radius: 50%; display: grid; place-items: center; font-family: var(--hp-body, inherit); font-size: .6rem; font-weight: 800; color: #fff; background: var(--hp-coral); }
+.md-typeset .hp-ho-trap__is { flex: 1; padding: .75rem 1rem .4rem 2.5rem; position: relative; font-size: .7rem; line-height: 1.55; color: var(--hp-text); }
+.md-typeset .hp-ho-trap__is::before { content: "✓"; position: absolute; left: .85rem; top: .78rem; width: 1.15rem; height: 1.15rem; border-radius: 50%; display: grid; place-items: center; font-size: .6rem; font-weight: 800; color: #fff; background: var(--hp-kelp); }
+.md-typeset .hp-ho-trap__is b { font-weight: 700; color: var(--hp-heading); }
+.md-typeset .hp-ho-trap__lab { padding: 0 1rem .7rem 2.5rem; font-size: .55rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--hp-muted); }
+
+/* 6 · Query cheat sheet, four panels; 7, 8, 10 · two-panel sections */
+.md-typeset .hp-ho-quad { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+@media screen and (min-width: 45em) { .md-typeset .hp-ho-quad { grid-template-columns: repeat(2, 1fr); } }
+@media screen and (min-width: 76em) { .md-typeset .hp-ho-quad { grid-template-columns: repeat(4, 1fr); } }
+.md-typeset .hp-ho-panel--warn { border-top: 4px solid var(--hp-coral); background: color-mix(in srgb, var(--hp-coral) 5%, var(--hp-surface)); }
+.md-typeset .hp-ho-panel--warn ul > li strong:first-child { color: var(--hp-heading); }
+.md-typeset .hp-ho-duo { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+@media screen and (min-width: 60em) { .md-typeset .hp-ho-duo { grid-template-columns: repeat(2, 1fr); } }
+.md-typeset .hp-ho-panel > p:last-child { margin-bottom: 0; }
+.md-typeset .hp-ho-calc { margin: .2rem 0 .9rem; }
+.md-typeset .hp-ho-calc .hp-node { padding: .65rem .4rem .6rem; }
+.md-typeset .hp-ho-calc .hp-node strong { font-size: .74rem; }
+.md-typeset .hp-ho-duo .hp-ho-calc + ul { margin-top: .2rem; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .hp-ho .hp-ho-calc.hp-flow .hp-node { grid-template-columns: 1fr auto; column-gap: .6rem; row-gap: 0; padding: .45rem .8rem; }
+  .md-typeset .hp-ho .hp-ho-calc.hp-flow .hp-node > :not(.twemoji) { grid-column: 1; }
+  .md-typeset .hp-ho .hp-ho-calc.hp-flow .hp-node > .hp-big { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+  .md-typeset .hp-ho .hp-ho-calc .hp-op { align-self: flex-start; margin: -.15rem 0 -.15rem 1rem; font-size: 1rem; }
+}
+.md-typeset .hp-ho-said { margin-top: .9rem; padding: .75rem .9rem .8rem; border-radius: 12px; background: color-mix(in srgb, var(--hp-teal) 8%, var(--hp-surface)); border-left: 4px solid var(--hp-teal); }
+.md-typeset .hp-ho-said p { margin: 0; font-size: .72rem; line-height: 1.55; color: var(--hp-text); }
+.md-typeset .hp-ho-said .hp-ho-said__label { margin-bottom: .25rem; font-size: .54rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--hp-teal-deep); }
+[data-md-color-scheme="slate"] .md-typeset .hp-ho-said .hp-ho-said__label { color: var(--hp-glass); }
+.md-typeset .hp-ho-rules { display: grid; gap: .7rem; grid-template-columns: 1fr; margin-top: 1rem; }
+@media screen and (min-width: 60em) { .md-typeset .hp-ho-rules { grid-template-columns: repeat(3, 1fr); } }
+.md-typeset .hp-ho-rules p { margin: 0; padding: .8rem .95rem; border-radius: 12px; font-size: .7rem; line-height: 1.55; color: var(--hp-text); background: var(--hp-surface-2); border: 1px solid var(--hp-border); }
+.md-typeset .hp-ho-rules p strong { color: var(--hp-heading); }
+.md-typeset .hp-ho-rules .twemoji { color: var(--hp-teal); margin-right: .2rem; }
+.md-typeset .hp-ho-rules .twemoji svg { fill: currentColor; }
+
+/* 10 · Decide: six levers and a five-sentence script */
+.md-typeset .hp-ho-levers { display: grid; gap: .5rem; grid-template-columns: repeat(2, 1fr); margin-bottom: .9rem; }
+@media screen and (min-width: 76em) { .md-typeset .hp-ho-levers { grid-template-columns: repeat(3, 1fr); } }
+.md-typeset .hp-ho-levers p { margin: 0; padding: .6rem .7rem .65rem; border-radius: 10px; font-size: .66rem; line-height: 1.45; color: var(--hp-muted); background: var(--hp-surface-2); border-left: 3px solid var(--hp-brass); }
+.md-typeset .hp-ho-levers b { display: block; font-family: var(--hp-display); font-size: .84rem; font-weight: 650; color: var(--hp-heading); }
+.md-typeset .hp-ho-script ol { list-style: none; margin: 0 0 .9rem; padding: 0; counter-reset: hpscript; }
+.md-typeset .hp-ho-script ol > li { position: relative; margin: 0; padding: .55rem 0 .55rem 2.3rem; counter-increment: hpscript; border-top: 1px dashed var(--hp-border); font-size: .72rem; line-height: 1.5; }
+.md-typeset .hp-ho-script ol > li:first-child { border-top: 0; }
+.md-typeset .hp-ho-script ol > li::before { content: counter(hpscript); position: absolute; left: 0; top: .5rem; width: 1.55rem; height: 1.55rem; border-radius: 50%; display: grid; place-items: center; font-family: var(--hp-display); font-size: .72rem; font-weight: 800; color: #241904; background: linear-gradient(180deg, #f0c565, var(--hp-brass)); }
+
+/* 12 · Words in plain English */
+.md-typeset .hp-ho-words dl { display: grid; gap: .6rem; grid-template-columns: 1fr; margin: 0; }
+@media screen and (min-width: 45em) { .md-typeset .hp-ho-words dl { grid-template-columns: repeat(2, 1fr); } }
+@media screen and (min-width: 76em) { .md-typeset .hp-ho-words dl { grid-template-columns: repeat(3, 1fr); } }
+.md-typeset .hp-ho-words dl { grid-auto-flow: row; }
+.md-typeset .hp-ho-words dt, .md-typeset .hp-ho-words dd { margin: 0; }
+.md-typeset .hp-ho-words .hp-ho-word { padding: .7rem .9rem .75rem; border-radius: 12px; background: var(--hp-surface); border: 1px solid var(--hp-border); border-left: 4px solid var(--hp-teal); }
+.md-typeset .hp-ho-words .hp-ho-word dt { font-family: var(--hp-display); font-size: .88rem; font-weight: 650; color: var(--hp-heading); }
+.md-typeset .hp-ho-words .hp-ho-word dd { margin: .15rem 0 0; font-size: .68rem; line-height: 1.5; color: var(--hp-text); }
+.md-typeset .hp-ho-words .hp-ho-word dd p { margin: 0; }
+
 /* Print: light hero and band to save ink, grids kept, cards whole. Material prints every page
    with 25mm margins; the handout gets its own named page with narrower ones. */
 @page hp-handout { margin: 12mm 12mm 14mm; }
@@ -1481,7 +1583,10 @@
   .md-grid:has(.hp-ho), .md-main__inner:has(.hp-ho), .md-content__inner:has(.hp-ho) { max-width: none; margin: 0; padding: 0; }
   .md-main__inner:has(.hp-ho) { display: block; }
   .md-typeset #screens { break-before: page; }
-  .md-typeset #map, .md-typeset #queries, .md-typeset #check, .md-typeset #monday { break-inside: avoid; }
+  .md-typeset #fields, .md-typeset #queries, .md-typeset #forecast, .md-typeset #dependencies,
+  .md-typeset #decide, .md-typeset #check, .md-typeset #monday { break-inside: avoid; }
+  .md-typeset .hp-ho .hp-node--key { box-shadow: none; border: 2px solid var(--c); background: #fff; }
+  .md-typeset .hp-ho .hp-node { break-inside: avoid; }
   .md-typeset .hp-ho-kicker, .md-typeset .hp-ho h2, .md-typeset .hp-ho-lede { break-after: avoid; }
   .md-typeset .hp-ho-hero { padding: 1rem 1.2rem; color: #0b1d33; background: none; border: 2px solid #12355b; box-shadow: none; }
   .md-typeset .hp-ho-hero h1 { color: #0b1d33; font-size: 1.9rem; }
@@ -1494,7 +1599,13 @@
   .md-typeset .hp-ho-cards { grid-template-columns: repeat(2, 1fr); }
   .md-typeset .hp-ho-card--wide { grid-column: 1 / -1; }
   .md-typeset .hp-ho-card--wide .hp-ho-card__body { grid-template-columns: 1fr 1fr; column-gap: 1.2rem; }
-  .md-typeset .hp-ho-five ol, .md-typeset .hp-ho-week ol { grid-template-columns: repeat(5, 1fr); }
+  .md-typeset .hp-ho-five ol, .md-typeset .hp-ho-week ol, .md-typeset .hp-ho-fields { grid-template-columns: repeat(5, 1fr); }
+  .md-typeset .hp-ho-traps, .md-typeset .hp-ho-rules, .md-typeset .hp-ho-levers, .md-typeset .hp-ho-words dl { grid-template-columns: repeat(3, 1fr); }
+  .md-typeset .hp-ho-quad { grid-template-columns: repeat(4, 1fr); }
+  .md-typeset .hp-ho-duo { grid-template-columns: repeat(2, 1fr); }
+  .md-typeset .hp-ho-field, .md-typeset .hp-ho-trap, .md-typeset .hp-ho-word, .md-typeset .hp-ho-rules p, .md-typeset .hp-ho-levers p, .md-typeset .hp-ho-tree { break-inside: avoid; box-shadow: none; }
+  .md-typeset .hp-ho-tier, .md-typeset .hp-ho-trap__says, .md-typeset .hp-ho-trap__says::before, .md-typeset .hp-ho-trap__is::before, .md-typeset .hp-ho-field__wrong,
+  .md-typeset .hp-ho-tier--key b::after, .md-typeset .hp-ho-script ol > li::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .md-typeset .hp-ho-day, .md-typeset .hp-ho-place, .md-typeset .hp-ho-card, .md-typeset .hp-ho-panel, .md-typeset .hp-ho-week ol > li, .md-typeset .hp-ho-band, .md-typeset .hp-ho-table,
   .md-typeset .hp-ho-states, .md-typeset .hp-ho-families, .md-typeset .hp-ho-five ol > li { break-inside: avoid; box-shadow: none; }
   .md-typeset .hp-ho-day__head, .md-typeset .hp-ho-card__n, .md-typeset .hp-ho-week__day, .md-typeset .hp-ho-state, .md-typeset .hp-ho-how::before, .md-typeset .hp-ho-watch::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }

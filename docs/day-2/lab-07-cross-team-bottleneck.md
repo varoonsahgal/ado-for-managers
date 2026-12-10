@@ -42,13 +42,15 @@ Fraud Alerts is our number one priority and a committed PI 4 objective. I heard,
 - **Time-box:** 40 minutes, Parts 1 to 4. Protect 12 minutes for Part 4: the options are the point.
 
 !!! warning "Look, but don't drag"
-    Dragging a card or its edge on a Delivery Plan changes the real work item for everyone. On this plan you **select**; you never **drag**.
+    A Delivery Plan is a live view, not a copy: every card *is* the real work item. Dragging a card or its edge rewrites its Iteration or Target Date for everyone, on every backlog and plan. On this plan you **select**; you never **drag**.
 
 ## Part 1 — Put three teams on one calendar
 
 **The question:** which teams build Fraud Alerts, and when does each part land?
 
-A **Delivery Plan** lays several teams' backlogs on one sprint calendar and draws the dependency links between their cards. Those links already exist in HarborPoint: you build the view, not the dependencies. The briefing names the teams to add.
+A **Delivery Plan** lays several teams' backlogs on one sprint calendar, a row per team, and draws the dependency links between their cards. Cards come from each team's backlog, so a Feature appears when its team's row is on the plan; you don't add Features one by one. **Markers** put the dates that aren't sprints, a demo or an exam, on the same calendar, so a collision shows without any date math.
+
+The dependency links already exist: someone created them on the work items, and the plan only draws them. The briefing names the teams to add.
 
 !!! speedrun "Speed run · 8 minutes"
     Build a Delivery Plan named `P## - Fraud Alerts Plan` with:
@@ -67,8 +69,10 @@ A **Delivery Plan** lays several teams' backlogs on one sprint calendar and draw
     2. In the team grid, set **Project** `HarborPoint`, **Team** `Mobile Banking`, **Backlog** `Features`. **+ Add team** twice more for `Security` and `Core Platform`, both at `Features`. Select **Create**.
     3. Note the dates in the **Sprint 16** and **Sprint 18** cells.
     4. **Settings** › **Markers** › **+ Add marker**: the last day of Sprint 16, **Label** `PI 4 System Demo`. Add a second on the first day of Sprint 18, `Regulatory exam fieldwork`.
-    5. **Fields**: turn on **Show Parent**, **Show Tags** and **Show child rollup data**. **Save**.
-    6. Expand every row (the arrow next to **Teams**) and zoom until Sprints 13 to 18 fill the screen.
+    5. **Fields**: turn on **Show Parent** (each card names its Epic), **Show Tags** and **Show child rollup data**. **Save**.
+    6. Expand every row (the arrow next to **Teams**) and zoom until Sprints 13 to 18 fill the screen. Zoom out further to see a whole PI or several months at once.
+
+    No **+ Add marker** button? Check you're in **your** plan, `P## - Fraud Alerts Plan`: other plans, the official **HarborPoint Program Plan** among them, open read-only for you.
 
     <figure class="hp-shot" data-shot="lab07-hint-new-plan" markdown>
     <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Delivery Plans › + New plan</span></div>
@@ -112,7 +116,14 @@ A Delivery Plan is a live editing surface, not a copy. "Your plan" only means yo
 
 **The question:** a Security Feature runs past the System Demo. Does that matter to Fraud Alerts?
 
-1. Select the chain-link badge on `Real-Time Fraud Alerts` (red means a conflict). The **Dependencies** dialog lists seven pairs: Feature rows (trophy icon) and the story rows inside them (book icon). In each row the arrow points at the **predecessor**, the item that must land first; red means it ends after the item waiting on it.
+**Two words first.** A dependency is one link, read from either end:
+
+- **Predecessor:** the item that must land first. `Fraud Scoring Engine v2` is Fraud Alerts' predecessor.
+- **Successor:** the item waiting on it. Fraud Alerts is Fraud Scoring Engine v2's successor.
+
+It's a link, not a field, so there's no Predecessor box on the form: find it on the work item's **Links** tab, or under **Related Work**.
+
+1. Select the chain-link badge on `Real-Time Fraud Alerts` (red means a conflict). The **Dependencies** dialog lists seven pairs: Feature rows (trophy icon) and the story rows inside them (book icon). Each arrow points at the predecessor, wherever it sits, so the arrows don't all face one way. One that points *forward* in time means the item is waiting on something scheduled later: a conflict, shown red.
 
     | Waiting | Predecessor (must land first) | Verdict |
     |---|---|---|
@@ -121,7 +132,9 @@ A Delivery Plan is a live editing surface, not a copy. "Your plan" only means yo
     | `Real-Time Fraud Alerts` | `Unified Notification Service`, Core Platform (Sprint 15) | Fine |
     | Three more story pairs | | Fine |
 
-    Feature rows compare **Target Dates** (ignore their **Iteration End Date**: Features sit on a whole PI). Story rows compare the end dates of their sprints.
+    **Why two kinds of date?** A Feature sits on a whole PI, so its **Iteration End Date** is the PI's last day for every Feature and says nothing; its **Target Date** is the promise, so Feature rows compare Target Dates. A story sits in one sprint, so story rows compare the end dates of their sprints.
+
+    **Story links don't roll up.** The Feature pair and the story pairs are separate links that someone created separately. Linking two stories never links their Features, so a plan at Features level misses any dependency that exists only between stories. Part 3 finds one.
 
 2. **Close** it and select **Show and hide dependencies** to draw every line. Black is fine; red with a ⊗ is a conflict.
 
@@ -133,7 +146,7 @@ A Delivery Plan is a live editing surface, not a copy. "Your plan" only means yo
 <figcaption markdown>One line is **red with a ⊗**: Fraud Alerts ends at the System Demo, its predecessor a sprint later.</figcaption>
 </figure>
 
-3. At your **exam marker**, notice both Security Compliance Features end *after* fieldwork begins: Security can't "just pause compliance for a sprint".
+3. Now find your **exam marker**. Security's two compliance Features, `Audit Evidence Automation` and `Access Review Automation`, are both still running when examiners arrive. So the obvious fix, "Security pauses compliance for a sprint and builds our API", trades Fraud Alerts' date for a fixed regulatory one. Keep that in mind for Part 4.
 
 !!! predict "Make a call"
     From the red line alone, **how late will Fraud Alerts be?** Write your guess down: Part 4 checks it.
@@ -147,7 +160,7 @@ A Delivery Plan is a live editing surface, not a copy. "Your plan" only means yo
 - [x] The item being waited on ends after the one waiting
 
 <div class="quiz-why" markdown>
-A conflict compares two end dates and nothing else. How much is needed, why the date moved and how late it lands come from the story links, History and sprint data.
+Red means one thing: the predecessor's end date is later than the successor's. It doesn't say how much of the predecessor is needed (Part 5: one story), why the date moved (Part 6: History) or how late Fraud Alerts lands (Part 4: sprint data).
 </div>
 
 </div>
@@ -174,7 +187,7 @@ A conflict compares two end dates and nothing else. How much is needed, why the 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     1. Open `Real-Time Fraud Alerts` from the plan and note its **ID**.
     2. **Boards › Queries** › **New** › **New query**. **Query type**: **Work items and direct links**.
-    3. **Filters for top level work items**: `Parent` `=` *the ID*, here `2123`. Leave **Filters for linked work items** at the default.
+    3. **Filters for top level work items**: **Field** `Parent` (not `Work Item Type`), `=`, *the ID*, here `2123`. Leave **Filters for linked work items** at the default.
     4. **Filter options**: **Only return items that have matching links**. **Types of links**: **Return selected link types**, ticking only **Predecessor** and **Successor**.
     5. **Column options**: `Work Item Type`, `Title`, `State`, `Node Name`, `Iteration Path`, `Assigned To`, `Tags`.
     6. **Run query**, **Expand all**, and **Save** as `Fraud Alerts dependencies` in `Shared Queries/Training/P##`.
@@ -187,7 +200,9 @@ A conflict compares two end dates and nothing else. How much is needed, why the 
     <figcaption markdown>Steps 2 to 4: **Work items and direct links**, `Parent` `=` `2123` at the top level, linked filters left at their defaults, **Only return items that have matching links**, and only **Predecessor** and **Successor** ticked.</figcaption>
     </figure>
 
-    **Expected result:** **7** of Fraud Alerts' 11 stories at the top level, with **9** linked rows beneath them. Every linked item is another Fraud Alerts story except one: `Card lock and unlock service and API`, Node Name `Digital Accounts`, State `New`, Iteration Path `HarborPoint`: **no sprint at all**. It is a predecessor of `Auto-lock card after a member denies a transaction` (Sprint 16).
+    **Expected result:** **16** rows: **7** of Fraud Alerts' 11 stories at the top level, with **9** linked rows beneath them. Every linked item is another Fraud Alerts story except one: `Card lock and unlock service and API`, Node Name `Digital Accounts`, State `New`, Iteration Path `HarborPoint`: **no sprint at all**. It is a predecessor of `Auto-lock card after a member denies a transaction` (Sprint 16).
+
+    **Reading it:** every top-level row is a child of 2123; the other four stories have no Predecessor or Successor link, so **Only return items that have matching links** drops them. An indented row is **linked to** the row above it, not its child: in this query type, indenting means a link. To see which way a link points, add the **Link Type** column. Tick only **Predecessor** to ask "who could block us?", only **Successor** to ask "who could we block?".
 
 <figure class="hp-shot" data-shot="lab07-direct-links-query" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Queries › Shared Queries › Training › P## › Fraud Alerts dependencies</span></div>

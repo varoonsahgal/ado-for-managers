@@ -12,7 +12,7 @@ Look things up here during the labs and back at work. Start from your need:
 
     ---
 
-    **Want it all at a glance?** Twelve ideas to keep, where the answers live, nine annotated screens, and the query and metric cheat sheets. Print-ready.
+    **Want it all in one place?** Twelve ideas to keep, the five fields behind every number, twelve traps that look true, nine annotated screens, cheat sheets for queries, forecasts, dependencies and metrics, and how to turn a finding into a decision. Print-ready.
 
     [:octicons-arrow-right-24: Open the handout](handout.md)
 

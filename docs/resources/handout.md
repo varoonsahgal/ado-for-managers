@@ -1,6 +1,6 @@
 ---
 title: Course Handout
-summary: "The course on a few printable pages: twelve ideas to keep, where the answers live in Azure DevOps, nine screens worth knowing, and the query and metric cheat sheets."
+summary: "The course in one printable handout: twelve ideas to keep, the five fields behind every number, the traps that look true, nine screens worth knowing, query, forecast, dependency and metric cheat sheets, how to turn a finding into a decision, and the words in plain English."
 hide:
   - navigation
   - toc
@@ -12,13 +12,13 @@ hide:
 <svg class="hp-ho-hero__rose" viewBox="-50 -56 100 106" aria-hidden="true"><circle r="47" fill="none" stroke="currentColor" stroke-width=".7" opacity=".55"/><circle r="40" fill="none" stroke="currentColor" stroke-width=".5" stroke-dasharray="1 2.4" opacity=".7"/><path transform="rotate(45)" d="M0-30 4-4 30 0 4 4 0 30-4 4-30 0-4-4Z" fill="currentColor" opacity=".35"/><path d="M0-46 7-7 46 0 7 7 0 46-7 7-46 0-7-7Z" fill="currentColor" opacity=".45"/><path d="M0-46 7-7 0 0ZM46 0 7 7 0 0ZM0 46-7 7 0 0ZM-46 0-7-7 0 0Z" fill="#e6b450" opacity=".8"/><text y="-50" text-anchor="middle" font-size="9" font-weight="700" fill="#e6b450">N</text></svg>
 <p class="hp-ho-hero__kicker">Course handout · Lead Smarter with Azure DevOps</p>
 <h1>Your chart for Azure&nbsp;DevOps</h1>
-<p class="hp-ho-hero__lede">Three sessions on a few pages: the twelve ideas to keep, where the answers live, the screens that answer a manager's questions, and the queries and metrics you'll reach for back at work.</p>
+<p class="hp-ho-hero__lede">Everything from the three sessions worth keeping: the ideas, how Azure DevOps turns typed fields into numbers, the traps that look true, the screens and queries you'll reach for, and how to turn what you find into a decision someone can make.</p>
 <div class="hp-ho-hero__actions">
 <button type="button" class="hp-btn hp-btn--brass" data-hp-print>Print or save as PDF</button>
 <a class="hp-btn hp-btn--ghost" href="../field-card/">Your Field Card</a>
 <a class="hp-btn hp-btn--ghost" href="../query-cookbook/">Query Cookbook</a>
 </div>
-<nav class="hp-ho-hero__jump" aria-label="On this page"><a href="#ideas">12 ideas</a><a href="#map">Where answers live</a><a href="#screens">9 screens</a><a href="#queries">Queries</a><a href="#metrics">Metrics</a><a href="#monday">Your first week</a></nav>
+<nav class="hp-ho-hero__jump" aria-label="On this page"><a href="#ideas">12 ideas</a><a href="#fields">Five fields</a><a href="#map">Where answers live</a><a href="#traps">Traps</a><a href="#screens">9 screens</a><a href="#queries">Queries</a><a href="#forecast">Forecasts</a><a href="#dependencies">Dependencies</a><a href="#metrics">Metrics</a><a href="#decide">Decisions</a><a href="#words">Words</a><a href="#monday">Your first week</a></nav>
 </header>
 
 <section class="hp-ho-sec" id="ideas" markdown>
@@ -68,9 +68,69 @@ hide:
 
 </section>
 
+<section class="hp-ho-sec" id="fields" markdown>
+
+<p class="hp-ho-kicker">2 · How it thinks</p>
+
+## Five fields behind every number
+
+<p class="hp-ho-lede">Every progress bar, chart and forecast in Azure DevOps is arithmetic on a handful of fields that people type. Know what each one drives, and you know where a number can go wrong.</p>
+
+<div class="hp-ho-tree" role="img" aria-label="The work item hierarchy: an Epic holds Features, a Feature holds User Stories, a story holds Tasks.">
+<div class="hp-ho-tier" style="--c:#7a4e9e"><b>Epic</b><span>A business priority. Months, several teams.</span><i>Digital Banking Modernization</i></div>
+<div class="hp-ho-tier hp-ho-tier--key" style="--c:#2f6fb0"><b>Feature</b><span>A capability one team delivers within a PI.</span><i>Mobile Check Deposit 2.0</i></div>
+<div class="hp-ho-tier" style="--c:#0f8b8d"><b>User Story</b><span>Fits in one sprint. Carries the Story Points.</span><i>Member confirms or denies a flagged transaction</i></div>
+<div class="hp-ho-tier hp-ho-tier--dim" style="--c:#7a8794"><b>Task</b><span>One step of a story, in hours. Only the person doing it cares.</span><i>Not used at HarborPoint</i></div>
+</div>
+
+<p class="hp-ho-note" markdown="span">**Time runs alongside:** a **sprint** is two weeks; a **PI** (Program Increment) is four sprints, so PI 4 is Sprints 13 to 16. A story belongs under a Feature, not straight under an Epic: Azure DevOps allows it, but then its points move the Epic and no Feature.</p>
+
+<div class="hp-ho-fields" markdown>
+
+<div class="hp-ho-field" style="--c:#7a4e9e" markdown>
+<p class="hp-ho-field__name" markdown="span">:material-family-tree: Parent link</p>
+<p class="hp-ho-field__q">What does this work serve?</p>
+<p class="hp-ho-field__drives" markdown="span">Every rollup and progress bar. Points climb the Parent links to the Feature and Epic.</p>
+<p class="hp-ho-field__wrong" markdown="span">The work counts toward the wrong Feature, or none: **orphan work** that moves no progress bar.</p>
+</div>
+
+<div class="hp-ho-field" style="--c:#2f6fb0" markdown>
+<p class="hp-ho-field__name" markdown="span">:material-account-group-outline: Area Path</p>
+<p class="hp-ho-field__q">Which team owns it?</p>
+<p class="hp-ho-field__drives" markdown="span">Which team's backlog, board, sprint and widgets show it.</p>
+<p class="hp-ho-field__wrong" markdown="span">It vanishes from the team's views but **still counts in its Epic's rollup**. Fixing the area changes who sees it, not the progress.</p>
+</div>
+
+<div class="hp-ho-field" style="--c:#0f8b8d" markdown>
+<p class="hp-ho-field__name" markdown="span">:material-calendar-range: Iteration Path</p>
+<p class="hp-ho-field__q">When is it planned?</p>
+<p class="hp-ho-field__drives" markdown="span">Sprint backlogs, burndowns, velocity, Delivery Plans and `@CurrentIteration` queries.</p>
+<p class="hp-ho-field__wrong" markdown="span">With no sprint it can never be late: it **never turns red** on a plan and sits in no sprint's count.</p>
+</div>
+
+<div class="hp-ho-field" style="--c:#2e8b57" markdown>
+<p class="hp-ho-field__name" markdown="span">:material-check-circle-outline: State</p>
+<p class="hp-ho-field__q">Is it done?</p>
+<p class="hp-ho-field__drives" markdown="span">Progress bars, velocity and burndowns count only **Closed**.</p>
+<p class="hp-ho-field__wrong" markdown="span">Finished work left in **Resolved** reads as not done; open work in a closed PI looks late when it's really forgotten.</p>
+</div>
+
+<div class="hp-ho-field" style="--c:#c8962e" markdown>
+<p class="hp-ho-field__name" markdown="span">:material-numeric: Story Points</p>
+<p class="hp-ho-field__q">How big is it?</p>
+<p class="hp-ho-field__drives" markdown="span">Rollup totals, velocity and every forecast.</p>
+<p class="hp-ho-field__wrong" markdown="span">An unestimated story counts as **zero**: the Feature looks further along than it is, and the forecast fits more than it should.</p>
+</div>
+
+</div>
+
+<p class="hp-ho-note" markdown="span">**Owns, serves, builds.** Area Path says who *owns* a Feature, its Parent says what it *serves*, and its children's areas say who *builds* it. Three answers, three fields: cross-team work hides in the gaps between them.</p>
+
+</section>
+
 <section class="hp-ho-sec" id="map" markdown>
 
-<p class="hp-ho-kicker">2 · Where to look</p>
+<p class="hp-ho-kicker">3 · Where to look</p>
 
 ## Where the answers live
 
@@ -111,7 +171,7 @@ hide:
 <div class="hp-ho-place" style="--c:#2f6fb0" markdown>
 <p class="hp-ho-place__where" markdown="span">:material-run-fast: Boards › Sprints</p>
 <p class="hp-ho-place__q">What's in this sprint, and who's out?</p>
-<p class="hp-ho-place__how" markdown="span">**Capacity** holds days off. The **Analytics** tab holds the burndown.</p>
+<p class="hp-ho-place__how" markdown="span">**Capacity** holds days off, but only what someone typed in. The **Analytics** tab holds the burndown.</p>
 </div>
 
 <div class="hp-ho-place" style="--c:#c8962e" markdown>
@@ -130,9 +190,34 @@ hide:
 
 </section>
 
+<section class="hp-ho-sec" id="traps" markdown>
+
+<p class="hp-ho-kicker">4 · Don't be fooled</p>
+
+## Twelve things that look true and aren't
+
+<p class="hp-ho-lede">Each one caught somebody in class. Every one of them sounds reasonable in a meeting.</p>
+
+<div class="hp-ho-traps">
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“It's 80% done, so it's nearly there.”</p><p class="hp-ho-trap__is">The bar counts closed points, not time. Check which sprints the last 20% sits in, its state and who has it: two Features at 80% can have opposite futures.</p><p class="hp-ho-trap__lab">Lab 2</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“Velocity is up, so we're delivering.”</p><p class="hp-ho-trap__is">Velocity counts points closed, not what they moved. In Sprint 13, 23 of Mobile Banking's 44 points, 52%, served no Feature at all.</p><p class="hp-ho-trap__lab">Labs 2 and 3</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“Points went up, so they got faster.”</p><p class="hp-ho-trap__is">Rising points over a flat count of stories is inflation, not speed. Switch the Velocity report to <b>Count of Work Items</b>: both should tell the same story.</p><p class="hp-ho-trap__lab">Lab 6</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“Priority 1 tells us what comes first.”</p><p class="hp-ho-trap__is">All five open Priority 1 Features said 1. Priority finds candidates; backlog order is the real ranking, and someone should own it.</p><p class="hp-ho-trap__lab">Labs 1 and 3</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“The query says eight Features are at risk.”</p><p class="hp-ho-trap__is">A query is a shortlist. Of eight, three were real risks, one was a data problem, one was unknowable and three were probably fine.</p><p class="hp-ho-trap__lab">Lab 3</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“I set <code>@CurrentIteration</code> to my team, so it's my team's work.”</p><p class="hp-ho-trap__is">The team box only picks which sprint is current. Only the Area Path clause says whose work. Drop it and every team's sprint comes back.</p><p class="hp-ho-trap__lab">Lab 3</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“No red lines on the plan, so no risk.”</p><p class="hp-ho-trap__is">A plan draws only links someone made, between dated items on the plan. Fraud Alerts' fourth team had no row and its story no sprint, so no line, ever.</p><p class="hp-ho-trap__lab">Lab 7</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“The red line means it's one sprint late.”</p><p class="hp-ho-trap__is">It proves only that two end dates disagree. The real handoff was one 8-point story, not the whole 65-point Feature.</p><p class="hp-ho-trap__lab">Lab 7</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“It's my plan, so I can drag things around.”</p><p class="hp-ho-trap__is">Plan cards are the real work items: a drag changes the date for everyone. Reordering a backlog to test a forecast is just as real.</p><p class="hp-ho-trap__lab">Labs 7 and 9</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“Ask them to stretch.”</p><p class="hp-ho-trap__is">Security's plans grew from 24 to 36 points while it kept completing 20 to 22. Pressure creates carry-over, not capacity.</p><p class="hp-ho-trap__lab">Lab 7</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“They average 25, so 75 in three sprints.”</p><p class="hp-ho-trap__is">Velocity is the rate for a normal sprint. After a holiday, a vacation and work already committed, Card Controls had about 45.</p><p class="hp-ho-trap__lab">Lab 9</p></div>
+<div class="hp-ho-trap"><p class="hp-ho-trap__says">“The forecast lines say it fits.”</p><p class="hp-ho-trap__is">The tool assumes one velocity every sprint and skips the current sprint, in-progress work and unsized stories. It believes what you type.</p><p class="hp-ho-trap__lab">Lab 9</p></div>
+</div>
+
+</section>
+
 <section class="hp-ho-sec" id="screens" markdown>
 
-<p class="hp-ho-kicker">3 · See it</p>
+<p class="hp-ho-kicker">5 · See it</p>
 
 ## Nine screens worth knowing
 
@@ -272,21 +357,21 @@ hide:
 
 <section class="hp-ho-sec" id="queries" markdown>
 
-<p class="hp-ho-kicker">4 · Ask it</p>
+<p class="hp-ho-kicker">6 · Ask it</p>
 
 ## Query cheat sheet
 
-<p class="hp-ho-lede">Pick the type by the question, keep it true with macros, and say what you mean.</p>
+<p class="hp-ho-lede">Pick the type by the question, keep it true with macros, say what you mean, and know the slips that make a right-looking query return the wrong rows.</p>
 
-<div class="hp-ho-trio" markdown>
+<div class="hp-ho-quad" markdown>
 
 <div class="hp-ho-panel" markdown>
 
 ### Pick the type by the question
 
-- :material-format-list-bulleted: **Flat list.** "Which items…?" Lists, counts and charts.
-- :material-file-tree-outline: **Tree of work items.** "What does this work serve?" Stories under their Features.
-- :material-link-variant: **Work items and direct links.** "What's missing? Who depends on whom?" With *do not have matching links*, it finds orphan work.
+- :material-format-list-bulleted: **Flat list.** "Which items…?" Lists, counts, sorting. The only type you can chart.
+- :material-file-tree-outline: **Tree of work items.** "What does this work serve?" Stories nested under their Features. **Match linked work items first** climbs from the stories to their Features.
+- :material-link-variant: **Work items and direct links.** "What's linked, or missing a link?" With *do not have matching links* and only **Parent** ticked, it finds orphan work; with **Predecessor** and **Successor**, every dependency.
 
 </div>
 
@@ -294,8 +379,8 @@ hide:
 
 ### Macros keep it true next sprint
 
-- `@CurrentIteration [team]` this sprint; add `- 1` for last sprint
-- `@Today - 7` dates relative to today, in days
+- `@CurrentIteration [team]` this sprint; `- 1` last sprint, `+ 1` next. The team box picks **whose calendar**, not whose work.
+- `@Today + 21` dates relative to today, in days. It moves daily, so choose the window on purpose.
 - `@StartOfMonth - 1` calendar months
 - `@Me` whoever is looking
 - `@TeamAreas [team]` the team's own areas
@@ -309,7 +394,121 @@ hide:
 - **"Open"** is `State` `Not In` `Closed,Removed`.
 - **"Has no value"** is the field `=` with a blank value.
 - **Group every Or**, or it applies to everything above it.
+- **Fence off sandboxes:** `Area Path` `Not Under` your training or archive areas.
 - **Save it shared**, name it like the question, and send the link, not a screenshot.
+
+</div>
+
+<div class="hp-ho-panel hp-ho-panel--warn" markdown>
+
+### When a query looks wrong
+
+- **Tree type** must be **Parent/Child**. Any other link type, Duplicate for one, never connects stories to Features.
+- `Area Path` **Under**, not `=`, or you miss the areas below.
+- **In Progress isn't a State.** It's a category; in the Agile process the State is `Active`.
+- **No Progress column?** Rollups live on backlogs only; queries can't show them.
+- **In a direct-links query, indenting means *linked*, not *child*.** Add the **Link Type** column to see which way each link points.
+
+</div>
+
+</div>
+
+</section>
+
+<section class="hp-ho-sec" id="forecast" markdown>
+
+<p class="hp-ho-kicker">7 · Forecast it</p>
+
+## Velocity and forecasts, plainly
+
+<p class="hp-ho-lede">The question you'll be asked most is “can we make it?” Velocity starts the answer; capacity finishes it.</p>
+
+<div class="hp-ho-duo" markdown>
+
+<div class="hp-ho-panel" markdown>
+
+### The words
+
+- **Story Points.** A team's relative size for a story, agreed together in refinement. Not hours: the same story is 5 points whoever picks it up, so a team can plan before it knows who.
+- **Velocity.** The points (or the count of stories) a team **closes** in a sprint, from the **Velocity** report. It measures estimates: how busy a team was, not what it delivered.
+- **Read it as a range** over five or six sprints, never one number, and against the team's own **Planned** bar. The gap between Planned and Completed is carry-over.
+- **Never a target, never a league table.** Points are a team's private currency; a velocity target just inflates them.
+
+</div>
+
+<div class="hp-ho-panel" markdown>
+
+### The worked answer from Lab 9
+
+<div class="hp-flow hp-ho-calc" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">**Gross** <em class="hp-big">65.5</em> <small>3 sprints, minus who's out</small></div>
+<div class="hp-op">−</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">**Committed** <em class="hp-big">14</em> <small>Features already promised</small></div>
+<div class="hp-op">−</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">**Bugs, support** <em class="hp-big">6.5</em> <small>about 10%</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">**Left** <em class="hp-big">≈ 45</em> <small>15 a sprint, not 25</small></div>
+</div>
+
+<p class="hp-ho-note" markdown="span">“They average 25, so 75” is the most common forecast there is. **Forecast with what's left**, then type *that* into the Forecasting banner.</p>
+
+<div class="hp-ho-said" markdown>
+<p class="hp-ho-said__label">What the answer sounded like</p>
+<p markdown="span">“We can't deliver all of Card Controls by Sprint 17: it's 105 points and the team has about 45 for it. **MVP by Sprint 17:** achievable but tight, about one point of buffer, if nothing is added mid-sprint. **Full scope:** Sprint 20 at the earliest.”</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="hp-ho-rules" markdown>
+<p markdown="span">:material-eye-off-outline: **What the Forecasting tool doesn't know.** Holidays and days off, work already in progress, the current sprint, which sprint a story is assigned to, and anything unestimated. One velocity, every sprint.</p>
+<p markdown="span">:material-sort-ascending: **Order is scope.** The tool fills sprints from the top of the backlog down. Moving one “should” below the MVP turned a miss into a fit. Reorder only in a sandbox: the new order sticks.</p>
+<p markdown="span">:material-arrow-split-vertical: **When it won't fit, there are two honest ways out:** move the date, or cut the scope. Say which you recommend, as a range with its conditions.</p>
+</div>
+
+</section>
+
+<section class="hp-ho-sec" id="dependencies" markdown>
+
+<p class="hp-ho-kicker">8 · Connect it</p>
+
+## Dependencies, plainly
+
+<p class="hp-ho-lede">Cross-team work fails at the handoffs. A Delivery Plan shows the handoffs someone recorded; a query shows the ones it can't draw.</p>
+
+<div class="hp-ho-duo" markdown>
+
+<div class="hp-ho-panel" markdown>
+
+### Read the plan
+
+- **Predecessor** must land first; **successor** waits on it. One link, read from either end: Fraud Scoring Engine v2 is Fraud Alerts' predecessor, and Fraud Alerts is its successor.
+- **It's a link, not a field.** Find it on the work item's **Links** tab or under **Related Work**. The plan only draws links people made.
+- **Red with ⊗** means the predecessor ends after its successor. Arrows point at the predecessor, so a conflict's arrow points forward in time. Equal end dates never count.
+- **Features compare Target Dates;** stories compare their sprints' end dates. A Feature's Iteration is the whole PI, so it says nothing about the promise.
+- **Markers** put the dates that aren't sprints, a demo, an exam, a launch, on the same calendar.
+- **Look, don't drag.** Every card is the real work item.
+
+</div>
+
+<div class="hp-ho-panel" markdown>
+
+### Then ask what it can't draw
+
+<div class="hp-flow hp-ho-calc" markdown>
+<div class="hp-node" style="--c:#2f6fb0" markdown="span">**A link** <small>Predecessor or Successor</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#0f8b8d" markdown="span">**On the plan** <small>both teams have a row</small></div>
+<div class="hp-op">+</div>
+<div class="hp-node" style="--c:#c8962e" markdown="span">**Dated** <small>both items in a sprint</small></div>
+<div class="hp-op">=</div>
+<div class="hp-node hp-node--key" style="--c:#12355b" markdown="span">**A line** <small>black, or red if in conflict</small></div>
+</div>
+
+- **Story links don't roll up.** Linking two stories never links their Features, so a plan at Features level misses story-only dependencies. Drop to the **Stories** level to size the real handoff.
+- **Pair every plan with a direct-links query:** top level `Parent` `=` the Feature's ID, **Predecessor** and **Successor** ticked, with `Node Name` and `Iteration Path` as columns. Look for a team not on the plan, or an item with no sprint.
+- **Tick only Predecessor** to ask “who could block us?”; only **Successor** for “who could we block?”.
 
 </div>
 
@@ -319,7 +518,7 @@ hide:
 
 <section class="hp-ho-sec" id="metrics" markdown>
 
-<p class="hp-ho-kicker">5 · Read it</p>
+<p class="hp-ho-kicker">9 · Read it</p>
 
 ## Metrics without being fooled
 
@@ -338,11 +537,11 @@ hide:
 
 | When you're asked… | Start with | Then check |
 |:--|:--|:--|
-| "Will this Feature make its date?" | Rollup progress and remaining points against the Target Date | Velocity range, dependencies, stories with no estimate |
+| "Will this Feature make its date?" | Rollup progress and remaining points against the Target Date | Which sprints the remaining stories sit in, their state, dependencies, stories with no estimate |
 | "Is this team in trouble?" | Velocity trend, by points **and** by count | Completed ÷ Planned, flow, cycle time, open bugs |
 | "Why is everything taking so long?" | Cycle time | Which flow band is widening, and work in progress |
 | "What did we deliver?" | Features Closed, and stories Closed by parent | How much work had no Feature at all |
-| "How much can we take on next PI?" | Velocity range × sprints, less who's out | Mandatory work, unestimated backlog |
+| "How much can we take on next PI?" | Velocity range × sprints, less who's out | Mandatory work, bugs and support, unestimated backlog |
 | "Is quality getting worse?" | Open bug trend | Escaped defects, reopened bugs |
 
 </div>
@@ -353,13 +552,62 @@ hide:
 <p><b>Outcomes</b> Bug trend, work with no Feature, Feature rollups</p>
 </div>
 
-<p class="hp-ho-note" markdown="span">Before you call a team in trouble, find **three signals that agree**, one from each family.</p>
+<p class="hp-ho-note" markdown="span">Before you call a team in trouble, find **three signals that agree**, one from each family. When they disagree, ask the team. And if the numbers fell off a cliff in one sprint, **suspect the record first**: falling velocity with a flat Planned bar is the tell.</p>
+
+</section>
+
+<section class="hp-ho-sec" id="decide" markdown>
+
+<p class="hp-ho-kicker">10 · Decide</p>
+
+## From finding to decision
+
+<p class="hp-ho-lede">Finding the problem is half the job. The other half is putting a choice in front of the person who owns it, with the cost of each option in plain sight.</p>
+
+<div class="hp-ho-duo" markdown>
+
+<div class="hp-ho-panel" markdown>
+
+### Six levers for any slipping date
+
+<div class="hp-ho-levers">
+<p><b>Sequence</b> Do the blocking piece first; defer something non-mandatory.</p>
+<p><b>Scope</b> A smaller MVP on time; the rest in a follow-up Feature.</p>
+<p><b>Capacity</b> Borrow a team with real room, not the “fastest” one.</p>
+<p><b>Date</b> Move it honestly, and re-plan what depended on it.</p>
+<p><b>Dependency</b> Agree an API contract, or question whether the link is real.</p>
+<p><b>System</b> Fix the ranking or rule that caused it, so it doesn't repeat.</p>
+</div>
+
+<p class="hp-ho-note" markdown="span">Every option costs someone time or scope: **name who pays**, or every option looks free. Add a do-nothing row: it's never free. And **whoever's priority gives way decides**.</p>
+
+</div>
+
+<div class="hp-ho-panel" markdown>
+
+### Five sentences that get a decision
+
+<div class="hp-ho-script" markdown>
+
+1. **Bottom line.** “As planned, Fraud Alerts misses PI 4.”
+2. **Recommendation.** The one option you'd choose.
+3. **Cost.** What it delays, and for whom.
+4. **The ask.** One decision, one named person who can say yes or no.
+5. **Prevention.** What changes so this doesn't happen again.
+
+</div>
+
+<p class="hp-ho-note" markdown="span">**Escalate only when** a priority is at stake, the evidence holds up and someone senior must decide. Speak in members' words: “members are finding defects in production” moves a room; “42 open bugs” doesn't.</p>
+
+</div>
+
+</div>
 
 </section>
 
 <section class="hp-ho-sec hp-ho-band" id="check" markdown>
 
-<p class="hp-ho-kicker">6 · Before you hit send</p>
+<p class="hp-ho-kicker">11 · Before you hit send</p>
 
 ## Five questions before you quote any number
 
@@ -375,9 +623,39 @@ hide:
 
 </section>
 
+<section class="hp-ho-sec" id="words" markdown>
+
+<p class="hp-ho-kicker">12 · Say it plainly</p>
+
+## Words you'll hear, in plain English
+
+<p class="hp-ho-lede" markdown="span">The terms people asked about most. The full list is in the [Glossary](glossary.md).</p>
+
+<div class="hp-ho-words">
+<dl>
+<div class="hp-ho-word"><dt>Area Path</dt><dd>Which team owns an item. Decides whose backlog and board show it.</dd></div>
+<div class="hp-ho-word"><dt>Iteration Path</dt><dd>When it's planned: a sprint for a story, a PI for a Feature.</dd></div>
+<div class="hp-ho-word"><dt>Sprint · PI</dt><dd>A sprint is two weeks. A PI (Program Increment) is four sprints with one set of objectives.</dd></div>
+<div class="hp-ho-word"><dt>Backlog order</dt><dd>The real ranking: the order on the backlog. Priority fields are opinions.</dd></div>
+<div class="hp-ho-word"><dt>Rollup</dt><dd>A backlog column that adds up a parent's children: a progress bar or a total. Backlogs only.</dd></div>
+<div class="hp-ho-word"><dt>Resolved vs Closed</dt><dd>Resolved is finished but waiting, usually for a tester. Only Closed counts as done.</dd></div>
+<div class="hp-ho-word"><dt>Story Points</dt><dd>A team's relative size for a story. Its own currency: never compare two teams' points.</dd></div>
+<div class="hp-ho-word"><dt>Velocity</dt><dd>Points (or stories) a team closes per sprint. How busy it was, not what it delivered.</dd></div>
+<div class="hp-ho-word"><dt>Capacity</dt><dd>What a team will really deliver: velocity minus days off, committed work and support.</dd></div>
+<div class="hp-ho-word"><dt>Carry-over</dt><dd>Work planned into a sprint, not finished, and moved to the next. The Planned-to-Completed gap.</dd></div>
+<div class="hp-ho-word"><dt>Macro</dt><dd>A placeholder filled in when a query runs, such as <code>@CurrentIteration</code> or <code>@Today - 14</code>.</dd></div>
+<div class="hp-ho-word"><dt>Orphan work</dt><dd>Stories with no parent Feature. Real effort that no progress report shows.</dd></div>
+<div class="hp-ho-word"><dt>Predecessor · Successor</dt><dd>A link between two items: the predecessor must land first, the successor waits on it.</dd></div>
+<div class="hp-ho-word"><dt>Marker</dt><dd>A labeled date on a Delivery Plan, such as a demo or an exam, that isn't a sprint boundary.</dd></div>
+<div class="hp-ho-word"><dt>WIP · Cycle time</dt><dd>Work in progress: started, not finished. Cycle time: days from start to done. More WIP, slower everything.</dd></div>
+</dl>
+</div>
+
+</section>
+
 <section class="hp-ho-sec" id="monday" markdown>
 
-<p class="hp-ho-kicker">7 · Back in your own harbor</p>
+<p class="hp-ho-kicker">13 · Back in your own harbor</p>
 
 ## Your first week back
 
@@ -385,11 +663,11 @@ hide:
 
 <div class="hp-ho-week" markdown>
 
-1. <span class="hp-ho-week__day">Mon</span> **See every Feature's status.** <span>Add rollup columns to your Features backlog. Column settings are yours alone.</span> <span class="hp-ho-week__lab">Lab 1</span>
-2. <span class="hp-ho-week__day">Tue</span> **Find the orphan work.** <span>A direct-links query: stories that *do not have matching links*, with only **Parent** ticked.</span> <span class="hp-ho-week__lab">Lab 3</span>
-3. <span class="hp-ho-week__day">Wed</span> **Read one team against its own plan.** <span>Velocity: Planned against Completed, by points and by count.</span> <span class="hp-ho-week__lab">Lab 2</span>
-4. <span class="hp-ho-week__day">Thu</span> **Put the questions on the dashboard.** <span>A Markdown header with owner, questions and review date; the team in every widget title.</span> <span class="hp-ho-week__lab">Lab 5</span>
-5. <span class="hp-ho-week__day">Fri</span> **Retire one typed-in sprint or date.** <span>Swap it for `@CurrentIteration` or `@Today - n`.</span> <span class="hp-ho-week__lab">Lab 11</span>
+1. <span class="hp-ho-week__day">Mon</span> **See every Feature's status.** <span>Add rollup columns to your Features backlog, then check the five fields behind any bar that surprises you.</span> <span class="hp-ho-week__lab">Lab 1</span>
+2. <span class="hp-ho-week__day">Tue</span> **Find the orphan work.** <span>A direct-links query: stories that *do not have matching links*, with only **Parent** ticked. Ask what it was before you judge it.</span> <span class="hp-ho-week__lab">Lab 3</span>
+3. <span class="hp-ho-week__day">Wed</span> **Read one team against its own plan.** <span>Velocity: Planned against Completed, by points and by count, over six sprints.</span> <span class="hp-ho-week__lab">Lab 2</span>
+4. <span class="hp-ho-week__day">Thu</span> **Map one cross-team initiative.** <span>A Delivery Plan with the date that matters marked, plus a direct-links query beside it. Look, don't drag.</span> <span class="hp-ho-week__lab">Lab 7</span>
+5. <span class="hp-ho-week__day">Fri</span> **Retire one typed-in sprint or date.** <span>Swap it for `@CurrentIteration` or `@Today - n`, and put the owner and review date on the dashboard it feeds.</span> <span class="hp-ho-week__lab">Labs 5 and 11</span>
 
 </div>
 

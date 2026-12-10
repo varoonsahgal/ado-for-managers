@@ -59,6 +59,8 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 
 **The question:** which Features is my team's sprint serving? You answered it by eye in Lab 2; now make it a query anyone can rerun next sprint.
 
+Two choices do the work. **A tree**, because only a tree nests each story under the Feature it serves: a flat list can't show "serves", and direct links is for asking what is linked or *missing* a link (Part 5). **A macro**, `@CurrentIteration`, instead of typing `Sprint 14`: Azure DevOps fills it in each time the query runs, so the same query shows Sprint 15 next sprint and nobody has to edit it.
+
 **First, your folder (2 minutes).** **Boards › Queries**, **All** tab, expand `Shared Queries/Training`. Your instructor may have made `P##` already (it holds a `Lab 11 - Inherited queries` sub-folder for Day 3). If not, select **New folder** in the toolbar, enter the **Name** `P##`, and pick `Shared Queries/Training` as its location. Every query in this lab goes there: your Day 2 dashboards and the Day 3 capstone reuse them.
 
 !!! speedrun "Speed run · 6 minutes"
@@ -67,7 +69,7 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 <div class="timer" data-minutes="6" data-label="Speed run"></div>
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    "Features with their stories underneath" is a hierarchy question, so use the query type that draws hierarchies. "Correct next sprint" rules out typing `Sprint 14`.
+    "Features with their stories underneath" is a hierarchy question, so use the query type that draws hierarchies. "Correct next sprint" rules out typing `Sprint 14`: use the macro that means "whatever sprint is current".
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading"
     **Tree of work items**. Top level: Features. Linked items: User Stories in Mobile Banking's area, with `Iteration Path` `=` `@CurrentIteration` set to the **Mobile Banking** team. Choose **Match linked work items first**, so you climb from the sprint's stories to their Features instead of listing every Feature in the project.
@@ -89,12 +91,20 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
         | And | Area Path | Under | `HarborPoint\Digital\Mobile Banking` |
         | And | Iteration Path | = | `@CurrentIteration` · team `Mobile Banking` |
 
-        When you pick `@CurrentIteration`, a second box appears beneath the value, holding a team such as `[HarborPoint]\Mobile Banking`. It starts with your current team context; choose **Mobile Banking**.
+        When you pick `@CurrentIteration`, a second box appears beneath the value, holding a team such as `[HarborPoint]\Mobile Banking`. Choose **Mobile Banking**. Why a team? Each team can run its own sprint calendar, so "the current sprint" depends on whose calendar you read. The team box answers **which sprint**; the `Area Path` clause answers **whose work**.
 
-    4. **Column options**: `Title`, `State`, `Assigned To`, `Story Points`, `Tags`. **Run query**, then **Expand all**.
+    4. **Column options**: `Title`, `State`, `Assigned To`, `Story Points`, `Tags`. **Run query**, then **Expand all**. (No **Progress** column? Rollups live on backlogs only; queries can't show them.)
     5. **Save** as `01 What is my team working on (by Feature)` in `Shared Queries/Training/P##`.
 
     **Expected result:** three Features with **14** stories beneath them: `Mobile Check Deposit 2.0` (8 stories), `Biometric Login` (3) and `Real-Time Fraud Alerts` (3), which serves priority number one, not Digital Banking's Epic.
+
+    **Not 3 and 14?** Three look-alike settings cause most misses:
+
+    - **Type of tree** must be **Parent/Child**. Any other tree (Duplicate, for one) follows the wrong kind of link, so stories and Features never connect.
+    - **Match linked work items first**, not **Match top-level work items first**, which lists every Feature in the project, sprint or not.
+    - `Area Path` **Under**, not `=`: **Under** also catches any area below Mobile Banking.
+
+    And a `State` clause needs a real State: `New`, `Active`, `Resolved` or `Closed`. **In Progress** is a state *category* (the backlog's **In Progress items** toggle uses it), not a State, so `State = In Progress` matches nothing: use `Active`.
 
     **So what?** The sprint serves three Features, and **some of it serves none**. Count that part next.
 
@@ -123,7 +133,7 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 **Now count.** Mobile Banking's Sprint 14 holds **19** stories; three Features hold 14. The other **five hang loose** at the bottom with no Feature above them (**Match linked work items first** returns every story that fits, Feature or not): Lab 2's 12 orphan points. A Feature's rollup, the progress it adds up from its linked children, never counts them. Part 5 hunts them down.
 
 !!! reef "Reef ahead: `@CurrentIteration` picks a sprint, not a team"
-    HarborPoint's teams share one set of sprints, so the team parameter only says *whose calendar* to read to find the current sprint. It doesn't filter to that team's work: drop the `Area Path` clause and you get all six teams' Sprint 14.
+    The team box answers one question, *which sprint is current?*, by reading that team's calendar. It never limits *whose* work comes back: that's the `Area Path` clause's job. HarborPoint's six teams share one calendar, so any team gives Sprint 14, and dropping the `Area Path` clause returns all six teams' Sprint 14.
 
     The quieter mistake: a team whose calendar doesn't include today's sprint makes Azure DevOps use its **next** sprint, with believable results. After every **Save as**, check the team parameter: copies keep the original team.
 
@@ -150,7 +160,7 @@ Thirty years, and every Monday somebody asks me the same five questions. What's 
 - [ ] Mobile Banking's stories from next sprint
 
 <div class="quiz-why" markdown>
-The team parameter only picks the sprint. Without an area clause, every team's Sprint 14 stories come back, with their Features.
+The team box picks *which* sprint (Sprint 14); only the area clause says *whose* work. With it gone, nothing says "Mobile Banking only", so every team's Sprint 14 stories come back, each under its Feature.
 </div>
 
 </div>
@@ -404,7 +414,7 @@ It's the `Agent Knowledge Base` pattern: delivered, never closed. Fix the record
 
 ## Part 5 — The queries nobody thinks to write
 
-**The question:** what is missing from the picture? Every progress report shows work that is linked to a Feature. This Part queries for the work that isn't, twice: this sprint's, and last sprint's, where it explains a velocity number.
+**The question:** what is missing from the picture? Progress reports add up work *under* Features, so a story with no parent Feature, **orphan work**, never shows in them. This Part queries for it twice: this sprint's, and last sprint's, where it explains a **velocity** number (the story points a team closes in a sprint).
 
 !!! challenge "Challenge: Find the orphans"
     Save `06 Orphan work`: every **User Story** in **Mobile Banking**'s **current sprint** with **no parent Feature**. You'll need the query type you haven't used yet. How many stories, and how many points?
@@ -575,7 +585,7 @@ An orphan count is a question, not a verdict. Some orphan work, like Mobile's tw
 
 | Use | When | Watch out |
 |---|---|---|
-| `@CurrentIteration` / `@CurrentIteration - 1` | Iteration Path, `=` | Its team parameter picks the calendar, not the work: add an area clause. A team without today's sprint silently uses its next one |
+| `@CurrentIteration` / `- 1` / `+ 1` | Iteration Path, `=`: this sprint, last sprint, next sprint | Its team parameter picks the calendar, not the work: add an area clause. A team without today's sprint silently uses its next one |
 | `@Today + n` / `@Today - n` | Any date field | Moves daily. Choose the window deliberately and name it |
 | `@TeamAreas` | Area Path, `=` only | Web portal only: not Excel, the REST API, or notification filters |
 | `Under` / `Not Under` | Area and Iteration Path | Includes the node and everything below it: ideal for PIs and team trees |
