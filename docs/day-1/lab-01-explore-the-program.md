@@ -440,23 +440,23 @@ One row fails all three. That's your odd one out.
     **So what?** The Compliance Epic was added in Sprint 12 and nobody re-ranked the portfolio. *If the team that owns priority number one also carries the mandatory exam work, which wins when they collide?* You'll answer that in [Lab 7](../day-2/lab-07-cross-team-bottleneck.md).
 
     <figure class="hp-shot" data-shot="lab01-epics-backlog" markdown>
-<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Epics</span></div>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Epics</span></div>
 
-![Six Epics in portfolio order. Row 6 carries Priority 1 and the mandatory tag, and it's ranked last.](../assets/shots/lab01-epics-backlog.png){ loading=lazy }
+    ![Six Epics in portfolio order. Row 6 carries Priority 1 and the mandatory tag, and it's ranked last.](../assets/shots/lab01-epics-backlog.png){ loading=lazy }
 
-<figcaption markdown>Six Epics in portfolio order. Row 6 carries **Priority 1** and the `mandatory` tag, and it's ranked last.</figcaption>
-</figure>
+    <figcaption markdown>Six Epics in portfolio order. Row 6 carries **Priority 1** and the `mandatory` tag, and it's ranked last.</figcaption>
+    </figure>
 
 ??? note "Want a second opinion? Read the charter"
     The backlog is what teams will do; the **Program Charter** is what leaders said they wanted. Open **Overview › Wiki › Program › Program Charter** and find the FY2027 priorities. The row the charter marks **Mandatory** is the row the backlog ranks last.
 
     <figure class="hp-shot" data-shot="lab01-program-charter-priorities" markdown>
-<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Program › Program Charter › FY2027 portfolio priorities</span></div>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Wiki › Program › Program Charter › FY2027 portfolio priorities</span></div>
 
-![The charter's own ranking. The bottom row is Mandatory, not optional, and the only date HarborPoint didn't pick: exam fieldwork begins in Sprint 18. Now compare it with row 6 of the Epics backlog.](../assets/shots/lab01-program-charter-priorities.png){ loading=lazy }
+    ![The charter's own ranking. The bottom row is Mandatory, not optional, and the only date HarborPoint didn't pick: exam fieldwork begins in Sprint 18. Now compare it with row 6 of the Epics backlog.](../assets/shots/lab01-program-charter-priorities.png){ loading=lazy }
 
-<figcaption markdown>The charter's own ranking. The bottom row is **Mandatory**, not optional, and the only date HarborPoint didn't pick: *exam fieldwork begins in Sprint 18*. Now compare it with row 6 of the Epics backlog.</figcaption>
-</figure>
+    <figcaption markdown>The charter's own ranking. The bottom row is **Mandatory**, not optional, and the only date HarborPoint didn't pick: *exam fieldwork begins in Sprint 18*. Now compare it with row 6 of the Epics backlog.</figcaption>
+    </figure>
 
 <div class="quiz quick" markdown>
 
@@ -574,12 +574,12 @@ Only the form keeps **History**: every change, who made it and when. The plan sh
     Also on this board: **Active 16/5** and **Resolved 6/5** in red. Both columns are over their work-in-progress limit of five. Nobody enforces it, but the board is telling you the team has started far more than it can finish.
 
     <figure class="hp-shot" data-shot="lab01-mobile-stories-resolved" markdown>
-<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Boards › Mobile Banking › Stories</span></div>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Boards › Mobile Banking › Stories</span></div>
 
-![Three stories, 11 points of finished code, wait in Resolved for the team's only tester. The red 16/5 and 6/5 headers: both columns are over their limit.](../assets/shots/lab01-mobile-stories-resolved.png){ loading=lazy }
+    ![Three stories, 11 points of finished code, wait in Resolved for the team's only tester. The red 16/5 and 6/5 headers: both columns are over their limit.](../assets/shots/lab01-mobile-stories-resolved.png){ loading=lazy }
 
-<figcaption markdown>Three stories, **11 points** of finished code, wait in Resolved for the team's only tester. The red **16/5** and **6/5** headers: both columns are over their limit.</figcaption>
-</figure>
+    <figcaption markdown>Three stories, **11 points** of finished code, wait in Resolved for the team's only tester. The red **16/5** and **6/5** headers: both columns are over their limit.</figcaption>
+    </figure>
 
 !!! checkpoint "Checkpoint"
     - [ ] I answered all four questions and can name the lens for each
@@ -626,12 +626,12 @@ The area tree is HarborPoint's org chart for work. A delivery team sees only its
     It counts toward Simone Laurent's Epic and is missing from Priya's, even though a Digital team owns it and does most of the building. **So what?** Report Digital's progress Epic by Epic, and the Digital Feature most likely to hurt the program is invisible. Put it on your Fresh Eyes list.
 
     <figure class="hp-shot" data-shot="lab01-f9-children-by-area" markdown>
-<div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Features › Real-Time Fraud Alerts expanded</span></div>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › HarborPoint Team › Features › Real-Time Fraud Alerts expanded</span></div>
 
-![One Feature, three builders. Node Name shows seven stories in Mobile Banking (30 points), two in Security (13) and two in Core Platform (8). Mobile's bugs ride along in the same tree.](../assets/shots/lab01-f9-children-by-area.png){ loading=lazy }
+    ![One Feature, three builders. Node Name shows seven stories in Mobile Banking (30 points), two in Security (13) and two in Core Platform (8). Mobile's bugs ride along in the same tree.](../assets/shots/lab01-f9-children-by-area.png){ loading=lazy }
 
-<figcaption markdown>One Feature, three builders. **Node Name** shows seven stories in Mobile Banking (30 points), two in Security (13) and two in Core Platform (8). Mobile's bugs ride along in the same tree.</figcaption>
-</figure>
+    <figcaption markdown>One Feature, three builders. **Node Name** shows seven stories in Mobile Banking (30 points), two in Security (13) and two in Core Platform (8). Mobile's bugs ride along in the same tree.</figcaption>
+    </figure>
 
 <div class="quiz quick" markdown>
 
