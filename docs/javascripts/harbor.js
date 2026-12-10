@@ -720,6 +720,15 @@
     });
   }
 
+  /* ---------- print buttons (course handout) ---------- */
+  function initPrintButtons() {
+    document.querySelectorAll("[data-hp-print]").forEach((b) => {
+      if (b.dataset.hpBound) return;
+      b.dataset.hpBound = "1";
+      b.addEventListener("click", () => window.print());
+    });
+  }
+
   function init() {
     clearTimers();
     const content = document.querySelector(".md-content");
@@ -737,6 +746,7 @@
     initClassRoute();
     bindRouteLinks();
     initKeyTakeaways();
+    initPrintButtons();
   }
 
   if (typeof window.document$ !== "undefined" && window.document$.subscribe) {

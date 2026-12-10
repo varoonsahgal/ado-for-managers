@@ -183,6 +183,7 @@ nav:
       - "Lab 12 · Capstone": day-3/lab-12-capstone.md
   - Resources:
       - resources/index.md
+      - Course Handout: resources/handout.md
       - Query Cookbook: resources/query-cookbook.md
       - Metrics Field Guide: resources/metrics-field-guide.md
       - Templates: resources/templates.md
