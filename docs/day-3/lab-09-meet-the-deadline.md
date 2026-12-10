@@ -149,6 +149,14 @@ A blue line appears under the last story that fits in each sprint, starting with
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Three sprints at one velocity make one budget: 75, 60 or 45 points. Keep a running total down the Story Points column. Which velocity matches Part 1?
 
+    <figure class="hp-shot" data-shot="lab09-hint-forecast-options" markdown>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Stories › View options</span></div>
+
+    ![The View options panel, opened from the sliders icon: Forecasting On, everything else Off, Side Pane Off. The blue banner reads Forecasting based on velocity of 25.](../assets/shots/lab09-hint-forecast-options.png){ loading=lazy }
+
+    <figcaption markdown>**View options** (the sliders icon): **Forecasting** On, everything else Off. Type the velocity in the blue banner. Here five Lab 1 stories still sit above `Card lock and unlock service and API`: move them below it first (step 3).</figcaption>
+    </figure>
+
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     | # | Story | Points | Running total | Sprint 17 line at… |
     |:-:|---|:-:|:-:|---|
@@ -277,6 +285,22 @@ Mobile's points climbed while its story count stayed flat ([Lab 6](../day-2/lab-
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     Multi-select the MVP stories, right-click › **Edit**, **Tags (Add)** `MVP`. Then look for the untagged story inside the MVP block. For #17, look at its Story Points.
+
+    <figure class="hp-shot" data-shot="lab09-hint-context-menu" markdown>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Backlogs › P## Sandbox › Stories · stories selected, right-click</span></div>
+
+    ![Four selected stories and their right-click menu, with Edit and Move to position highlighted.](../assets/shots/lab09-hint-context-menu.png){ loading=lazy }
+
+    <figcaption markdown>Ctrl-click to select several stories, then right-click. **Edit** changes them all at once; **Move to position...** reorders without dragging.</figcaption>
+    </figure>
+
+    <figure class="hp-shot" data-shot="lab09-hint-bulk-tag" markdown>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Right-click › Edit › Edit work items</span></div>
+
+    ![The Edit work items dialog: Field Tags (Add), Value MVP, with the suggestion Use "MVP".](../assets/shots/lab09-hint-bulk-tag.png){ loading=lazy }
+
+    <figcaption markdown>Field **Tags (Add)**, value `MVP`, then **OK**. **Use "MVP"** means the tag is new, so you're creating it.</figcaption>
+    </figure>
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     **The MVP fits.** Drag #5, `Travel notice auto-expiry and reminders` (3 points), to just below #9. The first eight stories are now the MVP, **44 points** inside the 45-point budget: a buffer of about one point, which is effectively none.

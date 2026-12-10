@@ -70,6 +70,22 @@ A **Delivery Plan** lays several teams' backlogs on one sprint calendar and draw
     5. **Fields**: turn on **Show Parent**, **Show Tags** and **Show child rollup data**. **Save**.
     6. Expand every row (the arrow next to **Teams**) and zoom until Sprints 13 to 18 fill the screen.
 
+    <figure class="hp-shot" data-shot="lab07-hint-new-plan" markdown>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Delivery Plans › + New plan</span></div>
+
+    ![The New delivery plan panel: three rows, Mobile Banking, Security and Core Platform, each at Features. Delivery Plans in the left menu, Add team and Create are highlighted.](../assets/shots/lab07-hint-new-plan.png){ loading=lazy }
+
+    <figcaption markdown>Steps 1 and 2: one row per team, each at **Features**. **+ Add team** adds a row; **Create** builds the plan.</figcaption>
+    </figure>
+
+    <figure class="hp-shot" data-shot="lab07-hint-plan-markers" markdown>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Delivery Plans › P## - Fraud Alerts Plan › Settings › Markers</span></div>
+
+    ![Plan settings, Markers tab: PI 4 System Demo on 1/8/2027 and Regulatory exam fieldwork on 1/25/2027. The Fields tab sits just below Markers.](../assets/shots/lab07-hint-plan-markers.png){ loading=lazy }
+
+    <figcaption markdown>Steps 4 and 5: one row per marker, a date and a label. **Fields** is the next tab down. Shown read-only here; on your own plan you can type in the boxes.</figcaption>
+    </figure>
+
     **Expected result:** `Real-Time Fraud Alerts`, in the Mobile Banking row, ends right at your System Demo marker. In the Security row, `Fraud Scoring Engine v2` runs a full sprint past it.
 
 <div class="quiz quick" markdown>
@@ -162,6 +178,14 @@ A conflict compares two end dates and nothing else. How much is needed, why the 
     4. **Filter options**: **Only return items that have matching links**. **Types of links**: **Return selected link types**, ticking only **Predecessor** and **Successor**.
     5. **Column options**: `Work Item Type`, `Title`, `State`, `Node Name`, `Iteration Path`, `Assigned To`, `Tags`.
     6. **Run query**, **Expand all**, and **Save** as `Fraud Alerts dependencies` in `Shared Queries/Training/P##`.
+
+    <figure class="hp-shot" data-shot="lab07-hint-links-query" markdown>
+    <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Queries › + New › New query › Editor</span></div>
+
+    ![The query editor: Query type Work items and direct links, top-level filter Parent = 2123, linked filters at their defaults, Only return items that have matching links, and only Predecessor and Successor ticked.](../assets/shots/lab07-hint-links-query.png){ loading=lazy }
+
+    <figcaption markdown>Steps 2 to 4: **Work items and direct links**, `Parent` `=` `2123` at the top level, linked filters left at their defaults, **Only return items that have matching links**, and only **Predecessor** and **Successor** ticked.</figcaption>
+    </figure>
 
     **Expected result:** **7** of Fraud Alerts' 11 stories at the top level, with **9** linked rows beneath them. Every linked item is another Fraud Alerts story except one: `Card lock and unlock service and API`, Node Name `Digital Accounts`, State `New`, Iteration Path `HarborPoint`: **no sprint at all**. It is a predecessor of `Auto-lock card after a member denies a transaction` (Sprint 16).
 
