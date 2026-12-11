@@ -182,7 +182,7 @@ Red means one thing: the predecessor's end date is later than the successor's. I
     Build a query of every Fraud Alerts story with a **Predecessor** or **Successor** link, the linked item indented underneath, showing each item's team and sprint. Save it as `Fraud Alerts dependencies` in `Shared Queries/Training/P##/`, then find the dependency your plan never showed.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    It's a question about *links*: use **Work items and direct links**, top level `Parent` `=` Fraud Alerts' ID, **Only return items that have matching links**, link types **Predecessor** and **Successor**. Add `Node Name` and `Iteration Path` as columns: ownership and timing are the point.
+    It's a question about *links*: use **Work items and direct links**, top level `Parent` `=` Fraud Alerts' ID, **Only return items that have matching links**, link types **Predecessor** and **Successor**. Add `Node Name` and `Iteration Path` as columns: ownership and timing are the point. (There's no Team field: a work item has an Area Path, and `Node Name`, its last part, names the team.)
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
     1. Open `Real-Time Fraud Alerts` from the plan and note its **ID**.
@@ -202,7 +202,7 @@ Red means one thing: the predecessor's end date is later than the successor's. I
 
     **Expected result:** **16** rows: **7** of Fraud Alerts' 11 stories at the top level, with **9** linked rows beneath them. Every linked item is another Fraud Alerts story except one: `Card lock and unlock service and API`, Node Name `Digital Accounts`, State `New`, Iteration Path `HarborPoint`: **no sprint at all**. It is a predecessor of `Auto-lock card after a member denies a transaction` (Sprint 16).
 
-    **Reading it:** every top-level row is a child of 2123; the other four stories have no Predecessor or Successor link, so **Only return items that have matching links** drops them. An indented row is **linked to** the row above it, not its child: in this query type, indenting means a link. To see which way a link points, add the **Link Type** column. Tick only **Predecessor** to ask "who could block us?", only **Successor** to ask "who could we block?".
+    **Reading it:** every top-level row is a child of 2123; the other four stories have no Predecessor or Successor link, so **Only return items that have matching links** drops them. A Feature's stories can belong to different teams (`Node Name` shows whose), which is why most links here join two Fraud Alerts stories. An indented row is **linked to** the row above it, not its child: in this query type, indenting means a link. To see which way a link points, add the **Link Type** column. Tick only **Predecessor** to ask "who could block us?", only **Successor** to ask "who could we block?".
 
 <figure class="hp-shot" data-shot="lab07-direct-links-query" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Boards › Queries › Shared Queries › Training › P## › Fraud Alerts dependencies</span></div>
@@ -212,7 +212,7 @@ Red means one thing: the predecessor's end date is later than the successor's. I
 <figcaption markdown>One partner belongs to a **fourth team** and has no sprint (`HarborPoint`), so it can never turn red on a plan.</figcaption>
 </figure>
 
-**So what? Fraud Alerts depends on four teams, not three,** and the fourth's story has no sprint, so it can never turn red: the dialog files it under "fine" and no plan draws its line (more in [Lab 9](../day-3/lab-09-meet-the-deadline.md)). The query also sizes the Security dependency: two Mobile stories wait on **one 8-point story**, the risk-score API in Sprint 16, not on all of Fraud Scoring Engine v2.
+**So what? Fraud Alerts depends on four teams, not three,** and the fourth's story has no sprint, so it can never turn red: the dialog files it under "fine" and no plan draws its line (more in [Lab 9](../day-3/lab-09-meet-the-deadline.md)). Its Iteration Path is the root, `HarborPoint`, where a story waits until its team plans it into a sprint: identified, not committed. **The query also shrinks the Security problem:** two Mobile stories wait on **one 8-point story**, the risk-score API in Sprint 16, not on all of Fraud Scoring Engine v2.
 
 <div class="hp-diagram" markdown>
 <p class="hp-diagram__title">Picture to remember<b>A plan draws a line only when all three are true</b></p>

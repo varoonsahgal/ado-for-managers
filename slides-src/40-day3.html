@@ -48,6 +48,17 @@
   <aside class="notes"><p>Five delivery engineers, steady cycle time, reliability 89–100%. This team is forecastable. Instant Card Controls is tagged leadership-ask.</p></aside>
 </section>
 
+<section class="slide chart-paper d3" data-title="Reading the Velocity report" data-part="Day 3 · Setting the Course" data-section="Day 3 · Lab 9 · Meet the Deadline?">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Planned is a day-one snapshot.</h2>
+    <p class="asked">“How can Planned be 26 and Completed 24, with nothing late or incomplete?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/velocity-chart.svg" alt="Sprint 9 for Digital Accounts: Planned 26, Completed 24, Completed late 0, Incomplete 0. Planned counts what was in the sprint on its first day; two points moved out or were re-estimated mid-sprint, so they appear in Planned only. 24 Closed by the last day is the velocity."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Velocity is the <b>Completed</b> bar. A gap with nothing late or incomplete means work left the sprint: ask what moved, and why.</div>
+  </div>
+  <aside class="notes"><p>Four bars, four moments. Planned: what was in the sprint on its first day. Completed: Closed by the last day; that's the velocity. Completed late: Closed after the sprint ended, still assigned to it. Incomplete: still open after it ended.</p><p>So 26 planned and 24 completed with zero late and zero incomplete means about 2 points left the sprint mid-way: moved to another sprint, removed, or re-estimated. Nothing failed; something was re-planned. Five engineers? The wiki's Digital Accounts Availability page lists five delivery engineers (four engineers and a QA engineer); the manager and Product Owner don't count. That's what turns days off into points on the next slide.</p></aside>
+</section>
+
 <section class="slide night d3" data-title="Make a call: can we do all of it?" data-part="Day 3 · Setting the Course" data-section="Day 3 · Lab 9 · Meet the Deadline?">
   <div class="content">
     <div class="eyebrow"><span class="pip"></span>Make a call</div>
@@ -73,9 +84,20 @@
     <div class="eyebrow"><span class="pip"></span>Step 2 · Work out the real capacity · Sprints 15–17</div>
     <h2>75 on paper. About 45 in reality.</h2>
     <div class="chart fill mt" data-chart='{"type":"waterfall","ymax":75,"ticks":[0,25,50,75],"margin":{"b":70},"line":{"value":44,"color":"#c8962e","label":"MVP = 44 pts"},"steps":[{"label":"Sprint 15\nNoah out 3d","value":23.5,"kind":"add"},{"label":"Sprint 16\nholiday + Olivia out","value":17.5,"kind":"add"},{"label":"Sprint 17\nholiday, + Wes","value":24.5,"kind":"add"},{"label":"Gross\ncapacity","value":65.5,"kind":"total","color":"#12355b"},{"label":"Finish Online\nAccount Opening","value":9,"kind":"sub"},{"label":"Finish Spending\nInsights","value":5,"kind":"sub"},{"label":"Bugs + support\n~10%","value":6.5,"kind":"sub"},{"label":"For Card\nControls","value":45,"kind":"total","color":"#0f8b8d"}]}'></div>
-    <p class="small">Paper: 3 sprints × 25 = 75. Reality: 0.5 points per engineer-day, minus who's out and what's committed.</p>
+    <div class="eqn"><span><b>5</b> engineers × <b>10</b> days = <b>50</b> engineer-days</span><i>≈</i><span>a normal sprint's <b>25</b> points</span><i>→</i><span class="k"><b>0.5</b> points per engineer-day</span><i>→</i><span>price each absence on its own line</span></div>
   </div>
   <aside class="notes"><p>S15: 47 engineer-days ≈ 23.5. S16: 2 holiday days for all + Olivia out 5 → 35 days ≈ 17.5. S17: 1 holiday → 22.5, plus new hire Wes ≈ 2 → 24.5. Gross ≈ 65. Then subtract committed work and a bug reserve: ≈ 45, about 15 a sprint.</p><p>Full Card Controls (105 + 4 unknowns) is impossible. The 44-point MVP fits with about one point of buffer, which is no buffer.</p></aside>
+</section>
+
+<section class="slide chart-paper d3" data-title="How the forecast cuts the backlog" data-part="Day 3 · Setting the Course" data-section="Day 3 · Lab 9 · Meet the Deadline?">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>A forecast is a running total, cut into sprints.</h2>
+    <p class="asked">“What's a forecast, and why does the order matter?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/forecast-cut.svg" alt="Nine Card Controls stories in backlog order with a running total. At a velocity of 15, lines fall after story 2 (13 points), story 5 (29) and story 8 (42), so MVP story 9 misses Sprint 17. Moving should-have story 5 below story 9 makes the whole 44-point MVP fit."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>The tool knows three things: <b>backlog order</b>, <b>Story Points</b> and the <b>one velocity</b> you type. Make all three honest.</div>
+  </div>
+  <aside class="notes"><p>Forecasting walks down the Stories backlog in order, adding points, and draws a line where the next story would overflow velocity × sprints: 15, 30, 45. It starts at the sprint after the current one and ignores Iteration Path.</p><p>From class: Why Parents off? The list must be one level of stories, or Features interleave with them. Only stories? Yes: points live on stories; Features and Epics get a forecast by rolling up. Who owns the order? The Product Owner; Priority is a label for triage, and the tools read order. Does a reorder stick after Forecasting is off? Yes: it's a real change, so test in the sandbox. Drag or Move to position: same result.</p></aside>
 </section>
 
 <section class="slide chart-paper d3" data-title="Three velocities, three answers" data-part="Day 3 · Setting the Course" data-section="Day 3 · Lab 9 · Meet the Deadline?">

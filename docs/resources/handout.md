@@ -1,6 +1,6 @@
 ---
 title: Course Handout
-summary: "The course in one printable handout: twelve ideas to keep, the five fields behind every number, the traps that look true, nine screens worth knowing, query, forecast, dependency and metric cheat sheets, how to turn a finding into a decision, and the words in plain English."
+summary: "The course in one printable handout: twelve ideas to keep, the five fields behind every number, the traps that look true, the questions from class answered with diagrams, nine screens worth knowing, query, forecast, dependency and metric cheat sheets, how to turn a finding into a decision, and the words in plain English."
 hide:
   - navigation
   - toc
@@ -18,7 +18,7 @@ hide:
 <a class="hp-btn hp-btn--ghost" href="../field-card/">Your Field Card</a>
 <a class="hp-btn hp-btn--ghost" href="../query-cookbook/">Query Cookbook</a>
 </div>
-<nav class="hp-ho-hero__jump" aria-label="On this page"><a href="#ideas">12 ideas</a><a href="#fields">Five fields</a><a href="#map">Where answers live</a><a href="#traps">Traps</a><a href="#screens">9 screens</a><a href="#queries">Queries</a><a href="#forecast">Forecasts</a><a href="#dependencies">Dependencies</a><a href="#metrics">Metrics</a><a href="#decide">Decisions</a><a href="#words">Words</a><a href="#monday">Your first week</a></nav>
+<nav class="hp-ho-hero__jump" aria-label="On this page"><a href="#ideas">12 ideas</a><a href="#fields">Five fields</a><a href="#map">Where answers live</a><a href="#traps">Traps</a><a href="#asked">Asked in class</a><a href="#screens">9 screens</a><a href="#queries">Queries</a><a href="#forecast">Forecasts</a><a href="#dependencies">Dependencies</a><a href="#metrics">Metrics</a><a href="#decide">Decisions</a><a href="#words">Words</a><a href="#monday">Your first week</a></nav>
 </header>
 
 <section class="hp-ho-sec" id="ideas" markdown>
@@ -215,9 +215,98 @@ hide:
 
 </section>
 
+<section class="hp-ho-sec" id="asked" markdown>
+
+<p class="hp-ho-kicker">5 · Asked in class</p>
+
+## Questions from class, answered
+
+<p class="hp-ho-lede">The questions that came up most while teaching this course, each answered in a few lines, with the lab that shows it.</p>
+
+<div class="hp-ho-faq" markdown>
+
+<div class="hp-ho-faq__group" style="--c:#0f8b8d" markdown>
+
+### :material-speedometer: Velocity and points
+
+<figure class="hp-ho-dgm" markdown>
+
+![Five sprints of Digital Accounts stories stacked by points: 24, 26, 25, 24 and 26 Closed, about 25 a sprint. A story left in Resolved counts zero. Cards define Story Points, velocity and capacity.](../assets/diagrams/velocity.svg)
+
+<figcaption markdown="span">**Velocity is a rate from the past.** Add up what each sprint Closed; the average is the velocity. Capacity adjusts it for the sprints ahead.</figcaption>
+</figure>
+
+<div class="hp-ho-qs">
+<div class="hp-ho-q"><p class="hp-ho-q__q">What is velocity, really?</p><p class="hp-ho-q__a">The Story Points a team <b>Closed</b> in a sprint. Read five or six sprints as a range, never one number: it says what the team usually finishes, not what it can finish next. That's capacity.</p><p class="hp-ho-q__lab">Labs 2 and 9</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Why points, not hours, and who sets them?</p><p class="hp-ho-q__a">The team, together in refinement, sizing each story against its others: 1, 2, 3, 5, 8, 13. A 5 is a 5 whoever builds it, so a team can plan before it knows who. Points are its own currency: never compare two teams'.</p><p class="hp-ho-q__lab">Lab 6</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Planned 26, Completed 24, nothing late or incomplete. Where did 2 go?</p><p class="hp-ho-q__a"><b>Planned</b> is what was in the sprint on its first day. Work moved out, removed or re-estimated mid-sprint counts there and nowhere else. <b>Completed</b> is the velocity; <b>Completed late</b> and <b>Incomplete</b> count only what stayed.</p><p class="hp-ho-q__lab">Lab 9</p></div>
+</div>
+
+</div>
+
+<div class="hp-ho-faq__group" style="--c:#2f6fb0" markdown>
+
+### :material-account-group-outline: Teams and areas
+
+<figure class="hp-ho-dgm" markdown>
+
+![Story 1705 has an Area Path whose last part, Mobile Banking, is its Node Name. It has no Team field. The Mobile Banking team and HarborPoint Team both include that area, so both show it; Security's team doesn't.](../assets/diagrams/team-lens.svg)
+
+<figcaption markdown="span">**A team is a view, not a field.** A story has an Area Path; every team that includes that area shows it. Node Name is the last part of the path.</figcaption>
+</figure>
+
+<div class="hp-ho-qs">
+<div class="hp-ho-q"><p class="hp-ho-q__q">Is there a Team field I can add to a query?</p><p class="hp-ho-q__a">No. A work item has an <b>Area Path</b>; a team is a view over one or more areas plus a sprint calendar. Filter with <code>Area Path</code> <b>Under</b>, and add the <b>Node Name</b> column, the last part of the path, to see the team at a glance.</p><p class="hp-ho-q__lab">Labs 3 and 7</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Why would two teams include the same area?</p><p class="hp-ho-q__a">To see the same work at different altitudes without copying it. HarborPoint Team includes every area; Digital Portfolio includes both digital teams for Priya's Feature view; Mobile Banking includes only its own.</p><p class="hp-ho-q__lab">Lab 1</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Can one Feature's stories belong to different teams?</p><p class="hp-ho-q__a">Yes. The Feature's Area Path says who <b>owns</b> it; each story's says who <b>builds</b> it. Fraud Alerts belongs to Mobile Banking, but its stories are built by Mobile Banking, Security and Core Platform.</p><p class="hp-ho-q__lab">Labs 1 and 7</p></div>
+</div>
+
+</div>
+
+<div class="hp-ho-faq__group" style="--c:#7a4e9e" markdown>
+
+### :material-chart-timeline: Plans and dependencies
+
+<figure class="hp-ho-dgm" markdown>
+
+![A predecessor must land first; its successor waits on it. Each arrow points at the item being waited on. Fine: the push channel in Sprint 14 lands before the push notification in Sprint 15, so the arrow points back in time. Conflict: the risk-score API in Sprint 16 lands after the in-app alert in Sprint 15, so the arrow points forward and the line is red.](../assets/diagrams/pred-succ.svg)
+
+<figcaption markdown="span">**One link, two names.** The arrow always points at what's being waited on. Back in time is fine; **forward** in time means waiting on something that lands later, so the line turns red.</figcaption>
+</figure>
+
+<div class="hp-ho-qs">
+<div class="hp-ho-q"><p class="hp-ho-q__q">How does a plan know two Features are related?</p><p class="hp-ho-q__a">It doesn't guess. Someone created a <b>Predecessor</b> or <b>Successor</b> link on the work items (the <b>Links</b> tab, or <b>Related Work</b>); the plan only draws it.</p><p class="hp-ho-q__lab">Lab 7</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">If two stories are linked, are their Features?</p><p class="hp-ho-q__a">No. Every link is created separately, so a plan at Features level misses story-only dependencies. Going down a level can shrink the problem: Fraud Alerts waits on one 8-point story, not all of a 65-point Feature.</p><p class="hp-ho-q__lab">Lab 7</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Why don't all the arrows face the same way?</p><p class="hp-ho-q__a">Each arrow points at the item being waited on, wherever it sits in time. Pointing back in time is fine. Pointing <b>forward</b> means waiting on something that lands later: that's the red one, with ⊗.</p><p class="hp-ho-q__lab">Lab 7</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Why would a story have no sprint?</p><p class="hp-ho-q__a">It's identified, not committed: it sits at the root Iteration Path until its team plans it into a sprint. With no sprint it has no card, so no line, and it can never turn red. Ask the owning team when.</p><p class="hp-ho-q__lab">Lab 7</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Can I drag cards on my own plan to try things?</p><p class="hp-ho-q__a">Only if you mean it. Every card is the real work item: a drag rewrites its Iteration or Target Date for everyone. “Your plan” only means you own its settings.</p><p class="hp-ho-q__lab">Lab 7</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Why put an exam on a sprint plan?</p><p class="hp-ho-q__a">A <b>marker</b> puts a date that isn't a sprint on the same calendar. It showed that pausing Security's compliance work to help Fraud Alerts would push mandatory work into the exam.</p><p class="hp-ho-q__lab">Lab 7</p></div>
+</div>
+
+</div>
+
+<div class="hp-ho-faq__group" style="--c:#c8962e" markdown>
+
+### :material-sort-ascending: Backlogs, forecasts and queries
+
+<div class="hp-ho-qs">
+<div class="hp-ho-q"><p class="hp-ho-q__q">Who decides backlog order, and why have Priority?</p><p class="hp-ho-q__a">The <b>Product Owner</b> owns the order, and the tools read it: forecasts, plans, sprint planning. Priority is a label for triage and filtering, and five Features can all say 1.</p><p class="hp-ho-q__lab">Labs 1 and 9</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Why turn Parents off to forecast?</p><p class="hp-ho-q__a">The forecast walks one level of stories in order, adding points, so parent rows would break the list. Points live on stories; a Feature is forecast through its stories. A reorder stays after you turn Forecasting off.</p><p class="hp-ho-q__lab">Lab 9</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Where do the capacity numbers come from?</p><p class="hp-ho-q__a">The team's availability page in the wiki lists who delivers (five engineers at Digital Accounts) and who's out. The sprint's <b>Capacity</b> tab holds only what someone typed in, and the forecast never reads it.</p><p class="hp-ho-q__lab">Lab 9</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Why can't a query show a rollup column?</p><p class="hp-ho-q__a">Rollups are computed on <b>backlogs</b> only: add them with the backlog's <b>Column options</b>. A query lists items; it doesn't add up their children.</p><p class="hp-ho-q__lab">Labs 1 and 3</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">Why does <code>State = In Progress</code> return nothing?</p><p class="hp-ho-q__a">In Progress is a state <b>category</b>, not a State. In the Agile process the States are New, Active, Resolved and Closed (and Removed), so query <code>Active</code>.</p><p class="hp-ho-q__lab">Lab 3</p></div>
+<div class="hp-ho-q"><p class="hp-ho-q__q">User Story or Product Backlog Item?</p><p class="hp-ho-q__a">The same level under different processes. Agile, which HarborPoint uses, calls it a User Story; Scrum calls it a Product Backlog Item; Basic calls it an Issue.</p><p class="hp-ho-q__lab">Basics</p></div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
 <section class="hp-ho-sec" id="screens" markdown>
 
-<p class="hp-ho-kicker">5 · See it</p>
+<p class="hp-ho-kicker">6 · See it</p>
 
 ## Nine screens worth knowing
 
@@ -357,11 +446,32 @@ hide:
 
 <section class="hp-ho-sec" id="queries" markdown>
 
-<p class="hp-ho-kicker">6 · Ask it</p>
+<p class="hp-ho-kicker">7 · Ask it</p>
 
 ## Query cheat sheet
 
 <p class="hp-ho-lede">Pick the type by the question, keep it true with macros, say what you mean, and know the slips that make a right-looking query return the wrong rows.</p>
+
+<figure class="hp-ho-dgm hp-ho-qminis" markdown>
+<div class="hp-ho-qminis__row" markdown>
+<div class="hp-ho-qmini" markdown>
+<p class="hp-ho-qmini__t" markdown="span">**Flat list** · every row stands alone</p>
+
+![Four rows, none indented.](../assets/diagrams/query-flat.svg)
+</div>
+<div class="hp-ho-qmini" markdown>
+<p class="hp-ho-qmini__t" markdown="span">**Tree** · indent = **child**</p>
+
+![A Feature row with three story rows indented beneath it: its children.](../assets/diagrams/query-tree.svg)
+</div>
+<div class="hp-ho-qmini" markdown>
+<p class="hp-ho-qmini__t" markdown="span">**Direct links** · indent = **linked**</p>
+
+![A story row with two predecessor rows indented beneath it: linked, not children.](../assets/diagrams/query-links.svg)
+</div>
+</div>
+<figcaption markdown="span">**Same indent, different meaning.** In a tree an indented row is a child of the row above; in a direct-links query it's linked to it, in either direction. Add the **Link Type** column to see which.</figcaption>
+</figure>
 
 <div class="hp-ho-quad" markdown>
 
@@ -417,7 +527,7 @@ hide:
 
 <section class="hp-ho-sec" id="forecast" markdown>
 
-<p class="hp-ho-kicker">7 · Forecast it</p>
+<p class="hp-ho-kicker">8 · Forecast it</p>
 
 ## Velocity and forecasts, plainly
 
@@ -461,6 +571,20 @@ hide:
 
 </div>
 
+<figure class="hp-ho-dgm" markdown>
+
+![Sprint 9 for Digital Accounts: Planned 26, Completed 24, Completed late 0, Incomplete 0. Two points moved out or were re-estimated mid-sprint, so they appear in Planned only.](../assets/diagrams/velocity-chart.svg)
+
+<figcaption markdown="span">**Reading the Velocity report.** Planned is a day-one snapshot; Completed is the velocity. A gap with nothing late or incomplete means work left the sprint: ask what moved.</figcaption>
+</figure>
+
+<figure class="hp-ho-dgm" markdown>
+
+![Card Controls stories in backlog order with a running total. At a velocity of 15, lines fall after story 2 (13 points), story 5 (29) and story 8 (42); MVP story 9 misses Sprint 17.](../assets/diagrams/forecast-cut.svg)
+
+<figcaption markdown="span">**How the forecast cuts the backlog.** A running total in backlog order, cut every 15 points. Order is scope: move “should” #5 below #9 and the whole MVP fits.</figcaption>
+</figure>
+
 <div class="hp-ho-rules" markdown>
 <p markdown="span">:material-eye-off-outline: **What the Forecasting tool doesn't know.** Holidays and days off, work already in progress, the current sprint, which sprint a story is assigned to, and anything unestimated. One velocity, every sprint.</p>
 <p markdown="span">:material-sort-ascending: **Order is scope.** The tool fills sprints from the top of the backlog down. Moving one “should” below the MVP turned a miss into a fit. Reorder only in a sandbox: the new order sticks.</p>
@@ -471,7 +595,7 @@ hide:
 
 <section class="hp-ho-sec" id="dependencies" markdown>
 
-<p class="hp-ho-kicker">8 · Connect it</p>
+<p class="hp-ho-kicker">9 · Connect it</p>
 
 ## Dependencies, plainly
 
@@ -514,11 +638,19 @@ hide:
 
 </div>
 
+<figure class="hp-ho-dgm" markdown>
+
+![Feature 2123, Real-Time Fraud Alerts, has stories built by Mobile Banking, Security and Core Platform. Security's risk-score API in Sprint 16 is the predecessor of two Mobile stories in Sprints 14 and 15. The only link that leaves the Feature is Digital Accounts' card lock API, with no sprint.](../assets/diagrams/fraud-links.svg)
+
+<figcaption markdown="span">**Reading the Fraud Alerts direct-links query.** Most links run between the Feature's own stories, built by three teams. The one that leaves it has no sprint, so no plan ever drew it.</figcaption>
+</figure>
+
+
 </section>
 
 <section class="hp-ho-sec" id="metrics" markdown>
 
-<p class="hp-ho-kicker">9 · Read it</p>
+<p class="hp-ho-kicker">10 · Read it</p>
 
 ## Metrics without being fooled
 
@@ -558,7 +690,7 @@ hide:
 
 <section class="hp-ho-sec" id="decide" markdown>
 
-<p class="hp-ho-kicker">10 · Decide</p>
+<p class="hp-ho-kicker">11 · Decide</p>
 
 ## From finding to decision
 
@@ -607,7 +739,7 @@ hide:
 
 <section class="hp-ho-sec hp-ho-band" id="check" markdown>
 
-<p class="hp-ho-kicker">11 · Before you hit send</p>
+<p class="hp-ho-kicker">12 · Before you hit send</p>
 
 ## Five questions before you quote any number
 
@@ -625,7 +757,7 @@ hide:
 
 <section class="hp-ho-sec" id="words" markdown>
 
-<p class="hp-ho-kicker">12 · Say it plainly</p>
+<p class="hp-ho-kicker">13 · Say it plainly</p>
 
 ## Words you'll hear, in plain English
 
@@ -647,6 +779,9 @@ hide:
 <div class="hp-ho-word"><dt>Orphan work</dt><dd>Stories with no parent Feature. Real effort that no progress report shows.</dd></div>
 <div class="hp-ho-word"><dt>Predecessor · Successor</dt><dd>A link between two items: the predecessor must land first, the successor waits on it.</dd></div>
 <div class="hp-ho-word"><dt>Marker</dt><dd>A labeled date on a Delivery Plan, such as a demo or an exam, that isn't a sprint boundary.</dd></div>
+<div class="hp-ho-word"><dt>Node Name</dt><dd>The last part of an Area Path, such as Mobile Banking. The nearest thing to a Team column in a query.</dd></div>
+<div class="hp-ho-word"><dt>Target Date</dt><dd>A Feature's promised finish. Plans compare Features by it, because a Feature's Iteration is the whole PI.</dd></div>
+<div class="hp-ho-word"><dt>Engineer-day</dt><dd>One person for one working day. Digital Accounts turns 50 into about 25 points, so every absence has a price.</dd></div>
 <div class="hp-ho-word"><dt>WIP · Cycle time</dt><dd>Work in progress: started, not finished. Cycle time: days from start to done. More WIP, slower everything.</dd></div>
 </dl>
 </div>
@@ -655,7 +790,7 @@ hide:
 
 <section class="hp-ho-sec" id="monday" markdown>
 
-<p class="hp-ho-kicker">13 · Back in your own harbor</p>
+<p class="hp-ho-kicker">14 · Back in your own harbor</p>
 
 ## Your first week back
 

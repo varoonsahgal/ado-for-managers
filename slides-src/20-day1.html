@@ -319,29 +319,27 @@
 
 <section class="slide chart-paper d1" data-title="Pick the query type for the question" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Three query types</div>
+    <div class="eyebrow"><span class="pip"></span>Three query types · what the indent means</div>
     <h2>Pick the query type for the question</h2>
-    <div class="grid3 mt-l lenses">
-      <div class="card accent" style="--c:var(--navy)"><svg class="icon" style="--c:var(--navy)"><use href="#i-bars"/></svg><span class="tag" style="color:var(--navy)">Flat list</span><h3>"How many? Which ones?"</h3><p>The only type you can <b>chart</b>.</p></div>
-      <div class="card accent" style="--c:var(--teal)"><svg class="icon"><use href="#i-layers"/></svg><span class="tag">Tree of work items</span><h3>"What does this work serve?"</h3><p>Features with their child stories.</p></div>
-      <div class="card accent" style="--c:var(--coral)"><svg class="icon" style="--c:var(--coral)"><use href="#i-link"/></svg><span class="tag" style="color:var(--coral)">Work items and direct links</span><h3>"What's linked, or missing?"</h3><p>Orphans and empty Features: <b>no link</b>.</p></div>
+    <div class="grid3 mt lenses qtypes">
+      <div class="card accent" style="--c:var(--navy)"><span class="tag" style="color:var(--navy)">Flat list</span><h3>"How many? Which ones?"</h3><img class="qmini" src="../assets/diagrams/query-flat.svg" alt="Four rows, none indented."><p>Every row stands alone. The only type you can <b>chart</b>.</p></div>
+      <div class="card accent" style="--c:var(--teal)"><span class="tag">Tree of work items</span><h3>"What does it serve?"</h3><img class="qmini" src="../assets/diagrams/query-tree.svg" alt="A Feature row with three story rows indented beneath it."><p>Indent = <b>child</b>. Features with their stories.</p></div>
+      <div class="card accent" style="--c:var(--coral)"><span class="tag" style="color:var(--coral)">Work items and direct links</span><h3>"What's linked, or missing?"</h3><img class="qmini" src="../assets/diagrams/query-links.svg" alt="A story row with two linked predecessor rows indented beneath it."><p>Indent = <b>linked</b>, either way. Or find <b>no link</b>.</p></div>
     </div>
-    <div class="callout key mt-l" style="font-size:28px"><b class="t">Busy is not bought</b>A flat count shows how busy a team was. A tree by Feature shows what the work bought.</div>
+    <div class="callout key mt slim" style="font-size:26px"><b class="t">Busy is not bought</b>A flat count shows how busy a team was. A tree by Feature shows what the work bought.</div>
   </div>
-  <aside class="notes"><p>In the toolkit, 02, 04, 05 and 08 are flat lists; 01 and 03 are trees; 06, 06b (orphan work) and 07 (empty Features) use direct links, with "Only return items that do not have matching links".</p></aside>
+  <aside class="notes"><p>Why a tree for "what is my team working on, by Feature"? Only a tree nests each story under the Feature it serves. A flat list can't show "serves", and direct links is for asking what's linked, or missing a link.</p><p>The indent means different things: in a tree it's a child; in a direct-links query it's any link, in either direction (Lab 7 reads one). In the toolkit, 02, 04, 05 and 08 are flat lists; 01 and 03 are trees; 06, 06b (orphan work) and 07 (empty Features) use direct links, with "Only return items that do not have matching links".</p></aside>
 </section>
 
 <section class="slide reefy d1" data-title="Reef: @CurrentIteration picks a sprint" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
   <div class="content">
     <div class="eyebrow"><svg class="icon sm" style="--c:#ff9c86"><use href="#i-reef"/></svg>Reef ahead</div>
     <h2><code style="font-size:.9em">@CurrentIteration</code> picks a sprint, not a team.</h2>
-    <div class="grid2 mt-l">
-      <div class="card"><h3>What it does</h3><p>Finds the current sprint on <b>one team's calendar</b>. It doesn't filter by team.</p></div>
-      <div class="card"><h3>What to do</h3><p>Pair it with an <b>Area Path</b> clause. Check whose calendar the team parameter reads.</p></div>
-    </div>
-    <div class="callout mt" style="--c:#ff9c86; background:rgba(255,255,255,.08); color:#f6e6e1"><b class="t">The cost of getting it wrong</b>A "my team, this sprint" query that silently returns every team's work, or the wrong sprint.</div>
+    <p class="asked">“Why does <code>@CurrentIteration</code> add a box for a team?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/two-questions.svg" alt="The @CurrentIteration team box answers when: it reads one team's calendar to find Sprint 14. Alone it returns Sprint 14 for every team. Only an Area Path Under clause answers whose."></div>
+    <div class="callout slim" style="--c:#ff9c86; background:rgba(255,255,255,.08); color:#f6e6e1"><b class="t">The cost of getting it wrong</b>A "my team, this sprint" query that silently returns every team's work, or the wrong sprint.</div>
   </div>
-  <aside class="notes"><p>HarborPoint's teams share one set of sprints, so the team parameter only says whose calendar to read. A team whose calendar doesn't include today's sprint uses its next sprint as current. After Save as, check the team parameter: copies keep the original team. Macros beat typed sprints (Lab 11 shows what a typed sprint does to a dashboard).</p></aside>
+  <aside class="notes"><p>Two questions, two clauses. The team box answers <i>when</i>: it reads that team's calendar to find the current sprint. HarborPoint's teams share one set of sprints, so it filters nothing. Only Area Path Under answers <i>whose</i>.</p><p>A team whose calendar doesn't include today's sprint uses its next sprint as current. After Save as, check the team parameter: copies keep the original team. <code>@CurrentIteration - 1</code> is last sprint, <code>+ 1</code> next. Macros beat typed sprints (Lab 11 shows what a typed sprint does to a dashboard).</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="Which Features are at risk?" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
@@ -369,6 +367,25 @@
     </div>
   </div>
   <aside class="notes"><p>The full query also fences out the sandboxes: Area Path Not Under HarborPoint\Training. Use +21, not +30: it's stable for every course day. The result is a shortlist, not a verdict: a filter only finds what people remembered to record, so triage before you forward. Nearly done: Spending Insights, Lobby Check-In and Unified Notification Service. The data problem, Agent Knowledge Base, foreshadows Lab 11. The Compliance Feature is Audit Evidence Automation.</p></aside>
+</section>
+
+<section class="slide chart-paper d1" data-title="When a query looks wrong" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Wrong rows? Check these first.</h2>
+    <p class="asked">“I filtered on State = In Progress and got zero rows.”</p>
+    <table class="t tight mt-s" style="font-size:19px">
+      <tr><th style="width:31%">What you see</th><th style="width:30%">Usually</th><th>Fix</th></tr>
+      <tr><td>Stories never nest under their Features</td><td>The wrong <b>Type of tree</b></td><td><b>Parent/Child</b>. Other types follow other links.</td></tr>
+      <tr><td>Every Feature in the project, sprint or not</td><td>Matching the top level first</td><td><b>Match linked work items first</b></td></tr>
+      <tr><td>A team's work is missing</td><td><code>Area Path =</code></td><td><b>Under</b> also catches the areas below</td></tr>
+      <tr class="hot"><td><code>State = In Progress</code> matches nothing</td><td>In Progress is a <b>category</b>, not a State</td><td>Use <code>Active</code></td></tr>
+      <tr><td>No Progress or rollup column</td><td>Rollups live on <b>backlogs</b> only</td><td>Use the backlog's Column options</td></tr>
+      <tr><td>Wrong sprint, or every team's sprint</td><td>The team box, or no Area clause</td><td>Add Area Path Under. <code>± 1</code> for last or next sprint</td></tr>
+    </table>
+    <div class="callout key slim mt-s"><b class="t">Takeaway</b>Read the rows before you forward the number. Then test any zero by flipping the operator.</div>
+  </div>
+  <aside class="notes"><p>Every row here is a question from class. Lab 3's full-solution hint has the first four as "Not 3 and 14?". Can AI write the query for you? An AI assistant can draft WIQL, the text behind every query (Lab 3's "Under the hood" boxes show it), but you still have to read the rows: every slip above produces believable results.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="The queries nobody writes" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">

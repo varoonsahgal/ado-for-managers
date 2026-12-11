@@ -57,7 +57,7 @@ Start from history. Digital Accounts' **Velocity** report (**Backlogs** › **An
 <figcaption markdown>Five completed sprints: **24, 26, 25, 24, 26**. Average Velocity: **25**.</figcaption>
 </figure>
 
-But 25 assumes all five engineers are present, and these three sprints have a holiday, a vacation, an absence and a new hire. **Capacity** is what's left once you subtract who's out and what else is promised.
+But 25 assumes all five delivery engineers (the team's availability page, step 1 below, lists them) are present, and these three sprints have a holiday, a vacation, an absence and a new hire. **Capacity** is what's left once you subtract who's out and what else is promised.
 
 !!! predict "Make a call"
     Guess **how many points Card Controls will get** across Sprints 15 to 17, and whether Dana's request is **late, tight or out of reach**.

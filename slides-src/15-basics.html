@@ -123,6 +123,17 @@
   <aside class="notes"><p>Area Path decides which team's backlog an item shows up on. Iteration Path decides which sprint, or which PI, it's planned for.</p><p>Owning isn't building: a Feature's area is its owning team, while its stories can sit in other teams' areas. Lab 1 shows a Feature built by three teams.</p></aside>
 </section>
 
+<section class="slide chart-paper" data-title="No Team field: a team is a view" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The addresses">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>There's no Team field. A team is a view.</h2>
+    <p class="asked">“Is there a Team column I can add to a query?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/team-lens.svg" alt="Story 1705 has an Area Path, HarborPoint\Digital\Mobile Banking, whose last part, Mobile Banking, is its Node Name. It has no Team field. The Mobile Banking team and HarborPoint Team both include that area, so both show the story; Security's team doesn't."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>In a query, <b>Area Path Under</b> says whose work, and the <b>Node Name</b> column shows the team at a glance.</div>
+  </div>
+  <aside class="notes"><p>A work item belongs to an Area Path. A team is a saved selection of areas plus a sprint calendar, so there's no Team field to add as a column. Node Name, the last part of the Area Path, is the nearest thing; Lab 7's dependency query uses it.</p><p>Why can several teams include the same area? To see work at different altitudes without copying it. HarborPoint Team (Ruth's) includes every area below HarborPoint; Digital Portfolio (Priya's) includes Digital with its sub-areas, at Epic and Feature level. Delivery teams include only their own area.</p><p>This is also why the team box on <code>@CurrentIteration</code> doesn't filter by team: it only picks whose calendar to read. Lab 3 builds on it.</p></aside>
+</section>
+
 <section class="slide chart-paper" data-title="The calendar" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The addresses">
   <div class="content">
     <div class="eyebrow"><span class="pip"></span>Iterations: where we are in time</div>
@@ -195,6 +206,28 @@
     <div class="callout insight mt-l"><b class="t">Keep this in mind all week</b>Every number in Azure DevOps is built from fields people fill in: estimates, states, links. When those are wrong, so is the number.</div>
   </div>
   <aside class="notes"><p>Definitions only. Lab 2 shows what velocity can and can't tell you, Lab 6 compares the metrics, and Lab 9 turns capacity into a forecast.</p><p>Not shown in class: each number is taught again in the lab that uses it. The six-minute basics block is three slides: Everything is a work item, Area Path and Iteration Path, and States: what counts as done.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="Velocity in one picture" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The views">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Velocity is a rate from the past.</h2>
+    <p class="asked">“What is velocity, again?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/velocity.svg" alt="Five sprints of Digital Accounts stories stacked by points: 24, 26, 25, 24 and 26 Closed, about 25 a sprint. A story left in Resolved counts zero. Cards define Story Points, velocity and capacity."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Velocity says how much a team usually finishes. <b>Capacity</b> says how much it can finish next. Plan with capacity.</div>
+  </div>
+  <aside class="notes"><p>The question people ask most, so give it a whole slide. Each column is one sprint: the stories the team Closed, stacked by their points. The dashed block is a story left in Resolved at sprint end: it counts zero. The dotted line, about 25, is the velocity.</p><p>Story Points: why not hours? A 5 is a 5 whoever picks it up, so a team can plan before it knows who. Who sets them? The team, together, in refinement. Never the manager, and never compared across teams.</p><p>Velocity looks backward. Capacity looks forward: velocity times sprints, minus holidays, time off and work already promised. Lab 9 turns 75 on paper into about 45.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="Which field moves which number" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The views">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Fix the field, not the chart.</h2>
+    <p class="asked">“If I fix a story's Area Path, does the Epic's percentage change?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/fields.svg" alt="Five fields wired to the numbers they drive. Progress bars read Parent, State and Story Points. Whose backlog reads Area Path. Sprints and plans read Iteration Path. Velocity reads Area Path, Iteration Path, State and Story Points. Forecast lines read Story Points and backlog order."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>No. Progress bars read <b>Parent</b>, <b>State</b> and <b>Story Points</b>. A wrong area hides work from a team; a wrong parent moves it to the wrong Feature.</div>
+  </div>
+  <aside class="notes"><p>Follow the wires into Feature and Epic progress: Parent, State and Story Points. Area Path isn't one of them, so fixing an area changes who sees the story, and whose velocity it counts in, but not the percentage.</p><p>Two more from class. A story parented straight to an Epic moves the Epic but no Feature: Azure DevOps allows it, so check for it. A blank estimate counts as zero: the Feature looks further along than it is.</p></aside>
 </section>
 
 <section class="slide night" data-title="Your turn: find it in HarborPoint" data-part="Azure DevOps basics" data-section="Azure DevOps basics · Your turn">

@@ -184,6 +184,28 @@
   <aside class="notes"><p>Real-Time Fraud Alerts: Mobile Banking depends on Security's risk-score API, and on Core Platform's push channel.</p></aside>
 </section>
 
+<section class="slide chart-paper d2" data-title="A plan is a window, not a copy" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>A plan is a window, not a copy.</h2>
+    <p class="asked">“If I drag a card on my plan, does it change for everyone?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/plan-window.svg" alt="Three team backlogs feed three plan rows. Fraud Alerts ends at the PI 4 System Demo marker; Fraud Scoring Engine v2 ends a sprint later, so their link is red. Unified Notification Service ends in Sprint 15, a fine black link. Exam fieldwork starts Sprint 18."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Rows come from team backlogs, lines from links people already made, markers from you. <b>Look, don't drag.</b></div>
+  </div>
+  <aside class="notes"><p>Three questions from class, one picture. Where do the cards come from? Each row is one team's backlog at one level, so a Feature appears when its team's row is on the plan; you don't add Features one by one. Where do the lines come from? Links someone already made on the work items: the plan only draws them. What does a drag do? It writes the real Iteration or Target Date, for everyone. "Your plan" only means you own its settings.</p><p>Markers carry the dates that aren't sprints. Zoom out to see a whole PI, or months. No + Add marker button? You're in someone else's plan: the HarborPoint Program Plan opens read-only.</p></aside>
+</section>
+
+<section class="slide chart-paper d2" data-title="Predecessor and successor" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Two names for one link.</h2>
+    <p class="asked">“Why don't all the arrows on the plan face the same way?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/pred-succ.svg" alt="A predecessor must land first; the successor waits on it. Fine: the push channel in Sprint 14 lands before the push notification in Sprint 15, so the arrow points back in time. Conflict: the risk-score API in Sprint 16 lands after the in-app alert in Sprint 15, so the arrow points forward and the line is red."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Each arrow points at what's being waited on, wherever it sits. Pointing <b>forward</b> in time means waiting on something later: <b>red</b>.</div>
+  </div>
+  <aside class="notes"><p>Predecessor: must land first. Successor: waits on it. One link, read from either end: Fraud Scoring Engine v2 is Fraud Alerts' predecessor, and Fraud Alerts is its successor.</p><p>It's a link, not a field: there's no Predecessor box on the form. Find it on the Links tab or under Related Work. In the Dependencies dialog each arrow points at the predecessor, so the arrows face whichever way time runs between the two. Equal end dates don't count as a conflict.</p></aside>
+</section>
+
 <section class="slide chart-paper d2" data-title="Read the red line" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
   <div class="content">
     <div class="eyebrow"><span class="pip"></span>One calendar first</div>
@@ -199,6 +221,28 @@
     </div>
   </div>
   <aside class="notes"><p>Build your own plan with Mobile Banking, Security and Core Platform rows, with System Demo and exam fieldwork markers.</p></aside>
+</section>
+
+<section class="slide chart-paper d2" data-title="The exam marker" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>The exam marker rules out the easy fix.</h2>
+    <p class="asked">“What does the exam marker have to do with Fraud Alerts?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/exam-marker.svg" alt="Security's row: Fraud Scoring Engine v2 runs to the end of Sprint 17; Audit Evidence Automation and Access Review Automation run to the end of Sprint 18, past the start of exam fieldwork. Pausing them for a sprint pushes them into Sprint 19."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Put every date nobody can move on the plan as a marker. Then "just pause the other work" shows its cost before anyone suggests it.</div>
+  </div>
+  <aside class="notes"><p>The obvious fix in the room is "Security pauses compliance for a sprint and builds our API". The marker answers it: both compliance Features are still running when examiners arrive at the start of Sprint 18. A pause pushes mandatory work further into the exam, so it trades Fraud Alerts' date for a regulatory one.</p><p>That's why Part 4's options name Simone: she owns both priorities.</p></aside>
+</section>
+
+<section class="slide chart-paper d2" data-title="Two altitudes, two sets of links" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Story links don't roll up.</h2>
+    <p class="asked">“Does a story dependency create the Feature dependency?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/two-altitudes.svg" alt="Feature rows compare Target Dates: Fraud Alerts targets Sprint 16 and Fraud Scoring Engine v2, 65 points, Sprint 17. Story rows compare sprint end dates: two Mobile stories in Sprints 14 and 15 wait on one 8-point Security story in Sprint 16. The two sets of links were made separately."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Each altitude has its own links and its own date. The Feature line says <b>all of it, Sprint 17</b>. The story links say <b>one 8-point story, Sprint 16</b>.</div>
+  </div>
+  <aside class="notes"><p>No: linking two stories never links their Features, and the Feature link was created separately. So a plan at Features level misses any dependency that exists only between stories.</p><p>Why two kinds of date? A Feature sits on a whole PI, so its Iteration end date is the PI's last day for every Feature and says nothing: compare Target Dates. A story sits in one sprint: compare its sprint's end date.</p><p>This is the Security finding: Mobile isn't waiting on all of Fraud Scoring Engine v2, only on one API story. Narrower means options.</p></aside>
 </section>
 
 <section class="slide night d2" data-title="Make a call: how many teams?" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
@@ -223,19 +267,24 @@
 
 <section class="slide chart-paper d2" data-title="Drop below the waterline" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Two altitudes</div>
-    <h2>The real handoff is narrower. That means options.</h2>
-    <table class="t mt" style="font-size:21px">
-      <tr><th>Predecessor</th><th>→ Successor</th><th>Status</th></tr>
-      <tr class="hot"><td>Risk score API · <b>Security</b> · Sprint 16</td><td>Confirm or deny · Mobile · <b>Sprint 14</b>, blocked</td><td><span class="pillr red">2 sprints early</span></td></tr>
-      <tr class="hot"><td>Risk score API · Security · Sprint 16</td><td>In-app alert · Mobile · Sprint 15</td><td><span class="pillr red">conflict</span></td></tr>
-      <tr><td>Decision feedback · Security · Sprint 16</td><td>Auto-lock card · Mobile · Sprint 16</td><td><span class="pillr amber">same sprint</span></td></tr>
-      <tr class="ok"><td>Push channel · <b>Core Platform</b> · Sprint 14</td><td>Push notification · Mobile · Sprint 15</td><td><span class="pillr green">ok</span></td></tr>
-      <tr><td>Card lock API · <b>Digital Accounts</b> · <i>no sprint</i></td><td>Auto-lock card · Mobile · Sprint 16</td><td><span class="pillr grey">invisible</span></td></tr>
-    </table>
-    <div class="callout reef mt"><b class="t">No line is not no risk</b>Pair every plan with a direct-links query.</div>
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>One Feature, three builders, one outsider.</h2>
+    <p class="asked">“Fraud Alerts has stories that belong to other teams?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/fraud-links.svg" alt="Feature 2123, Real-Time Fraud Alerts, owned by Mobile Banking, has stories built by Mobile Banking, Security and Core Platform. Security's risk-score API in Sprint 16 is the predecessor of two Mobile stories in Sprints 14 and 15, both conflicts. The only link that leaves the Feature is Digital Accounts' card lock API, which has no sprint."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>A Feature's stories can belong to several teams (<b>Node Name</b> shows whose). Watch the link that leaves it.</div>
   </div>
-  <aside class="notes"><p>The Feature line says Fraud Alerts waits for all of Fraud Scoring Engine v2, a 65-point Feature ending in Sprint 17. The story links say it waits for one 8-point story, the risk-score API, in Sprint 16.</p><p>Plans draw only Predecessor/Successor links between dated items on the plan, so the fourth team never appears. The confirm/deny UI is already built; it lacks only the API. That's why contract-first is a real option.</p></aside>
+  <aside class="notes"><p>Yes: a Feature is one outcome, and each story's Area Path says which team builds it. Fraud Alerts' own stories belong to Mobile Banking, Security and Core Platform, so most of its links run between sibling stories. That's what "every linked item is another Fraud Alerts story except one" means.</p><p>The Feature line says Fraud Alerts waits for all of Fraud Scoring Engine v2, a 65-point Feature ending in Sprint 17. The story links say it waits for one 8-point story, the risk-score API, in Sprint 16, and two Mobile stories are scheduled before it. The confirm/deny UI is already built; it lacks only the API. That's why contract-first is a real option.</p><p>Reading the query: a top-level row is a child of 2123; an indented row is linked to it, not its child. Add the Link Type column to see which way.</p></aside>
+</section>
+
+<section class="slide chart-paper d2" data-title="No sprint, no line" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>No sprint, no card, no line, never red.</h2>
+    <p class="asked">“Why would a story have no sprint?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/no-sprint.svg" alt="Story 1760, Digital Accounts' card lock API, sits at the root Iteration Path, HarborPoint: identified, not committed. It is the predecessor of 1707, auto-lock card, in Sprint 16. A plan draws a line only with a link, both teams on the plan and both items dated; 1760 has only the link."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Ask the owning team <b>when</b>, put its row on the plan, and date the item. Until then the risk is real and invisible.</div>
+  </div>
+  <aside class="notes"><p>A story nobody has planned sits at the root, HarborPoint, until its team plans it into a sprint. This one is State New: identified and linked, not committed. Usual causes: another team asked for it and the owner hasn't refined or ranked it yet, or nobody owns the ask.</p><p>Consequences: no card on any plan, so no line; the Dependencies dialog files it under fine; no sprint counts it. Pair every plan with a direct-links query showing Node Name and Iteration Path. The same story turns up again in Lab 9: it's the first story of Instant Card Controls.</p></aside>
 </section>
 
 <section class="slide reefy d2" data-title="Bottlenecks are unmade decisions" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">

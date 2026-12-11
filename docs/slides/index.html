@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="deck.css?v=2fbdd6e49e">
+<link rel="stylesheet" href="deck.css?v=2b8e6b47ea">
 </head>
 <body>
 
@@ -548,6 +548,17 @@
   <aside class="notes"><p>Area Path decides which team's backlog an item shows up on. Iteration Path decides which sprint, or which PI, it's planned for.</p><p>Owning isn't building: a Feature's area is its owning team, while its stories can sit in other teams' areas. Lab 1 shows a Feature built by three teams.</p></aside>
 </section>
 
+<section class="slide chart-paper" data-title="No Team field: a team is a view" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The addresses">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>There's no Team field. A team is a view.</h2>
+    <p class="asked">“Is there a Team column I can add to a query?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/team-lens.svg" alt="Story 1705 has an Area Path, HarborPoint\Digital\Mobile Banking, whose last part, Mobile Banking, is its Node Name. It has no Team field. The Mobile Banking team and HarborPoint Team both include that area, so both show the story; Security's team doesn't."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>In a query, <b>Area Path Under</b> says whose work, and the <b>Node Name</b> column shows the team at a glance.</div>
+  </div>
+  <aside class="notes"><p>A work item belongs to an Area Path. A team is a saved selection of areas plus a sprint calendar, so there's no Team field to add as a column. Node Name, the last part of the Area Path, is the nearest thing; Lab 7's dependency query uses it.</p><p>Why can several teams include the same area? To see work at different altitudes without copying it. HarborPoint Team (Ruth's) includes every area below HarborPoint; Digital Portfolio (Priya's) includes Digital with its sub-areas, at Epic and Feature level. Delivery teams include only their own area.</p><p>This is also why the team box on <code>@CurrentIteration</code> doesn't filter by team: it only picks whose calendar to read. Lab 3 builds on it.</p></aside>
+</section>
+
 <section class="slide chart-paper" data-title="The calendar" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The addresses">
   <div class="content">
     <div class="eyebrow"><span class="pip"></span>Iterations: where we are in time</div>
@@ -620,6 +631,28 @@
     <div class="callout insight mt-l"><b class="t">Keep this in mind all week</b>Every number in Azure DevOps is built from fields people fill in: estimates, states, links. When those are wrong, so is the number.</div>
   </div>
   <aside class="notes"><p>Definitions only. Lab 2 shows what velocity can and can't tell you, Lab 6 compares the metrics, and Lab 9 turns capacity into a forecast.</p><p>Not shown in class: each number is taught again in the lab that uses it. The six-minute basics block is three slides: Everything is a work item, Area Path and Iteration Path, and States: what counts as done.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="Velocity in one picture" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The views">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Velocity is a rate from the past.</h2>
+    <p class="asked">“What is velocity, again?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/velocity.svg" alt="Five sprints of Digital Accounts stories stacked by points: 24, 26, 25, 24 and 26 Closed, about 25 a sprint. A story left in Resolved counts zero. Cards define Story Points, velocity and capacity."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Velocity says how much a team usually finishes. <b>Capacity</b> says how much it can finish next. Plan with capacity.</div>
+  </div>
+  <aside class="notes"><p>The question people ask most, so give it a whole slide. Each column is one sprint: the stories the team Closed, stacked by their points. The dashed block is a story left in Resolved at sprint end: it counts zero. The dotted line, about 25, is the velocity.</p><p>Story Points: why not hours? A 5 is a 5 whoever picks it up, so a team can plan before it knows who. Who sets them? The team, together, in refinement. Never the manager, and never compared across teams.</p><p>Velocity looks backward. Capacity looks forward: velocity times sprints, minus holidays, time off and work already promised. Lab 9 turns 75 on paper into about 45.</p></aside>
+</section>
+
+<section class="slide chart-paper" data-title="Which field moves which number" data-part="Azure DevOps basics" data-section="Azure DevOps basics · The views">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Fix the field, not the chart.</h2>
+    <p class="asked">“If I fix a story's Area Path, does the Epic's percentage change?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/fields.svg" alt="Five fields wired to the numbers they drive. Progress bars read Parent, State and Story Points. Whose backlog reads Area Path. Sprints and plans read Iteration Path. Velocity reads Area Path, Iteration Path, State and Story Points. Forecast lines read Story Points and backlog order."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>No. Progress bars read <b>Parent</b>, <b>State</b> and <b>Story Points</b>. A wrong area hides work from a team; a wrong parent moves it to the wrong Feature.</div>
+  </div>
+  <aside class="notes"><p>Follow the wires into Feature and Epic progress: Parent, State and Story Points. Area Path isn't one of them, so fixing an area changes who sees the story, and whose velocity it counts in, but not the percentage.</p><p>Two more from class. A story parented straight to an Epic moves the Epic but no Feature: Azure DevOps allows it, so check for it. A blank estimate counts as zero: the Feature looks further along than it is.</p></aside>
 </section>
 
 <section class="slide night" data-title="Your turn: find it in HarborPoint" data-part="Azure DevOps basics" data-section="Azure DevOps basics · Your turn">
@@ -994,29 +1027,27 @@
 
 <section class="slide chart-paper d1" data-title="Pick the query type for the question" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Three query types</div>
+    <div class="eyebrow"><span class="pip"></span>Three query types · what the indent means</div>
     <h2>Pick the query type for the question</h2>
-    <div class="grid3 mt-l lenses">
-      <div class="card accent" style="--c:var(--navy)"><svg class="icon" style="--c:var(--navy)"><use href="#i-bars"/></svg><span class="tag" style="color:var(--navy)">Flat list</span><h3>"How many? Which ones?"</h3><p>The only type you can <b>chart</b>.</p></div>
-      <div class="card accent" style="--c:var(--teal)"><svg class="icon"><use href="#i-layers"/></svg><span class="tag">Tree of work items</span><h3>"What does this work serve?"</h3><p>Features with their child stories.</p></div>
-      <div class="card accent" style="--c:var(--coral)"><svg class="icon" style="--c:var(--coral)"><use href="#i-link"/></svg><span class="tag" style="color:var(--coral)">Work items and direct links</span><h3>"What's linked, or missing?"</h3><p>Orphans and empty Features: <b>no link</b>.</p></div>
+    <div class="grid3 mt lenses qtypes">
+      <div class="card accent" style="--c:var(--navy)"><span class="tag" style="color:var(--navy)">Flat list</span><h3>"How many? Which ones?"</h3><img class="qmini" src="../assets/diagrams/query-flat.svg" alt="Four rows, none indented."><p>Every row stands alone. The only type you can <b>chart</b>.</p></div>
+      <div class="card accent" style="--c:var(--teal)"><span class="tag">Tree of work items</span><h3>"What does it serve?"</h3><img class="qmini" src="../assets/diagrams/query-tree.svg" alt="A Feature row with three story rows indented beneath it."><p>Indent = <b>child</b>. Features with their stories.</p></div>
+      <div class="card accent" style="--c:var(--coral)"><span class="tag" style="color:var(--coral)">Work items and direct links</span><h3>"What's linked, or missing?"</h3><img class="qmini" src="../assets/diagrams/query-links.svg" alt="A story row with two linked predecessor rows indented beneath it."><p>Indent = <b>linked</b>, either way. Or find <b>no link</b>.</p></div>
     </div>
-    <div class="callout key mt-l" style="font-size:28px"><b class="t">Busy is not bought</b>A flat count shows how busy a team was. A tree by Feature shows what the work bought.</div>
+    <div class="callout key mt slim" style="font-size:26px"><b class="t">Busy is not bought</b>A flat count shows how busy a team was. A tree by Feature shows what the work bought.</div>
   </div>
-  <aside class="notes"><p>In the toolkit, 02, 04, 05 and 08 are flat lists; 01 and 03 are trees; 06, 06b (orphan work) and 07 (empty Features) use direct links, with "Only return items that do not have matching links".</p></aside>
+  <aside class="notes"><p>Why a tree for "what is my team working on, by Feature"? Only a tree nests each story under the Feature it serves. A flat list can't show "serves", and direct links is for asking what's linked, or missing a link.</p><p>The indent means different things: in a tree it's a child; in a direct-links query it's any link, in either direction (Lab 7 reads one). In the toolkit, 02, 04, 05 and 08 are flat lists; 01 and 03 are trees; 06, 06b (orphan work) and 07 (empty Features) use direct links, with "Only return items that do not have matching links".</p></aside>
 </section>
 
 <section class="slide reefy d1" data-title="Reef: @CurrentIteration picks a sprint" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
   <div class="content">
     <div class="eyebrow"><svg class="icon sm" style="--c:#ff9c86"><use href="#i-reef"/></svg>Reef ahead</div>
     <h2><code style="font-size:.9em">@CurrentIteration</code> picks a sprint, not a team.</h2>
-    <div class="grid2 mt-l">
-      <div class="card"><h3>What it does</h3><p>Finds the current sprint on <b>one team's calendar</b>. It doesn't filter by team.</p></div>
-      <div class="card"><h3>What to do</h3><p>Pair it with an <b>Area Path</b> clause. Check whose calendar the team parameter reads.</p></div>
-    </div>
-    <div class="callout mt" style="--c:#ff9c86; background:rgba(255,255,255,.08); color:#f6e6e1"><b class="t">The cost of getting it wrong</b>A "my team, this sprint" query that silently returns every team's work, or the wrong sprint.</div>
+    <p class="asked">“Why does <code>@CurrentIteration</code> add a box for a team?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/two-questions.svg" alt="The @CurrentIteration team box answers when: it reads one team's calendar to find Sprint 14. Alone it returns Sprint 14 for every team. Only an Area Path Under clause answers whose."></div>
+    <div class="callout slim" style="--c:#ff9c86; background:rgba(255,255,255,.08); color:#f6e6e1"><b class="t">The cost of getting it wrong</b>A "my team, this sprint" query that silently returns every team's work, or the wrong sprint.</div>
   </div>
-  <aside class="notes"><p>HarborPoint's teams share one set of sprints, so the team parameter only says whose calendar to read. A team whose calendar doesn't include today's sprint uses its next sprint as current. After Save as, check the team parameter: copies keep the original team. Macros beat typed sprints (Lab 11 shows what a typed sprint does to a dashboard).</p></aside>
+  <aside class="notes"><p>Two questions, two clauses. The team box answers <i>when</i>: it reads that team's calendar to find the current sprint. HarborPoint's teams share one set of sprints, so it filters nothing. Only Area Path Under answers <i>whose</i>.</p><p>A team whose calendar doesn't include today's sprint uses its next sprint as current. After Save as, check the team parameter: copies keep the original team. <code>@CurrentIteration - 1</code> is last sprint, <code>+ 1</code> next. Macros beat typed sprints (Lab 11 shows what a typed sprint does to a dashboard).</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="Which Features are at risk?" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
@@ -1044,6 +1075,25 @@
     </div>
   </div>
   <aside class="notes"><p>The full query also fences out the sandboxes: Area Path Not Under HarborPoint\Training. Use +21, not +30: it's stable for every course day. The result is a shortlist, not a verdict: a filter only finds what people remembered to record, so triage before you forward. Nearly done: Spending Insights, Lobby Check-In and Unified Notification Service. The data problem, Agent Knowledge Base, foreshadows Lab 11. The Compliance Feature is Audit Evidence Automation.</p></aside>
+</section>
+
+<section class="slide chart-paper d1" data-title="When a query looks wrong" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Wrong rows? Check these first.</h2>
+    <p class="asked">“I filtered on State = In Progress and got zero rows.”</p>
+    <table class="t tight mt-s" style="font-size:19px">
+      <tr><th style="width:31%">What you see</th><th style="width:30%">Usually</th><th>Fix</th></tr>
+      <tr><td>Stories never nest under their Features</td><td>The wrong <b>Type of tree</b></td><td><b>Parent/Child</b>. Other types follow other links.</td></tr>
+      <tr><td>Every Feature in the project, sprint or not</td><td>Matching the top level first</td><td><b>Match linked work items first</b></td></tr>
+      <tr><td>A team's work is missing</td><td><code>Area Path =</code></td><td><b>Under</b> also catches the areas below</td></tr>
+      <tr class="hot"><td><code>State = In Progress</code> matches nothing</td><td>In Progress is a <b>category</b>, not a State</td><td>Use <code>Active</code></td></tr>
+      <tr><td>No Progress or rollup column</td><td>Rollups live on <b>backlogs</b> only</td><td>Use the backlog's Column options</td></tr>
+      <tr><td>Wrong sprint, or every team's sprint</td><td>The team box, or no Area clause</td><td>Add Area Path Under. <code>± 1</code> for last or next sprint</td></tr>
+    </table>
+    <div class="callout key slim mt-s"><b class="t">Takeaway</b>Read the rows before you forward the number. Then test any zero by flipping the operator.</div>
+  </div>
+  <aside class="notes"><p>Every row here is a question from class. Lab 3's full-solution hint has the first four as "Not 3 and 14?". Can AI write the query for you? An AI assistant can draft WIQL, the text behind every query (Lab 3's "Under the hood" boxes show it), but you still have to read the rows: every slip above produces believable results.</p></aside>
 </section>
 
 <section class="slide chart-paper d1" data-title="The queries nobody writes" data-part="Day 1 · Charting the Waters" data-section="Day 1 · Lab 3 · Query Toolkit">
@@ -1415,6 +1465,28 @@
   <aside class="notes"><p>Real-Time Fraud Alerts: Mobile Banking depends on Security's risk-score API, and on Core Platform's push channel.</p></aside>
 </section>
 
+<section class="slide chart-paper d2" data-title="A plan is a window, not a copy" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>A plan is a window, not a copy.</h2>
+    <p class="asked">“If I drag a card on my plan, does it change for everyone?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/plan-window.svg" alt="Three team backlogs feed three plan rows. Fraud Alerts ends at the PI 4 System Demo marker; Fraud Scoring Engine v2 ends a sprint later, so their link is red. Unified Notification Service ends in Sprint 15, a fine black link. Exam fieldwork starts Sprint 18."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Rows come from team backlogs, lines from links people already made, markers from you. <b>Look, don't drag.</b></div>
+  </div>
+  <aside class="notes"><p>Three questions from class, one picture. Where do the cards come from? Each row is one team's backlog at one level, so a Feature appears when its team's row is on the plan; you don't add Features one by one. Where do the lines come from? Links someone already made on the work items: the plan only draws them. What does a drag do? It writes the real Iteration or Target Date, for everyone. "Your plan" only means you own its settings.</p><p>Markers carry the dates that aren't sprints. Zoom out to see a whole PI, or months. No + Add marker button? You're in someone else's plan: the HarborPoint Program Plan opens read-only.</p></aside>
+</section>
+
+<section class="slide chart-paper d2" data-title="Predecessor and successor" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Two names for one link.</h2>
+    <p class="asked">“Why don't all the arrows on the plan face the same way?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/pred-succ.svg" alt="A predecessor must land first; the successor waits on it. Fine: the push channel in Sprint 14 lands before the push notification in Sprint 15, so the arrow points back in time. Conflict: the risk-score API in Sprint 16 lands after the in-app alert in Sprint 15, so the arrow points forward and the line is red."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Each arrow points at what's being waited on, wherever it sits. Pointing <b>forward</b> in time means waiting on something later: <b>red</b>.</div>
+  </div>
+  <aside class="notes"><p>Predecessor: must land first. Successor: waits on it. One link, read from either end: Fraud Scoring Engine v2 is Fraud Alerts' predecessor, and Fraud Alerts is its successor.</p><p>It's a link, not a field: there's no Predecessor box on the form. Find it on the Links tab or under Related Work. In the Dependencies dialog each arrow points at the predecessor, so the arrows face whichever way time runs between the two. Equal end dates don't count as a conflict.</p></aside>
+</section>
+
 <section class="slide chart-paper d2" data-title="Read the red line" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
   <div class="content">
     <div class="eyebrow"><span class="pip"></span>One calendar first</div>
@@ -1430,6 +1502,28 @@
     </div>
   </div>
   <aside class="notes"><p>Build your own plan with Mobile Banking, Security and Core Platform rows, with System Demo and exam fieldwork markers.</p></aside>
+</section>
+
+<section class="slide chart-paper d2" data-title="The exam marker" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>The exam marker rules out the easy fix.</h2>
+    <p class="asked">“What does the exam marker have to do with Fraud Alerts?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/exam-marker.svg" alt="Security's row: Fraud Scoring Engine v2 runs to the end of Sprint 17; Audit Evidence Automation and Access Review Automation run to the end of Sprint 18, past the start of exam fieldwork. Pausing them for a sprint pushes them into Sprint 19."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Put every date nobody can move on the plan as a marker. Then "just pause the other work" shows its cost before anyone suggests it.</div>
+  </div>
+  <aside class="notes"><p>The obvious fix in the room is "Security pauses compliance for a sprint and builds our API". The marker answers it: both compliance Features are still running when examiners arrive at the start of Sprint 18. A pause pushes mandatory work further into the exam, so it trades Fraud Alerts' date for a regulatory one.</p><p>That's why Part 4's options name Simone: she owns both priorities.</p></aside>
+</section>
+
+<section class="slide chart-paper d2" data-title="Two altitudes, two sets of links" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Story links don't roll up.</h2>
+    <p class="asked">“Does a story dependency create the Feature dependency?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/two-altitudes.svg" alt="Feature rows compare Target Dates: Fraud Alerts targets Sprint 16 and Fraud Scoring Engine v2, 65 points, Sprint 17. Story rows compare sprint end dates: two Mobile stories in Sprints 14 and 15 wait on one 8-point Security story in Sprint 16. The two sets of links were made separately."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Each altitude has its own links and its own date. The Feature line says <b>all of it, Sprint 17</b>. The story links say <b>one 8-point story, Sprint 16</b>.</div>
+  </div>
+  <aside class="notes"><p>No: linking two stories never links their Features, and the Feature link was created separately. So a plan at Features level misses any dependency that exists only between stories.</p><p>Why two kinds of date? A Feature sits on a whole PI, so its Iteration end date is the PI's last day for every Feature and says nothing: compare Target Dates. A story sits in one sprint: compare its sprint's end date.</p><p>This is the Security finding: Mobile isn't waiting on all of Fraud Scoring Engine v2, only on one API story. Narrower means options.</p></aside>
 </section>
 
 <section class="slide night d2" data-title="Make a call: how many teams?" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
@@ -1454,19 +1548,24 @@
 
 <section class="slide chart-paper d2" data-title="Drop below the waterline" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Two altitudes</div>
-    <h2>The real handoff is narrower. That means options.</h2>
-    <table class="t mt" style="font-size:21px">
-      <tr><th>Predecessor</th><th>→ Successor</th><th>Status</th></tr>
-      <tr class="hot"><td>Risk score API · <b>Security</b> · Sprint 16</td><td>Confirm or deny · Mobile · <b>Sprint 14</b>, blocked</td><td><span class="pillr red">2 sprints early</span></td></tr>
-      <tr class="hot"><td>Risk score API · Security · Sprint 16</td><td>In-app alert · Mobile · Sprint 15</td><td><span class="pillr red">conflict</span></td></tr>
-      <tr><td>Decision feedback · Security · Sprint 16</td><td>Auto-lock card · Mobile · Sprint 16</td><td><span class="pillr amber">same sprint</span></td></tr>
-      <tr class="ok"><td>Push channel · <b>Core Platform</b> · Sprint 14</td><td>Push notification · Mobile · Sprint 15</td><td><span class="pillr green">ok</span></td></tr>
-      <tr><td>Card lock API · <b>Digital Accounts</b> · <i>no sprint</i></td><td>Auto-lock card · Mobile · Sprint 16</td><td><span class="pillr grey">invisible</span></td></tr>
-    </table>
-    <div class="callout reef mt"><b class="t">No line is not no risk</b>Pair every plan with a direct-links query.</div>
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>One Feature, three builders, one outsider.</h2>
+    <p class="asked">“Fraud Alerts has stories that belong to other teams?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/fraud-links.svg" alt="Feature 2123, Real-Time Fraud Alerts, owned by Mobile Banking, has stories built by Mobile Banking, Security and Core Platform. Security's risk-score API in Sprint 16 is the predecessor of two Mobile stories in Sprints 14 and 15, both conflicts. The only link that leaves the Feature is Digital Accounts' card lock API, which has no sprint."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>A Feature's stories can belong to several teams (<b>Node Name</b> shows whose). Watch the link that leaves it.</div>
   </div>
-  <aside class="notes"><p>The Feature line says Fraud Alerts waits for all of Fraud Scoring Engine v2, a 65-point Feature ending in Sprint 17. The story links say it waits for one 8-point story, the risk-score API, in Sprint 16.</p><p>Plans draw only Predecessor/Successor links between dated items on the plan, so the fourth team never appears. The confirm/deny UI is already built; it lacks only the API. That's why contract-first is a real option.</p></aside>
+  <aside class="notes"><p>Yes: a Feature is one outcome, and each story's Area Path says which team builds it. Fraud Alerts' own stories belong to Mobile Banking, Security and Core Platform, so most of its links run between sibling stories. That's what "every linked item is another Fraud Alerts story except one" means.</p><p>The Feature line says Fraud Alerts waits for all of Fraud Scoring Engine v2, a 65-point Feature ending in Sprint 17. The story links say it waits for one 8-point story, the risk-score API, in Sprint 16, and two Mobile stories are scheduled before it. The confirm/deny UI is already built; it lacks only the API. That's why contract-first is a real option.</p><p>Reading the query: a top-level row is a child of 2123; an indented row is linked to it, not its child. Add the Link Type column to see which way.</p></aside>
+</section>
+
+<section class="slide chart-paper d2" data-title="No sprint, no line" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>No sprint, no card, no line, never red.</h2>
+    <p class="asked">“Why would a story have no sprint?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/no-sprint.svg" alt="Story 1760, Digital Accounts' card lock API, sits at the root Iteration Path, HarborPoint: identified, not committed. It is the predecessor of 1707, auto-lock card, in Sprint 16. A plan draws a line only with a link, both teams on the plan and both items dated; 1760 has only the link."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Ask the owning team <b>when</b>, put its row on the plan, and date the item. Until then the risk is real and invisible.</div>
+  </div>
+  <aside class="notes"><p>A story nobody has planned sits at the root, HarborPoint, until its team plans it into a sprint. This one is State New: identified and linked, not committed. Usual causes: another team asked for it and the owner hasn't refined or ranked it yet, or nobody owns the ask.</p><p>Consequences: no card on any plan, so no line; the Dependencies dialog files it under fine; no sprint counts it. Pair every plan with a direct-links query showing Node Name and Iteration Path. The same story turns up again in Lab 9: it's the first story of Instant Card Controls.</p></aside>
 </section>
 
 <section class="slide reefy d2" data-title="Bottlenecks are unmade decisions" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 7 · Cross-Team Bottleneck">
@@ -1695,6 +1794,17 @@
   <aside class="notes"><p>Five delivery engineers, steady cycle time, reliability 89–100%. This team is forecastable. Instant Card Controls is tagged leadership-ask.</p></aside>
 </section>
 
+<section class="slide chart-paper d3" data-title="Reading the Velocity report" data-part="Day 3 · Setting the Course" data-section="Day 3 · Lab 9 · Meet the Deadline?">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>Planned is a day-one snapshot.</h2>
+    <p class="asked">“How can Planned be 26 and Completed 24, with nothing late or incomplete?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/velocity-chart.svg" alt="Sprint 9 for Digital Accounts: Planned 26, Completed 24, Completed late 0, Incomplete 0. Planned counts what was in the sprint on its first day; two points moved out or were re-estimated mid-sprint, so they appear in Planned only. 24 Closed by the last day is the velocity."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>Velocity is the <b>Completed</b> bar. A gap with nothing late or incomplete means work left the sprint: ask what moved, and why.</div>
+  </div>
+  <aside class="notes"><p>Four bars, four moments. Planned: what was in the sprint on its first day. Completed: Closed by the last day; that's the velocity. Completed late: Closed after the sprint ended, still assigned to it. Incomplete: still open after it ended.</p><p>So 26 planned and 24 completed with zero late and zero incomplete means about 2 points left the sprint mid-way: moved to another sprint, removed, or re-estimated. Nothing failed; something was re-planned. Five engineers? The wiki's Digital Accounts Availability page lists five delivery engineers (four engineers and a QA engineer); the manager and Product Owner don't count. That's what turns days off into points on the next slide.</p></aside>
+</section>
+
 <section class="slide night d3" data-title="Make a call: can we do all of it?" data-part="Day 3 · Setting the Course" data-section="Day 3 · Lab 9 · Meet the Deadline?">
   <div class="content">
     <div class="eyebrow"><span class="pip"></span>Make a call</div>
@@ -1720,9 +1830,20 @@
     <div class="eyebrow"><span class="pip"></span>Step 2 · Work out the real capacity · Sprints 15–17</div>
     <h2>75 on paper. About 45 in reality.</h2>
     <div class="chart fill mt" data-chart='{"type":"waterfall","ymax":75,"ticks":[0,25,50,75],"margin":{"b":70},"line":{"value":44,"color":"#c8962e","label":"MVP = 44 pts"},"steps":[{"label":"Sprint 15\nNoah out 3d","value":23.5,"kind":"add"},{"label":"Sprint 16\nholiday + Olivia out","value":17.5,"kind":"add"},{"label":"Sprint 17\nholiday, + Wes","value":24.5,"kind":"add"},{"label":"Gross\ncapacity","value":65.5,"kind":"total","color":"#12355b"},{"label":"Finish Online\nAccount Opening","value":9,"kind":"sub"},{"label":"Finish Spending\nInsights","value":5,"kind":"sub"},{"label":"Bugs + support\n~10%","value":6.5,"kind":"sub"},{"label":"For Card\nControls","value":45,"kind":"total","color":"#0f8b8d"}]}'></div>
-    <p class="small">Paper: 3 sprints × 25 = 75. Reality: 0.5 points per engineer-day, minus who's out and what's committed.</p>
+    <div class="eqn"><span><b>5</b> engineers × <b>10</b> days = <b>50</b> engineer-days</span><i>≈</i><span>a normal sprint's <b>25</b> points</span><i>→</i><span class="k"><b>0.5</b> points per engineer-day</span><i>→</i><span>price each absence on its own line</span></div>
   </div>
   <aside class="notes"><p>S15: 47 engineer-days ≈ 23.5. S16: 2 holiday days for all + Olivia out 5 → 35 days ≈ 17.5. S17: 1 holiday → 22.5, plus new hire Wes ≈ 2 → 24.5. Gross ≈ 65. Then subtract committed work and a bug reserve: ≈ 45, about 15 a sprint.</p><p>Full Card Controls (105 + 4 unknowns) is impossible. The 44-point MVP fits with about one point of buffer, which is no buffer.</p></aside>
+</section>
+
+<section class="slide chart-paper d3" data-title="How the forecast cuts the backlog" data-part="Day 3 · Setting the Course" data-section="Day 3 · Lab 9 · Meet the Deadline?">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
+    <h2>A forecast is a running total, cut into sprints.</h2>
+    <p class="asked">“What's a forecast, and why does the order matter?”</p>
+    <div class="dgm-fill"><img src="../assets/diagrams/forecast-cut.svg" alt="Nine Card Controls stories in backlog order with a running total. At a velocity of 15, lines fall after story 2 (13 points), story 5 (29) and story 8 (42), so MVP story 9 misses Sprint 17. Moving should-have story 5 below story 9 makes the whole 44-point MVP fit."></div>
+    <div class="callout key slim"><b class="t">Takeaway</b>The tool knows three things: <b>backlog order</b>, <b>Story Points</b> and the <b>one velocity</b> you type. Make all three honest.</div>
+  </div>
+  <aside class="notes"><p>Forecasting walks down the Stories backlog in order, adding points, and draws a line where the next story would overflow velocity × sprints: 15, 30, 45. It starts at the sprint after the current one and ignores Iteration Path.</p><p>From class: Why Parents off? The list must be one level of stories, or Features interleave with them. Only stories? Yes: points live on stories; Features and Epics get a forecast by rolling up. Who owns the order? The Product Owner; Priority is a label for triage, and the tools read order. Does a reorder stick after Forecasting is off? Yes: it's a real change, so test in the sandbox. Drag or Move to position: same result.</p></aside>
 </section>
 
 <section class="slide chart-paper d3" data-title="Three velocities, three answers" data-part="Day 3 · Setting the Course" data-section="Day 3 · Lab 9 · Meet the Deadline?">
@@ -2220,6 +2341,38 @@
     </div>
   </div>
   <aside class="notes"><p>These are the "one thing" lines from every lab, also collected on the Field Card in Resources. Ask each participant to pick the one they'll act on first.</p></aside>
+</section>
+
+<section class="slide sandy" data-title="Looks true, isn't (1 of 2)" data-part="Fair winds" data-section="Fair winds">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Key takeaways · 1 of 2</div>
+    <h2>Twelve things that look true, and aren't</h2>
+    <div class="traps6 mt">
+      <div class="trap"><p class="says">“It's 80% done, so it's nearly there.”</p><p class="is">The bar counts closed points, not time. Check which sprints the last 20% sits in, its state and who has it: two Features at 80% can have opposite futures.</p><p class="lab">Lab 2</p></div>
+      <div class="trap"><p class="says">“Velocity is up, so we're delivering.”</p><p class="is">Velocity counts points closed, not what they moved. In Sprint 13, 23 of Mobile Banking's 44 points, 52%, served no Feature at all.</p><p class="lab">Labs 2 and 3</p></div>
+      <div class="trap"><p class="says">“Points went up, so they got faster.”</p><p class="is">Rising points over a flat count of stories is inflation, not speed. Switch the Velocity report to <b>Count of Work Items</b>: both should tell the same story.</p><p class="lab">Lab 6</p></div>
+      <div class="trap"><p class="says">“Priority 1 tells us what comes first.”</p><p class="is">All five open Priority 1 Features said 1. Priority finds candidates; backlog order is the real ranking, and someone should own it.</p><p class="lab">Labs 1 and 3</p></div>
+      <div class="trap"><p class="says">“The query says eight Features are at risk.”</p><p class="is">A query is a shortlist. Of eight, three were real risks, one was a data problem, one was unknowable and three were probably fine.</p><p class="lab">Lab 3</p></div>
+      <div class="trap"><p class="says">“I set <code>@CurrentIteration</code> to my team, so it's my team's work.”</p><p class="is">The team box only picks which sprint is current. Only the Area Path clause says whose work. Drop it and every team's sprint comes back.</p><p class="lab">Lab 3</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>Each of these caught somebody in class, and every one sounds reasonable in a meeting. Read a quote aloud and let the room say what's wrong with it before anyone reads the answer below it. The same twelve are in the Course Handout, section 4.</p></aside>
+</section>
+
+<section class="slide sandy" data-title="Looks true, isn't (2 of 2)" data-part="Fair winds" data-section="Fair winds">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Key takeaways · 2 of 2</div>
+    <h2>…and six more</h2>
+    <div class="traps6 mt">
+      <div class="trap"><p class="says">“No red lines on the plan, so no risk.”</p><p class="is">A plan draws only links someone made, between dated items on the plan. Fraud Alerts' fourth team had no row and its story no sprint, so no line, ever.</p><p class="lab">Lab 7</p></div>
+      <div class="trap"><p class="says">“The red line means it's one sprint late.”</p><p class="is">It proves only that two end dates disagree. The real handoff was one 8-point story, not the whole 65-point Feature.</p><p class="lab">Lab 7</p></div>
+      <div class="trap"><p class="says">“It's my plan, so I can drag things around.”</p><p class="is">Plan cards are the real work items: a drag changes the date for everyone. Reordering a backlog to test a forecast is just as real.</p><p class="lab">Labs 7 and 9</p></div>
+      <div class="trap"><p class="says">“Ask them to stretch.”</p><p class="is">Security's plans grew from 24 to 36 points while it kept completing 20 to 22. Pressure creates carry-over, not capacity.</p><p class="lab">Lab 7</p></div>
+      <div class="trap"><p class="says">“They average 25, so 75 in three sprints.”</p><p class="is">Velocity is the rate for a normal sprint. After a holiday, a vacation and work already committed, Card Controls had about 45.</p><p class="lab">Lab 9</p></div>
+      <div class="trap"><p class="says">“The forecast lines say it fits.”</p><p class="is">The tool assumes one velocity every sprint and skips the current sprint, in-progress work and unsized stories. It believes what you type.</p><p class="lab">Lab 9</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>Labs 7 and 9 supply most of these: the plan, the forecast and the dates. Ask: which of these have you heard in the last month?</p></aside>
 </section>
 
 <section class="slide night" data-title="Back in your own harbor" data-part="Fair winds" data-section="Fair winds">
