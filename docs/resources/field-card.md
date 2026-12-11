@@ -198,14 +198,14 @@ field_card: true
 <p class="hp-fc__label">Key takeaways</p>
 
 - **Choose the argument first.** Escalate a risk only when a priority is at stake, the evidence holds up and someone senior must decide.
-- **Every widget points at a decision.** Keep the executive view small, and give every number a threshold or a baseline.
+- **Every widget points at a decision.** A widget is a live window on a query: keep the view small, and give every number a threshold or a baseline.
 - **Answer first, in members' words.** "Members are finding defects in production" moves an Executive Committee; "42 open bugs" doesn't.
 - **One decision, one name.** Every ask names one person who can say yes or no.
 - **Someone owns the picture.** A dashboard decays unless a weekly review refreshes it and moves dependent dates when one date moves.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Put the bottom line on the page.** Add a dated **Markdown** panel to the dashboard your sponsor opens: bottom line, decisions needed, thresholds. Refresh it weekly.
+1. **Put the bottom line on the page.** Add a dated **Markdown** panel to the dashboard your sponsor opens: bottom line, decisions needed, how to read the colors. Refresh it weekly.
 2. **Make bad news the default color** on a Query Tile that tracks a problem, with one rule that turns it green at 0.
 3. **Check how your loudest chart is made.** Look in a recent sprint for finished items not **Closed**, or with no Story Points.
 

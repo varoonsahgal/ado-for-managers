@@ -250,7 +250,7 @@ hide:
 
 <figure class="hp-ho-dgm" markdown>
 
-![Story 1705 has an Area Path whose last part, Mobile Banking, is its Node Name. It has no Team field. The Mobile Banking team and HarborPoint Team both include that area, so both show it; Security's team doesn't.](../assets/diagrams/team-lens.svg)
+![Story 2456 has an Area Path whose last part, Mobile Banking, is its Node Name. It has no Team field. The Mobile Banking team and HarborPoint Team both include that area, so both show it; Security's team doesn't.](../assets/diagrams/team-lens.svg)
 
 <figcaption markdown="span">**A team is a view, not a field.** A story has an Area Path; every team that includes that area shows it. Node Name is the last part of the path.</figcaption>
 </figure>

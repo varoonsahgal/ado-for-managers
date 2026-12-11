@@ -52,7 +52,7 @@ Lab 5's dashboard raises the day's three questions: which team needs help (Lab 6
 
 ## Before you start
 
-- **Bring your Day 1 work.** Labs 5 and 8 reuse your `Shared Queries/Training/P##/` toolkit from [Lab 3](../day-1/lab-03-query-toolkit.md). Lab 5 has fallback queries if you skipped it.
+- **Bring your Day 1 work.** Lab 5 reuses your `Shared Queries/Training/P##/` toolkit from [Lab 3](../day-1/lab-03-query-toolkit.md), with fallback queries if you skipped it. Lab 8 starts from an empty dashboard and builds its own queries.
 - **Dashboards are public in the project.** Everyone can see yours, so name it `P## - …` and keep it tidy.
 - **Delivery Plans are live.** On any plan, select cards, but never drag them.
 

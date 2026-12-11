@@ -39,7 +39,7 @@ Your queries yesterday were exactly right. Now I'd like to stop asking for them.
 
 - **Everyone can view** project dashboards, so build as if Dana will open yours. Choose a team *inside each widget*; never change a team's own settings.
 - **From Lab 3:** `04 Features at risk` and `06 Orphan work`. Skipped Lab 3? Part 3 has fallbacks.
-- **Time-box:** 30 minutes: Parts 1–3 hands-on, then your instructor demos Part 4 (5 minutes); add its widgets after class. Parts 5 and 6 are Extra knots; Lab 8 has a fallback if you skip Part 5.
+- **Time-box:** 30 minutes: Parts 1–3 hands-on, then your instructor demos Part 4 (5 minutes); add its widgets after class. Parts 5 and 6 are Extra knots; Lab 8 builds its executive dashboard from an empty page, so skipping Part 5 costs you nothing there.
 
 ## Part 1 — Start with questions, not widgets
 

@@ -553,7 +553,7 @@
     <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
     <h2>There's no Team field. A team is a view.</h2>
     <p class="asked">“Is there a Team column I can add to a query?”</p>
-    <div class="dgm-fill"><img src="../assets/diagrams/team-lens.svg" alt="Story 1705 has an Area Path, HarborPoint\Digital\Mobile Banking, whose last part, Mobile Banking, is its Node Name. It has no Team field. The Mobile Banking team and HarborPoint Team both include that area, so both show the story; Security's team doesn't."></div>
+    <div class="dgm-fill"><img src="../assets/diagrams/team-lens.svg" alt="Story 2456 has an Area Path, HarborPoint\Digital\Mobile Banking, whose last part, Mobile Banking, is its Node Name. It has no Team field. The Mobile Banking team and HarborPoint Team both include that area, so both show the story; Security's team doesn't."></div>
     <div class="callout key slim"><b class="t">Takeaway</b>In a query, <b>Area Path Under</b> says whose work, and the <b>Node Name</b> column shows the team at a glance.</div>
   </div>
   <aside class="notes"><p>A work item belongs to an Area Path. A team is a saved selection of areas plus a sprint calendar, so there's no Team field to add as a column. Node Name, the last part of the Area Path, is the nearest thing; Lab 7's dependency query uses it.</p><p>Why can several teams include the same area? To see work at different altitudes without copying it. HarborPoint Team (Ruth's) includes every area below HarborPoint; Digital Portfolio (Priya's) includes Digital with its sub-areas, at Epic and Feature level. Delivery teams include only their own area.</p><p>This is also why the team box on <code>@CurrentIteration</code> doesn't filter by team: it only picks whose calendar to read. Lab 3 builds on it.</p></aside>
@@ -1323,7 +1323,7 @@
       </div>
     </div>
   </div>
-  <aside class="notes"><p>What stays on the manager's page: both Velocity widgets, the Sprint 14 burndown, the CFD and Cycle Time. Velocity side by side on an exec page invites the cross-team comparison you warned against yesterday.</p><p>The header is the only place <b>you</b> say what the numbers mean. This Part is an Extra knot; Lab 8 has a fallback if participants skip it.</p></aside>
+  <aside class="notes"><p>What stays on the manager's page: both Velocity widgets, the Sprint 14 burndown, the CFD and Cycle Time. Velocity side by side on an exec page invites the cross-team comparison you warned against yesterday.</p><p>The header is the only place <b>you</b> say what the numbers mean. This Part is an Extra knot; Lab 8 builds its executive dashboard from an empty page, so skipping it costs nothing.</p></aside>
 </section>
 
 <section class="slide sandy d2" data-title="Lab 5 · Key takeaways" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 5 · Command Center">
@@ -1562,7 +1562,7 @@
     <div class="eyebrow"><span class="pip"></span>Clear the fog</div>
     <h2>No sprint, no card, no line, never red.</h2>
     <p class="asked">“Why would a story have no sprint?”</p>
-    <div class="dgm-fill"><img src="../assets/diagrams/no-sprint.svg" alt="Story 1760, Digital Accounts' card lock API, sits at the root Iteration Path, HarborPoint: identified, not committed. It is the predecessor of 1707, auto-lock card, in Sprint 16. A plan draws a line only with a link, both teams on the plan and both items dated; 1760 has only the link."></div>
+    <div class="dgm-fill"><img src="../assets/diagrams/no-sprint.svg" alt="Story 2511, Digital Accounts' card lock API, sits at the root Iteration Path, HarborPoint: identified, not committed. It is the predecessor of 2458, auto-lock card, in Sprint 16. A plan draws a line only with a link, both teams on the plan and both items dated; 2511 has only the link."></div>
     <div class="callout key slim"><b class="t">Takeaway</b>Ask the owning team <b>when</b>, put its row on the plan, and date the item. Until then the risk is real and invisible.</div>
   </div>
   <aside class="notes"><p>A story nobody has planned sits at the root, HarborPoint, until its team plans it into a sprint. This one is State New: identified and linked, not committed. Usual causes: another team asked for it and the owner hasn't refined or ranked it yet, or nobody owns the ask.</p><p>Consequences: no card on any plan, so no line; the Dependencies dialog files it under fine; no sprint counts it. Pair every plan with a direct-links query showing Node Name and Iteration Path. The same story turns up again in Lab 9: it's the first story of Instant Card Controls.</p></aside>
@@ -1648,17 +1648,19 @@
   <aside class="notes"><p>A good risk has a priority at stake, evidence that holds up, and a decision someone senior can make. Member Support's chart looks scarier than either risk: finished stories were left in Resolved, and one Closed story has no Story Points. Lab 11 on Day 3 proves it.</p></aside>
 </section>
 
-<section class="slide chart-paper d2" data-title="From metric to member" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
+<section class="slide chart-paper d2" data-title="Dashboards in two minutes" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
   <div class="content">
-    <div class="eyebrow"><span class="pip"></span>Translate before you write</div>
-    <h2>Executives don't think in Story Points.</h2>
-    <div class="mt" style="display:grid; gap:18px">
-      <div class="row" style="align-items:center; gap:24px"><div class="card grow" style="padding:20px 26px"><p style="font-size:24px"><b style="color:var(--ink)">42 open bugs, 3 Critical, 4 at P1</b></p></div><svg style="width:60px;height:36px;color:var(--brass)"><use href="#i-arrow"/></svg><div class="card grow" style="padding:20px 26px; background:#fdf6e6"><p style="font-size:24px; color:var(--ink)">Members are finding defects in production, including a deposit failure nobody owns yet.</p></div></div>
-      <div class="row" style="align-items:center; gap:24px"><div class="card grow" style="padding:20px 26px"><p style="font-size:24px"><b style="color:var(--ink)">Fraud Alerts 4% done</b></p></div><svg style="width:60px;height:36px;color:var(--brass)"><use href="#i-arrow"/></svg><div class="card grow" style="padding:20px 26px; background:#fdf6e6"><p style="font-size:24px; color:var(--ink)">Every sprint without it, members learn about fraud from their statement, not their phone.</p></div></div>
-      <div class="row" style="align-items:center; gap:24px"><div class="card grow" style="padding:20px 26px"><p style="font-size:24px"><b style="color:var(--ink)">71% of plan delivered</b></p></div><svg style="width:60px;height:36px;color:var(--brass)"><use href="#i-arrow"/></svg><div class="card grow" style="padding:20px 26px; background:#fdf6e6"><p style="font-size:24px; color:var(--ink)">Every Mobile date is about 30% optimistic.</p></div></div>
+    <div class="eyebrow"><span class="pip"></span>Dashboards in two minutes</div>
+    <h2>A dashboard is gauges, not the engine.</h2>
+    <div class="grid4 mt-l">
+      <div class="card accent" style="--c:var(--teal)"><svg class="icon"><use href="#i-filter"/></svg><h3>Query: the wiring</h3><p>A saved question, asked again every time the page opens.</p></div>
+      <div class="card accent" style="--c:var(--red)"><svg class="icon" style="--c:var(--red)"><use href="#i-bolt"/></svg><h3>Query Tile: a warning light</h3><p>"How many?" Red by default, green only when fixed.</p></div>
+      <div class="card accent" style="--c:var(--navy)"><svg class="icon" style="--c:var(--navy)"><use href="#i-chart"/></svg><h3>Chart, Burndown: gauges</h3><p>"How is it split?" and "Which way is it heading?"</p></div>
+      <div class="card accent" style="--c:var(--brass)"><svg class="icon" style="--c:var(--brass)"><use href="#i-msg"/></svg><h3>Markdown: your note</h3><p>"So what?" The bottom line and the asks, in words.</p></div>
     </div>
+    <div class="callout insight mt-l"><b class="t">A widget stores nothing</b>Fix a query and every widget on it is fixed. Break it and they're all wrong together.</div>
   </div>
-  <aside class="notes"><p>About 45% of Mobile bugs since Sprint 11 are tagged escaped-defect.</p></aside>
+  <aside class="notes"><p>Lab 8 builds from an empty page: four queries, six widgets, nothing needed from Labs 3 or 5. Query Results is the fifth kind of widget: the mechanic's printout, "which ones, exactly?"</p><p>Three traps from testing: the New Dashboard dialog starts on Team Dashboard; a chart groups only by columns its query shows, and remembers them; a new tile rule starts as green at 10 or fewer, so a tile reading 4 shows green until you change it to 0.</p></aside>
 </section>
 
 <section class="slide night d2" data-title="Make a call: is zero red?" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
@@ -1677,7 +1679,20 @@
       </div>
     </div>
   </div>
-  <aside class="notes"><p>Ask the room to vote before revealing. It's week 2 of PI 4's second sprint; the other 12 committed Features aren't due yet. A tile like this with a red rule would cause a false alarm every PI.</p></aside>
+  <aside class="notes"><p>Ask the room to vote before revealing. It's week 2 of PI 4's second sprint; the other 12 committed Features aren't due yet. In the lab the chart shows it: 13 committed, none Closed. A red rule on that number would raise a false alarm every PI.</p></aside>
+</section>
+
+<section class="slide chart-paper d2" data-title="From metric to member" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
+  <div class="content">
+    <div class="eyebrow"><span class="pip"></span>Translate before you write</div>
+    <h2>Executives don't think in Story Points.</h2>
+    <div class="mt" style="display:grid; gap:18px">
+      <div class="row" style="align-items:center; gap:24px"><div class="card grow" style="padding:20px 26px"><p style="font-size:24px"><b style="color:var(--ink)">42 open bugs, 3 Critical, 4 at P1</b></p></div><svg style="width:60px;height:36px;color:var(--brass)"><use href="#i-arrow"/></svg><div class="card grow" style="padding:20px 26px; background:#fdf6e6"><p style="font-size:24px; color:var(--ink)">Members are finding defects in production, including a deposit failure nobody owns yet.</p></div></div>
+      <div class="row" style="align-items:center; gap:24px"><div class="card grow" style="padding:20px 26px"><p style="font-size:24px"><b style="color:var(--ink)">Fraud Alerts 4% done</b></p></div><svg style="width:60px;height:36px;color:var(--brass)"><use href="#i-arrow"/></svg><div class="card grow" style="padding:20px 26px; background:#fdf6e6"><p style="font-size:24px; color:var(--ink)">Every sprint without it, members learn about fraud from their statement, not their phone.</p></div></div>
+      <div class="row" style="align-items:center; gap:24px"><div class="card grow" style="padding:20px 26px"><p style="font-size:24px"><b style="color:var(--ink)">71% of plan delivered</b></p></div><svg style="width:60px;height:36px;color:var(--brass)"><use href="#i-arrow"/></svg><div class="card grow" style="padding:20px 26px; background:#fdf6e6"><p style="font-size:24px; color:var(--ink)">Every Mobile date is about 30% optimistic.</p></div></div>
+    </div>
+  </div>
+  <aside class="notes"><p>About 45% of Mobile bugs since Sprint 11 are tagged escaped-defect.</p></aside>
 </section>
 
 <section class="slide chart-paper d2" data-title="Bottom line up front" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
@@ -1709,7 +1724,7 @@
       <p class="mt" style="color:var(--ink); font-size:32px; line-height:1.45"><b>Decisions needed:</b> (1) <b>Simone</b>: API into Sprint 15, or Fraud Alerts to Sprint 17. (2) <b>Dana</b>: no mid-sprint intake for Mobile, plus temporary test capacity.</p>
     </div>
   </div>
-  <aside class="notes"><p>This sits at the top of the executive dashboard. Dana can stop reading after the first sentence and still know what to do. Everything else on the dashboard is evidence for these lines.</p><p>Thresholds sit underneath: at-risk Features green at 3 or fewer · Mobile P1 bugs green at 0 · PI 4 closed read against Target Dates.</p></aside>
+  <aside class="notes"><p>This sits at the top of the executive dashboard. Dana can stop reading after the first sentence and still know what to do. Everything else on the dashboard is evidence for these lines.</p><p>Underneath, how to read the tiles: red until fixed, green only at 0 · PI 4 commitments read against Target Dates, not against zero.</p></aside>
 </section>
 
 <section class="slide night d2" data-title="Set the review rhythm" data-part="Day 2 · The Lighthouse" data-section="Day 2 · Lab 8 · Executive Status Review">
@@ -1742,7 +1757,7 @@
       </ol>
     </div>
   </div>
-  <aside class="notes"><p><b>Choose the argument first.</b> Escalate a risk only when a priority is at stake, the evidence holds up and someone senior must decide.</p><p><b>Every widget points at a decision.</b> Keep the executive view small, and give every number a threshold or a baseline.</p><p><b>Answer first, in members' words.</b> "Members are finding defects in production" moves an Executive Committee; "42 open bugs" doesn't.</p><p><b>One decision, one name.</b> Every ask names one person who can say yes or no.</p><p><b>Someone owns the picture.</b> A dashboard decays unless a weekly review refreshes it and moves dependent dates when one date moves.</p><p>Generated from Lab 8's one thing and Key takeaways. Ask: which of these would have changed a decision you made last month?</p></aside>
+  <aside class="notes"><p><b>Choose the argument first.</b> Escalate a risk only when a priority is at stake, the evidence holds up and someone senior must decide.</p><p><b>Every widget points at a decision.</b> A widget is a live window on a query: keep the view small, and give every number a threshold or a baseline.</p><p><b>Answer first, in members' words.</b> "Members are finding defects in production" moves an Executive Committee; "42 open bugs" doesn't.</p><p><b>One decision, one name.</b> Every ask names one person who can say yes or no.</p><p><b>Someone owns the picture.</b> A dashboard decays unless a weekly review refreshes it and moves dependent dates when one date moves.</p><p>Generated from Lab 8's one thing and Key takeaways. Ask: which of these would have changed a decision you made last month?</p></aside>
 </section>
 
 <!-- =============================== DAY 3 =============================== -->

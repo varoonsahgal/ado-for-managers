@@ -67,7 +67,7 @@ Do each lab's in-class Parts as a student would, with the lab open in the privat
 - [ ] **Lab 5 · Parts 1–3, and your Part 4 demo.** On a new project dashboard: a Query Tile pointing at your `04` query, plus Velocity, Cumulative Flow and Cycle Time widgets for Mobile Banking, all showing data.
 - [ ] **Lab 6 · all Parts.** Velocity by count and by points, Cycle Time and the CFD tell the story the lab describes for both teams. The help-plan wiki page saves.
 - [ ] **Lab 7 · Parts 1–4.** `P41 - Fraud Alerts Plan` with three teams and two markers. `Real-Time Fraud Alerts` shows a **red** dependency badge. The links query finds the dependencies.
-- [ ] **Lab 8 · Parts 1–3.** A copied or new dashboard `P41 - METP Executive Status`. The **Executive Briefing** wiki page saves.
+- [ ] **Lab 8 · Parts 1–3.** From an empty page, with no Lab 3 or Lab 5 queries: the four `Exec -` queries return **1**, **4**, **13** and **11**, and `P41 - METP Executive Status` shows red tiles **1** and **4**, 13 Features with none Closed, Mobile's bugs climbing **9 → 42**, and the Fraud Alerts list with one `blocked` story. The **Executive Briefing** wiki page saves.
 
 </div>
 </div>
