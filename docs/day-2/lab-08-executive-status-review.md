@@ -17,9 +17,9 @@ next_hook: "Day 3 opens with a promotion: Ruth retires at the end of PI 4, and y
 ---
 
 !!! briefing "Mission briefing"
-    Thursday's Executive Committee has Project Lighthouse on its agenda for the wrong reasons. Everyone has a chart and a worry, and none of it is a briefing yet. You'll turn the noise into one screen and one page.
+    Thursday's Executive Committee will discuss Project Lighthouse because people are worried about delays. Everyone has a chart and a worry, but nobody has a clear answer yet. Your job is to turn that noise into one dashboard and one page that Dana can act on.
 
-    **Done looks like:** two risks you can defend (Part 1), a six-widget executive dashboard built from an empty page (Part 2), and a one-page briefing with owned asks (Part 3).
+    **Done looks like:** two risks you can defend (Part 1), a six-widget executive dashboard you build from an empty page (Part 2), and a one-page briefing where every request names the person who decides (Part 3).
 
 <div class="msg" data-initials="DW" data-tone="navy" markdown>
 <p class="msg-head"><strong>Dana Whitfield</strong><span>EVP, Member Experience · 7:41 AM</span></p>
@@ -43,7 +43,9 @@ next_hook: "Day 3 opens with a promotion: Ruth retires at the end of PI 4, and y
 **The question:** which two risks deserve Dana's ten minutes? Triage like an emergency-room nurse: not who's shouting loudest, but who's in danger. Choose before you build anything, or your dashboard turns into a wall of widgets.
 
 !!! challenge "Challenge: Triage the candidates"
-    Seven things someone has called "a delay" this week. Pick the **two** that most threaten the **portfolio priorities**. A good risk has a priority at stake, **evidence** you can show, and a **decision** someone senior can make. For each one you drop, write one line on why: Dana may ask "what about that one?"
+    Below are seven things someone has called "a delay" this week. Pick the **two** that most threaten the **portfolio priorities**. As a reminder, the Program Charter ranks them: **1** Protect every member (fraud and security, owned by Simone Laurent), **2** Digital that feels human (Priya Raman), **3** Effortless support, **4** Branches as hubs, plus mandatory regulatory exam work.
+
+    A risk is worth Dana's time when it passes three tests: a **priority is at stake**, you have **evidence** you can show, and someone senior can make a **decision** about it. For each candidate you drop, write one line on why: Dana may ask "what about that one?"
 
     | Candidate | What people are saying |
     |---|---|
@@ -56,18 +58,20 @@ next_hook: "Day 3 opens with a promotion: Ruth retires at the end of PI 4, and y
     | **Fraud Scoring Engine v2** | Target Date moved back two sprints |
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
-    Group symptoms of one cause first. Fraud Scoring Engine v2's slip *is* the Fraud Alerts problem; Check Deposit and the bug count live in Mobile Banking, which also owns Fraud Alerts. For In-Branch Onboarding, compare what's left with Branch Experience's velocity. Before you believe a velocity cliff, ask what Azure DevOps counts as "completed".
+    - **Some candidates are the same problem seen from different sides.** Group them first. Fraud Scoring Engine v2 is Security's work, and its slip is *why* Fraud Alerts is behind. Check Deposit and the bug count both belong to Mobile Banking, the team that also builds Fraud Alerts.
+    - **"Only 15% done" isn't the same as late.** For In-Branch Onboarding, compare the points it has left with how many points Branch Experience finishes each sprint, and with its due date.
+    - **Check how a scary chart is made.** The Velocity chart counts only stories in the **Closed** state. Before you believe Member Support's drop, ask whether their finished work was actually closed.
 
 ??? pilot "Harbor Pilot · Hint 2: Bring it into port (full solution)"
-    **Risk 1: Real-Time Fraud Alerts will miss PI 4.** Priority number one, 4% done, due at the end of Sprint 16. Mobile's confirm/deny story is `blocked` on a Security API not due until Sprint 16. Fraud Scoring Engine v2's slip is the cause ([Lab 7](lab-07-cross-team-bottleneck.md) traces it). The decision is Simone's.
+    **Risk 1: Real-Time Fraud Alerts will miss PI 4.** It serves priority number one, it's 4% done, and it's due at the end of Sprint 16. Mobile's confirm/deny story is tagged `blocked`: it needs a risk-score API from Security that isn't planned until Sprint 16. That API is late because Fraud Scoring Engine v2 slipped ([Lab 7](lab-07-cross-team-bottleneck.md) traces it). The decision is Simone's, because she owns both the fraud work and the Security team's priorities.
 
-    **Risk 2: Mobile Banking's delivery health.** It threatens priority number two and Fraud Alerts, which Mobile owns. Check Deposit misses at 61%; Mobile delivered 71% of plan, down from 87%; open bugs rose from 9 to 42 ([Lab 6](lab-06-which-team-needs-help.md) weighs the evidence). Those are symptoms; the team's health is the risk.
+    **Risk 2: Mobile Banking's delivery health.** Mobile Banking builds priority number two's work *and* Fraud Alerts, so trouble there hits both. The evidence: Check Deposit is due this sprint but only 61% done; Mobile delivered 71% of its plan last sprint, down from 87%; and open bugs rose from 9 to 42 ([Lab 6](lab-06-which-team-needs-help.md) weighs the evidence). Each of those is a symptom. The risk is that the team itself is overloaded.
 
     **Why not the others?**
 
-    - **Audit Evidence Automation** is real but protected: Security spends 58% of its sprint on exam work. Its cost shows up in Risk 1.
-    - **In-Branch Digital Onboarding** has 28 points left until Sprint 17, and its team delivers 16 to 18 a sprint. It's early, not late.
-    - **Member Support's cliff** is a data problem: finished stories were left in **Resolved**, and one has no Story Points. You'll prove it in [Lab 11](../day-3/lab-11-dashboard-wrong.md).
+    - **Audit Evidence Automation** is a real risk, but it's already getting what it needs: Security spends 58% of its sprint on exam work. The cost of that choice shows up in Risk 1, because it's why the API is late.
+    - **In-Branch Digital Onboarding** has 28 points left and isn't due until Sprint 17. Its team finishes 16 to 18 points a sprint, so it has time. "15% done" just means it started recently.
+    - **Member Support's drop** is a data problem, not a delivery problem: finished stories were left in **Resolved** instead of **Closed**, and one has no Story Points. You'll prove it in [Lab 11](../day-3/lab-11-dashboard-wrong.md).
 
 <div class="quiz quick" markdown>
 
@@ -123,6 +127,8 @@ You'll use five kinds of widget:
 
 ### Your six widgets
 
+Each widget is on the page because it supports one of your two risks, or a decision Dana has to make.
+
 | # | Widget | Decision it informs |
 |:-:|---|---|
 | 1 | **Markdown**: the bottom line | Everything below |
@@ -133,10 +139,14 @@ You'll use five kinds of widget:
 | 6 | **Query Results**: Fraud Alerts: who waits on whom | Simone's trade (Risk 1) |
 
 !!! predict "Make a call"
-    Before you build widget 4, guess: **of the 13 Features tagged `PI4-Committed`, how many are Closed today?**
+    Teams tag a Feature `PI4-Committed` when they promise to deliver it in PI 4. Before you build widget 4, guess: **of the 13 Features with that tag, how many are Closed today?**
 
 !!! speedrun "Speed run · 15 minutes"
-    First save four flat queries in `Shared Queries/Training/P##/`: `Exec - Blocked work`, `Exec - Mobile open P1 bugs`, `Exec - PI 4 committed Features` and `Exec - Fraud Alerts stories`. Then create the project dashboard `P## - METP Executive Status` with the six widgets. Tiles 2 and 3 start red and turn green only at 0. The panel's words wait for Part 3. **Short on time?** Build widgets 1, 2, 3 and 6 first: they carry both risks.
+    1. Save four queries in `Shared Queries/Training/P##/`: `Exec - Blocked work`, `Exec - Mobile open P1 bugs`, `Exec - PI 4 committed Features` and `Exec - Fraud Alerts stories`.
+    2. Create the project dashboard `P## - METP Executive Status` and add the six widgets. Set tiles 2 and 3 to show red by default, and green only when the count is 0.
+    3. Leave the Markdown panel's text for Part 3.
+
+    **Short on time?** Build widgets 1, 2, 3 and 6 first: together they cover both risks.
 
 <div class="timer" data-minutes="15" data-label="Speed run"></div>
 
@@ -144,13 +154,17 @@ You'll use five kinds of widget:
     **Queries first, dashboard second:** a widget can only show a query that already exists.
 
     - **Your folder.** **Boards › Queries**, **All** tab, expand `Shared Queries/Training`. No `P##` folder? Select **New folder**, name it `P##`, location `Shared Queries/Training`. Not **My Queries**: Dana can open your dashboard but not your private queries.
-    - **What each query finds** (all flat lists): open items tagged `blocked`, outside Training · Mobile Banking's open Priority 1 bugs · Features tagged `PI4-Committed` · the user stories under `Real-Time Fraud Alerts` (ID `2123`).
+    - **What each query finds.** All four are *flat lists*: a plain list of work items, not a tree.
+        - `Exec - Blocked work`: open items tagged `blocked`, leaving out the class's Training area
+        - `Exec - Mobile open P1 bugs`: Mobile Banking's open bugs at Priority 1, the most urgent level
+        - `Exec - PI 4 committed Features`: Features tagged `PI4-Committed`
+        - `Exec - Fraud Alerts stories`: the user stories under the `Real-Time Fraud Alerts` Feature (ID `2123`)
     - **Three traps.** The **New Dashboard** dialog starts on **Team Dashboard**: pick **Project Dashboard**. A chart can group only by columns its query shows, so add `Node Name` to the query *before* you build the chart. A new tile rule starts as green at `<=` `10`; change it to `0`, or a tile reading 4 shows green.
 
 ??? pilot "Harbor Pilot · Hint 2: Set the heading (the four queries)"
-    For each: **Boards › Queries** › **+ New query**, type **Flat list of work items**, set the clauses below (delete any default row you don't need), **Run query** to check the count, then **Save query** into `Shared Queries/Training/P##/` with the name shown.
+    For each query: **Boards › Queries** › **+ New query**, and check the type is **Flat list of work items**. A new query already has a few rows (such as Work Item Type and State); change or delete them so your rows match the table. **Run query** and check the count, then **Save query** into `Shared Queries/Training/P##/` with the name shown.
 
-    **1. `Exec - Blocked work`.** **Expected: 1**, Mobile's confirm/deny story.
+    **1. `Exec - Blocked work`.** **Expected: 1**, Mobile's confirm/deny story. `Not Under HarborPoint\Training` leaves out the practice items the class creates; `Not In Closed,Removed` keeps only open work.
 
     | And/Or | Field | Operator | Value |
     |:--|:--|:--|:--|
@@ -158,7 +172,7 @@ You'll use five kinds of widget:
     | And | Tags | Contains | `blocked` |
     | And | State | Not In | `Closed,Removed` |
 
-    **2. `Exec - Mobile open P1 bugs`.** **Expected: 4.**
+    **2. `Exec - Mobile open P1 bugs`.** **Expected: 4.** `Under` an Area Path includes everything in that team's area.
 
     | And/Or | Field | Operator | Value |
     |:--|:--|:--|:--|
@@ -167,7 +181,7 @@ You'll use five kinds of widget:
     | And | State | <> | `Closed` |
     | And | Priority | = | `1` |
 
-    **3. `Exec - PI 4 committed Features`.** **Expected: 13.** Then **Column options** › **Add a column** › `Node Name` › **OK**, and **Save** again: the chart groups by it.
+    **3. `Exec - PI 4 committed Features`.** **Expected: 13.** Then **Column options** › **Add a column** › `Node Name` › **OK**, and **Save** again. **Node Name** is the last part of the Area Path, which here is the team's name. The chart in widget 4 uses it to give each team its own bar.
 
     | And/Or | Field | Operator | Value |
     |:--|:--|:--|:--|
@@ -182,7 +196,7 @@ You'll use five kinds of widget:
     | | Parent | = | `2123` |
     | And | Work Item Type | = | `User Story` |
 
-    `2123` is `Real-Time Fraud Alerts`. A flat list can filter on **Parent** directly, so you don't need a tree query.
+    `2123` is the ID of `Real-Time Fraud Alerts`, so `Parent = 2123` finds the stories directly under it. Sorting by Iteration Path lists them sprint by sprint, which is what makes the dependency easy to spot in widget 6.
 
 ??? pilot "Harbor Pilot · Hint 3: Bring it into port (the six widgets)"
     1. **Overview › Dashboards** › **+ New Dashboard**. **Name** `P## - METP Executive Status` (under 32 characters), **Dashboard Type** **Project Dashboard**, **Create**. No **Edit** button? Reload the page.
@@ -191,9 +205,9 @@ You'll use five kinds of widget:
     | # | Widget | Configuration |
     |:-:|---|---|
     | 1 | **Markdown** | **Width** `6`, **Height** `2`, any placeholder text for now |
-    | 2 | **Query Tile** | **Title** `Blocked work`, **Query** `Exec - Blocked work` (expand **Shared Queries** › `Training` › `P##`). **Default background color** red. **+ Add rule**: green, `<=` `0` |
+    | 2 | **Query Tile** | **Title** `Blocked work`, **Query** `Exec - Blocked work` (expand **Shared Queries** › `Training` › `P##`). **Default background color** red. **+ Add rule**, then set it to green when the number of work items is `<=` `0` |
     | 3 | **Query Tile** | **Title** `Mobile P1 bugs`, **Query** `Exec - Mobile open P1 bugs`, colors as tile 2 |
-    | 4 | **Chart for Work Items** | **Title** `PI 4 commitments by team`, **Query** `Exec - PI 4 committed Features`, **Chart type** **Stacked bar**, **Y-axis** `Node Name`, **Group by** `State`, **Width** `3` |
+    | 4 | **Chart for Work Items** | **Title** `PI 4 commitments by team`, **Query** `Exec - PI 4 committed Features`, **Chart type** **Stacked bar**, **Y-axis** `Node Name` (one bar per team), **Group by** `State` (each bar split by state), **Width** `3` |
     | 5 | **Burndown** | **Title** `Mobile open bugs since Sprint 9`. **Teams** `HarborPoint`, `Mobile Banking`. **Work item type** `Bug`, **Count of work items**. **Start date** `9/21/2026` (Sprint 9's first day), **Plot interval** **Weeks**, **Width** `4` |
     | 6 | **Query Results** | **Title** `Fraud Alerts: who waits on whom`, **Query** `Exec - Fraud Alerts stories`, **Width** `8`, **Height** `3`. **Display Columns**: `Title`, `Node Name`, `Iteration Path`, `State`, `Tags`; move `ID` back to **Available** so the sprint isn't cut off |
 
@@ -203,6 +217,8 @@ You'll use five kinds of widget:
 
     **Expected result:** tiles **1** and **4**, both red; the chart shows **13** Features across six teams, none Closed; the trend climbs from **9** to **42** open bugs; the list shows **11** stories, one tagged `blocked`.
 
+    **How to read the Burndown.** A burndown usually shows work going *down*. Here it goes up, and that's the point. Each blue bar is the number of open Mobile bugs that week. The orange **Total Scope** line counts every bug, open or closed. When the bars keep rising, new bugs are arriving faster than the team fixes them.
+
     <figure class="hp-shot" data-shot="lab08-exec-dashboard" markdown>
     <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - METP Executive Status</span></div>
 
@@ -211,10 +227,10 @@ You'll use five kinds of widget:
     <figcaption markdown>The panel says the answer in words (you write it in Part 3). The list shows the problem in two rows: Mobile's `blocked` story is in **Sprint 14**, the Security API it needs is in **Sprint 16**.</figcaption>
     </figure>
 
-**Check your call.** None of the 13 is Closed, and that's fine. Week 2 of the PI's second sprint is mile 3 of a marathon: nobody has finished, so the question is pace. Features close near their Target Dates, and only Check Deposit is due now. It won't close, and that's the red.
+**Check your call.** None of the 13 is Closed, and that's fine. It's week 2 of Sprint 14, early in PI 4, and Features usually close near their Target Dates. Think of checking runners at mile 3 of a marathon: nobody has finished yet, and that's normal; what matters is their pace. Only one of the 13 is due now, Mobile Check Deposit 2.0, and at 61% done it won't close this sprint. That one Feature deserves a red flag; the zero doesn't.
 
 !!! why "Why red is the default"
-    A check-engine light stays on until the engine is fixed, not until the driver feels better. Make the bad news the tile's **default** color and let only the fix (`0`) turn it green. Set it the other way and any count you didn't plan for shows a reassuring color nobody earned.
+    A check-engine light stays on until the engine is fixed, not until the driver feels better. Do the same with a tile: make red the **default** color, and add one rule that turns it green only at `0`, when the problem is gone. If you did it the other way round (green by default, red above some number), a count you didn't plan for would show green, and the tile would look fine when it isn't.
 
 <figure class="hp-shot" data-shot="lab08-tile-rules" markdown>
 <div class="hp-shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>Overview › Dashboards › P## - METP Executive Status › Query Tile › Configuration</span></div>
@@ -229,11 +245,11 @@ You'll use five kinds of widget:
 **Widget 6 shows Mobile's `blocked` story, *Member confirms or denies a flagged transaction*, in Sprint 14. Security's *Real-time fraud risk score API* is in Sprint 16. What should Dana take from those two rows?**
 
 - [ ] Mobile started too early and should pause the story
-- [x] The plan has the customer two sprints ahead of its supplier, so someone senior has to move one of them
+- [x] Mobile's story is planned two sprints before the API it needs, so it can't finish until someone senior moves one of them
 - [ ] Nothing yet: Sprint 16 is still inside PI 4
 
 <div class="quiz-why" markdown>
-It's a builder booked to hang the doors two weeks before the walls go up: no effort on the doors helps. Only a decision fixes it: pull the API into Sprint 15, or move Fraud Alerts. That's Simone's trade, and now it's visible on one widget. "Inside PI 4" isn't enough: the screen still needs testing after the API lands, and the System Demo is at the end of Sprint 16.
+It's like booking a builder to hang the doors two weeks before the walls go up: working harder on the doors won't help. Only a decision fixes it: pull the API forward into Sprint 15, or move Fraud Alerts later. Simone owns both sides, so it's her call, and now she can see the problem on one widget. "Sprint 16 is still inside PI 4" isn't enough: Mobile still has to connect and test the screen after the API arrives, and the PI 4 System Demo is at the end of Sprint 16.
 </div>
 
 </div>
@@ -279,7 +295,12 @@ It's a builder booked to hang the doors two weeks before the walls go up: no eff
 </div>
 
 !!! deliverable "Deliverable"
-    Copy the wiki template `Templates` › `Executive Briefing (BLUF)` to `/Training/P##/Executive Briefing` (open it, **Edit**, copy the Markdown, close without saving, paste into your new page) and fill in one page:
+    Create the wiki page `/Training/P##/Executive Briefing` from the template:
+
+    - **Overview › Wiki**, open `Templates` › `Executive Briefing (BLUF)`, select **Edit**, copy all the Markdown, then close it **without saving**.
+    - Find `Training` › `P##` (no `P##` yet? hover `Training`, **⋯** › **Add sub-page**, name it `P##`). Hover `P##`, **⋯** › **Add sub-page**, name it `Executive Briefing`, and paste.
+
+    Then fill in one page:
 
     1. **Bottom line** in two sentences: are we going to make it, and what do you need? Write it last, then move it to the top.
     2. **Decisions needed**, each with one decider and a yes-or-no choice. "Support for Mobile" is not one; "No mid-sprint intake for Mobile for two sprints" is.
@@ -303,7 +324,7 @@ It's a builder booked to hang the doors two weeks before the walls go up: no eff
     > **Options:** link *Fraud Alerts Options* (Lab 7) and *Team Help Plan* (Lab 6) if you have them. **I'll watch next week:** the API's sprint, confirm/deny's `blocked` tag, Mobile's Critical bugs and Resolved queue.
 
 ??? pilot "Harbor Pilot · Bring it into port (Markdown panel)"
-    Most people read only the panel, so it carries the answer and the asks. Paste this into widget 1 (**Configure** › **Custom markdown**). It renders Markdown only, so no HTML.
+    Most people who open the dashboard read only this panel, so it carries the answer and the asks. Paste this into widget 1 (**Configure** › **Custom markdown**). The widget shows Markdown only, so HTML won't work.
 
     ```markdown
     ## METP Executive Status · Updated: Sprint 14, week 2
@@ -363,7 +384,7 @@ Only the Fraud Alerts opening answers both questions. The bug count leaves Dana 
     1. "Not as planned. Fraud Alerts makes PI 4 only if the risk-score API moves into Sprint 15. That's Simone's call this week."
     2. "It's on the dashboard: the blocked confirm/deny story is in Sprint 14, and the API it needs is in Sprint 16. Security has 21 of its 36 points this sprint on exam work, and Fraud Scoring Engine v2's Target Date moved back two sprints."
     3. "The API lands in Sprint 16, Mobile tests it after that with one tester, and we find out at the System Demo that priority number one slipped into PI 5."
-    4. "The re-plan was recorded on one work item and nothing downstream moved. Nobody had to decide, because the Compliance Epic was never ranked. That's decision 3."
+    4. "Security's new date was recorded on one work item, and nobody updated the dates that depended on it. Nobody had to decide, because the Compliance Epic was never ranked against the others. That's decision 3."
     5. "In Security, not much this PI: a new engineer slows the team at first. In Mobile, a tester helps faster than a developer, because finished work is queuing for QA."
     6. "No. Their delivery is steady at about 18 points a sprint; the drop is finished work left in Resolved. I wouldn't act on that chart yet."
 
@@ -391,7 +412,7 @@ A confident guess is the fastest way to lose an executive: once one of your numb
 
 ## Part 5 — Set the review rhythm
 
-**How will this picture still be true next week?** A briefing is a snapshot. A cadence on a wiki page doesn't keep a dashboard honest; a review with an owner, a time-box and a fixed agenda does.
+**How will this picture still be true next week?** A briefing is a snapshot of one moment. Writing "we review weekly" on a wiki page doesn't keep a dashboard up to date; a real meeting with an owner, a time limit and a fixed agenda does.
 
 !!! challenge "Challenge: Design two reviews, 30 minutes each"
     Design a **weekly delivery review** ("what changed and what's stuck?") and a **monthly steering review** ("are we still working on the right things?"). For each: who attends, which views, the agenda, and the output.

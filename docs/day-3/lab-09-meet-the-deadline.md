@@ -20,7 +20,11 @@ next_hook: "Hector and Priya are both quoting research, and both are right about
 
     **Instant Card Controls** lets members lock and unlock a card and set travel notices in the app. Digital Accounts owns it, and work hasn't started. It has 20 stories: 16 are estimated, at 105 points in total, and 4 have no estimate yet. Dana wants all of it by the end of Sprint 17, before holiday travel.
 
-    **Done looks like:** a capacity number you can explain line by line (Part 1), a forecast using that number (Part 2), and a note to Dana with a range and options (Part 3).
+    **How you'll answer her, in three steps:**
+
+    1. Work out how many points the team can really spend on Card Controls, after time off and other promised work (Part 1).
+    2. Type that number into the backlog's forecast tool and see which stories fit by Sprint 17 (Part 2).
+    3. Write Dana a short note: what members can have by Sprint 17, how sure you are, and the options she can choose from (Part 3).
 
 <div class="msg" data-initials="DW" data-tone="navy" markdown>
 <p class="msg-head"><strong>Dana Whitfield</strong><span>EVP, Member Experience · 8:06 AM</span></p>
@@ -36,7 +40,7 @@ Welcome to the hot seat. Members need Instant Card Controls before holiday trave
 
 ## Before you set sail
 
-- **Your sandbox:** team `P## Sandbox` has `P## - Instant Card Controls (planning copy)`, a copy of the real Feature: the same 20 stories, points and order, but not assigned to any sprint. You can reorder, tag and re-estimate them freely. Every story name there starts with `P## - `; this page leaves that out.
+- **Your sandbox:** team `P## Sandbox` has `P## - Instant Card Controls (planning copy)`, a copy of the real Feature: the same 20 stories, points and order, but not assigned to any sprint. It's there so you can experiment without touching the real backlog: reorder, tag and re-estimate freely. Every story name there starts with `P## - `; this page leaves that out.
 - **Time-box:** 30 minutes: Part 1 (8 minutes), Part 2 (12), Part 3 (10). Parts 4 and 5 are Extra knots.
 
 !!! warning "Two backlogs, two rules"
@@ -171,7 +175,7 @@ The tool uses only three things: backlog order, Story Points and the number you 
 
 1. **Boards › Backlogs**, team `P## Sandbox`, **Stories** level.
 2. **View options**: turn **Forecasting** On, and **Parents**, **In Progress Items**, **Completed Child Items** and **Side Pane** Off. Clear any filter: Forecasting is unavailable while a filter is on.
-3. Check that `Card lock and unlock service and API`, the first story of the planning copy, is at the top. If another sandbox story is above it, right-click that story › **Move to position...** and move it below the planning copy.
+3. Check that `Card lock and unlock service and API`, the first story of the planning copy, is at the top. The forecast counts from the top, so any other story above it would use up points first. If another sandbox story is above it, right-click that story › **Move to position...** and move it below the planning copy.
 4. In the blue banner **Forecasting based on velocity of**, type `25`.
 
 Blue lines appear between stories. The first is labelled **Sprint 15**: the tool always starts with the sprint after the current one.
@@ -179,7 +183,7 @@ Blue lines appear between stories. The first is labelled **Sprint 15**: the tool
 !!! challenge "Challenge: Three velocities, three answers"
     Run the forecast at **25** (the team's average), **20** and **15** (your capacity for Card Controls). For each, write down how many points sit above the **Sprint 17** line, and whether the whole MVP is above it. Which forecast would you show Dana?
 
-    The **MVP** (minimum viable product) is the eight must-have stories: #1 to #4 and #6 to #9 in backlog order, 44 points. Story #5 is nice to have.
+    The **MVP** (minimum viable product) is the smallest set of stories worth releasing to members: here, eight must-have stories worth 44 points. They are #1 to #4 and #6 to #9 in the backlog's **Order** column. Story #5 is nice to have, not a must-have.
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     **Where does the Sprint 17 line go?** Sprint 17 is the third sprint the tool counts (15, 16, then 17). So by the end of Sprint 17, it has allowed three sprints' worth of points: 3 × the velocity you typed.
@@ -291,6 +295,8 @@ Each team sizes stories its own way, so one team's points don't compare with ano
     1. **Make a short options table.** Include at least one **scope** option (deliver less), one **resources** option (more or different people) and one **timeline** option (deliver later), plus "say yes and hope" for comparison. For each option, write what members get by Sprint 17, the risk, and **who decides**.
     2. **Write a short note to Dana.** Put the bottom line first, then the decisions you need and who makes each one, then your forecast as a range with its conditions. It's the same shape as [Lab 8](../day-2/lab-08-executive-status-review.md)'s briefing.
 
+    A **range** tells Dana how sure you are, instead of one date that's either right or wrong: what is very likely to be done, what could be done if things go well, and what's out of reach. Its **conditions** are what has to stay true for it to hold, such as "nothing new is added mid-sprint".
+
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
     - Delivering the MVP minus one story gives you real room to spare. Which MVP story could arrive a sprint later and hurt members least?
     - Online Account Opening is due in Sprint 16. Taking people from it just moves the problem somewhere else.
@@ -300,12 +306,12 @@ Each team sizes stories its own way, so one team's points don't compare with ano
     | Option | What members get by Sprint 17 | Risk | Who decides |
     |---|---|---|---|
     | **0. Say yes to all of it** | On paper, everything; in practice about 45 of 105 points | A public miss before holiday travel | Nobody, until Sprint 17 |
-    | **1. Scope: the MVP**, the rest in PI 5 | Lock and unlock, travel notices, notifications, status sync, audit trail, fraud team view | Only about one point to spare | Dana, with Ben Adeyemi |
-    | **2. Scope: MVP minus one** (fraud team view a sprint later) | All the controls members use | Low: about six points to spare | Dana and Simone |
-    | **3. Resources: move it to Mobile** | Probably less, not more | Ramp-up; destabilizes Mobile | Dana, but don't recommend it |
-    | **4. Timeline: all of it, later** | Nothing beyond the MVP | The rest lands in Sprint 20 at the earliest | Dana |
+    | **1. Scope: the MVP**, the rest in PI 5 | Lock and unlock, travel notices, notifications, status sync, audit trail, fraud team view | Tight: 44 points in a 45-point budget, about one point to spare | Dana, with Ben Adeyemi (Digital Accounts' Product Owner) |
+    | **2. Scope: MVP minus one** (fraud team view a sprint later) | All the controls members use themselves | Low: 44 − 5 = 39 points in 45, about six to spare | Dana and Simone (the fraud team is Simone's) |
+    | **3. Resources: move it to Mobile** | Probably less, not more | A new team must learn the code first, and Mobile is already overloaded | Dana, but don't recommend it |
+    | **4. Timeline: keep all of it, move the date** | The MVP, as in option 1 | 105 − 45 = 60 points are left after Sprint 17. Even if the team spends all 25 points a sprint on it, that takes Sprints 18, 19 and 20, after holiday travel, and four stories still have no estimate | Dana |
 
-    **Recommend option 1, and keep option 2 ready in case the spare point disappears.**
+    **Recommend option 1, and keep option 2 ready in case the spare point disappears.** Option 1 gives members everything on the must-have list; option 2 is your fallback if anything slips.
 
     > **Bottom line.** We can't deliver all of Instant Card Controls by Sprint 17: it's 105 points plus four unestimated stories, and Digital Accounts has about 45 points for it. We *can* deliver the MVP, including card lock and travel notices, by Sprint 17, and I recommend we commit to that.
     >
@@ -326,12 +332,12 @@ Each team sizes stories its own way, so one team's points don't compare with ano
 
 ## Part 4 — Reshape the scope
 
-**The question:** can the whole MVP fit by Sprint 17 without anyone working harder? At 15 it misses by one story. Before you report that, check the backlog order.
+**The question:** can the whole MVP fit by Sprint 17 without anyone working harder? At velocity 15 it misses by one story: #9 lands a sprint late. Before you report that, check the backlog order. The forecast fills each sprint from the top, so the order decides what fits.
 
 !!! challenge "Challenge: Make the MVP fit"
     In your sandbox, with Forecasting at **15**:
 
-    1. Tag the eight MVP stories `MVP`. Then change the order, without changing any estimate, so the whole MVP is above the **Sprint 17** line.
+    1. Tag the eight MVP stories (#1 to #4 and #6 to #9) `MVP`. Then change the order, without changing any estimate, so the whole MVP is above the **Sprint 17** line.
     2. Then drag #17, `Recurring payment exceptions when a card is locked`, to the top. What happens to the lines? Why?
 
 ??? pilot "Harbor Pilot · Hint 1: Take a bearing"
@@ -469,7 +475,7 @@ Your forecast depended on a condition, and that condition just broke. With about
 
 !!! bonus "Extra knots"
     1. **Estimate the unknowns.** Give the four unestimated stories rough estimates in the sandbox, put the original order back, and forecast at 25. How many sprints of Digital Accounts' *entire* capacity does the full scope need?
-    2. **Protect the story another team needs.** Fraud Alerts' auto-lock story needs `Card lock and unlock service and API` by Sprint 16. At 15, which sprint is it done in? Draft a one-line message to Hannah Cole and Ben Adeyemi so they agree that date, instead of each assuming it.
+    2. **Protect the story another team needs.** Fraud Alerts' auto-lock story needs `Card lock and unlock service and API` by Sprint 16. At 15, which sprint is it done in? Draft a one-line message to Hannah Cole (Mobile Banking's Product Owner) and Ben Adeyemi (Digital Accounts' Product Owner) so they agree that date, instead of each assuming it.
 
 !!! harbor "Back in your own harbor"
     Three moves for your first week back, about 30 minutes:
