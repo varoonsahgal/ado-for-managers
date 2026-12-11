@@ -225,17 +225,17 @@ field_card: true
 
 <p class="hp-fc__label">Key takeaways</p>
 
-- **Capacity, not velocity.** A steady velocity is the rate for a normal sprint. Subtract absences, committed work and support, and forecast with what's left.
-- **The tool believes what you type.** It knows one velocity, backlog order and Story Points, so type your worked-out capacity, not the team's average.
-- **Order is scope.** Moving one "should" below the MVP turned a miss into a fit, and an unestimated story is never as free as it looks.
-- **Know the blind spots.** The tool skips the current sprint and ignores in-progress work, sprint assignments, absences and unsized items.
-- **Answer with a range and options.** A range with conditions is something a sponsor can act on. Don't move work to the "fastest" team: velocity isn't comparable, and that team is usually the busiest.
+- **Capacity, not velocity.** Velocity is what a team finishes in a normal sprint. Subtract time off, promised work and support, and forecast with what's left.
+- **The tool trusts what you type.** It uses only one velocity, backlog order and Story Points, so type the capacity you worked out, not the team's average.
+- **Order decides what fits.** Moving one nice-to-have story below the MVP turned a miss into a fit. A story with no estimate is never as free as it looks.
+- **Know the blind spots.** The tool skips the current sprint and ignores work in progress, sprint assignments, absences and unestimated stories.
+- **Answer with a range and options.** A range with conditions is something a sponsor can act on. Don't move work to the "fastest" team: points don't compare across teams, and that team is usually the busiest.
 
 <p class="hp-fc__label hp-fc__label--harbor">Back in your own harbor</p>
 
-1. **Turn a velocity into a capacity.** Take one team's average velocity, then subtract team days off, known absences, committed work and about 10% for bugs and support.
-2. **Run the forecast at two velocities**, the average and your capacity. The gap between the lines is your range. Don't drag anything.
-3. **Count the blanks before you quote a date.** Count the stories with no Story Points in the Feature you're most likely to be asked about, and ask who will size them this week.
+1. **Turn a velocity into a capacity.** Take one team's average velocity, then subtract team days off, known absences, promised work and about 10% for bugs and support.
+2. **Run the forecast at two velocities**, the average and your capacity. The gap between the two lines is your range. Don't drag anything.
+3. **Count the blanks before you quote a date.** Count the stories with no Story Points in the Feature you're most likely to be asked about, and ask who will estimate them this week.
 
 </div>
 
